@@ -7,6 +7,7 @@ V12 (starting-material similarity) is not implemented in Phase 1.
 from __future__ import annotations
 
 from dataclasses import dataclass, field
+from itertools import combinations
 
 from rdkit import Chem
 
@@ -42,6 +43,7 @@ from src.verify.shift_tables import (
     slack_for,
 )
 from src.verify.smarts import SPECS, Evidence
+from src.verify.solvent_tables import count_like, restorable_tagged_peaks
 
 # Top of the plain-alkyl range for CH3 / CH2 / CH; the starting point for additive substituent effects.
 _BASE_HI = {3: 1.3, 2: 1.7, 1: 2.0}
@@ -202,20 +204,38 @@ def v05_proton_accounting(c: Ctx) -> RuleResult:
     s_a = sum(p.integral for p in c.h_peaks)
     s_ai = sum(p.integral for p in c.h_ext if p.integral is not None)
     # Exchangeable protons may be unobserved (D2O, broad); impurity-tagged peaks may be real analyte signal.
-    ok = any(h - e - tol <= s <= h + tol for s in (s_a, s_ai))
+    lo, hi = h - e - tol, h + tol
+    ok = any(lo <= s <= hi for s in (s_a, s_ai))
     severity = "hard" if c.context.molecular_formula else "soft"
     ev = {"candidate_H": h, "exchangeable_H": e, "integral_sum": round(s_a, 2), "tolerance": tol}
-    if not ok:
+    needed = None if ok else _tagged_peaks_that_fit(c, lo, hi)
+    if not ok and needed is None:
         return _res(
             rid,
             RuleStatus.FAIL,
             severity,
-            f"integrals sum to {s_a:g}; candidate has {h} H ({e} exchangeable), "
-            f"allowed [{h - e - tol:g}, {h + tol:g}]",
+            f"integrals sum to {s_a:g}; candidate has {h} H ({e} exchangeable), allowed [{lo:g}, {hi:g}]",
             ev,
         )
     assigned = sum(a.proton_count for a in c.candidate.assignments)
-    if c.candidate.assignments and not (h - e <= assigned <= h):
+    assignments_off = bool(c.candidate.assignments) and not (h - e <= assigned <= h)
+    if needed is not None:
+        s_with = s_a + sum(p.integral for p in needed)  # type: ignore[misc]
+        ev["tagged_peaks_needed"] = [
+            {"peak_id": p.id, "shift_ppm": p.shift_ppm, "role": p.role.value, "integral": p.integral}
+            for p in needed
+        ]
+        ev["integral_sum_with_tagged"] = round(s_with, 2)
+        names = " and ".join(f"the 1H peak at {p.shift_ppm:g} ppm tagged {p.role.value}" for p in needed)
+        msg = (
+            f"passes only if {names} {'is' if len(needed) == 1 else 'are'} analyte: integrals sum to "
+            f"{s_a:g}, {s_with:g} with it; candidate has {h} H ({e} exchangeable), allowed [{lo:g}, {hi:g}]"
+        )
+        if assignments_off:
+            ev["assigned"] = assigned
+            msg += f"; model assignments account for {assigned} H of {h}"
+        return _res(rid, RuleStatus.WARN, severity, msg, ev)
+    if assignments_off:
         return _res(
             rid,
             RuleStatus.WARN,
@@ -224,6 +244,35 @@ def v05_proton_accounting(c: Ctx) -> RuleResult:
             {**ev, "assigned": assigned},
         )
     return _res(rid, RuleStatus.PASS, severity, f"integrals sum to {s_a:g}; candidate has {h} H", ev)
+
+
+def _tagged_peaks_that_fit(c: Ctx, lo: float, hi: float) -> list[Peak] | None:
+    """The fewest tagged 1H peaks that bring the analyte sum into [lo, hi], or None.
+
+    The candidates are the solvent-, water- and reference-tagged peaks the normalizer may restore
+    (restorable_tagged_peaks). The integrals must look like proton counts, as they must there, so a tagged
+    peak on another integral scale never rescues a count. Smaller sets are tried first; among equal sizes
+    the sum nearest the candidate's H wins.
+    """
+    base = [p.integral for p in c.h_peaks]
+    if not count_like(base):  # type: ignore[arg-type]
+        return None
+    peaks = c.table.peaks
+    eligible = restorable_tagged_peaks(peaks, c.solvent)
+    for size in range(1, len(eligible) + 1):
+        fitting = [
+            sub
+            for sub in combinations(eligible, size)
+            if count_like(base + [peaks[i].integral for i in sub])  # type: ignore[operator]
+            and lo <= sum(base) + sum(peaks[i].integral for i in sub) <= hi  # type: ignore[misc]
+        ]
+        if fitting:
+            best = min(
+                fitting,
+                key=lambda sub: abs(sum(base) + sum(peaks[i].integral for i in sub) - c.total_h),  # type: ignore[misc]
+            )
+            return [peaks[i] for i in best]
+    return None
 
 
 def v06_c13_environment_count(c: Ctx) -> RuleResult:
