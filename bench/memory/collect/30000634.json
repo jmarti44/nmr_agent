@@ -1,0 +1,774 @@
+{
+ "id": "30000634",
+ "stratum": "<=10",
+ "position": 45,
+ "truth": "c1cnnnc1",
+ "truth_inchikey": "JYEUMXHLPRZUAT-UHFFFAOYSA-N",
+ "solvent": null,
+ "formula": "C3H3N3",
+ "h_integrals_given": false,
+ "request_sha256": "18245e15ad5e50458fe63ef78fcfda075c0ea431c97d45afc358cd3ea30ae294",
+ "collected_on": "2026-11-16",
+ "outcome_config": {
+  "model_id": "claude-opus-5-5",
+  "prompt_version": "2026.11.1+shifts.2026.11.1",
+  "settings_hash": "2bb0d0ca67ec316062df7dc89a03d65e1b83ea75a0f86352c0a7a64abae0178d"
+ },
+ "status": "solved",
+ "candidates": [
+  {
+   "smiles": "c1cnnnc1",
+   "model_rank": 1,
+   "status": "accepted",
+   "score": 0.6,
+   "confidence": 0.645
+  },
+  {
+   "smiles": "c1cnncn1",
+   "model_rank": 2,
+   "status": "accepted",
+   "score": 0.6,
+   "confidence": 0.5175
+  },
+  {
+   "smiles": "c1ncncn1",
+   "model_rank": 3,
+   "status": "accepted",
+   "score": 0.6,
+   "confidence": 0.513
+  }
+ ],
+ "trace": {
+  "table": {
+   "peaks": [
+    {
+     "id": 1,
+     "nucleus": "1H",
+     "shift_ppm": 9.06,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 2,
+     "nucleus": "1H",
+     "shift_ppm": 7.45,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 3,
+     "nucleus": "13C",
+     "shift_ppm": 149.8,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 4,
+     "nucleus": "13C",
+     "shift_ppm": 117.9,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    }
+   ],
+   "nucleus_frequencies_mhz": {},
+   "solvent": null,
+   "referencing": "as_supplied",
+   "noise_sigma": {},
+   "integral_normalization": "none",
+   "processing_log": [
+    "integrals not normalised: not every analyte 1H peak has one"
+   ]
+  },
+  "context": {
+   "molecular_formula": "C3H3N3",
+   "observed_exact_mass": null,
+   "solvent": null,
+   "spectrometer_mhz": null,
+   "starting_material_smiles": null,
+   "d2o_exchange_performed": false,
+   "notes": null
+  },
+  "first": {
+   "formula_inferred": "C3H3N3",
+   "degree_of_unsaturation": 4,
+   "functional_groups": [
+    {
+     "group": "heteroaromatic_ring",
+     "present": true,
+     "confidence": 0.95,
+     "evidence": {
+      "peak_ids": [
+       1,
+       2,
+       3,
+       4
+      ],
+      "note": "Only deshielded aromatic CH signals (9.06, 7.45 ppm; 149.8, 117.9 ppm) fit an azine ring with 3 N."
+     }
+    },
+    {
+     "group": "aromatic_ring",
+     "present": true,
+     "confidence": 0.9,
+     "evidence": {
+      "peak_ids": [
+       1,
+       2,
+       3,
+       4
+      ],
+      "note": "A six-membered aromatic ring (a1aaaaa1) accounts for all sp2 CH signals."
+     }
+    },
+    {
+     "group": "nitrile",
+     "present": false,
+     "confidence": 0.85,
+     "evidence": {
+      "peak_ids": [
+       3,
+       4
+      ],
+      "note": "Only two 13C signals, both aromatic CH-type; no nitrile and sp3 pattern as in aminomalononitrile."
+     }
+    }
+   ],
+   "candidates": [
+    {
+     "rank": 1,
+     "smiles": "c1cnnnc1",
+     "name": "1,2,3-triazine",
+     "rationale": "C3H3N3 with DoU 4 = aromatic azine. Two 1H (9.06 for H4/H6 next to N, 7.45 for H5) and two 13C (149.8 C4/C6, 117.9 C5) require a symmetric ring with two equivalent CH and one unique CH. 1,2,3-triazine matches literature (\u03b4H 9.06 d 2H, 7.45 t 1H; \u03b4C 149.7, 117.9).",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 2,
+       "environment": "H4/H6, CH=N adjacent to N"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 1,
+       "environment": "H5, CH between two CH"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 0,
+       "environment": "C4/C6"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 0,
+       "environment": "C5"
+      }
+     ],
+     "confidence": 0.9
+    },
+    {
+     "rank": 2,
+     "smiles": "c1cnncn1",
+     "name": "1,2,4-triazine",
+     "rationale": "Same formula and DoU but three inequivalent CH; would show three 1H and three 13C signals (C3 ~158), inconsistent with only two of each (peaks 1-4).",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 2,
+       "environment": "H3/H6 overlapping (assumed)"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 1,
+       "environment": "H5"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 0,
+       "environment": "C3/C6"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 0,
+       "environment": "C5"
+      }
+     ],
+     "confidence": 0.05
+    },
+    {
+     "rank": 3,
+     "smiles": "c1ncncn1",
+     "name": "1,3,5-triazine",
+     "rationale": "Fully symmetric: one 1H (~9.2) and one 13C (~166) expected; cannot explain the 7.45 and 117.9 signals (peaks 2, 4).",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 3,
+       "environment": "ring CH"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 0,
+       "environment": "ring C"
+      }
+     ],
+     "confidence": 0.02
+    }
+   ],
+   "unexplained_peak_ids": [],
+   "reasoning_summary": "C3H3N3, DoU 4: an aromatic six-membered ring with three N and three CH. Two 1H signals (9.06, 7.45) and two 13C (149.8, 117.9) indicate a mirror-symmetric ring with a 2:1 CH set. In 1,2,3-triazine, C4/C6 (next to N) are deshielded (149.8; H 9.06) and C5 sits between two carbons (117.9; H 7.45), matching literature values. 1,2,4-triazine would give three signals each; 1,3,5-triazine only one each near 9.2/166 ppm."
+  },
+  "repaired": null,
+  "verified_untrimmed": [
+   {
+    "candidate": {
+     "rank": 1,
+     "smiles": "c1cnnnc1",
+     "name": "1,2,3-triazine",
+     "rationale": "C3H3N3 with DoU 4 = aromatic azine. Two 1H (9.06 for H4/H6 next to N, 7.45 for H5) and two 13C (149.8 C4/C6, 117.9 C5) require a symmetric ring with two equivalent CH and one unique CH. 1,2,3-triazine matches literature (\u03b4H 9.06 d 2H, 7.45 t 1H; \u03b4C 149.7, 117.9).",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 2,
+       "environment": "H4/H6, CH=N adjacent to N"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 1,
+       "environment": "H5, CH between two CH"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 0,
+       "environment": "C4/C6"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 0,
+       "environment": "C5"
+      }
+     ],
+     "confidence": 0.9
+    },
+    "canonical_smiles": "c1cnnnc1",
+    "inchikey": "JYEUMXHLPRZUAT-UHFFFAOYSA-N",
+    "formula": "C3H3N3",
+    "exact_mass": 81.0327,
+    "degree_of_unsaturation": 4,
+    "rules": [
+     {
+      "rule_id": "V01_smiles_valid",
+      "status": "pass",
+      "severity": "hard",
+      "message": "parsed and sanitized; neutral",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V02_formula_match",
+      "status": "pass",
+      "severity": "hard",
+      "message": "C3H3N3 == C3H3N3",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V03_dou_consistency",
+      "status": "pass",
+      "severity": "hard",
+      "message": "structure DoU 4 == formula DoU 4",
+      "evidence": {
+       "structural": 4,
+       "expected": 4.0,
+       "basis": "formula"
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V04_exact_mass",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "no observed exact mass supplied",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V05_proton_accounting",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "not every analyte 1H peak carries an integral",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V06_c13_environment_count",
+      "status": "pass",
+      "severity": "soft",
+      "message": "2 observed 13C signals vs 2 distinct carbons (allowed 0..3)",
+      "evidence": {
+       "observed": 2,
+       "unique_carbons": 2,
+       "too_many": false,
+       "blocking": false
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V07_h_environment_count",
+      "status": "pass",
+      "severity": "soft",
+      "message": "2 non-exchangeable 1H signals vs 2 distinct H environments (allowed up to +2)",
+      "evidence": {
+       "observed": 2,
+       "environments": 2,
+       "diastereotopic_allowance": 0
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V08_structure_demands_peaks",
+      "status": "pass",
+      "severity": "soft",
+      "message": "required evidence present for 2 matched group(s)",
+      "evidence": {
+       "aromatic_ring": {
+        "1H": {
+         "peak_ids": [
+          2
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          3,
+          4
+         ]
+        }
+       },
+       "heteroaromatic_ring": {
+        "1H": {
+         "peak_ids": [
+          2
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          3,
+          4
+         ]
+        }
+       }
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Process NMR Associates, Table 2 - 13C NMR; Organic Chemistry (OpenStax) \u00a713.11"
+     },
+     {
+      "rule_id": "V09_peaks_explained_by_structure",
+      "status": "fail",
+      "severity": "soft",
+      "message": "1H peaks not explained by the structure: [1]",
+      "evidence": {
+       "unexplained_peak_ids": [
+        1
+       ],
+       "tainted_evidence_peak_ids": [],
+       "catch_all_peak_ids": []
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Skoog et al., Principles of Instrumental Analysis, 7th ed., ch. 19 (Fig. 19-17 converted tau\u2192delta; Fig. 19-29 visual); NMRShiftDB2 experimental spectra; distributions computed 2026-10-09 by bench/nmrshiftdb2_shift_distributions.py (n and percentiles in its output file)"
+     },
+     {
+      "rule_id": "V10_claimed_groups_consistent",
+      "status": "pass",
+      "severity": "soft",
+      "message": "3 claim(s) consistent with the structure and cited peaks",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V11_distinct_connectivity",
+      "status": "pass",
+      "severity": "info",
+      "message": "distinct connectivity",
+      "evidence": {},
+      "source": null
+     }
+    ],
+    "verifier_score": 0.6,
+    "final_confidence": 0.645,
+    "claims_checked": true,
+    "status": "accepted"
+   },
+   {
+    "candidate": {
+     "rank": 2,
+     "smiles": "c1cnncn1",
+     "name": "1,2,4-triazine",
+     "rationale": "Same formula and DoU but three inequivalent CH; would show three 1H and three 13C signals (C3 ~158), inconsistent with only two of each (peaks 1-4).",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 2,
+       "environment": "H3/H6 overlapping (assumed)"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 1,
+       "environment": "H5"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 0,
+       "environment": "C3/C6"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 0,
+       "environment": "C5"
+      }
+     ],
+     "confidence": 0.05
+    },
+    "canonical_smiles": "c1cnncn1",
+    "inchikey": "FYADHXFMURLYQI-UHFFFAOYSA-N",
+    "formula": "C3H3N3",
+    "exact_mass": 81.0327,
+    "degree_of_unsaturation": 4,
+    "rules": [
+     {
+      "rule_id": "V01_smiles_valid",
+      "status": "pass",
+      "severity": "hard",
+      "message": "parsed and sanitized; neutral",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V02_formula_match",
+      "status": "pass",
+      "severity": "hard",
+      "message": "C3H3N3 == C3H3N3",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V03_dou_consistency",
+      "status": "pass",
+      "severity": "hard",
+      "message": "structure DoU 4 == formula DoU 4",
+      "evidence": {
+       "structural": 4,
+       "expected": 4.0,
+       "basis": "formula"
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V04_exact_mass",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "no observed exact mass supplied",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V05_proton_accounting",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "not every analyte 1H peak carries an integral",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V06_c13_environment_count",
+      "status": "pass",
+      "severity": "soft",
+      "message": "2 observed 13C signals vs 3 distinct carbons (allowed 1..4)",
+      "evidence": {
+       "observed": 2,
+       "unique_carbons": 3,
+       "too_many": false,
+       "blocking": false
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V07_h_environment_count",
+      "status": "pass",
+      "severity": "soft",
+      "message": "2 non-exchangeable 1H signals vs 3 distinct H environments (allowed up to +2)",
+      "evidence": {
+       "observed": 2,
+       "environments": 3,
+       "diastereotopic_allowance": 0
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V08_structure_demands_peaks",
+      "status": "pass",
+      "severity": "soft",
+      "message": "required evidence present for 2 matched group(s)",
+      "evidence": {
+       "aromatic_ring": {
+        "1H": {
+         "peak_ids": [
+          2
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          3,
+          4
+         ]
+        }
+       },
+       "heteroaromatic_ring": {
+        "1H": {
+         "peak_ids": [
+          2
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          3,
+          4
+         ]
+        }
+       }
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Process NMR Associates, Table 2 - 13C NMR; Organic Chemistry (OpenStax) \u00a713.11"
+     },
+     {
+      "rule_id": "V09_peaks_explained_by_structure",
+      "status": "fail",
+      "severity": "soft",
+      "message": "1H peaks not explained by the structure: [1]",
+      "evidence": {
+       "unexplained_peak_ids": [
+        1
+       ],
+       "tainted_evidence_peak_ids": [],
+       "catch_all_peak_ids": []
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Skoog et al., Principles of Instrumental Analysis, 7th ed., ch. 19 (Fig. 19-17 converted tau\u2192delta; Fig. 19-29 visual); NMRShiftDB2 experimental spectra; distributions computed 2026-10-09 by bench/nmrshiftdb2_shift_distributions.py (n and percentiles in its output file)"
+     },
+     {
+      "rule_id": "V10_claimed_groups_consistent",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "the model's claims describe candidate 1, not this one",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V11_distinct_connectivity",
+      "status": "pass",
+      "severity": "info",
+      "message": "distinct connectivity",
+      "evidence": {},
+      "source": null
+     }
+    ],
+    "verifier_score": 0.6,
+    "final_confidence": 0.5175,
+    "claims_checked": false,
+    "status": "accepted"
+   },
+   {
+    "candidate": {
+     "rank": 3,
+     "smiles": "c1ncncn1",
+     "name": "1,3,5-triazine",
+     "rationale": "Fully symmetric: one 1H (~9.2) and one 13C (~166) expected; cannot explain the 7.45 and 117.9 signals (peaks 2, 4).",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 3,
+       "environment": "ring CH"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 0,
+       "environment": "ring C"
+      }
+     ],
+     "confidence": 0.02
+    },
+    "canonical_smiles": "c1ncncn1",
+    "inchikey": "JIHQDMXYYFUGFV-UHFFFAOYSA-N",
+    "formula": "C3H3N3",
+    "exact_mass": 81.0327,
+    "degree_of_unsaturation": 4,
+    "rules": [
+     {
+      "rule_id": "V01_smiles_valid",
+      "status": "pass",
+      "severity": "hard",
+      "message": "parsed and sanitized; neutral",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V02_formula_match",
+      "status": "pass",
+      "severity": "hard",
+      "message": "C3H3N3 == C3H3N3",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V03_dou_consistency",
+      "status": "pass",
+      "severity": "hard",
+      "message": "structure DoU 4 == formula DoU 4",
+      "evidence": {
+       "structural": 4,
+       "expected": 4.0,
+       "basis": "formula"
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V04_exact_mass",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "no observed exact mass supplied",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V05_proton_accounting",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "not every analyte 1H peak carries an integral",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V06_c13_environment_count",
+      "status": "pass",
+      "severity": "soft",
+      "message": "2 observed 13C signals vs 1 distinct carbons (allowed -1..2)",
+      "evidence": {
+       "observed": 2,
+       "unique_carbons": 1,
+       "too_many": false,
+       "blocking": false
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V07_h_environment_count",
+      "status": "pass",
+      "severity": "soft",
+      "message": "2 non-exchangeable 1H signals vs 1 distinct H environments (allowed up to +2)",
+      "evidence": {
+       "observed": 2,
+       "environments": 1,
+       "diastereotopic_allowance": 0
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V08_structure_demands_peaks",
+      "status": "pass",
+      "severity": "soft",
+      "message": "required evidence present for 2 matched group(s)",
+      "evidence": {
+       "aromatic_ring": {
+        "1H": {
+         "peak_ids": [
+          2
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          3,
+          4
+         ]
+        }
+       },
+       "heteroaromatic_ring": {
+        "1H": {
+         "peak_ids": [
+          2
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          3,
+          4
+         ]
+        }
+       }
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Process NMR Associates, Table 2 - 13C NMR; Organic Chemistry (OpenStax) \u00a713.11"
+     },
+     {
+      "rule_id": "V09_peaks_explained_by_structure",
+      "status": "fail",
+      "severity": "soft",
+      "message": "1H peaks not explained by the structure: [1]",
+      "evidence": {
+       "unexplained_peak_ids": [
+        1
+       ],
+       "tainted_evidence_peak_ids": [],
+       "catch_all_peak_ids": []
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Skoog et al., Principles of Instrumental Analysis, 7th ed., ch. 19 (Fig. 19-17 converted tau\u2192delta; Fig. 19-29 visual); NMRShiftDB2 experimental spectra; distributions computed 2026-10-09 by bench/nmrshiftdb2_shift_distributions.py (n and percentiles in its output file)"
+     },
+     {
+      "rule_id": "V10_claimed_groups_consistent",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "the model's claims describe candidate 1, not this one",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V11_distinct_connectivity",
+      "status": "pass",
+      "severity": "info",
+      "message": "distinct connectivity",
+      "evidence": {},
+      "source": null
+     }
+    ],
+    "verifier_score": 0.6,
+    "final_confidence": 0.513,
+    "claims_checked": false,
+    "status": "accepted"
+   }
+  ],
+  "memory_cases": []
+ },
+ "cost_usd": 0.039031,
+ "llm_calls": 1,
+ "timing_ms": {
+  "prompt": 0,
+  "llm": 17632,
+  "verify": 23,
+  "total": 17660
+ },
+ "warnings": []
+}

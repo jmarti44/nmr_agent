@@ -1,0 +1,742 @@
+{
+ "id": "20200187",
+ "stratum": ">20",
+ "position": 266,
+ "truth": "O=C(CCCCCCC(=O)Sc1ccccc1)Sc1ccccc1",
+ "truth_inchikey": "QLWPMBJEBHYCQU-UHFFFAOYSA-N",
+ "solvent": null,
+ "formula": "C20H22O2S2",
+ "h_integrals_given": false,
+ "request_sha256": "edf19081a04accf5044465378dc7ab55de7e2344b3e9937d2991b374c39cc312",
+ "collected_on": "2026-11-16",
+ "outcome_config": {
+  "model_id": "claude-opus-5-5",
+  "prompt_version": "2026.11.1+shifts.2026.11.1",
+  "settings_hash": "2bb0d0ca67ec316062df7dc89a03d65e1b83ea75a0f86352c0a7a64abae0178d"
+ },
+ "status": "solved",
+ "candidates": [
+  {
+   "smiles": "O=C(CCCCCCC(=O)Sc1ccccc1)Sc1ccccc1",
+   "model_rank": 1,
+   "status": "accepted",
+   "score": 1.0,
+   "confidence": 0.9775
+  },
+  {
+   "smiles": "O=C(SCCCCCCSC(=O)c1ccccc1)c1ccccc1",
+   "model_rank": 2,
+   "status": "accepted",
+   "score": 1.0,
+   "confidence": 0.862
+  }
+ ],
+ "trace": {
+  "table": {
+   "peaks": [
+    {
+     "id": 1,
+     "nucleus": "1H",
+     "shift_ppm": 7.41,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 2,
+     "nucleus": "1H",
+     "shift_ppm": 2.65,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 3,
+     "nucleus": "1H",
+     "shift_ppm": 1.72,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 4,
+     "nucleus": "1H",
+     "shift_ppm": 1.4,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 5,
+     "nucleus": "13C",
+     "shift_ppm": 197.2,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 6,
+     "nucleus": "13C",
+     "shift_ppm": 134.5,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 7,
+     "nucleus": "13C",
+     "shift_ppm": 129.3,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 8,
+     "nucleus": "13C",
+     "shift_ppm": 129.2,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 9,
+     "nucleus": "13C",
+     "shift_ppm": 128.1,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 10,
+     "nucleus": "13C",
+     "shift_ppm": 43.6,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 11,
+     "nucleus": "13C",
+     "shift_ppm": 28.6,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 12,
+     "nucleus": "13C",
+     "shift_ppm": 25.4,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    }
+   ],
+   "nucleus_frequencies_mhz": {},
+   "solvent": null,
+   "referencing": "as_supplied",
+   "noise_sigma": {},
+   "integral_normalization": "none",
+   "processing_log": [
+    "integrals not normalised: not every analyte 1H peak has one"
+   ]
+  },
+  "context": {
+   "molecular_formula": "C20H22O2S2",
+   "observed_exact_mass": null,
+   "solvent": null,
+   "spectrometer_mhz": null,
+   "starting_material_smiles": null,
+   "d2o_exchange_performed": false,
+   "notes": null
+  },
+  "first": {
+   "formula_inferred": "C20H22O2S2",
+   "degree_of_unsaturation": 10,
+   "functional_groups": [
+    {
+     "group": "aromatic_ring",
+     "present": true,
+     "confidence": 0.9,
+     "evidence": {
+      "peak_ids": [
+       1,
+       6,
+       7,
+       8,
+       9
+      ],
+      "note": "10H aromatic multiplet at 7.41 with four aromatic carbons fits monosubstituted SPh."
+     }
+    },
+    {
+     "group": "thioether",
+     "present": true,
+     "confidence": 0.75,
+     "evidence": {
+      "peak_ids": [
+       5,
+       9
+      ],
+      "note": "C=O at 197.2 is typical of an S-aryl thioester, so C-S-C links PhS to the acyl carbon."
+     }
+    },
+    {
+     "group": "ketone",
+     "present": false,
+     "confidence": 0.7,
+     "evidence": {
+      "peak_ids": [
+       5
+      ],
+      "note": "197.2 is better explained by a thioester C(=O)S than a dialkyl ketone."
+     }
+    }
+   ],
+   "candidates": [
+    {
+     "rank": 1,
+     "smiles": "O=C(CCCCCCC(=O)Sc1ccccc1)Sc1ccccc1",
+     "name": "S,S'-diphenyl octanedithioate",
+     "rationale": "The molecule is C2-symmetric, giving 8 carbon environments, which matches the 8 observed signals (5-12). The 197.2 signal (5) is an S-phenyl thioester C=O. Signals 6-9 are the SPh carbons: ortho CH 134.5, meta/para CH ~129, ipso 128.1. Signal 10 (43.6) is the CH2 alpha to C(=O)S, and 11 and 12 (28.6, 25.4) are the inner CH2s. In 1H, 2.65 (2) is CH2C(=O)S, 1.72 (3) is beta-CH2 and 1.40 (4) is the central CH2.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 10,
+       "environment": "SPh ArH"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 4,
+       "environment": "CH2C(=O)S"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 4,
+       "environment": "CH2 beta to C=O"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 4,
+       "environment": "central CH2"
+      },
+      {
+       "peak_id": 5,
+       "proton_count": 0,
+       "environment": "thioester C=O"
+      },
+      {
+       "peak_id": 6,
+       "proton_count": 0,
+       "environment": "ArC ortho CH"
+      },
+      {
+       "peak_id": 7,
+       "proton_count": 0,
+       "environment": "ArC para CH"
+      },
+      {
+       "peak_id": 8,
+       "proton_count": 0,
+       "environment": "ArC meta CH"
+      },
+      {
+       "peak_id": 9,
+       "proton_count": 0,
+       "environment": "ArC ipso C-S"
+      },
+      {
+       "peak_id": 10,
+       "proton_count": 0,
+       "environment": "CH2C(=O)"
+      },
+      {
+       "peak_id": 11,
+       "proton_count": 0,
+       "environment": "CH2"
+      },
+      {
+       "peak_id": 12,
+       "proton_count": 0,
+       "environment": "CH2"
+      }
+     ],
+     "confidence": 0.85
+    },
+    {
+     "rank": 2,
+     "smiles": "O=C(SCCCCCCSC(=O)c1ccccc1)c1ccccc1",
+     "name": "S,S'-hexane-1,6-diyl dibenzothioate",
+     "rationale": "Same formula and symmetry, with 7 carbon environments. However, a benzoyl thioester C=O would sit near 192 ppm and an SCH2 near 29 ppm, so the 43.6 signal (10) and the 197.2 signal (5) fit poorly.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 10,
+       "environment": "benzoyl ArH"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 4,
+       "environment": "SCH2"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 4,
+       "environment": "CH2"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 4,
+       "environment": "CH2"
+      }
+     ],
+     "confidence": 0.08
+    }
+   ],
+   "unexplained_peak_ids": [],
+   "reasoning_summary": "The formula C20H22O2S2 with only 8 13C signals points to a C2-symmetric molecule. The 10H aromatic signal (1) and four aromatic carbons (6-9) indicate two monosubstituted phenyls. A single C=O at 197.2 (5), together with an alpha-CH2 at 43.6 (10) and 1H at 2.65 (2), fits an alkanoyl S-phenyl thioester RC(=O)SPh. Three CH2 environments, each 4H (2, 3, 4), give a (CH2)6 chain. This yields the bis(S-phenyl) thioester of suberic acid, PhSC(=O)(CH2)6C(=O)SPh. DoU check: 2 rings, 6 aromatic C=C and 2 C=O give 10, matching the formula."
+  },
+  "repaired": null,
+  "verified_untrimmed": [
+   {
+    "candidate": {
+     "rank": 1,
+     "smiles": "O=C(CCCCCCC(=O)Sc1ccccc1)Sc1ccccc1",
+     "name": "S,S'-diphenyl octanedithioate",
+     "rationale": "The molecule is C2-symmetric, giving 8 carbon environments, which matches the 8 observed signals (5-12). The 197.2 signal (5) is an S-phenyl thioester C=O. Signals 6-9 are the SPh carbons: ortho CH 134.5, meta/para CH ~129, ipso 128.1. Signal 10 (43.6) is the CH2 alpha to C(=O)S, and 11 and 12 (28.6, 25.4) are the inner CH2s. In 1H, 2.65 (2) is CH2C(=O)S, 1.72 (3) is beta-CH2 and 1.40 (4) is the central CH2.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 10,
+       "environment": "SPh ArH"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 4,
+       "environment": "CH2C(=O)S"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 4,
+       "environment": "CH2 beta to C=O"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 4,
+       "environment": "central CH2"
+      },
+      {
+       "peak_id": 5,
+       "proton_count": 0,
+       "environment": "thioester C=O"
+      },
+      {
+       "peak_id": 6,
+       "proton_count": 0,
+       "environment": "ArC ortho CH"
+      },
+      {
+       "peak_id": 7,
+       "proton_count": 0,
+       "environment": "ArC para CH"
+      },
+      {
+       "peak_id": 8,
+       "proton_count": 0,
+       "environment": "ArC meta CH"
+      },
+      {
+       "peak_id": 9,
+       "proton_count": 0,
+       "environment": "ArC ipso C-S"
+      },
+      {
+       "peak_id": 10,
+       "proton_count": 0,
+       "environment": "CH2C(=O)"
+      },
+      {
+       "peak_id": 11,
+       "proton_count": 0,
+       "environment": "CH2"
+      },
+      {
+       "peak_id": 12,
+       "proton_count": 0,
+       "environment": "CH2"
+      }
+     ],
+     "confidence": 0.85
+    },
+    "canonical_smiles": "O=C(CCCCCCC(=O)Sc1ccccc1)Sc1ccccc1",
+    "inchikey": "QLWPMBJEBHYCQU-UHFFFAOYSA-N",
+    "formula": "C20H22O2S2",
+    "exact_mass": 358.1061,
+    "degree_of_unsaturation": 10,
+    "rules": [
+     {
+      "rule_id": "V01_smiles_valid",
+      "status": "pass",
+      "severity": "hard",
+      "message": "parsed and sanitized; neutral",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V02_formula_match",
+      "status": "pass",
+      "severity": "hard",
+      "message": "C20H22O2S2 == C20H22O2S2",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V03_dou_consistency",
+      "status": "pass",
+      "severity": "hard",
+      "message": "structure DoU 10 == formula DoU 10",
+      "evidence": {
+       "structural": 10,
+       "expected": 10.0,
+       "basis": "formula"
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V04_exact_mass",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "no observed exact mass supplied",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V05_proton_accounting",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "not every analyte 1H peak carries an integral",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V06_c13_environment_count",
+      "status": "pass",
+      "severity": "soft",
+      "message": "8 observed 13C signals vs 8 distinct carbons (allowed 6..9)",
+      "evidence": {
+       "observed": 8,
+       "unique_carbons": 8,
+       "too_many": false,
+       "blocking": false
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V07_h_environment_count",
+      "status": "pass",
+      "severity": "soft",
+      "message": "4 non-exchangeable 1H signals vs 6 distinct H environments (allowed up to +2)",
+      "evidence": {
+       "observed": 4,
+       "environments": 6,
+       "diastereotopic_allowance": 3
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V08_structure_demands_peaks",
+      "status": "pass",
+      "severity": "soft",
+      "message": "required evidence present for 2 matched group(s)",
+      "evidence": {
+       "aromatic_ring": {
+        "1H": {
+         "peak_ids": [
+          1
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          6,
+          7,
+          8,
+          9
+         ]
+        }
+       },
+       "thioether": {}
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Process NMR Associates, Table 2 - 13C NMR; Organic Chemistry (OpenStax) \u00a713.11"
+     },
+     {
+      "rule_id": "V09_peaks_explained_by_structure",
+      "status": "pass",
+      "severity": "soft",
+      "message": "every analyte 1H peak falls in a range for an environment present",
+      "evidence": {
+       "unexplained_peak_ids": [],
+       "tainted_evidence_peak_ids": [],
+       "catch_all_peak_ids": []
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Skoog et al., Principles of Instrumental Analysis, 7th ed., ch. 19 (Fig. 19-17 converted tau\u2192delta; Fig. 19-29 visual); NMRShiftDB2 experimental spectra; distributions computed 2026-10-09 by bench/nmrshiftdb2_shift_distributions.py (n and percentiles in its output file)"
+     },
+     {
+      "rule_id": "V10_claimed_groups_consistent",
+      "status": "pass",
+      "severity": "soft",
+      "message": "3 claim(s) consistent with the structure and cited peaks",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V11_distinct_connectivity",
+      "status": "pass",
+      "severity": "info",
+      "message": "distinct connectivity",
+      "evidence": {},
+      "source": null
+     }
+    ],
+    "verifier_score": 1.0,
+    "final_confidence": 0.9775,
+    "claims_checked": true,
+    "status": "accepted"
+   },
+   {
+    "candidate": {
+     "rank": 2,
+     "smiles": "O=C(SCCCCCCSC(=O)c1ccccc1)c1ccccc1",
+     "name": "S,S'-hexane-1,6-diyl dibenzothioate",
+     "rationale": "Same formula and symmetry, with 7 carbon environments. However, a benzoyl thioester C=O would sit near 192 ppm and an SCH2 near 29 ppm, so the 43.6 signal (10) and the 197.2 signal (5) fit poorly.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 10,
+       "environment": "benzoyl ArH"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 4,
+       "environment": "SCH2"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 4,
+       "environment": "CH2"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 4,
+       "environment": "CH2"
+      }
+     ],
+     "confidence": 0.08
+    },
+    "canonical_smiles": "O=C(SCCCCCCSC(=O)c1ccccc1)c1ccccc1",
+    "inchikey": "LXELIFSQSKADRF-UHFFFAOYSA-N",
+    "formula": "C20H22O2S2",
+    "exact_mass": 358.1061,
+    "degree_of_unsaturation": 10,
+    "rules": [
+     {
+      "rule_id": "V01_smiles_valid",
+      "status": "pass",
+      "severity": "hard",
+      "message": "parsed and sanitized; neutral",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V02_formula_match",
+      "status": "pass",
+      "severity": "hard",
+      "message": "C20H22O2S2 == C20H22O2S2",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V03_dou_consistency",
+      "status": "pass",
+      "severity": "hard",
+      "message": "structure DoU 10 == formula DoU 10",
+      "evidence": {
+       "structural": 10,
+       "expected": 10.0,
+       "basis": "formula"
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V04_exact_mass",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "no observed exact mass supplied",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V05_proton_accounting",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "not every analyte 1H peak carries an integral",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V06_c13_environment_count",
+      "status": "pass",
+      "severity": "soft",
+      "message": "8 observed 13C signals vs 8 distinct carbons (allowed 6..9)",
+      "evidence": {
+       "observed": 8,
+       "unique_carbons": 8,
+       "too_many": false,
+       "blocking": false
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V07_h_environment_count",
+      "status": "pass",
+      "severity": "soft",
+      "message": "4 non-exchangeable 1H signals vs 6 distinct H environments (allowed up to +2)",
+      "evidence": {
+       "observed": 4,
+       "environments": 6,
+       "diastereotopic_allowance": 3
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V08_structure_demands_peaks",
+      "status": "pass",
+      "severity": "soft",
+      "message": "required evidence present for 2 matched group(s)",
+      "evidence": {
+       "aromatic_ring": {
+        "1H": {
+         "peak_ids": [
+          1
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          6,
+          7,
+          8,
+          9
+         ]
+        }
+       },
+       "thioether": {}
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Process NMR Associates, Table 2 - 13C NMR; Organic Chemistry (OpenStax) \u00a713.11"
+     },
+     {
+      "rule_id": "V09_peaks_explained_by_structure",
+      "status": "pass",
+      "severity": "soft",
+      "message": "every analyte 1H peak falls in a range for an environment present",
+      "evidence": {
+       "unexplained_peak_ids": [],
+       "tainted_evidence_peak_ids": [],
+       "catch_all_peak_ids": [
+        2
+       ]
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Skoog et al., Principles of Instrumental Analysis, 7th ed., ch. 19 (Fig. 19-17 converted tau\u2192delta; Fig. 19-29 visual); NMRShiftDB2 experimental spectra; distributions computed 2026-10-09 by bench/nmrshiftdb2_shift_distributions.py (n and percentiles in its output file)"
+     },
+     {
+      "rule_id": "V10_claimed_groups_consistent",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "the model's claims describe candidate 1, not this one",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V11_distinct_connectivity",
+      "status": "pass",
+      "severity": "info",
+      "message": "distinct connectivity",
+      "evidence": {},
+      "source": null
+     }
+    ],
+    "verifier_score": 1.0,
+    "final_confidence": 0.862,
+    "claims_checked": false,
+    "status": "accepted"
+   }
+  ],
+  "memory_cases": []
+ },
+ "cost_usd": 0.048635,
+ "llm_calls": 1,
+ "timing_ms": {
+  "prompt": 0,
+  "llm": 21265,
+  "verify": 26,
+  "total": 21305
+ },
+ "warnings": []
+}

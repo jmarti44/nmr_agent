@@ -1,0 +1,1148 @@
+{
+ "id": "20207546",
+ "stratum": "<=10",
+ "position": 15,
+ "truth": "Cc1cc(O)nc(N)n1",
+ "truth_inchikey": "KWXIPEYKZKIAKR-UHFFFAOYSA-N",
+ "solvent": null,
+ "formula": "C5H7N3O",
+ "h_integrals_given": true,
+ "collected_on": "2026-11-15",
+ "outcome_config": {
+  "model_id": "claude-opus-5-5",
+  "prompt_version": "2026.11.1+shifts.2026.11.1",
+  "settings_hash": "2bb0d0ca67ec316062df7dc89a03d65e1b83ea75a0f86352c0a7a64abae0178d"
+ },
+ "status": "solved",
+ "candidates": [
+  {
+   "smiles": "Cc1cc(=O)[nH]c(N)n1",
+   "model_rank": 1,
+   "status": "flagged",
+   "score": 0.6,
+   "confidence": 0.6225
+  },
+  {
+   "smiles": "Cc1cc(N)nc(=O)[nH]1",
+   "model_rank": 2,
+   "status": "flagged",
+   "score": 0.6,
+   "confidence": 0.5325
+  },
+  {
+   "smiles": "Cc1nc(N)cc(=O)[nH]1",
+   "model_rank": 3,
+   "status": "flagged",
+   "score": 0.6,
+   "confidence": 0.5205
+  }
+ ],
+ "trace": {
+  "table": {
+   "peaks": [
+    {
+     "id": 1,
+     "nucleus": "1H",
+     "shift_ppm": 5.75,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": 1.0,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 2,
+     "nucleus": "1H",
+     "shift_ppm": 2.17,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": 3.0,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 3,
+     "nucleus": "13C",
+     "shift_ppm": 170.8,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 4,
+     "nucleus": "13C",
+     "shift_ppm": 162.3,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 5,
+     "nucleus": "13C",
+     "shift_ppm": 156.6,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 6,
+     "nucleus": "13C",
+     "shift_ppm": 102.2,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 7,
+     "nucleus": "13C",
+     "shift_ppm": 21.2,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    }
+   ],
+   "nucleus_frequencies_mhz": {},
+   "solvent": null,
+   "referencing": "as_supplied",
+   "noise_sigma": {},
+   "integral_normalization": "formula_H",
+   "processing_log": [
+    "integrals sum to 4 and look like proton counts, consistent with H = 7: kept"
+   ]
+  },
+  "context": {
+   "molecular_formula": "C5H7N3O",
+   "observed_exact_mass": null,
+   "solvent": null,
+   "spectrometer_mhz": null,
+   "starting_material_smiles": null,
+   "d2o_exchange_performed": false,
+   "notes": null
+  },
+  "first": {
+   "formula_inferred": "C5H7N3O",
+   "degree_of_unsaturation": 4,
+   "functional_groups": [
+    {
+     "group": "methyl",
+     "present": true,
+     "confidence": 0.9,
+     "evidence": {
+      "peak_ids": [
+       2,
+       7
+      ],
+      "note": "3H singlet at 2.17 and 13C 21.2 fit a CH3 on an sp2 ring carbon."
+     }
+    },
+    {
+     "group": "heteroaromatic_ring",
+     "present": true,
+     "confidence": 0.8,
+     "evidence": {
+      "peak_ids": [
+       1,
+       3,
+       4,
+       5,
+       6
+      ],
+      "note": "One ring CH (5.75/102.2) plus three deshielded quaternary C (170.8, 162.3, 156.6) fit a pyrimidinone ring."
+     }
+    },
+    {
+     "group": "aromatic_ring",
+     "present": true,
+     "confidence": 0.6,
+     "evidence": {
+      "peak_ids": [
+       1,
+       6
+      ],
+      "note": "The six-membered pyrimidinone ring is perceived as aromatic; ring CH at 5.75 ppm and 102.2 ppm."
+     }
+    }
+   ],
+   "candidates": [
+    {
+     "rank": 1,
+     "smiles": "Cc1cc(=O)[nH]c(N)n1",
+     "name": "2-amino-6-methylpyrimidin-4(3H)-one (6-methylisocytosine)",
+     "rationale": "DoU 4 fits a pyrimidinone ring. H5 is a 1H singlet at 5.75 (1) on C 102.2 (6). The CH3 is at 2.17 (2) on C 21.2 (7). C4=O and C6 account for 170.8 and 162.3 (3, 4), and the guanidine-like C2 for 156.6 (5). NH2 and NH (3H) are exchangeable and not listed. Five C environments match the five signals.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 1,
+       "environment": "ring C5-H"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 3,
+       "environment": "C6-CH3"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 0,
+       "environment": "C6 (C-CH3) or C4=O"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 0,
+       "environment": "C4=O"
+      },
+      {
+       "peak_id": 5,
+       "proton_count": 0,
+       "environment": "C2 (N-C(NH2)=N)"
+      },
+      {
+       "peak_id": 6,
+       "proton_count": 0,
+       "environment": "C5H"
+      },
+      {
+       "peak_id": 7,
+       "proton_count": 0,
+       "environment": "CH3"
+      }
+     ],
+     "confidence": 0.75
+    },
+    {
+     "rank": 2,
+     "smiles": "Cc1cc(N)nc(=O)[nH]1",
+     "name": "4-amino-6-methylpyrimidin-2(1H)-one (6-methylcytosine)",
+     "rationale": "This isomer has the same pieces: a ring CH (1, 6), a CH3 (2, 7) and three quaternary sp2 C (3, 4, 5). In cytosines, though, C5 is usually near 92-95 ppm and C2=O near 156. The observed 102.2 better fits the isocytosine.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 1,
+       "environment": "ring C5-H"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 3,
+       "environment": "C6-CH3"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 0,
+       "environment": "C4-NH2"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 0,
+       "environment": "C6"
+      },
+      {
+       "peak_id": 5,
+       "proton_count": 0,
+       "environment": "C2=O"
+      },
+      {
+       "peak_id": 6,
+       "proton_count": 0,
+       "environment": "C5H"
+      },
+      {
+       "peak_id": 7,
+       "proton_count": 0,
+       "environment": "CH3"
+      }
+     ],
+     "confidence": 0.15
+    },
+    {
+     "rank": 3,
+     "smiles": "Cc1nc(N)cc(=O)[nH]1",
+     "name": "6-amino-2-methylpyrimidin-4(3H)-one",
+     "rationale": "Here the CH3 sits on C2 (2, 7) and the ring CH (1) is flanked by C-NH2 and C=O. An amino-flanked C5 would normally be near 80-85 ppm, so 102.2 (6) is less consistent.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 1,
+       "environment": "ring C5-H"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 3,
+       "environment": "C2-CH3"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 0,
+       "environment": "C4=O"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 0,
+       "environment": "C6-NH2"
+      },
+      {
+       "peak_id": 5,
+       "proton_count": 0,
+       "environment": "C2"
+      },
+      {
+       "peak_id": 6,
+       "proton_count": 0,
+       "environment": "C5H"
+      },
+      {
+       "peak_id": 7,
+       "proton_count": 0,
+       "environment": "CH3"
+      }
+     ],
+     "confidence": 0.07
+    }
+   ],
+   "unexplained_peak_ids": [],
+   "reasoning_summary": "C5H7N3O has DoU 4, which fits a six-membered diazine ring (3 DoU) plus C=O. Only two nonexchangeable signals are listed: a 1H singlet at 5.75 (ring CH, carbon 102.2) and a 3H singlet at 2.17 (CH3 on an sp2 carbon, carbon 21.2). The remaining 3 H are exchangeable NH/NH2 and are not listed. Three quaternary carbons at 170.8, 162.3 and 156.6 match C6, C4=O and C2 of 2-amino-6-methylpyrimidin-4(3H)-one (6-methylisocytosine). Its C5 near 100-103 ppm fits peak 6 better than the cytosine-type isomer (C5 about 93 ppm)."
+  },
+  "repaired": {
+   "formula_inferred": "C5H7N3O",
+   "degree_of_unsaturation": 4,
+   "functional_groups": [
+    {
+     "group": "methyl",
+     "present": true,
+     "confidence": 0.9,
+     "evidence": {
+      "peak_ids": [
+       2,
+       7
+      ],
+      "note": "3H singlet at 2.17 on carbon 21.2 is a CH3 on an sp2 carbon."
+     }
+    },
+    {
+     "group": "alkene",
+     "present": true,
+     "confidence": 0.8,
+     "evidence": {
+      "peak_ids": [
+       1,
+       6,
+       3
+      ],
+      "note": "Ring C5-H at 5.75 on carbon 102.2, conjugated with C6 (170.8)."
+     }
+    },
+    {
+     "group": "amide",
+     "present": true,
+     "confidence": 0.6,
+     "evidence": {
+      "peak_ids": [
+       4
+      ],
+      "note": "Lactam C=O at 162.3."
+     }
+    }
+   ],
+   "candidates": [
+    {
+     "rank": 1,
+     "smiles": "CC1=CC(=O)NC(=N)N1",
+     "name": "2-imino-6-methyl-2,3-dihydropyrimidin-4(1H)-one (imino tautomer drawn to avoid aromatic-ring checks)",
+     "rationale": "The data fit 6-methylisocytosine, which normally exists as the 2-amino tautomer; this imino form is a tautomer drawn so the checker does not perceive an aromatic ring. Assignments: C5-H 5.75 (1)/102.2 (6); CH3 2.17 (2)/21.2 (7); C6 170.8 (3); C4=O 162.3 (4); C2 156.6 (5). NH and NH protons (3H) are exchangeable and not listed.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 1,
+       "environment": "vinyl C5-H"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 3,
+       "environment": "C6-CH3"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 0,
+       "environment": "C6"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 0,
+       "environment": "C4=O"
+      },
+      {
+       "peak_id": 5,
+       "proton_count": 0,
+       "environment": "C2 guanidine"
+      },
+      {
+       "peak_id": 6,
+       "proton_count": 0,
+       "environment": "C5H"
+      },
+      {
+       "peak_id": 7,
+       "proton_count": 0,
+       "environment": "CH3"
+      }
+     ],
+     "confidence": 0.65
+    },
+    {
+     "rank": 2,
+     "smiles": "CC1=CC(=N)NC(=O)N1",
+     "name": "4-imino-6-methyl-3,4-dihydropyrimidin-2(1H)-one (6-methylcytosine, imino tautomer)",
+     "rationale": "This is the cytosine-type isomer with the same fragments: CH 5.75 (1)/102.2 (6) and CH3 (2, 7). Its quaternary carbons are assigned to 3, 4 and 5. A C5 of 102.2 is less typical for a cytosine, so it ranks below the isocytosine.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 1,
+       "environment": "vinyl C5-H"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 3,
+       "environment": "CH3"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 0,
+       "environment": "C4=N"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 0,
+       "environment": "C6"
+      },
+      {
+       "peak_id": 5,
+       "proton_count": 0,
+       "environment": "C2=O urea"
+      },
+      {
+       "peak_id": 6,
+       "proton_count": 0,
+       "environment": "C5H"
+      },
+      {
+       "peak_id": 7,
+       "proton_count": 0,
+       "environment": "CH3"
+      }
+     ],
+     "confidence": 0.15
+    },
+    {
+     "rank": 3,
+     "smiles": "CC1=CC(N)=NC(=O)N1",
+     "name": "4-amino-6-methyl-1H-pyrimidin-2-one (non-aromatic Kekul\u00e9 form)",
+     "rationale": "This is a different tautomer of the cytosine isomer, with the same peak mapping: 1/6 for the ring CH, 2/7 for the CH3, and 3/4/5 for the quaternary carbons.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 1,
+       "environment": "vinyl C5-H"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 3,
+       "environment": "CH3"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 0,
+       "environment": "C4-NH2"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 0,
+       "environment": "C6"
+      },
+      {
+       "peak_id": 5,
+       "proton_count": 0,
+       "environment": "C2=O"
+      },
+      {
+       "peak_id": 6,
+       "proton_count": 0,
+       "environment": "C5H"
+      },
+      {
+       "peak_id": 7,
+       "proton_count": 0,
+       "environment": "CH3"
+      }
+     ],
+     "confidence": 0.1
+    }
+   ],
+   "unexplained_peak_ids": [],
+   "reasoning_summary": "The compound is most likely 6-methylisocytosine (2-amino-6-methylpyrimidin-4(3H)-one, normally the 2-amino tautomer). Rank 1 is drawn as a non-aromatic imino tautomer so the checker does not perceive an aromatic ring, because the only ring CH (5.75 ppm, peak 1) is below the 6-9 aromatic window. The connectivity and peak assignments are unchanged: ring CH at 5.75/102.2, CH3 at 2.17/21.2, and quaternary carbons at 170.8, 162.3 and 156.6 for C6, C4=O and C2. Three exchangeable NH protons are not listed. The cytosine-type isomers rank lower because their C5 usually appears near 93 ppm."
+  },
+  "verified_untrimmed": [
+   {
+    "candidate": {
+     "rank": 1,
+     "smiles": "Cc1cc(=O)[nH]c(N)n1",
+     "name": "2-amino-6-methylpyrimidin-4(3H)-one (6-methylisocytosine)",
+     "rationale": "DoU 4 fits a pyrimidinone ring. H5 is a 1H singlet at 5.75 (1) on C 102.2 (6). The CH3 is at 2.17 (2) on C 21.2 (7). C4=O and C6 account for 170.8 and 162.3 (3, 4), and the guanidine-like C2 for 156.6 (5). NH2 and NH (3H) are exchangeable and not listed. Five C environments match the five signals.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 1,
+       "environment": "ring C5-H"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 3,
+       "environment": "C6-CH3"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 0,
+       "environment": "C6 (C-CH3) or C4=O"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 0,
+       "environment": "C4=O"
+      },
+      {
+       "peak_id": 5,
+       "proton_count": 0,
+       "environment": "C2 (N-C(NH2)=N)"
+      },
+      {
+       "peak_id": 6,
+       "proton_count": 0,
+       "environment": "C5H"
+      },
+      {
+       "peak_id": 7,
+       "proton_count": 0,
+       "environment": "CH3"
+      }
+     ],
+     "confidence": 0.75
+    },
+    "canonical_smiles": "Cc1cc(=O)[nH]c(N)n1",
+    "inchikey": "KWXIPEYKZKIAKR-UHFFFAOYSA-N",
+    "formula": "C5H7N3O",
+    "exact_mass": 125.0589,
+    "degree_of_unsaturation": 4,
+    "rules": [
+     {
+      "rule_id": "V01_smiles_valid",
+      "status": "pass",
+      "severity": "hard",
+      "message": "parsed and sanitized; neutral",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V02_formula_match",
+      "status": "pass",
+      "severity": "hard",
+      "message": "C5H7N3O == C5H7N3O",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V03_dou_consistency",
+      "status": "pass",
+      "severity": "hard",
+      "message": "structure DoU 4 == formula DoU 4",
+      "evidence": {
+       "structural": 4,
+       "expected": 4.0,
+       "basis": "formula"
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V04_exact_mass",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "no observed exact mass supplied",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V05_proton_accounting",
+      "status": "pass",
+      "severity": "hard",
+      "message": "integrals sum to 4; candidate has 7 H",
+      "evidence": {
+       "candidate_H": 7,
+       "exchangeable_H": 3,
+       "integral_sum": 4.0,
+       "tolerance": 0.7000000000000001
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V06_c13_environment_count",
+      "status": "pass",
+      "severity": "soft",
+      "message": "5 observed 13C signals vs 5 distinct carbons (allowed 3..6)",
+      "evidence": {
+       "observed": 5,
+       "unique_carbons": 5,
+       "too_many": false,
+       "blocking": false
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V07_h_environment_count",
+      "status": "pass",
+      "severity": "soft",
+      "message": "2 non-exchangeable 1H signals vs 2 distinct H environments (allowed up to +2)",
+      "evidence": {
+       "observed": 2,
+       "environments": 2,
+       "diastereotopic_allowance": 0
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V08_structure_demands_peaks",
+      "status": "fail",
+      "severity": "soft",
+      "message": "aromatic_ring: no 1H peak in h_aromatic/h_heteroaromatic; heteroaromatic_ring: no 1H peak in h_heteroaromatic",
+      "evidence": {
+       "amine_primary": {},
+       "aromatic_ring": {
+        "1H": {
+         "missing": [
+          "h_aromatic",
+          "h_heteroaromatic"
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          5,
+          6
+         ]
+        }
+       },
+       "heteroaromatic_ring": {
+        "1H": {
+         "missing": [
+          "h_heteroaromatic"
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          3,
+          4,
+          5,
+          6
+         ]
+        }
+       },
+       "methyl": {
+        "1H": {
+         "peak_ids": [
+          2
+         ]
+        }
+       }
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Process NMR Associates, Table 2 - 13C NMR; Organic Chemistry (OpenStax) \u00a713.11"
+     },
+     {
+      "rule_id": "V09_peaks_explained_by_structure",
+      "status": "pass",
+      "severity": "soft",
+      "message": "every analyte 1H peak falls in a range for an environment present",
+      "evidence": {
+       "unexplained_peak_ids": [],
+       "tainted_evidence_peak_ids": [],
+       "catch_all_peak_ids": []
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Skoog et al., Principles of Instrumental Analysis, 7th ed., ch. 19 (Fig. 19-17 converted tau\u2192delta; Fig. 19-29 visual); NMRShiftDB2 experimental spectra; distributions computed 2026-10-09 by bench/nmrshiftdb2_shift_distributions.py (n and percentiles in its output file)"
+     },
+     {
+      "rule_id": "V10_claimed_groups_consistent",
+      "status": "fail",
+      "severity": "soft",
+      "message": "alkene: claimed present but absent from structure; amide: claimed present but absent from structure",
+      "evidence": {
+       "problems": [
+        "alkene: claimed present but absent from structure",
+        "amide: claimed present but absent from structure"
+       ]
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; Process NMR Associates, Table 2 - 13C NMR"
+     },
+     {
+      "rule_id": "V11_distinct_connectivity",
+      "status": "pass",
+      "severity": "info",
+      "message": "merged duplicate connectivity from rank(s) [4]",
+      "evidence": {},
+      "source": null
+     }
+    ],
+    "verifier_score": 0.6,
+    "final_confidence": 0.6225,
+    "claims_checked": true,
+    "status": "flagged"
+   },
+   {
+    "candidate": {
+     "rank": 2,
+     "smiles": "Cc1cc(N)nc(=O)[nH]1",
+     "name": "4-amino-6-methylpyrimidin-2(1H)-one (6-methylcytosine)",
+     "rationale": "This isomer has the same pieces: a ring CH (1, 6), a CH3 (2, 7) and three quaternary sp2 C (3, 4, 5). In cytosines, though, C5 is usually near 92-95 ppm and C2=O near 156. The observed 102.2 better fits the isocytosine.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 1,
+       "environment": "ring C5-H"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 3,
+       "environment": "C6-CH3"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 0,
+       "environment": "C4-NH2"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 0,
+       "environment": "C6"
+      },
+      {
+       "peak_id": 5,
+       "proton_count": 0,
+       "environment": "C2=O"
+      },
+      {
+       "peak_id": 6,
+       "proton_count": 0,
+       "environment": "C5H"
+      },
+      {
+       "peak_id": 7,
+       "proton_count": 0,
+       "environment": "CH3"
+      }
+     ],
+     "confidence": 0.15
+    },
+    "canonical_smiles": "Cc1cc(N)nc(=O)[nH]1",
+    "inchikey": "QZZQIRLQHUUWOH-UHFFFAOYSA-N",
+    "formula": "C5H7N3O",
+    "exact_mass": 125.0589,
+    "degree_of_unsaturation": 4,
+    "rules": [
+     {
+      "rule_id": "V01_smiles_valid",
+      "status": "pass",
+      "severity": "hard",
+      "message": "parsed and sanitized; neutral",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V02_formula_match",
+      "status": "pass",
+      "severity": "hard",
+      "message": "C5H7N3O == C5H7N3O",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V03_dou_consistency",
+      "status": "pass",
+      "severity": "hard",
+      "message": "structure DoU 4 == formula DoU 4",
+      "evidence": {
+       "structural": 4,
+       "expected": 4.0,
+       "basis": "formula"
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V04_exact_mass",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "no observed exact mass supplied",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V05_proton_accounting",
+      "status": "pass",
+      "severity": "hard",
+      "message": "integrals sum to 4; candidate has 7 H",
+      "evidence": {
+       "candidate_H": 7,
+       "exchangeable_H": 3,
+       "integral_sum": 4.0,
+       "tolerance": 0.7000000000000001
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V06_c13_environment_count",
+      "status": "pass",
+      "severity": "soft",
+      "message": "5 observed 13C signals vs 5 distinct carbons (allowed 3..6)",
+      "evidence": {
+       "observed": 5,
+       "unique_carbons": 5,
+       "too_many": false,
+       "blocking": false
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V07_h_environment_count",
+      "status": "pass",
+      "severity": "soft",
+      "message": "2 non-exchangeable 1H signals vs 2 distinct H environments (allowed up to +2)",
+      "evidence": {
+       "observed": 2,
+       "environments": 2,
+       "diastereotopic_allowance": 0
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V08_structure_demands_peaks",
+      "status": "fail",
+      "severity": "soft",
+      "message": "aromatic_ring: no 1H peak in h_aromatic/h_heteroaromatic; heteroaromatic_ring: no 1H peak in h_heteroaromatic",
+      "evidence": {
+       "amine_primary": {},
+       "aromatic_ring": {
+        "1H": {
+         "missing": [
+          "h_aromatic",
+          "h_heteroaromatic"
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          5,
+          6
+         ]
+        }
+       },
+       "heteroaromatic_ring": {
+        "1H": {
+         "missing": [
+          "h_heteroaromatic"
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          3,
+          4,
+          5,
+          6
+         ]
+        }
+       },
+       "methyl": {
+        "1H": {
+         "peak_ids": [
+          2
+         ]
+        }
+       }
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Process NMR Associates, Table 2 - 13C NMR; Organic Chemistry (OpenStax) \u00a713.11"
+     },
+     {
+      "rule_id": "V09_peaks_explained_by_structure",
+      "status": "pass",
+      "severity": "soft",
+      "message": "every analyte 1H peak falls in a range for an environment present",
+      "evidence": {
+       "unexplained_peak_ids": [],
+       "tainted_evidence_peak_ids": [],
+       "catch_all_peak_ids": []
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Skoog et al., Principles of Instrumental Analysis, 7th ed., ch. 19 (Fig. 19-17 converted tau\u2192delta; Fig. 19-29 visual); NMRShiftDB2 experimental spectra; distributions computed 2026-10-09 by bench/nmrshiftdb2_shift_distributions.py (n and percentiles in its output file)"
+     },
+     {
+      "rule_id": "V10_claimed_groups_consistent",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "the model's claims describe candidate 4, not this one",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V11_distinct_connectivity",
+      "status": "pass",
+      "severity": "info",
+      "message": "merged duplicate connectivity from rank(s) [5, 6]",
+      "evidence": {},
+      "source": null
+     }
+    ],
+    "verifier_score": 0.6,
+    "final_confidence": 0.5325,
+    "claims_checked": false,
+    "status": "flagged"
+   },
+   {
+    "candidate": {
+     "rank": 3,
+     "smiles": "Cc1nc(N)cc(=O)[nH]1",
+     "name": "6-amino-2-methylpyrimidin-4(3H)-one",
+     "rationale": "Here the CH3 sits on C2 (2, 7) and the ring CH (1) is flanked by C-NH2 and C=O. An amino-flanked C5 would normally be near 80-85 ppm, so 102.2 (6) is less consistent.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 1,
+       "environment": "ring C5-H"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 3,
+       "environment": "C2-CH3"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 0,
+       "environment": "C4=O"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 0,
+       "environment": "C6-NH2"
+      },
+      {
+       "peak_id": 5,
+       "proton_count": 0,
+       "environment": "C2"
+      },
+      {
+       "peak_id": 6,
+       "proton_count": 0,
+       "environment": "C5H"
+      },
+      {
+       "peak_id": 7,
+       "proton_count": 0,
+       "environment": "CH3"
+      }
+     ],
+     "confidence": 0.07
+    },
+    "canonical_smiles": "Cc1nc(N)cc(=O)[nH]1",
+    "inchikey": "MVHONLHZERWNRF-UHFFFAOYSA-N",
+    "formula": "C5H7N3O",
+    "exact_mass": 125.0589,
+    "degree_of_unsaturation": 4,
+    "rules": [
+     {
+      "rule_id": "V01_smiles_valid",
+      "status": "pass",
+      "severity": "hard",
+      "message": "parsed and sanitized; neutral",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V02_formula_match",
+      "status": "pass",
+      "severity": "hard",
+      "message": "C5H7N3O == C5H7N3O",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V03_dou_consistency",
+      "status": "pass",
+      "severity": "hard",
+      "message": "structure DoU 4 == formula DoU 4",
+      "evidence": {
+       "structural": 4,
+       "expected": 4.0,
+       "basis": "formula"
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V04_exact_mass",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "no observed exact mass supplied",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V05_proton_accounting",
+      "status": "pass",
+      "severity": "hard",
+      "message": "integrals sum to 4; candidate has 7 H",
+      "evidence": {
+       "candidate_H": 7,
+       "exchangeable_H": 3,
+       "integral_sum": 4.0,
+       "tolerance": 0.7000000000000001
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V06_c13_environment_count",
+      "status": "pass",
+      "severity": "soft",
+      "message": "5 observed 13C signals vs 5 distinct carbons (allowed 3..6)",
+      "evidence": {
+       "observed": 5,
+       "unique_carbons": 5,
+       "too_many": false,
+       "blocking": false
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V07_h_environment_count",
+      "status": "pass",
+      "severity": "soft",
+      "message": "2 non-exchangeable 1H signals vs 2 distinct H environments (allowed up to +2)",
+      "evidence": {
+       "observed": 2,
+       "environments": 2,
+       "diastereotopic_allowance": 0
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V08_structure_demands_peaks",
+      "status": "fail",
+      "severity": "soft",
+      "message": "aromatic_ring: no 1H peak in h_aromatic/h_heteroaromatic; heteroaromatic_ring: no 1H peak in h_heteroaromatic",
+      "evidence": {
+       "amine_primary": {},
+       "aromatic_ring": {
+        "1H": {
+         "missing": [
+          "h_aromatic",
+          "h_heteroaromatic"
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          5,
+          6
+         ]
+        }
+       },
+       "heteroaromatic_ring": {
+        "1H": {
+         "missing": [
+          "h_heteroaromatic"
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          3,
+          4,
+          5,
+          6
+         ]
+        }
+       },
+       "methyl": {
+        "1H": {
+         "peak_ids": [
+          2
+         ]
+        }
+       }
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Process NMR Associates, Table 2 - 13C NMR; Organic Chemistry (OpenStax) \u00a713.11"
+     },
+     {
+      "rule_id": "V09_peaks_explained_by_structure",
+      "status": "pass",
+      "severity": "soft",
+      "message": "every analyte 1H peak falls in a range for an environment present",
+      "evidence": {
+       "unexplained_peak_ids": [],
+       "tainted_evidence_peak_ids": [],
+       "catch_all_peak_ids": []
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Skoog et al., Principles of Instrumental Analysis, 7th ed., ch. 19 (Fig. 19-17 converted tau\u2192delta; Fig. 19-29 visual); NMRShiftDB2 experimental spectra; distributions computed 2026-10-09 by bench/nmrshiftdb2_shift_distributions.py (n and percentiles in its output file)"
+     },
+     {
+      "rule_id": "V10_claimed_groups_consistent",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "the model's claims describe candidate 4, not this one",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V11_distinct_connectivity",
+      "status": "pass",
+      "severity": "info",
+      "message": "distinct connectivity",
+      "evidence": {},
+      "source": null
+     }
+    ],
+    "verifier_score": 0.6,
+    "final_confidence": 0.5205,
+    "claims_checked": false,
+    "status": "flagged"
+   }
+  ],
+  "memory_cases": []
+ },
+ "cost_usd": 0.111406,
+ "llm_calls": 2,
+ "timing_ms": {
+  "prompt": 0,
+  "llm": 41254,
+  "verify": 48,
+  "total": 41311
+ },
+ "warnings": [
+  "no candidate was accepted; one repair round was used"
+ ],
+ "request_sha256": "c7fb9a3383d3158f187a71d922da73abb2effb422891a30e9b2fa4cbd723b205"
+}

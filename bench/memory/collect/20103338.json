@@ -1,0 +1,1031 @@
+{
+ "id": "20103338",
+ "stratum": "11-20",
+ "position": 64,
+ "truth": "C=C(Cl)/C(=C\\Br)CCC(Br)=C(C)C",
+ "truth_inchikey": "HADZLPWHSAKXHN-TWGQIWQCSA-N",
+ "solvent": "CDCl3",
+ "formula": "C10H13Br2Cl",
+ "h_integrals_given": true,
+ "request_sha256": "2e55bfea5adcfba5c8c596a952c79f50af8d2dae228d031c748ba7bae33e9fd8",
+ "collected_on": "2026-11-16",
+ "outcome_config": {
+  "model_id": "claude-opus-5-5",
+  "prompt_version": "2026.11.1+shifts.2026.11.1",
+  "settings_hash": "2bb0d0ca67ec316062df7dc89a03d65e1b83ea75a0f86352c0a7a64abae0178d"
+ },
+ "status": "missed",
+ "candidates": [
+  {
+   "smiles": "BrC=CC(=CBr)CCC(Cl)=C(C)C",
+   "model_rank": 1,
+   "status": "accepted",
+   "score": 1.0,
+   "confidence": 0.9175
+  },
+  {
+   "smiles": "BrC=CC(=CCl)CCC(Br)=C(C)C",
+   "model_rank": 2,
+   "status": "accepted",
+   "score": 1.0,
+   "confidence": 0.8875
+  },
+  {
+   "smiles": "ClC=CC(=CBr)CCC(Br)=C(C)C",
+   "model_rank": 3,
+   "status": "accepted",
+   "score": 1.0,
+   "confidence": 0.8725
+  }
+ ],
+ "trace": {
+  "table": {
+   "peaks": [
+    {
+     "id": 1,
+     "nucleus": "1H",
+     "shift_ppm": 6.25,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": 1.0,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 2,
+     "nucleus": "1H",
+     "shift_ppm": 5.68,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": 1.0,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 3,
+     "nucleus": "1H",
+     "shift_ppm": 5.48,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": 1.0,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 4,
+     "nucleus": "1H",
+     "shift_ppm": 2.62,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": 4.0,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 5,
+     "nucleus": "1H",
+     "shift_ppm": 1.95,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": 3.0,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 6,
+     "nucleus": "1H",
+     "shift_ppm": 1.8,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": 3.0,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 7,
+     "nucleus": "13C",
+     "shift_ppm": 142.3,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 8,
+     "nucleus": "13C",
+     "shift_ppm": 136.1,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 9,
+     "nucleus": "13C",
+     "shift_ppm": 132.2,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 10,
+     "nucleus": "13C",
+     "shift_ppm": 120.1,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 11,
+     "nucleus": "13C",
+     "shift_ppm": 118.9,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 12,
+     "nucleus": "13C",
+     "shift_ppm": 106.1,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 13,
+     "nucleus": "13C",
+     "shift_ppm": 36.2,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 14,
+     "nucleus": "13C",
+     "shift_ppm": 34.7,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 15,
+     "nucleus": "13C",
+     "shift_ppm": 25.8,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 16,
+     "nucleus": "13C",
+     "shift_ppm": 20.9,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    }
+   ],
+   "nucleus_frequencies_mhz": {},
+   "solvent": "CDCl3",
+   "referencing": "as_supplied",
+   "noise_sigma": {},
+   "integral_normalization": "formula_H",
+   "processing_log": [
+    "integrals sum to 13 and look like proton counts, consistent with H = 13: kept"
+   ]
+  },
+  "context": {
+   "molecular_formula": "C10H13Br2Cl",
+   "observed_exact_mass": null,
+   "solvent": "CDCl3",
+   "spectrometer_mhz": null,
+   "starting_material_smiles": null,
+   "d2o_exchange_performed": false,
+   "notes": null
+  },
+  "first": {
+   "formula_inferred": "C10H13Br2Cl",
+   "degree_of_unsaturation": 3,
+   "functional_groups": [
+    {
+     "group": "alkene",
+     "present": true,
+     "confidence": 0.9,
+     "evidence": {
+      "peak_ids": [
+       1,
+       2,
+       3,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12
+      ],
+      "note": "Three vinyl H (6.25, 5.68, 5.48) and six sp2 carbons (106-142 ppm) indicate three C=C bonds, which account for DoU 3."
+     }
+    },
+    {
+     "group": "methyl",
+     "present": true,
+     "confidence": 0.9,
+     "evidence": {
+      "peak_ids": [
+       5,
+       6,
+       15,
+       16
+      ],
+      "note": "Two 3H singlet-like signals at 1.95/1.80 with carbons at 25.8/20.9 fit vinylic methyls on a tetrasubstituted alkene."
+     }
+    },
+    {
+     "group": "alkyl_halide",
+     "present": false,
+     "confidence": 0.7,
+     "evidence": {
+      "peak_ids": [
+       4,
+       13,
+       14
+      ],
+      "note": "No CH2X near 3.4-4.0 ppm; the sp3 CH2 signals (2.62 ppm, 36.2/34.7 ppm) are only allylic, so all halogens sit on sp2 carbons."
+     }
+    }
+   ],
+   "candidates": [
+    {
+     "rank": 1,
+     "smiles": "BrC=CC(=CBr)CCC(Cl)=C(C)C",
+     "name": "1,10-dibromo-6-chloro-myrcene-type triene (1-bromo-3-(bromomethylidene)-6-chloro-7-methylocta-1,6-diene)",
+     "rationale": "Acyclic myrcene skeleton with three C=C (DoU 3, six sp2 C: 7-12). Three vinyl CH: two CHBr/CH (1-3), with the CHBr carbon near 106 (12). Two allylic CH2 (4; 13, 14) and two vinylic methyls on a C(Cl)=C(CH3)2 unit (5, 6; 15, 16). H count = 3 + 4 + 6 = 13. All 10 carbons are distinct, matching the 10 signals.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 1,
+       "environment": "C2-H, =CH- conjugated diene"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 1,
+       "environment": "C1-H, =CHBr"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 1,
+       "environment": "C10-H, =CHBr on C3"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 4,
+       "environment": "C4H2 and C5H2, allylic"
+      },
+      {
+       "peak_id": 5,
+       "proton_count": 3,
+       "environment": "vinylic CH3 on C7"
+      },
+      {
+       "peak_id": 6,
+       "proton_count": 3,
+       "environment": "vinylic CH3 on C7"
+      }
+     ],
+     "confidence": 0.45
+    },
+    {
+     "rank": 2,
+     "smiles": "BrC=CC(=CCl)CCC(Br)=C(C)C",
+     "name": null,
+     "rationale": "Same myrcene skeleton with the halogens permuted: =CHCl at C10 and vinyl C-Br at C6. It equally fits the 3 vinyl H (1-3), the 4 allylic H (4) and the 2 vinylic CH3 (5, 6), with six sp2 carbons (7-12) and four sp3 carbons (13-16).",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 1,
+       "environment": "C2-H"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 1,
+       "environment": "=CHBr"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 1,
+       "environment": "=CHCl"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 4,
+       "environment": "two allylic CH2"
+      },
+      {
+       "peak_id": 5,
+       "proton_count": 3,
+       "environment": "vinylic CH3"
+      },
+      {
+       "peak_id": 6,
+       "proton_count": 3,
+       "environment": "vinylic CH3"
+      }
+     ],
+     "confidence": 0.25
+    },
+    {
+     "rank": 3,
+     "smiles": "ClC=CC(=CBr)CCC(Br)=C(C)C",
+     "name": null,
+     "rationale": "Alternative halogen placement on the same halogenated myrcene skeleton: terminal =CHCl, =CHBr at C10 and C-Br at C6. It is consistent with peaks 1-6 and the 10 carbon signals (7-16).",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 1,
+       "environment": "C2-H"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 1,
+       "environment": "=CHCl"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 1,
+       "environment": "=CHBr"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 4,
+       "environment": "two allylic CH2"
+      },
+      {
+       "peak_id": 5,
+       "proton_count": 3,
+       "environment": "vinylic CH3"
+      },
+      {
+       "peak_id": 6,
+       "proton_count": 3,
+       "environment": "vinylic CH3"
+      }
+     ],
+     "confidence": 0.15
+    }
+   ],
+   "unexplained_peak_ids": [],
+   "reasoning_summary": "DoU 3, and six sp2 carbons (7-12) mean three C=C bonds and no ring. The 1H integrals total 13 (3 vinyl CH, 2 CH2, 2 CH3), so there are no exchangeable protons. No CH2X signals appear near 3.5-4 ppm, so Br, Br and Cl all sit on sp2 carbons. The pattern of two allylic CH2 (2.62 ppm, 4H), two vinylic methyls (1.95/1.80 ppm) and three vinyl H fits a halogenated myrcene skeleton, typical of red-algal (Plocamium/Portieria) monoterpenes. The rank 1 structure is BrCH=CH-C(=CHBr)-CH2CH2-C(Cl)=C(CH3)2; its shielded carbon at 106 ppm fits a =CHBr. Halogen-permuted isomers are given as alternatives. All 10 carbons are inequivalent, matching the 10 observed signals."
+  },
+  "repaired": null,
+  "verified_untrimmed": [
+   {
+    "candidate": {
+     "rank": 1,
+     "smiles": "BrC=CC(=CBr)CCC(Cl)=C(C)C",
+     "name": "1,10-dibromo-6-chloro-myrcene-type triene (1-bromo-3-(bromomethylidene)-6-chloro-7-methylocta-1,6-diene)",
+     "rationale": "Acyclic myrcene skeleton with three C=C (DoU 3, six sp2 C: 7-12). Three vinyl CH: two CHBr/CH (1-3), with the CHBr carbon near 106 (12). Two allylic CH2 (4; 13, 14) and two vinylic methyls on a C(Cl)=C(CH3)2 unit (5, 6; 15, 16). H count = 3 + 4 + 6 = 13. All 10 carbons are distinct, matching the 10 signals.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 1,
+       "environment": "C2-H, =CH- conjugated diene"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 1,
+       "environment": "C1-H, =CHBr"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 1,
+       "environment": "C10-H, =CHBr on C3"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 4,
+       "environment": "C4H2 and C5H2, allylic"
+      },
+      {
+       "peak_id": 5,
+       "proton_count": 3,
+       "environment": "vinylic CH3 on C7"
+      },
+      {
+       "peak_id": 6,
+       "proton_count": 3,
+       "environment": "vinylic CH3 on C7"
+      }
+     ],
+     "confidence": 0.45
+    },
+    "canonical_smiles": "CC(C)=C(Cl)CCC(C=CBr)=CBr",
+    "inchikey": "XWCSMGUQRYBGPW-UHFFFAOYSA-N",
+    "formula": "C10H13Br2Cl",
+    "exact_mass": 325.9073,
+    "degree_of_unsaturation": 3,
+    "rules": [
+     {
+      "rule_id": "V01_smiles_valid",
+      "status": "pass",
+      "severity": "hard",
+      "message": "parsed and sanitized; neutral",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V02_formula_match",
+      "status": "pass",
+      "severity": "hard",
+      "message": "C10H13Br2Cl == C10H13Br2Cl",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V03_dou_consistency",
+      "status": "pass",
+      "severity": "hard",
+      "message": "structure DoU 3 == formula DoU 3",
+      "evidence": {
+       "structural": 3,
+       "expected": 3.0,
+       "basis": "formula"
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V04_exact_mass",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "no observed exact mass supplied",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V05_proton_accounting",
+      "status": "pass",
+      "severity": "hard",
+      "message": "integrals sum to 13; candidate has 13 H",
+      "evidence": {
+       "candidate_H": 13,
+       "exchangeable_H": 0,
+       "integral_sum": 13.0,
+       "tolerance": 1.0
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V06_c13_environment_count",
+      "status": "pass",
+      "severity": "soft",
+      "message": "10 observed 13C signals vs 9 distinct carbons (allowed 7..10)",
+      "evidence": {
+       "observed": 10,
+       "unique_carbons": 9,
+       "too_many": false,
+       "blocking": false
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V07_h_environment_count",
+      "status": "pass",
+      "severity": "soft",
+      "message": "6 non-exchangeable 1H signals vs 6 distinct H environments (allowed up to +2)",
+      "evidence": {
+       "observed": 6,
+       "environments": 6,
+       "diastereotopic_allowance": 0
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V08_structure_demands_peaks",
+      "status": "pass",
+      "severity": "soft",
+      "message": "required evidence present for 2 matched group(s)",
+      "evidence": {
+       "alkene": {
+        "1H": {
+         "peak_ids": [
+          1,
+          2,
+          3
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+         ]
+        }
+       },
+       "methyl": {
+        "1H": {
+         "peak_ids": [
+          4,
+          5,
+          6
+         ]
+        }
+       }
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Process NMR Associates, Table 2 - 13C NMR; Organic Chemistry (OpenStax) \u00a713.11"
+     },
+     {
+      "rule_id": "V09_peaks_explained_by_structure",
+      "status": "pass",
+      "severity": "soft",
+      "message": "every analyte 1H peak falls in a range for an environment present",
+      "evidence": {
+       "unexplained_peak_ids": [],
+       "tainted_evidence_peak_ids": [],
+       "catch_all_peak_ids": []
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Skoog et al., Principles of Instrumental Analysis, 7th ed., ch. 19 (Fig. 19-17 converted tau\u2192delta; Fig. 19-29 visual); NMRShiftDB2 experimental spectra; distributions computed 2026-10-09 by bench/nmrshiftdb2_shift_distributions.py (n and percentiles in its output file)"
+     },
+     {
+      "rule_id": "V10_claimed_groups_consistent",
+      "status": "pass",
+      "severity": "soft",
+      "message": "3 claim(s) consistent with the structure and cited peaks",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V11_distinct_connectivity",
+      "status": "pass",
+      "severity": "info",
+      "message": "distinct connectivity",
+      "evidence": {},
+      "source": null
+     }
+    ],
+    "verifier_score": 1.0,
+    "final_confidence": 0.9175,
+    "claims_checked": true,
+    "status": "accepted"
+   },
+   {
+    "candidate": {
+     "rank": 2,
+     "smiles": "BrC=CC(=CCl)CCC(Br)=C(C)C",
+     "name": null,
+     "rationale": "Same myrcene skeleton with the halogens permuted: =CHCl at C10 and vinyl C-Br at C6. It equally fits the 3 vinyl H (1-3), the 4 allylic H (4) and the 2 vinylic CH3 (5, 6), with six sp2 carbons (7-12) and four sp3 carbons (13-16).",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 1,
+       "environment": "C2-H"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 1,
+       "environment": "=CHBr"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 1,
+       "environment": "=CHCl"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 4,
+       "environment": "two allylic CH2"
+      },
+      {
+       "peak_id": 5,
+       "proton_count": 3,
+       "environment": "vinylic CH3"
+      },
+      {
+       "peak_id": 6,
+       "proton_count": 3,
+       "environment": "vinylic CH3"
+      }
+     ],
+     "confidence": 0.25
+    },
+    "canonical_smiles": "CC(C)=C(Br)CCC(C=CBr)=CCl",
+    "inchikey": "NUNCAVBUJPDBKH-UHFFFAOYSA-N",
+    "formula": "C10H13Br2Cl",
+    "exact_mass": 325.9073,
+    "degree_of_unsaturation": 3,
+    "rules": [
+     {
+      "rule_id": "V01_smiles_valid",
+      "status": "pass",
+      "severity": "hard",
+      "message": "parsed and sanitized; neutral",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V02_formula_match",
+      "status": "pass",
+      "severity": "hard",
+      "message": "C10H13Br2Cl == C10H13Br2Cl",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V03_dou_consistency",
+      "status": "pass",
+      "severity": "hard",
+      "message": "structure DoU 3 == formula DoU 3",
+      "evidence": {
+       "structural": 3,
+       "expected": 3.0,
+       "basis": "formula"
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V04_exact_mass",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "no observed exact mass supplied",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V05_proton_accounting",
+      "status": "pass",
+      "severity": "hard",
+      "message": "integrals sum to 13; candidate has 13 H",
+      "evidence": {
+       "candidate_H": 13,
+       "exchangeable_H": 0,
+       "integral_sum": 13.0,
+       "tolerance": 1.0
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V06_c13_environment_count",
+      "status": "pass",
+      "severity": "soft",
+      "message": "10 observed 13C signals vs 9 distinct carbons (allowed 7..10)",
+      "evidence": {
+       "observed": 10,
+       "unique_carbons": 9,
+       "too_many": false,
+       "blocking": false
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V07_h_environment_count",
+      "status": "pass",
+      "severity": "soft",
+      "message": "6 non-exchangeable 1H signals vs 6 distinct H environments (allowed up to +2)",
+      "evidence": {
+       "observed": 6,
+       "environments": 6,
+       "diastereotopic_allowance": 0
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V08_structure_demands_peaks",
+      "status": "pass",
+      "severity": "soft",
+      "message": "required evidence present for 2 matched group(s)",
+      "evidence": {
+       "alkene": {
+        "1H": {
+         "peak_ids": [
+          1,
+          2,
+          3
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+         ]
+        }
+       },
+       "methyl": {
+        "1H": {
+         "peak_ids": [
+          4,
+          5,
+          6
+         ]
+        }
+       }
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Process NMR Associates, Table 2 - 13C NMR; Organic Chemistry (OpenStax) \u00a713.11"
+     },
+     {
+      "rule_id": "V09_peaks_explained_by_structure",
+      "status": "pass",
+      "severity": "soft",
+      "message": "every analyte 1H peak falls in a range for an environment present",
+      "evidence": {
+       "unexplained_peak_ids": [],
+       "tainted_evidence_peak_ids": [],
+       "catch_all_peak_ids": []
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Skoog et al., Principles of Instrumental Analysis, 7th ed., ch. 19 (Fig. 19-17 converted tau\u2192delta; Fig. 19-29 visual); NMRShiftDB2 experimental spectra; distributions computed 2026-10-09 by bench/nmrshiftdb2_shift_distributions.py (n and percentiles in its output file)"
+     },
+     {
+      "rule_id": "V10_claimed_groups_consistent",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "the model's claims describe candidate 1, not this one",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V11_distinct_connectivity",
+      "status": "pass",
+      "severity": "info",
+      "message": "distinct connectivity",
+      "evidence": {},
+      "source": null
+     }
+    ],
+    "verifier_score": 1.0,
+    "final_confidence": 0.8875,
+    "claims_checked": false,
+    "status": "accepted"
+   },
+   {
+    "candidate": {
+     "rank": 3,
+     "smiles": "ClC=CC(=CBr)CCC(Br)=C(C)C",
+     "name": null,
+     "rationale": "Alternative halogen placement on the same halogenated myrcene skeleton: terminal =CHCl, =CHBr at C10 and C-Br at C6. It is consistent with peaks 1-6 and the 10 carbon signals (7-16).",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 1,
+       "environment": "C2-H"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 1,
+       "environment": "=CHCl"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 1,
+       "environment": "=CHBr"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 4,
+       "environment": "two allylic CH2"
+      },
+      {
+       "peak_id": 5,
+       "proton_count": 3,
+       "environment": "vinylic CH3"
+      },
+      {
+       "peak_id": 6,
+       "proton_count": 3,
+       "environment": "vinylic CH3"
+      }
+     ],
+     "confidence": 0.15
+    },
+    "canonical_smiles": "CC(C)=C(Br)CCC(C=CCl)=CBr",
+    "inchikey": "YTCYQYPMXUFMJA-UHFFFAOYSA-N",
+    "formula": "C10H13Br2Cl",
+    "exact_mass": 325.9073,
+    "degree_of_unsaturation": 3,
+    "rules": [
+     {
+      "rule_id": "V01_smiles_valid",
+      "status": "pass",
+      "severity": "hard",
+      "message": "parsed and sanitized; neutral",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V02_formula_match",
+      "status": "pass",
+      "severity": "hard",
+      "message": "C10H13Br2Cl == C10H13Br2Cl",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V03_dou_consistency",
+      "status": "pass",
+      "severity": "hard",
+      "message": "structure DoU 3 == formula DoU 3",
+      "evidence": {
+       "structural": 3,
+       "expected": 3.0,
+       "basis": "formula"
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V04_exact_mass",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "no observed exact mass supplied",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V05_proton_accounting",
+      "status": "pass",
+      "severity": "hard",
+      "message": "integrals sum to 13; candidate has 13 H",
+      "evidence": {
+       "candidate_H": 13,
+       "exchangeable_H": 0,
+       "integral_sum": 13.0,
+       "tolerance": 1.0
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V06_c13_environment_count",
+      "status": "pass",
+      "severity": "soft",
+      "message": "10 observed 13C signals vs 9 distinct carbons (allowed 7..10)",
+      "evidence": {
+       "observed": 10,
+       "unique_carbons": 9,
+       "too_many": false,
+       "blocking": false
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V07_h_environment_count",
+      "status": "pass",
+      "severity": "soft",
+      "message": "6 non-exchangeable 1H signals vs 6 distinct H environments (allowed up to +2)",
+      "evidence": {
+       "observed": 6,
+       "environments": 6,
+       "diastereotopic_allowance": 0
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V08_structure_demands_peaks",
+      "status": "pass",
+      "severity": "soft",
+      "message": "required evidence present for 2 matched group(s)",
+      "evidence": {
+       "alkene": {
+        "1H": {
+         "peak_ids": [
+          1,
+          2,
+          3
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+         ]
+        }
+       },
+       "methyl": {
+        "1H": {
+         "peak_ids": [
+          4,
+          5,
+          6
+         ]
+        }
+       }
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Process NMR Associates, Table 2 - 13C NMR; Organic Chemistry (OpenStax) \u00a713.11"
+     },
+     {
+      "rule_id": "V09_peaks_explained_by_structure",
+      "status": "pass",
+      "severity": "soft",
+      "message": "every analyte 1H peak falls in a range for an environment present",
+      "evidence": {
+       "unexplained_peak_ids": [],
+       "tainted_evidence_peak_ids": [],
+       "catch_all_peak_ids": []
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Skoog et al., Principles of Instrumental Analysis, 7th ed., ch. 19 (Fig. 19-17 converted tau\u2192delta; Fig. 19-29 visual); NMRShiftDB2 experimental spectra; distributions computed 2026-10-09 by bench/nmrshiftdb2_shift_distributions.py (n and percentiles in its output file)"
+     },
+     {
+      "rule_id": "V10_claimed_groups_consistent",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "the model's claims describe candidate 1, not this one",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V11_distinct_connectivity",
+      "status": "pass",
+      "severity": "info",
+      "message": "distinct connectivity",
+      "evidence": {},
+      "source": null
+     }
+    ],
+    "verifier_score": 1.0,
+    "final_confidence": 0.8725,
+    "claims_checked": false,
+    "status": "accepted"
+   }
+  ],
+  "memory_cases": []
+ },
+ "cost_usd": 0.100888,
+ "llm_calls": 1,
+ "timing_ms": {
+  "prompt": 0,
+  "llm": 34085,
+  "verify": 78,
+  "total": 34174
+ },
+ "warnings": []
+}

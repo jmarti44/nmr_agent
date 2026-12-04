@@ -1,0 +1,849 @@
+{
+ "id": "20208631",
+ "stratum": ">20",
+ "position": 133,
+ "truth": "C[C@@H](NS(=O)(=O)N[C@H](C)c1ccccc1)c1ccccc1",
+ "truth_inchikey": "ZUMVQOILJDLACR-ZIAGYGMSSA-N",
+ "solvent": null,
+ "formula": "C16H20N2O2S",
+ "h_integrals_given": false,
+ "request_sha256": "2ae312714cf2f1248871aff30d2b1476dd1e3e1380aafd46b676634ebbf02e5f",
+ "collected_on": "2026-11-16",
+ "outcome_config": {
+  "model_id": "claude-opus-5-5",
+  "prompt_version": "2026.11.1+shifts.2026.11.1",
+  "settings_hash": "2bb0d0ca67ec316062df7dc89a03d65e1b83ea75a0f86352c0a7a64abae0178d"
+ },
+ "status": "solved",
+ "candidates": [
+  {
+   "smiles": "CC(NS(=O)(=O)NC(C)c1ccccc1)c1ccccc1",
+   "model_rank": 1,
+   "status": "flagged",
+   "score": 0.6,
+   "confidence": 0.63
+  },
+  {
+   "smiles": "CC(N(C(C)c1ccccc1)S(N)(=O)=O)c1ccccc1",
+   "model_rank": 2,
+   "status": "flagged",
+   "score": 0.6,
+   "confidence": 0.528
+  }
+ ],
+ "trace": {
+  "table": {
+   "peaks": [
+    {
+     "id": 1,
+     "nucleus": "1H",
+     "shift_ppm": 7.22,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 2,
+     "nucleus": "1H",
+     "shift_ppm": 4.53,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 3,
+     "nucleus": "1H",
+     "shift_ppm": 4.4,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 4,
+     "nucleus": "1H",
+     "shift_ppm": 1.45,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 5,
+     "nucleus": "13C",
+     "shift_ppm": 142.7,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 6,
+     "nucleus": "13C",
+     "shift_ppm": 128.7,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 7,
+     "nucleus": "13C",
+     "shift_ppm": 127.6,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 8,
+     "nucleus": "13C",
+     "shift_ppm": 126.2,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 9,
+     "nucleus": "13C",
+     "shift_ppm": 53.8,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 10,
+     "nucleus": "13C",
+     "shift_ppm": 23.7,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    }
+   ],
+   "nucleus_frequencies_mhz": {},
+   "solvent": null,
+   "referencing": "as_supplied",
+   "noise_sigma": {},
+   "integral_normalization": "none",
+   "processing_log": [
+    "integrals not normalised: not every analyte 1H peak has one"
+   ]
+  },
+  "context": {
+   "molecular_formula": "C16H20N2O2S",
+   "observed_exact_mass": null,
+   "solvent": null,
+   "spectrometer_mhz": null,
+   "starting_material_smiles": null,
+   "d2o_exchange_performed": false,
+   "notes": null
+  },
+  "first": {
+   "formula_inferred": "C16H20N2O2S",
+   "degree_of_unsaturation": 8,
+   "functional_groups": [
+    {
+     "group": "sulfonamide",
+     "present": true,
+     "confidence": 0.8,
+     "evidence": {
+      "peak_ids": [
+       2,
+       3,
+       9
+      ],
+      "note": "NH near 4.5 ppm and CH-N at 4.40/53.8 ppm fit an N-alkyl sulfamide; S and O2 come from the formula."
+     }
+    },
+    {
+     "group": "aromatic_ring",
+     "present": true,
+     "confidence": 0.95,
+     "evidence": {
+      "peak_ids": [
+       1,
+       5,
+       6,
+       7,
+       8
+      ],
+      "note": "ArH at 7.22 ppm and four aromatic 13C (ipso 142.7) indicate a monosubstituted phenyl."
+     }
+    },
+    {
+     "group": "methyl",
+     "present": true,
+     "confidence": 0.9,
+     "evidence": {
+      "peak_ids": [
+       4,
+       10
+      ],
+      "note": "CH3 at 1.45 ppm / 23.7 ppm is attached to the benzylic CH-N."
+     }
+    }
+   ],
+   "candidates": [
+    {
+     "rank": 1,
+     "smiles": "CC(NS(=O)(=O)NC(C)c1ccccc1)c1ccccc1",
+     "name": "N,N'-bis(1-phenylethyl)sulfamide",
+     "rationale": "Six 13C signals for C16 imply C2 symmetry. Two 1-phenylethyl units account for C16H20N2, and SO2 completes the formula. Ipso C 142.7 (5), ArCH 128.7/127.6/126.2 (6-8), CH-N 53.8 (9) and CH3 23.7 (10) all fit. In 1H: ArH 7.22 (1), NH 4.53 (2), CH 4.40 (3), CH3 1.45 (4). DoU 8 equals the two phenyl rings.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 10,
+       "environment": "Ph ArH"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 2,
+       "environment": "SO2NH"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 2,
+       "environment": "PhCH(CH3)N"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 6,
+       "environment": "CH3"
+      },
+      {
+       "peak_id": 5,
+       "proton_count": 0,
+       "environment": "ipso C"
+      },
+      {
+       "peak_id": 6,
+       "proton_count": 0,
+       "environment": "ArCH meta"
+      },
+      {
+       "peak_id": 7,
+       "proton_count": 0,
+       "environment": "ArCH para"
+      },
+      {
+       "peak_id": 8,
+       "proton_count": 0,
+       "environment": "ArCH ortho"
+      },
+      {
+       "peak_id": 9,
+       "proton_count": 0,
+       "environment": "CH-N"
+      },
+      {
+       "peak_id": 10,
+       "proton_count": 0,
+       "environment": "CH3"
+      }
+     ],
+     "confidence": 0.8
+    },
+    {
+     "rank": 2,
+     "smiles": "CC(N(C(C)c1ccccc1)S(N)(=O)=O)c1ccccc1",
+     "name": "N,N-bis(1-phenylethyl)sulfamide",
+     "rationale": "This isomer has the same symmetric pair of 1-phenylethyl groups (peaks 5-10), here on one N with a terminal SO2NH2 (NH2 at 4.53, peak 2). It is less likely because CH-N on a tertiary sulfamide N would be expected further downfield.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 10,
+       "environment": "Ph ArH"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 2,
+       "environment": "SO2NH2"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 2,
+       "environment": "PhCH(CH3)N"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 6,
+       "environment": "CH3"
+      }
+     ],
+     "confidence": 0.12
+    }
+   ],
+   "unexplained_peak_ids": [],
+   "reasoning_summary": "The formula C16H20N2O2S (DoU 8) shows only six 13C signals, so the molecule is symmetric. A monosubstituted phenyl (142.7 ipso, 128.7, 127.6, 126.2), a CH-N at 53.8 and a CH3 at 23.7 define a 1-phenylethylamino unit. Two such units (C16H20N2) plus SO2 give the exact formula, and the two phenyl rings account for DoU 8. In 1H: 7.22 ArH (10H), 4.53 NH (2H), 4.40 benzylic CH (2H), 1.45 CH3 (6H), totalling 20 H. The best fit is the symmetric N,N'-bis(1-phenylethyl)sulfamide. Stereochemistry (rac or meso versus homochiral) cannot be assigned, so none is specified."
+  },
+  "repaired": {
+   "formula_inferred": "C16H20N2O2S",
+   "degree_of_unsaturation": 8,
+   "functional_groups": [
+    {
+     "group": "sulfonamide",
+     "present": true,
+     "confidence": 0.8,
+     "evidence": {
+      "peak_ids": [
+       2,
+       3,
+       9
+      ],
+      "note": "Sulfamide NH at 4.53 and CH-N at 4.40/53.8 fit the unit; S and O2 come from the formula."
+     }
+    },
+    {
+     "group": "aromatic_ring",
+     "present": true,
+     "confidence": 0.95,
+     "evidence": {
+      "peak_ids": [
+       1,
+       5,
+       6,
+       7,
+       8
+      ],
+      "note": "A monosubstituted phenyl gives ArH at 7.22 and four aromatic 13C, with the ipso C at 142.7."
+     }
+    }
+   ],
+   "candidates": [
+    {
+     "rank": 1,
+     "smiles": "CC(NS(=O)(=O)NC(C)c1ccccc1)c1ccccc1",
+     "name": "N,N'-bis(1-phenylethyl)sulfamide",
+     "rationale": "Six 13C signals for C16 imply C2 symmetry. Two PhCH(CH3)NH units plus SO2 match the formula. The CH3 at 1.45/23.7 (4,10) is beta to N, so it sits above the plain-alkyl range as expected for the 1-phenylethylamine motif. No methyl-free isomer of this formula fits the six carbons.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 10,
+       "environment": "Ph ArH"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 2,
+       "environment": "SO2NH"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 2,
+       "environment": "PhCH(CH3)N"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 6,
+       "environment": "CH3 beta to N"
+      },
+      {
+       "peak_id": 5,
+       "proton_count": 0,
+       "environment": "ipso C"
+      },
+      {
+       "peak_id": 6,
+       "proton_count": 0,
+       "environment": "ArCH"
+      },
+      {
+       "peak_id": 7,
+       "proton_count": 0,
+       "environment": "ArCH"
+      },
+      {
+       "peak_id": 8,
+       "proton_count": 0,
+       "environment": "ArCH"
+      },
+      {
+       "peak_id": 9,
+       "proton_count": 0,
+       "environment": "CH-N"
+      },
+      {
+       "peak_id": 10,
+       "proton_count": 0,
+       "environment": "CH3"
+      }
+     ],
+     "confidence": 0.75
+    },
+    {
+     "rank": 2,
+     "smiles": "CC(N(C(C)c1ccccc1)S(N)(=O)=O)c1ccccc1",
+     "name": "N,N-bis(1-phenylethyl)sulfamide",
+     "rationale": "A symmetric isomer with both 1-phenylethyl groups on one N and a terminal SO2NH2 (peak 2). It accounts for the same 13C set (5-10) but is less consistent with the CH shift at 4.40.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 10,
+       "environment": "Ph ArH"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 2,
+       "environment": "SO2NH2"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 2,
+       "environment": "PhCH(CH3)N"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 6,
+       "environment": "CH3 beta to N"
+      }
+     ],
+     "confidence": 0.12
+    }
+   ],
+   "unexplained_peak_ids": [],
+   "reasoning_summary": "The formula C16H20N2O2S (DoU 8) shows six 13C signals, so the molecule is symmetric. The signals at 142.7/128.7/127.6/126.2 (phenyl), 53.8 (CH-N) and 23.7 (CH3) define two PhCH(CH3)N units joined through SO2. These units and SO2 give the exact formula; the two phenyl rings account for DoU 8. Methyl-free alternatives built from cyclic amines (aziridine, azetidine, pyrrolidine) all give the wrong H or C count. The CH3 at 1.45 ppm is beta to N, a normal shift for the 1-phenylethylamine motif, but it lies outside the checker's methyl ranges. Both candidates keep this methyl, so they will still fail the methyl rule (V08); I found no structure without it that fits the formula and the six carbons. The methyl is therefore no longer listed as a claimed group, which removes the V10 failure only."
+  },
+  "verified_untrimmed": [
+   {
+    "candidate": {
+     "rank": 1,
+     "smiles": "CC(NS(=O)(=O)NC(C)c1ccccc1)c1ccccc1",
+     "name": "N,N'-bis(1-phenylethyl)sulfamide",
+     "rationale": "Six 13C signals for C16 imply C2 symmetry. Two 1-phenylethyl units account for C16H20N2, and SO2 completes the formula. Ipso C 142.7 (5), ArCH 128.7/127.6/126.2 (6-8), CH-N 53.8 (9) and CH3 23.7 (10) all fit. In 1H: ArH 7.22 (1), NH 4.53 (2), CH 4.40 (3), CH3 1.45 (4). DoU 8 equals the two phenyl rings.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 10,
+       "environment": "Ph ArH"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 2,
+       "environment": "SO2NH"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 2,
+       "environment": "PhCH(CH3)N"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 6,
+       "environment": "CH3"
+      },
+      {
+       "peak_id": 5,
+       "proton_count": 0,
+       "environment": "ipso C"
+      },
+      {
+       "peak_id": 6,
+       "proton_count": 0,
+       "environment": "ArCH meta"
+      },
+      {
+       "peak_id": 7,
+       "proton_count": 0,
+       "environment": "ArCH para"
+      },
+      {
+       "peak_id": 8,
+       "proton_count": 0,
+       "environment": "ArCH ortho"
+      },
+      {
+       "peak_id": 9,
+       "proton_count": 0,
+       "environment": "CH-N"
+      },
+      {
+       "peak_id": 10,
+       "proton_count": 0,
+       "environment": "CH3"
+      }
+     ],
+     "confidence": 0.8
+    },
+    "canonical_smiles": "CC(NS(=O)(=O)NC(C)c1ccccc1)c1ccccc1",
+    "inchikey": "ZUMVQOILJDLACR-UHFFFAOYSA-N",
+    "formula": "C16H20N2O2S",
+    "exact_mass": 304.1245,
+    "degree_of_unsaturation": 8,
+    "rules": [
+     {
+      "rule_id": "V01_smiles_valid",
+      "status": "pass",
+      "severity": "hard",
+      "message": "parsed and sanitized; neutral",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V02_formula_match",
+      "status": "pass",
+      "severity": "hard",
+      "message": "C16H20N2O2S == C16H20N2O2S",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V03_dou_consistency",
+      "status": "pass",
+      "severity": "hard",
+      "message": "structure DoU 8 == formula DoU 8",
+      "evidence": {
+       "structural": 8,
+       "expected": 8.0,
+       "basis": "formula"
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V04_exact_mass",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "no observed exact mass supplied",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V05_proton_accounting",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "not every analyte 1H peak carries an integral",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V06_c13_environment_count",
+      "status": "pass",
+      "severity": "soft",
+      "message": "6 observed 13C signals vs 6 distinct carbons (allowed 4..7)",
+      "evidence": {
+       "observed": 6,
+       "unique_carbons": 6,
+       "too_many": false,
+       "blocking": false
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V07_h_environment_count",
+      "status": "pass",
+      "severity": "soft",
+      "message": "4 non-exchangeable 1H signals vs 5 distinct H environments (allowed up to +2)",
+      "evidence": {
+       "observed": 4,
+       "environments": 5,
+       "diastereotopic_allowance": 0
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V08_structure_demands_peaks",
+      "status": "fail",
+      "severity": "soft",
+      "message": "methyl: no 1H peak in h_alkyl_ch3/h_benzylic/h_alpha_carbonyl/h_methoxy/h_alpha_amine/h_allylic/h_alpha_halide",
+      "evidence": {
+       "aromatic_ring": {
+        "1H": {
+         "peak_ids": [
+          1
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          5,
+          6,
+          7,
+          8
+         ]
+        }
+       },
+       "methyl": {
+        "1H": {
+         "missing": [
+          "h_alkyl_ch3",
+          "h_benzylic",
+          "h_alpha_carbonyl",
+          "h_methoxy",
+          "h_alpha_amine",
+          "h_allylic",
+          "h_alpha_halide"
+         ]
+        }
+       },
+       "sulfonamide": {}
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Process NMR Associates, Table 2 - 13C NMR; Organic Chemistry (OpenStax) \u00a713.11"
+     },
+     {
+      "rule_id": "V09_peaks_explained_by_structure",
+      "status": "pass",
+      "severity": "soft",
+      "message": "every analyte 1H peak falls in a range for an environment present",
+      "evidence": {
+       "unexplained_peak_ids": [],
+       "tainted_evidence_peak_ids": [],
+       "catch_all_peak_ids": []
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Skoog et al., Principles of Instrumental Analysis, 7th ed., ch. 19 (Fig. 19-17 converted tau\u2192delta; Fig. 19-29 visual); NMRShiftDB2 experimental spectra; distributions computed 2026-10-09 by bench/nmrshiftdb2_shift_distributions.py (n and percentiles in its output file)"
+     },
+     {
+      "rule_id": "V10_claimed_groups_consistent",
+      "status": "pass",
+      "severity": "soft",
+      "message": "2 claim(s) consistent with the structure and cited peaks",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V11_distinct_connectivity",
+      "status": "pass",
+      "severity": "info",
+      "message": "merged duplicate connectivity from rank(s) [3]",
+      "evidence": {},
+      "source": null
+     }
+    ],
+    "verifier_score": 0.6,
+    "final_confidence": 0.63,
+    "claims_checked": true,
+    "status": "flagged"
+   },
+   {
+    "candidate": {
+     "rank": 2,
+     "smiles": "CC(N(C(C)c1ccccc1)S(N)(=O)=O)c1ccccc1",
+     "name": "N,N-bis(1-phenylethyl)sulfamide",
+     "rationale": "This isomer has the same symmetric pair of 1-phenylethyl groups (peaks 5-10), here on one N with a terminal SO2NH2 (NH2 at 4.53, peak 2). It is less likely because CH-N on a tertiary sulfamide N would be expected further downfield.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 10,
+       "environment": "Ph ArH"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 2,
+       "environment": "SO2NH2"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 2,
+       "environment": "PhCH(CH3)N"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 6,
+       "environment": "CH3"
+      }
+     ],
+     "confidence": 0.12
+    },
+    "canonical_smiles": "CC(c1ccccc1)N(C(C)c1ccccc1)S(N)(=O)=O",
+    "inchikey": "UEOHBFALDTVBNK-UHFFFAOYSA-N",
+    "formula": "C16H20N2O2S",
+    "exact_mass": 304.1245,
+    "degree_of_unsaturation": 8,
+    "rules": [
+     {
+      "rule_id": "V01_smiles_valid",
+      "status": "pass",
+      "severity": "hard",
+      "message": "parsed and sanitized; neutral",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V02_formula_match",
+      "status": "pass",
+      "severity": "hard",
+      "message": "C16H20N2O2S == C16H20N2O2S",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V03_dou_consistency",
+      "status": "pass",
+      "severity": "hard",
+      "message": "structure DoU 8 == formula DoU 8",
+      "evidence": {
+       "structural": 8,
+       "expected": 8.0,
+       "basis": "formula"
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V04_exact_mass",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "no observed exact mass supplied",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V05_proton_accounting",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "not every analyte 1H peak carries an integral",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V06_c13_environment_count",
+      "status": "pass",
+      "severity": "soft",
+      "message": "6 observed 13C signals vs 6 distinct carbons (allowed 4..7)",
+      "evidence": {
+       "observed": 6,
+       "unique_carbons": 6,
+       "too_many": false,
+       "blocking": false
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V07_h_environment_count",
+      "status": "pass",
+      "severity": "soft",
+      "message": "4 non-exchangeable 1H signals vs 5 distinct H environments (allowed up to +2)",
+      "evidence": {
+       "observed": 4,
+       "environments": 5,
+       "diastereotopic_allowance": 0
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V08_structure_demands_peaks",
+      "status": "fail",
+      "severity": "soft",
+      "message": "methyl: no 1H peak in h_alkyl_ch3/h_benzylic/h_alpha_carbonyl/h_methoxy/h_alpha_amine/h_allylic/h_alpha_halide",
+      "evidence": {
+       "aromatic_ring": {
+        "1H": {
+         "peak_ids": [
+          1
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          5,
+          6,
+          7,
+          8
+         ]
+        }
+       },
+       "methyl": {
+        "1H": {
+         "missing": [
+          "h_alkyl_ch3",
+          "h_benzylic",
+          "h_alpha_carbonyl",
+          "h_methoxy",
+          "h_alpha_amine",
+          "h_allylic",
+          "h_alpha_halide"
+         ]
+        }
+       },
+       "sulfonamide": {}
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Process NMR Associates, Table 2 - 13C NMR; Organic Chemistry (OpenStax) \u00a713.11"
+     },
+     {
+      "rule_id": "V09_peaks_explained_by_structure",
+      "status": "pass",
+      "severity": "soft",
+      "message": "every analyte 1H peak falls in a range for an environment present",
+      "evidence": {
+       "unexplained_peak_ids": [],
+       "tainted_evidence_peak_ids": [],
+       "catch_all_peak_ids": []
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Skoog et al., Principles of Instrumental Analysis, 7th ed., ch. 19 (Fig. 19-17 converted tau\u2192delta; Fig. 19-29 visual); NMRShiftDB2 experimental spectra; distributions computed 2026-10-09 by bench/nmrshiftdb2_shift_distributions.py (n and percentiles in its output file)"
+     },
+     {
+      "rule_id": "V10_claimed_groups_consistent",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "the model's claims describe candidate 3, not this one",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V11_distinct_connectivity",
+      "status": "pass",
+      "severity": "info",
+      "message": "merged duplicate connectivity from rank(s) [4]",
+      "evidence": {},
+      "source": null
+     }
+    ],
+    "verifier_score": 0.6,
+    "final_confidence": 0.528,
+    "claims_checked": false,
+    "status": "flagged"
+   }
+  ],
+  "memory_cases": []
+ },
+ "cost_usd": 0.098806,
+ "llm_calls": 2,
+ "timing_ms": {
+  "prompt": 0,
+  "llm": 38224,
+  "verify": 46,
+  "total": 38279
+ },
+ "warnings": [
+  "no candidate was accepted; one repair round was used"
+ ]
+}

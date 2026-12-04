@@ -1,0 +1,1009 @@
+{
+ "id": "10009546",
+ "stratum": "<=10",
+ "position": 95,
+ "truth": "COc1ccc(C#N)cc1",
+ "truth_inchikey": "XDJAAZYHCCRJOK-UHFFFAOYSA-N",
+ "solvent": null,
+ "formula": "C8H7NO",
+ "h_integrals_given": true,
+ "request_sha256": "46d0043366aec4b561a60d22bb99b047709adec0ee544266c4fd543eee719c73",
+ "collected_on": "2026-11-16",
+ "outcome_config": {
+  "model_id": "claude-opus-5-5",
+  "prompt_version": "2026.11.1+shifts.2026.11.1",
+  "settings_hash": "2bb0d0ca67ec316062df7dc89a03d65e1b83ea75a0f86352c0a7a64abae0178d"
+ },
+ "status": "solved",
+ "candidates": [
+  {
+   "smiles": "COc1ccc(C#N)cc1",
+   "model_rank": 1,
+   "status": "accepted",
+   "score": 1.0,
+   "confidence": 0.988
+  },
+  {
+   "smiles": "COc1cccc(C#N)c1",
+   "model_rank": 2,
+   "status": "accepted",
+   "score": 1.0,
+   "confidence": 0.856
+  },
+  {
+   "smiles": "COc1ccccc1C#N",
+   "model_rank": 3,
+   "status": "accepted",
+   "score": 1.0,
+   "confidence": 0.853
+  }
+ ],
+ "trace": {
+  "table": {
+   "peaks": [
+    {
+     "id": 1,
+     "nucleus": "1H",
+     "shift_ppm": 7.56,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": 2.0,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 2,
+     "nucleus": "1H",
+     "shift_ppm": 6.92,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": 2.0,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 3,
+     "nucleus": "1H",
+     "shift_ppm": 3.83,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": 3.0,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 4,
+     "nucleus": "13C",
+     "shift_ppm": 162.8,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 5,
+     "nucleus": "13C",
+     "shift_ppm": 133.9,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 6,
+     "nucleus": "13C",
+     "shift_ppm": 119.2,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 7,
+     "nucleus": "13C",
+     "shift_ppm": 114.7,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 8,
+     "nucleus": "13C",
+     "shift_ppm": 103.9,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 9,
+     "nucleus": "13C",
+     "shift_ppm": 55.5,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    }
+   ],
+   "nucleus_frequencies_mhz": {},
+   "solvent": null,
+   "referencing": "as_supplied",
+   "noise_sigma": {},
+   "integral_normalization": "formula_H",
+   "processing_log": [
+    "integrals sum to 7 and look like proton counts, consistent with H = 7: kept"
+   ]
+  },
+  "context": {
+   "molecular_formula": "C8H7NO",
+   "observed_exact_mass": null,
+   "solvent": null,
+   "spectrometer_mhz": null,
+   "starting_material_smiles": null,
+   "d2o_exchange_performed": false,
+   "notes": null
+  },
+  "first": {
+   "formula_inferred": "C8H7NO",
+   "degree_of_unsaturation": 6,
+   "functional_groups": [
+    {
+     "group": "nitrile",
+     "present": true,
+     "confidence": 0.9,
+     "evidence": {
+      "peak_ids": [
+       6
+      ],
+      "note": "13C at 119.2 ppm is a typical aryl C#N carbon."
+     }
+    },
+    {
+     "group": "methoxy",
+     "present": true,
+     "confidence": 0.95,
+     "evidence": {
+      "peak_ids": [
+       3,
+       9
+      ],
+      "note": "3H singlet at 3.83 and 13C at 55.5 indicate Ar-OCH3."
+     }
+    },
+    {
+     "group": "ether",
+     "present": true,
+     "confidence": 0.9,
+     "evidence": {
+      "peak_ids": [
+       3,
+       4,
+       9
+      ],
+      "note": "Aryl methyl ether: OCH3 at 3.83/55.5 and ipso C-O at 162.8."
+     }
+    },
+    {
+     "group": "aromatic_ring",
+     "present": true,
+     "confidence": 0.95,
+     "evidence": {
+      "peak_ids": [
+       1,
+       2,
+       5,
+       7,
+       8,
+       4
+      ],
+      "note": "Two 2H aromatic signals and four aromatic 13C signals fit a para-disubstituted benzene."
+     }
+    },
+    {
+     "group": "methyl",
+     "present": true,
+     "confidence": 0.85,
+     "evidence": {
+      "peak_ids": [
+       3,
+       9
+      ],
+      "note": "The only CH3 is the methoxy group."
+     }
+    }
+   ],
+   "candidates": [
+    {
+     "rank": 1,
+     "smiles": "COc1ccc(C#N)cc1",
+     "name": "4-methoxybenzonitrile",
+     "rationale": "There are 2H+2H aromatic signals (1,2) and only 4 aromatic 13C signals (4,5,7,8), which points to para substitution. The OCH3 shows at 3.83/55.5 (3,9), ipso C-O at 162.8 (4) and C#N at 119.2 (6). The upfield quaternary carbon at 103.9 (8) is the ipso C-CN, shielded by the para-OMe. This matches the literature values for anisonitrile, and the formula C8H7NO with DoU 6 fits.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 2,
+       "environment": "ArH ortho to CN"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 2,
+       "environment": "ArH ortho to OMe"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 3,
+       "environment": "OCH3"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 0,
+       "environment": "Ar C-OMe"
+      },
+      {
+       "peak_id": 5,
+       "proton_count": 0,
+       "environment": "ArCH ortho to CN"
+      },
+      {
+       "peak_id": 6,
+       "proton_count": 0,
+       "environment": "C#N"
+      },
+      {
+       "peak_id": 7,
+       "proton_count": 0,
+       "environment": "ArCH ortho to OMe"
+      },
+      {
+       "peak_id": 8,
+       "proton_count": 0,
+       "environment": "Ar C-CN ipso"
+      },
+      {
+       "peak_id": 9,
+       "proton_count": 0,
+       "environment": "OCH3"
+      }
+     ],
+     "confidence": 0.92
+    },
+    {
+     "rank": 2,
+     "smiles": "COc1cccc(C#N)c1",
+     "name": "3-methoxybenzonitrile",
+     "rationale": "This has the same formula and functional groups (OMe at 3/9, CN at 6). However, it would give 4 distinct ArH and 6 aromatic carbons, whereas only 4 aromatic 13C (4,5,7,8) and two 2H signals (1,2) are observed.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 2,
+       "environment": "ArH near CN"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 2,
+       "environment": "ArH near OMe"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 3,
+       "environment": "OCH3"
+      }
+     ],
+     "confidence": 0.04
+    },
+    {
+     "rank": 3,
+     "smiles": "COc1ccccc1C#N",
+     "name": "2-methoxybenzonitrile",
+     "rationale": "This ortho isomer has the same groups. It would also show 4 distinct ArH and 6 aromatic carbons, which is inconsistent with the 2H/2H pattern (1,2) and the 4 aromatic 13C signals.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 2,
+       "environment": "ArH"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 2,
+       "environment": "ArH"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 3,
+       "environment": "OCH3"
+      }
+     ],
+     "confidence": 0.02
+    }
+   ],
+   "unexplained_peak_ids": [],
+   "reasoning_summary": "C8H7NO has DoU 6, which fits a benzene ring (4) plus a C#N (2). The 1H spectrum shows 2H at 7.56 and 2H at 6.92, an AA'BB' pattern of a para-disubstituted ring, plus a 3H singlet at 3.83 for OCH3. In the 13C spectrum, 162.8 is the aromatic C-O, 133.9 and 114.7 are the two ArCH pairs, 119.2 is the nitrile and 103.9 is the shielded ipso C-CN. 55.5 is the OCH3. Six 13C signals match the symmetric para isomer, so the structure is 4-methoxybenzonitrile. The meta and ortho isomers would need more signals."
+  },
+  "repaired": null,
+  "verified_untrimmed": [
+   {
+    "candidate": {
+     "rank": 1,
+     "smiles": "COc1ccc(C#N)cc1",
+     "name": "4-methoxybenzonitrile",
+     "rationale": "There are 2H+2H aromatic signals (1,2) and only 4 aromatic 13C signals (4,5,7,8), which points to para substitution. The OCH3 shows at 3.83/55.5 (3,9), ipso C-O at 162.8 (4) and C#N at 119.2 (6). The upfield quaternary carbon at 103.9 (8) is the ipso C-CN, shielded by the para-OMe. This matches the literature values for anisonitrile, and the formula C8H7NO with DoU 6 fits.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 2,
+       "environment": "ArH ortho to CN"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 2,
+       "environment": "ArH ortho to OMe"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 3,
+       "environment": "OCH3"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 0,
+       "environment": "Ar C-OMe"
+      },
+      {
+       "peak_id": 5,
+       "proton_count": 0,
+       "environment": "ArCH ortho to CN"
+      },
+      {
+       "peak_id": 6,
+       "proton_count": 0,
+       "environment": "C#N"
+      },
+      {
+       "peak_id": 7,
+       "proton_count": 0,
+       "environment": "ArCH ortho to OMe"
+      },
+      {
+       "peak_id": 8,
+       "proton_count": 0,
+       "environment": "Ar C-CN ipso"
+      },
+      {
+       "peak_id": 9,
+       "proton_count": 0,
+       "environment": "OCH3"
+      }
+     ],
+     "confidence": 0.92
+    },
+    "canonical_smiles": "COc1ccc(C#N)cc1",
+    "inchikey": "XDJAAZYHCCRJOK-UHFFFAOYSA-N",
+    "formula": "C8H7NO",
+    "exact_mass": 133.0528,
+    "degree_of_unsaturation": 6,
+    "rules": [
+     {
+      "rule_id": "V01_smiles_valid",
+      "status": "pass",
+      "severity": "hard",
+      "message": "parsed and sanitized; neutral",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V02_formula_match",
+      "status": "pass",
+      "severity": "hard",
+      "message": "C8H7NO == C8H7NO",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V03_dou_consistency",
+      "status": "pass",
+      "severity": "hard",
+      "message": "structure DoU 6 == formula DoU 6",
+      "evidence": {
+       "structural": 6,
+       "expected": 6.0,
+       "basis": "formula"
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V04_exact_mass",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "no observed exact mass supplied",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V05_proton_accounting",
+      "status": "pass",
+      "severity": "hard",
+      "message": "integrals sum to 7; candidate has 7 H",
+      "evidence": {
+       "candidate_H": 7,
+       "exchangeable_H": 0,
+       "integral_sum": 7.0,
+       "tolerance": 0.7000000000000001
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V06_c13_environment_count",
+      "status": "pass",
+      "severity": "soft",
+      "message": "6 observed 13C signals vs 6 distinct carbons (allowed 4..7)",
+      "evidence": {
+       "observed": 6,
+       "unique_carbons": 6,
+       "too_many": false,
+       "blocking": false
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V07_h_environment_count",
+      "status": "pass",
+      "severity": "soft",
+      "message": "3 non-exchangeable 1H signals vs 3 distinct H environments (allowed up to +2)",
+      "evidence": {
+       "observed": 3,
+       "environments": 3,
+       "diastereotopic_allowance": 0
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V08_structure_demands_peaks",
+      "status": "pass",
+      "severity": "soft",
+      "message": "required evidence present for 5 matched group(s)",
+      "evidence": {
+       "ether": {
+        "1H": {
+         "peak_ids": [
+          3
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          9
+         ]
+        }
+       },
+       "methoxy": {
+        "1H": {
+         "peak_ids": [
+          3
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          9
+         ]
+        }
+       },
+       "aromatic_ring": {
+        "1H": {
+         "peak_ids": [
+          1,
+          2
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          5,
+          6,
+          7,
+          8
+         ]
+        }
+       },
+       "nitrile": {
+        "13C": {
+         "peak_ids": [
+          6,
+          7
+         ]
+        }
+       },
+       "methyl": {
+        "1H": {
+         "peak_ids": [
+          3
+         ]
+        }
+       }
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Process NMR Associates, Table 2 - 13C NMR; Organic Chemistry (OpenStax) \u00a713.11"
+     },
+     {
+      "rule_id": "V09_peaks_explained_by_structure",
+      "status": "pass",
+      "severity": "soft",
+      "message": "every analyte 1H peak falls in a range for an environment present",
+      "evidence": {
+       "unexplained_peak_ids": [],
+       "tainted_evidence_peak_ids": [],
+       "catch_all_peak_ids": []
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Skoog et al., Principles of Instrumental Analysis, 7th ed., ch. 19 (Fig. 19-17 converted tau\u2192delta; Fig. 19-29 visual); NMRShiftDB2 experimental spectra; distributions computed 2026-10-09 by bench/nmrshiftdb2_shift_distributions.py (n and percentiles in its output file)"
+     },
+     {
+      "rule_id": "V10_claimed_groups_consistent",
+      "status": "pass",
+      "severity": "soft",
+      "message": "5 claim(s) consistent with the structure and cited peaks",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V11_distinct_connectivity",
+      "status": "pass",
+      "severity": "info",
+      "message": "distinct connectivity",
+      "evidence": {},
+      "source": null
+     }
+    ],
+    "verifier_score": 1.0,
+    "final_confidence": 0.988,
+    "claims_checked": true,
+    "status": "accepted"
+   },
+   {
+    "candidate": {
+     "rank": 2,
+     "smiles": "COc1cccc(C#N)c1",
+     "name": "3-methoxybenzonitrile",
+     "rationale": "This has the same formula and functional groups (OMe at 3/9, CN at 6). However, it would give 4 distinct ArH and 6 aromatic carbons, whereas only 4 aromatic 13C (4,5,7,8) and two 2H signals (1,2) are observed.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 2,
+       "environment": "ArH near CN"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 2,
+       "environment": "ArH near OMe"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 3,
+       "environment": "OCH3"
+      }
+     ],
+     "confidence": 0.04
+    },
+    "canonical_smiles": "COc1cccc(C#N)c1",
+    "inchikey": "KLXSUMLEPNAZFK-UHFFFAOYSA-N",
+    "formula": "C8H7NO",
+    "exact_mass": 133.0528,
+    "degree_of_unsaturation": 6,
+    "rules": [
+     {
+      "rule_id": "V01_smiles_valid",
+      "status": "pass",
+      "severity": "hard",
+      "message": "parsed and sanitized; neutral",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V02_formula_match",
+      "status": "pass",
+      "severity": "hard",
+      "message": "C8H7NO == C8H7NO",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V03_dou_consistency",
+      "status": "pass",
+      "severity": "hard",
+      "message": "structure DoU 6 == formula DoU 6",
+      "evidence": {
+       "structural": 6,
+       "expected": 6.0,
+       "basis": "formula"
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V04_exact_mass",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "no observed exact mass supplied",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V05_proton_accounting",
+      "status": "pass",
+      "severity": "hard",
+      "message": "integrals sum to 7; candidate has 7 H",
+      "evidence": {
+       "candidate_H": 7,
+       "exchangeable_H": 0,
+       "integral_sum": 7.0,
+       "tolerance": 0.7000000000000001
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V06_c13_environment_count",
+      "status": "pass",
+      "severity": "soft",
+      "message": "6 observed 13C signals vs 8 distinct carbons (allowed 6..9)",
+      "evidence": {
+       "observed": 6,
+       "unique_carbons": 8,
+       "too_many": false,
+       "blocking": false
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V07_h_environment_count",
+      "status": "pass",
+      "severity": "soft",
+      "message": "3 non-exchangeable 1H signals vs 5 distinct H environments (allowed up to +2)",
+      "evidence": {
+       "observed": 3,
+       "environments": 5,
+       "diastereotopic_allowance": 0
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V08_structure_demands_peaks",
+      "status": "pass",
+      "severity": "soft",
+      "message": "required evidence present for 5 matched group(s)",
+      "evidence": {
+       "ether": {
+        "1H": {
+         "peak_ids": [
+          3
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          9
+         ]
+        }
+       },
+       "methoxy": {
+        "1H": {
+         "peak_ids": [
+          3
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          9
+         ]
+        }
+       },
+       "aromatic_ring": {
+        "1H": {
+         "peak_ids": [
+          1,
+          2
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          5,
+          6,
+          7,
+          8
+         ]
+        }
+       },
+       "nitrile": {
+        "13C": {
+         "peak_ids": [
+          6,
+          7
+         ]
+        }
+       },
+       "methyl": {
+        "1H": {
+         "peak_ids": [
+          3
+         ]
+        }
+       }
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Process NMR Associates, Table 2 - 13C NMR; Organic Chemistry (OpenStax) \u00a713.11"
+     },
+     {
+      "rule_id": "V09_peaks_explained_by_structure",
+      "status": "pass",
+      "severity": "soft",
+      "message": "every analyte 1H peak falls in a range for an environment present",
+      "evidence": {
+       "unexplained_peak_ids": [],
+       "tainted_evidence_peak_ids": [],
+       "catch_all_peak_ids": []
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Skoog et al., Principles of Instrumental Analysis, 7th ed., ch. 19 (Fig. 19-17 converted tau\u2192delta; Fig. 19-29 visual); NMRShiftDB2 experimental spectra; distributions computed 2026-10-09 by bench/nmrshiftdb2_shift_distributions.py (n and percentiles in its output file)"
+     },
+     {
+      "rule_id": "V10_claimed_groups_consistent",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "the model's claims describe candidate 1, not this one",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V11_distinct_connectivity",
+      "status": "pass",
+      "severity": "info",
+      "message": "distinct connectivity",
+      "evidence": {},
+      "source": null
+     }
+    ],
+    "verifier_score": 1.0,
+    "final_confidence": 0.856,
+    "claims_checked": false,
+    "status": "accepted"
+   },
+   {
+    "candidate": {
+     "rank": 3,
+     "smiles": "COc1ccccc1C#N",
+     "name": "2-methoxybenzonitrile",
+     "rationale": "This ortho isomer has the same groups. It would also show 4 distinct ArH and 6 aromatic carbons, which is inconsistent with the 2H/2H pattern (1,2) and the 4 aromatic 13C signals.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 2,
+       "environment": "ArH"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 2,
+       "environment": "ArH"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 3,
+       "environment": "OCH3"
+      }
+     ],
+     "confidence": 0.02
+    },
+    "canonical_smiles": "COc1ccccc1C#N",
+    "inchikey": "FSTPMFASNVISBU-UHFFFAOYSA-N",
+    "formula": "C8H7NO",
+    "exact_mass": 133.0528,
+    "degree_of_unsaturation": 6,
+    "rules": [
+     {
+      "rule_id": "V01_smiles_valid",
+      "status": "pass",
+      "severity": "hard",
+      "message": "parsed and sanitized; neutral",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V02_formula_match",
+      "status": "pass",
+      "severity": "hard",
+      "message": "C8H7NO == C8H7NO",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V03_dou_consistency",
+      "status": "pass",
+      "severity": "hard",
+      "message": "structure DoU 6 == formula DoU 6",
+      "evidence": {
+       "structural": 6,
+       "expected": 6.0,
+       "basis": "formula"
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V04_exact_mass",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "no observed exact mass supplied",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V05_proton_accounting",
+      "status": "pass",
+      "severity": "hard",
+      "message": "integrals sum to 7; candidate has 7 H",
+      "evidence": {
+       "candidate_H": 7,
+       "exchangeable_H": 0,
+       "integral_sum": 7.0,
+       "tolerance": 0.7000000000000001
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V06_c13_environment_count",
+      "status": "pass",
+      "severity": "soft",
+      "message": "6 observed 13C signals vs 8 distinct carbons (allowed 6..9)",
+      "evidence": {
+       "observed": 6,
+       "unique_carbons": 8,
+       "too_many": false,
+       "blocking": false
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V07_h_environment_count",
+      "status": "pass",
+      "severity": "soft",
+      "message": "3 non-exchangeable 1H signals vs 5 distinct H environments (allowed up to +2)",
+      "evidence": {
+       "observed": 3,
+       "environments": 5,
+       "diastereotopic_allowance": 0
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V08_structure_demands_peaks",
+      "status": "pass",
+      "severity": "soft",
+      "message": "required evidence present for 5 matched group(s)",
+      "evidence": {
+       "ether": {
+        "1H": {
+         "peak_ids": [
+          3
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          9
+         ]
+        }
+       },
+       "methoxy": {
+        "1H": {
+         "peak_ids": [
+          3
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          9
+         ]
+        }
+       },
+       "aromatic_ring": {
+        "1H": {
+         "peak_ids": [
+          1,
+          2
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          5,
+          6,
+          7,
+          8
+         ]
+        }
+       },
+       "nitrile": {
+        "13C": {
+         "peak_ids": [
+          6,
+          7
+         ]
+        }
+       },
+       "methyl": {
+        "1H": {
+         "peak_ids": [
+          3
+         ]
+        }
+       }
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Process NMR Associates, Table 2 - 13C NMR; Organic Chemistry (OpenStax) \u00a713.11"
+     },
+     {
+      "rule_id": "V09_peaks_explained_by_structure",
+      "status": "pass",
+      "severity": "soft",
+      "message": "every analyte 1H peak falls in a range for an environment present",
+      "evidence": {
+       "unexplained_peak_ids": [],
+       "tainted_evidence_peak_ids": [],
+       "catch_all_peak_ids": []
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Skoog et al., Principles of Instrumental Analysis, 7th ed., ch. 19 (Fig. 19-17 converted tau\u2192delta; Fig. 19-29 visual); NMRShiftDB2 experimental spectra; distributions computed 2026-10-09 by bench/nmrshiftdb2_shift_distributions.py (n and percentiles in its output file)"
+     },
+     {
+      "rule_id": "V10_claimed_groups_consistent",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "the model's claims describe candidate 1, not this one",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V11_distinct_connectivity",
+      "status": "pass",
+      "severity": "info",
+      "message": "distinct connectivity",
+      "evidence": {},
+      "source": null
+     }
+    ],
+    "verifier_score": 1.0,
+    "final_confidence": 0.853,
+    "claims_checked": false,
+    "status": "accepted"
+   }
+  ],
+  "memory_cases": []
+ },
+ "cost_usd": 0.046731,
+ "llm_calls": 1,
+ "timing_ms": {
+  "prompt": 0,
+  "llm": 18887,
+  "verify": 28,
+  "total": 18925
+ },
+ "warnings": []
+}

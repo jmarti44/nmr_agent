@@ -1,0 +1,615 @@
+{
+ "id": "20208760",
+ "stratum": "11-20",
+ "position": 82,
+ "truth": "CC(C)(O)CCCC(C)(C)O",
+ "truth_inchikey": "PREYRMMHKDIKLF-UHFFFAOYSA-N",
+ "solvent": null,
+ "formula": "C9H20O2",
+ "h_integrals_given": false,
+ "request_sha256": "d5112ecc3a38034d0427010807adae5ada56ac35ab5bc4cd9d6a04f062575f3c",
+ "collected_on": "2026-11-16",
+ "outcome_config": {
+  "model_id": "claude-opus-5-5",
+  "prompt_version": "2026.11.1+shifts.2026.11.1",
+  "settings_hash": "2bb0d0ca67ec316062df7dc89a03d65e1b83ea75a0f86352c0a7a64abae0178d"
+ },
+ "status": "solved",
+ "candidates": [
+  {
+   "smiles": "CC(C)(O)CCCC(C)(C)O",
+   "model_rank": 1,
+   "status": "accepted",
+   "score": 1.0,
+   "confidence": 0.9775
+  },
+  {
+   "smiles": "CCCC(CCC)(CO)CO",
+   "model_rank": 2,
+   "status": "flagged",
+   "score": 0.6,
+   "confidence": 0.5175
+  }
+ ],
+ "trace": {
+  "table": {
+   "peaks": [
+    {
+     "id": 1,
+     "nucleus": "1H",
+     "shift_ppm": 1.65,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 2,
+     "nucleus": "1H",
+     "shift_ppm": 1.46,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 3,
+     "nucleus": "1H",
+     "shift_ppm": 1.23,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 4,
+     "nucleus": "13C",
+     "shift_ppm": 71.0,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 5,
+     "nucleus": "13C",
+     "shift_ppm": 44.3,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 6,
+     "nucleus": "13C",
+     "shift_ppm": 29.3,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 7,
+     "nucleus": "13C",
+     "shift_ppm": 19.1,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    }
+   ],
+   "nucleus_frequencies_mhz": {},
+   "solvent": null,
+   "referencing": "as_supplied",
+   "noise_sigma": {},
+   "integral_normalization": "none",
+   "processing_log": [
+    "integrals not normalised: not every analyte 1H peak has one"
+   ]
+  },
+  "context": {
+   "molecular_formula": "C9H20O2",
+   "observed_exact_mass": null,
+   "solvent": null,
+   "spectrometer_mhz": null,
+   "starting_material_smiles": null,
+   "d2o_exchange_performed": false,
+   "notes": null
+  },
+  "first": {
+   "formula_inferred": "C9H20O2",
+   "degree_of_unsaturation": 0,
+   "functional_groups": [
+    {
+     "group": "alcohol",
+     "present": true,
+     "confidence": 0.9,
+     "evidence": {
+      "peak_ids": [
+       4,
+       1
+      ],
+      "note": "13C 71.0 is a quaternary C-OH; 1.65 is consistent with the OH protons"
+     }
+    },
+    {
+     "group": "methyl",
+     "present": true,
+     "confidence": 0.9,
+     "evidence": {
+      "peak_ids": [
+       3,
+       6
+      ],
+      "note": "1.23 ppm (12H) and 13C 29.3 fit gem-dimethyl groups on carbinol carbons"
+     }
+    },
+    {
+     "group": "ether",
+     "present": false,
+     "confidence": 0.7,
+     "evidence": {
+      "peak_ids": [
+       4
+      ],
+      "note": "Only one O-bearing carbon signal (71.0) and no OCH protons at 3.2-4.5 ppm, so no ether is indicated"
+     }
+    }
+   ],
+   "candidates": [
+    {
+     "rank": 1,
+     "smiles": "CC(C)(O)CCCC(C)(C)O",
+     "name": "2,6-dimethylheptane-2,6-diol",
+     "rationale": "DoU 0 and only 4 13C signals require a highly symmetric diol. The quaternary C-OH (4: 71.0) has no H-C-O protons, so no 1H signal appears above 3 ppm. The CH2 alpha to C-OH is 44.3 (5), the 4 equivalent CH3 are 29.3 (6) and the central CH2 is 19.1 (7). In 1H, the CH3 singlet is at 1.23 (3), the CH2 envelope at 1.46 (2) and the OH at 1.65 (1).",
+     "assignments": [
+      {
+       "peak_id": 3,
+       "proton_count": 12,
+       "environment": "4x C(OH)CH3"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 6,
+       "environment": "CH2CH2CH2 chain"
+      },
+      {
+       "peak_id": 1,
+       "proton_count": 2,
+       "environment": "2x OH"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 0,
+       "environment": "C(CH3)2OH quaternary"
+      },
+      {
+       "peak_id": 5,
+       "proton_count": 0,
+       "environment": "CH2 alpha to C-OH"
+      },
+      {
+       "peak_id": 6,
+       "proton_count": 0,
+       "environment": "CH3"
+      },
+      {
+       "peak_id": 7,
+       "proton_count": 0,
+       "environment": "central CH2"
+      }
+     ],
+     "confidence": 0.85
+    },
+    {
+     "rank": 2,
+     "smiles": "CCCC(CCC)(CO)CO",
+     "name": "2,2-dipropylpropane-1,3-diol",
+     "rationale": "This is also a symmetric C9H20O2 diol, but a CH2OH would show 1H near 3.5 ppm, and no such peak is present. It would also give 5 carbon signals and a CH3 triplet near 0.9 ppm. It is a poorer fit to peaks 1-3.",
+     "assignments": [
+      {
+       "peak_id": 3,
+       "proton_count": 10,
+       "environment": "CH2 + CH3 (approx.)"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 4,
+       "environment": "CH2"
+      },
+      {
+       "peak_id": 1,
+       "proton_count": 6,
+       "environment": "CH2OH + OH (poor fit)"
+      }
+     ],
+     "confidence": 0.05
+    }
+   ],
+   "unexplained_peak_ids": [],
+   "reasoning_summary": "C9H20O2 has DoU 0, so the compound is saturated and acyclic with two O atoms. There are only 4 13C signals for 9 carbons, which points to a C2-symmetric molecule. The 71.0 ppm carbon is O-bearing, and no 1H signal appears in the 3.2-4.5 ppm range, so it must be a quaternary tertiary-alcohol carbon. Two (CH3)2C(OH) units linked by a (CH2)3 chain give 2,6-dimethylheptane-2,6-diol. Its carbons map as 71.0 (C-OH), 44.3 (CH2 next to C-OH), 29.3 (CH3) and 19.1 (central CH2). The 1H signals map as 1.23 (12H, CH3), 1.46 (6H, CH2) and 1.65 (2H, OH)."
+  },
+  "repaired": null,
+  "verified_untrimmed": [
+   {
+    "candidate": {
+     "rank": 1,
+     "smiles": "CC(C)(O)CCCC(C)(C)O",
+     "name": "2,6-dimethylheptane-2,6-diol",
+     "rationale": "DoU 0 and only 4 13C signals require a highly symmetric diol. The quaternary C-OH (4: 71.0) has no H-C-O protons, so no 1H signal appears above 3 ppm. The CH2 alpha to C-OH is 44.3 (5), the 4 equivalent CH3 are 29.3 (6) and the central CH2 is 19.1 (7). In 1H, the CH3 singlet is at 1.23 (3), the CH2 envelope at 1.46 (2) and the OH at 1.65 (1).",
+     "assignments": [
+      {
+       "peak_id": 3,
+       "proton_count": 12,
+       "environment": "4x C(OH)CH3"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 6,
+       "environment": "CH2CH2CH2 chain"
+      },
+      {
+       "peak_id": 1,
+       "proton_count": 2,
+       "environment": "2x OH"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 0,
+       "environment": "C(CH3)2OH quaternary"
+      },
+      {
+       "peak_id": 5,
+       "proton_count": 0,
+       "environment": "CH2 alpha to C-OH"
+      },
+      {
+       "peak_id": 6,
+       "proton_count": 0,
+       "environment": "CH3"
+      },
+      {
+       "peak_id": 7,
+       "proton_count": 0,
+       "environment": "central CH2"
+      }
+     ],
+     "confidence": 0.85
+    },
+    "canonical_smiles": "CC(C)(O)CCCC(C)(C)O",
+    "inchikey": "PREYRMMHKDIKLF-UHFFFAOYSA-N",
+    "formula": "C9H20O2",
+    "exact_mass": 160.1463,
+    "degree_of_unsaturation": 0,
+    "rules": [
+     {
+      "rule_id": "V01_smiles_valid",
+      "status": "pass",
+      "severity": "hard",
+      "message": "parsed and sanitized; neutral",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V02_formula_match",
+      "status": "pass",
+      "severity": "hard",
+      "message": "C9H20O2 == C9H20O2",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V03_dou_consistency",
+      "status": "pass",
+      "severity": "hard",
+      "message": "structure DoU 0 == formula DoU 0",
+      "evidence": {
+       "structural": 0,
+       "expected": 0.0,
+       "basis": "formula"
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V04_exact_mass",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "no observed exact mass supplied",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V05_proton_accounting",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "not every analyte 1H peak carries an integral",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V06_c13_environment_count",
+      "status": "pass",
+      "severity": "soft",
+      "message": "4 observed 13C signals vs 4 distinct carbons (allowed 2..5)",
+      "evidence": {
+       "observed": 4,
+       "unique_carbons": 4,
+       "too_many": false,
+       "blocking": false
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V07_h_environment_count",
+      "status": "pass",
+      "severity": "soft",
+      "message": "3 non-exchangeable 1H signals vs 3 distinct H environments (allowed up to +2)",
+      "evidence": {
+       "observed": 3,
+       "environments": 3,
+       "diastereotopic_allowance": 0
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V08_structure_demands_peaks",
+      "status": "pass",
+      "severity": "soft",
+      "message": "required evidence present for 2 matched group(s)",
+      "evidence": {
+       "alcohol": {
+        "13C": {
+         "peak_ids": [
+          4
+         ]
+        }
+       },
+       "methyl": {
+        "1H": {
+         "peak_ids": [
+          1,
+          3
+         ]
+        }
+       }
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Process NMR Associates, Table 2 - 13C NMR; Organic Chemistry (OpenStax) \u00a713.11"
+     },
+     {
+      "rule_id": "V09_peaks_explained_by_structure",
+      "status": "pass",
+      "severity": "soft",
+      "message": "every analyte 1H peak falls in a range for an environment present",
+      "evidence": {
+       "unexplained_peak_ids": [],
+       "tainted_evidence_peak_ids": [],
+       "catch_all_peak_ids": []
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Skoog et al., Principles of Instrumental Analysis, 7th ed., ch. 19 (Fig. 19-17 converted tau\u2192delta; Fig. 19-29 visual); NMRShiftDB2 experimental spectra; distributions computed 2026-10-09 by bench/nmrshiftdb2_shift_distributions.py (n and percentiles in its output file)"
+     },
+     {
+      "rule_id": "V10_claimed_groups_consistent",
+      "status": "pass",
+      "severity": "soft",
+      "message": "3 claim(s) consistent with the structure and cited peaks",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V11_distinct_connectivity",
+      "status": "pass",
+      "severity": "info",
+      "message": "distinct connectivity",
+      "evidence": {},
+      "source": null
+     }
+    ],
+    "verifier_score": 1.0,
+    "final_confidence": 0.9775,
+    "claims_checked": true,
+    "status": "accepted"
+   },
+   {
+    "candidate": {
+     "rank": 2,
+     "smiles": "CCCC(CCC)(CO)CO",
+     "name": "2,2-dipropylpropane-1,3-diol",
+     "rationale": "This is also a symmetric C9H20O2 diol, but a CH2OH would show 1H near 3.5 ppm, and no such peak is present. It would also give 5 carbon signals and a CH3 triplet near 0.9 ppm. It is a poorer fit to peaks 1-3.",
+     "assignments": [
+      {
+       "peak_id": 3,
+       "proton_count": 10,
+       "environment": "CH2 + CH3 (approx.)"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 4,
+       "environment": "CH2"
+      },
+      {
+       "peak_id": 1,
+       "proton_count": 6,
+       "environment": "CH2OH + OH (poor fit)"
+      }
+     ],
+     "confidence": 0.05
+    },
+    "canonical_smiles": "CCCC(CO)(CO)CCC",
+    "inchikey": "VDSSCEGRDWUQAP-UHFFFAOYSA-N",
+    "formula": "C9H20O2",
+    "exact_mass": 160.1463,
+    "degree_of_unsaturation": 0,
+    "rules": [
+     {
+      "rule_id": "V01_smiles_valid",
+      "status": "pass",
+      "severity": "hard",
+      "message": "parsed and sanitized; neutral",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V02_formula_match",
+      "status": "pass",
+      "severity": "hard",
+      "message": "C9H20O2 == C9H20O2",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V03_dou_consistency",
+      "status": "pass",
+      "severity": "hard",
+      "message": "structure DoU 0 == formula DoU 0",
+      "evidence": {
+       "structural": 0,
+       "expected": 0.0,
+       "basis": "formula"
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V04_exact_mass",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "no observed exact mass supplied",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V05_proton_accounting",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "not every analyte 1H peak carries an integral",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V06_c13_environment_count",
+      "status": "pass",
+      "severity": "soft",
+      "message": "4 observed 13C signals vs 5 distinct carbons (allowed 3..6)",
+      "evidence": {
+       "observed": 4,
+       "unique_carbons": 5,
+       "too_many": false,
+       "blocking": false
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V07_h_environment_count",
+      "status": "pass",
+      "severity": "soft",
+      "message": "3 non-exchangeable 1H signals vs 4 distinct H environments (allowed up to +2)",
+      "evidence": {
+       "observed": 3,
+       "environments": 4,
+       "diastereotopic_allowance": 0
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V08_structure_demands_peaks",
+      "status": "fail",
+      "severity": "soft",
+      "message": "alcohol: no 1H peak in h_alpha_oxygen",
+      "evidence": {
+       "alcohol": {
+        "1H": {
+         "missing": [
+          "h_alpha_oxygen"
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          4
+         ]
+        }
+       },
+       "methyl": {
+        "1H": {
+         "peak_ids": [
+          1,
+          3
+         ]
+        }
+       }
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Process NMR Associates, Table 2 - 13C NMR; Organic Chemistry (OpenStax) \u00a713.11"
+     },
+     {
+      "rule_id": "V09_peaks_explained_by_structure",
+      "status": "pass",
+      "severity": "soft",
+      "message": "every analyte 1H peak falls in a range for an environment present",
+      "evidence": {
+       "unexplained_peak_ids": [],
+       "tainted_evidence_peak_ids": [],
+       "catch_all_peak_ids": []
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Skoog et al., Principles of Instrumental Analysis, 7th ed., ch. 19 (Fig. 19-17 converted tau\u2192delta; Fig. 19-29 visual); NMRShiftDB2 experimental spectra; distributions computed 2026-10-09 by bench/nmrshiftdb2_shift_distributions.py (n and percentiles in its output file)"
+     },
+     {
+      "rule_id": "V10_claimed_groups_consistent",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "the model's claims describe candidate 1, not this one",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V11_distinct_connectivity",
+      "status": "pass",
+      "severity": "info",
+      "message": "distinct connectivity",
+      "evidence": {},
+      "source": null
+     }
+    ],
+    "verifier_score": 0.6,
+    "final_confidence": 0.5175,
+    "claims_checked": false,
+    "status": "flagged"
+   }
+  ],
+  "memory_cases": []
+ },
+ "cost_usd": 0.045611,
+ "llm_calls": 1,
+ "timing_ms": {
+  "prompt": 0,
+  "llm": 20129,
+  "verify": 21,
+  "total": 20157
+ },
+ "warnings": []
+}

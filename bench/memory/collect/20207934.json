@@ -1,0 +1,938 @@
+{
+ "id": "20207934",
+ "stratum": ">20",
+ "position": 156,
+ "truth": "COC(=O)c1ccc(C(=O)OC)c2c(C(=O)OC)ccc(C(=O)OC)c12",
+ "truth_inchikey": "QGAXWPQVFUUSGN-UHFFFAOYSA-N",
+ "solvent": null,
+ "formula": "C18H16O8",
+ "h_integrals_given": false,
+ "request_sha256": "889f9c6758857b4e7917707093b6cfb04dc5880f6c77ae7717746f90707af0c6",
+ "collected_on": "2026-11-16",
+ "outcome_config": {
+  "model_id": "claude-opus-5-5",
+  "prompt_version": "2026.11.1+shifts.2026.11.1",
+  "settings_hash": "2bb0d0ca67ec316062df7dc89a03d65e1b83ea75a0f86352c0a7a64abae0178d"
+ },
+ "status": "solved",
+ "candidates": [
+  {
+   "smiles": "COC(=O)c1ccc(C(=O)OC)c2c(C(=O)OC)ccc(C(=O)OC)c12",
+   "model_rank": 1,
+   "status": "accepted",
+   "score": 1.0,
+   "confidence": 0.9625
+  },
+  {
+   "smiles": "COC(=O)c1cc2cc(C(=O)OC)c(C(=O)OC)cc2cc1C(=O)OC",
+   "model_rank": 2,
+   "status": "accepted",
+   "score": 1.0,
+   "confidence": 0.8725
+  },
+  {
+   "smiles": "COC(=O)c1ccc2c(C(=O)OC)c(C(=O)OC)ccc2c1C(=O)OC",
+   "model_rank": 3,
+   "status": "accepted",
+   "score": 0.6,
+   "confidence": 0.5145
+  }
+ ],
+ "trace": {
+  "table": {
+   "peaks": [
+    {
+     "id": 1,
+     "nucleus": "1H",
+     "shift_ppm": 8.05,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 2,
+     "nucleus": "1H",
+     "shift_ppm": 3.93,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 3,
+     "nucleus": "13C",
+     "shift_ppm": 168.2,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 4,
+     "nucleus": "13C",
+     "shift_ppm": 133.4,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 5,
+     "nucleus": "13C",
+     "shift_ppm": 129.1,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 6,
+     "nucleus": "13C",
+     "shift_ppm": 52.4,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    }
+   ],
+   "nucleus_frequencies_mhz": {},
+   "solvent": null,
+   "referencing": "as_supplied",
+   "noise_sigma": {},
+   "integral_normalization": "none",
+   "processing_log": [
+    "integrals not normalised: not every analyte 1H peak has one"
+   ]
+  },
+  "context": {
+   "molecular_formula": "C18H16O8",
+   "observed_exact_mass": null,
+   "solvent": null,
+   "spectrometer_mhz": null,
+   "starting_material_smiles": null,
+   "d2o_exchange_performed": false,
+   "notes": null
+  },
+  "first": {
+   "formula_inferred": "C18H16O8",
+   "degree_of_unsaturation": 11,
+   "functional_groups": [
+    {
+     "group": "ester",
+     "present": true,
+     "confidence": 0.95,
+     "evidence": {
+      "peak_ids": [
+       3,
+       6,
+       2
+      ],
+      "note": "C=O at 168.2 with OCH3 carbon at 52.4 and OCH3 protons at 3.93 indicate methyl esters."
+     }
+    },
+    {
+     "group": "methoxy",
+     "present": true,
+     "confidence": 0.95,
+     "evidence": {
+      "peak_ids": [
+       2,
+       6
+      ],
+      "note": "The 3.93 ppm 1H signal and the 52.4 ppm 13C signal fit ester OCH3 groups."
+     }
+    },
+    {
+     "group": "aromatic_ring",
+     "present": true,
+     "confidence": 0.95,
+     "evidence": {
+      "peak_ids": [
+       1,
+       4,
+       5
+      ],
+      "note": "ArH at 8.05 and aromatic carbons at 133.4 (quaternary) and 129.1 (CH) indicate an aromatic core."
+     }
+    },
+    {
+     "group": "methyl",
+     "present": true,
+     "confidence": 0.9,
+     "evidence": {
+      "peak_ids": [
+       2,
+       6
+      ],
+      "note": "The methyl groups are the ester OCH3 groups (3.93 ppm 1H, 52.4 ppm 13C)."
+     }
+    }
+   ],
+   "candidates": [
+    {
+     "rank": 1,
+     "smiles": "COC(=O)c1ccc(C(=O)OC)c2c(C(=O)OC)ccc(C(=O)OC)c12",
+     "name": "tetramethyl naphthalene-1,4,5,8-tetracarboxylate",
+     "rationale": "The formula C18H16O8 (DoU 11) fits naphthalene (7) plus 4 ester C=O (4). D2h symmetry leaves only a 4H aromatic singlet (1, 8.05) and a 12H OCH3 singlet (2, 3.93). It gives 5 carbon environments against 4 observed; C4a/8a likely overlaps or is weak. Literature values for this compound (about 8.04 s 4H; 3.93 s 12H) match.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 4,
+       "environment": "ArH H2/H3/H6/H7"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 12,
+       "environment": "4 x CO2CH3"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 0,
+       "environment": "ester C=O"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 0,
+       "environment": "C1/C4/C5/C8 quaternary"
+      },
+      {
+       "peak_id": 5,
+       "proton_count": 0,
+       "environment": "C2/C3/C6/C7 CH"
+      },
+      {
+       "peak_id": 6,
+       "proton_count": 0,
+       "environment": "OCH3"
+      }
+     ],
+     "confidence": 0.75
+    },
+    {
+     "rank": 2,
+     "smiles": "COC(=O)c1cc2cc(C(=O)OC)c(C(=O)OC)cc2cc1C(=O)OC",
+     "name": "tetramethyl naphthalene-2,3,6,7-tetracarboxylate",
+     "rationale": "This isomer has the same formula and the same high symmetry: a 4H ArH singlet (1) and a 12H OCH3 singlet (2), with 5 carbon environments. However, H1/H4/H5/H8 are expected near 8.2-8.3 ppm, a slightly worse fit to 8.05.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 4,
+       "environment": "ArH H1/H4/H5/H8"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 12,
+       "environment": "4 x CO2CH3"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 0,
+       "environment": "ester C=O"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 0,
+       "environment": "quaternary aromatic C"
+      },
+      {
+       "peak_id": 5,
+       "proton_count": 0,
+       "environment": "aromatic CH"
+      },
+      {
+       "peak_id": 6,
+       "proton_count": 0,
+       "environment": "OCH3"
+      }
+     ],
+     "confidence": 0.15
+    },
+    {
+     "rank": 3,
+     "smiles": "COC(=O)c1ccc2c(C(=O)OC)c(C(=O)OC)ccc2c1C(=O)OC",
+     "name": "tetramethyl naphthalene-1,2,5,6-tetracarboxylate",
+     "rationale": "Same formula, but C2 symmetry gives about 9 carbon environments and two ArH doublets plus two OCH3 environments. This fits the 4-signal 13C data (3-6) and the single ArH signal (1) poorly, so it is a low-ranked alternative.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 4,
+       "environment": "ArH"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 12,
+       "environment": "4 x CO2CH3"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 0,
+       "environment": "ester C=O"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 0,
+       "environment": "quaternary aromatic C"
+      },
+      {
+       "peak_id": 5,
+       "proton_count": 0,
+       "environment": "aromatic CH"
+      },
+      {
+       "peak_id": 6,
+       "proton_count": 0,
+       "environment": "OCH3"
+      }
+     ],
+     "confidence": 0.03
+    }
+   ],
+   "unexplained_peak_ids": [],
+   "reasoning_summary": "C18H16O8 has DoU 11. There are only two 1H signals: aromatic at 8.05 (id 1) and OCH3 at 3.93 (id 2). The four 13C signals are an ester C=O (168.2, id 3), a quaternary aromatic carbon (133.4, id 4), an aromatic CH (129.1, id 5) and an OCH3 (52.4, id 6). Together these imply a very symmetric methyl ester. Four CO2CH3 groups account for C8H12O8, leaving C10H4 with DoU 7, which is a tetrasubstituted naphthalene. The 4H:12H ratio fits these 16 protons. The 1,4,5,8-isomer has a 4H singlet near 8.04 and OCH3 at 3.93, matching literature data. One expected quaternary carbon (C4a/8a) is presumably missing or overlapped. The 2,3,6,7-isomer is the main alternative, but its ArH protons would sit further downfield."
+  },
+  "repaired": null,
+  "verified_untrimmed": [
+   {
+    "candidate": {
+     "rank": 1,
+     "smiles": "COC(=O)c1ccc(C(=O)OC)c2c(C(=O)OC)ccc(C(=O)OC)c12",
+     "name": "tetramethyl naphthalene-1,4,5,8-tetracarboxylate",
+     "rationale": "The formula C18H16O8 (DoU 11) fits naphthalene (7) plus 4 ester C=O (4). D2h symmetry leaves only a 4H aromatic singlet (1, 8.05) and a 12H OCH3 singlet (2, 3.93). It gives 5 carbon environments against 4 observed; C4a/8a likely overlaps or is weak. Literature values for this compound (about 8.04 s 4H; 3.93 s 12H) match.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 4,
+       "environment": "ArH H2/H3/H6/H7"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 12,
+       "environment": "4 x CO2CH3"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 0,
+       "environment": "ester C=O"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 0,
+       "environment": "C1/C4/C5/C8 quaternary"
+      },
+      {
+       "peak_id": 5,
+       "proton_count": 0,
+       "environment": "C2/C3/C6/C7 CH"
+      },
+      {
+       "peak_id": 6,
+       "proton_count": 0,
+       "environment": "OCH3"
+      }
+     ],
+     "confidence": 0.75
+    },
+    "canonical_smiles": "COC(=O)c1ccc(C(=O)OC)c2c(C(=O)OC)ccc(C(=O)OC)c12",
+    "inchikey": "QGAXWPQVFUUSGN-UHFFFAOYSA-N",
+    "formula": "C18H16O8",
+    "exact_mass": 360.0845,
+    "degree_of_unsaturation": 11,
+    "rules": [
+     {
+      "rule_id": "V01_smiles_valid",
+      "status": "pass",
+      "severity": "hard",
+      "message": "parsed and sanitized; neutral",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V02_formula_match",
+      "status": "pass",
+      "severity": "hard",
+      "message": "C18H16O8 == C18H16O8",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V03_dou_consistency",
+      "status": "pass",
+      "severity": "hard",
+      "message": "structure DoU 11 == formula DoU 11",
+      "evidence": {
+       "structural": 11,
+       "expected": 11.0,
+       "basis": "formula"
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V04_exact_mass",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "no observed exact mass supplied",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V05_proton_accounting",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "not every analyte 1H peak carries an integral",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V06_c13_environment_count",
+      "status": "pass",
+      "severity": "soft",
+      "message": "4 observed 13C signals vs 5 distinct carbons (allowed 3..6)",
+      "evidence": {
+       "observed": 4,
+       "unique_carbons": 5,
+       "too_many": false,
+       "blocking": false
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V07_h_environment_count",
+      "status": "pass",
+      "severity": "soft",
+      "message": "2 non-exchangeable 1H signals vs 2 distinct H environments (allowed up to +2)",
+      "evidence": {
+       "observed": 2,
+       "environments": 2,
+       "diastereotopic_allowance": 0
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V08_structure_demands_peaks",
+      "status": "pass",
+      "severity": "soft",
+      "message": "required evidence present for 4 matched group(s)",
+      "evidence": {
+       "ester": {
+        "1H": {
+         "peak_ids": [
+          2
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          3
+         ]
+        }
+       },
+       "methoxy": {
+        "1H": {
+         "peak_ids": [
+          2
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          6
+         ]
+        }
+       },
+       "aromatic_ring": {
+        "1H": {
+         "peak_ids": [
+          1
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          4,
+          5
+         ]
+        }
+       },
+       "methyl": {
+        "1H": {
+         "peak_ids": [
+          2
+         ]
+        }
+       }
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Process NMR Associates, Table 2 - 13C NMR; Organic Chemistry (OpenStax) \u00a713.11"
+     },
+     {
+      "rule_id": "V09_peaks_explained_by_structure",
+      "status": "pass",
+      "severity": "soft",
+      "message": "every analyte 1H peak falls in a range for an environment present",
+      "evidence": {
+       "unexplained_peak_ids": [],
+       "tainted_evidence_peak_ids": [],
+       "catch_all_peak_ids": []
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Skoog et al., Principles of Instrumental Analysis, 7th ed., ch. 19 (Fig. 19-17 converted tau\u2192delta; Fig. 19-29 visual); NMRShiftDB2 experimental spectra; distributions computed 2026-10-09 by bench/nmrshiftdb2_shift_distributions.py (n and percentiles in its output file)"
+     },
+     {
+      "rule_id": "V10_claimed_groups_consistent",
+      "status": "pass",
+      "severity": "soft",
+      "message": "4 claim(s) consistent with the structure and cited peaks",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V11_distinct_connectivity",
+      "status": "pass",
+      "severity": "info",
+      "message": "distinct connectivity",
+      "evidence": {},
+      "source": null
+     }
+    ],
+    "verifier_score": 1.0,
+    "final_confidence": 0.9625,
+    "claims_checked": true,
+    "status": "accepted"
+   },
+   {
+    "candidate": {
+     "rank": 2,
+     "smiles": "COC(=O)c1cc2cc(C(=O)OC)c(C(=O)OC)cc2cc1C(=O)OC",
+     "name": "tetramethyl naphthalene-2,3,6,7-tetracarboxylate",
+     "rationale": "This isomer has the same formula and the same high symmetry: a 4H ArH singlet (1) and a 12H OCH3 singlet (2), with 5 carbon environments. However, H1/H4/H5/H8 are expected near 8.2-8.3 ppm, a slightly worse fit to 8.05.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 4,
+       "environment": "ArH H1/H4/H5/H8"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 12,
+       "environment": "4 x CO2CH3"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 0,
+       "environment": "ester C=O"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 0,
+       "environment": "quaternary aromatic C"
+      },
+      {
+       "peak_id": 5,
+       "proton_count": 0,
+       "environment": "aromatic CH"
+      },
+      {
+       "peak_id": 6,
+       "proton_count": 0,
+       "environment": "OCH3"
+      }
+     ],
+     "confidence": 0.15
+    },
+    "canonical_smiles": "COC(=O)c1cc2cc(C(=O)OC)c(C(=O)OC)cc2cc1C(=O)OC",
+    "inchikey": "QZAVDLZLHCMERY-UHFFFAOYSA-N",
+    "formula": "C18H16O8",
+    "exact_mass": 360.0845,
+    "degree_of_unsaturation": 11,
+    "rules": [
+     {
+      "rule_id": "V01_smiles_valid",
+      "status": "pass",
+      "severity": "hard",
+      "message": "parsed and sanitized; neutral",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V02_formula_match",
+      "status": "pass",
+      "severity": "hard",
+      "message": "C18H16O8 == C18H16O8",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V03_dou_consistency",
+      "status": "pass",
+      "severity": "hard",
+      "message": "structure DoU 11 == formula DoU 11",
+      "evidence": {
+       "structural": 11,
+       "expected": 11.0,
+       "basis": "formula"
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V04_exact_mass",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "no observed exact mass supplied",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V05_proton_accounting",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "not every analyte 1H peak carries an integral",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V06_c13_environment_count",
+      "status": "pass",
+      "severity": "soft",
+      "message": "4 observed 13C signals vs 5 distinct carbons (allowed 3..6)",
+      "evidence": {
+       "observed": 4,
+       "unique_carbons": 5,
+       "too_many": false,
+       "blocking": false
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V07_h_environment_count",
+      "status": "pass",
+      "severity": "soft",
+      "message": "2 non-exchangeable 1H signals vs 2 distinct H environments (allowed up to +2)",
+      "evidence": {
+       "observed": 2,
+       "environments": 2,
+       "diastereotopic_allowance": 0
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V08_structure_demands_peaks",
+      "status": "pass",
+      "severity": "soft",
+      "message": "required evidence present for 4 matched group(s)",
+      "evidence": {
+       "ester": {
+        "1H": {
+         "peak_ids": [
+          2
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          3
+         ]
+        }
+       },
+       "methoxy": {
+        "1H": {
+         "peak_ids": [
+          2
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          6
+         ]
+        }
+       },
+       "aromatic_ring": {
+        "1H": {
+         "peak_ids": [
+          1
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          4,
+          5
+         ]
+        }
+       },
+       "methyl": {
+        "1H": {
+         "peak_ids": [
+          2
+         ]
+        }
+       }
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Process NMR Associates, Table 2 - 13C NMR; Organic Chemistry (OpenStax) \u00a713.11"
+     },
+     {
+      "rule_id": "V09_peaks_explained_by_structure",
+      "status": "pass",
+      "severity": "soft",
+      "message": "every analyte 1H peak falls in a range for an environment present",
+      "evidence": {
+       "unexplained_peak_ids": [],
+       "tainted_evidence_peak_ids": [],
+       "catch_all_peak_ids": []
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Skoog et al., Principles of Instrumental Analysis, 7th ed., ch. 19 (Fig. 19-17 converted tau\u2192delta; Fig. 19-29 visual); NMRShiftDB2 experimental spectra; distributions computed 2026-10-09 by bench/nmrshiftdb2_shift_distributions.py (n and percentiles in its output file)"
+     },
+     {
+      "rule_id": "V10_claimed_groups_consistent",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "the model's claims describe candidate 1, not this one",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V11_distinct_connectivity",
+      "status": "pass",
+      "severity": "info",
+      "message": "distinct connectivity",
+      "evidence": {},
+      "source": null
+     }
+    ],
+    "verifier_score": 1.0,
+    "final_confidence": 0.8725,
+    "claims_checked": false,
+    "status": "accepted"
+   },
+   {
+    "candidate": {
+     "rank": 3,
+     "smiles": "COC(=O)c1ccc2c(C(=O)OC)c(C(=O)OC)ccc2c1C(=O)OC",
+     "name": "tetramethyl naphthalene-1,2,5,6-tetracarboxylate",
+     "rationale": "Same formula, but C2 symmetry gives about 9 carbon environments and two ArH doublets plus two OCH3 environments. This fits the 4-signal 13C data (3-6) and the single ArH signal (1) poorly, so it is a low-ranked alternative.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 4,
+       "environment": "ArH"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 12,
+       "environment": "4 x CO2CH3"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 0,
+       "environment": "ester C=O"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 0,
+       "environment": "quaternary aromatic C"
+      },
+      {
+       "peak_id": 5,
+       "proton_count": 0,
+       "environment": "aromatic CH"
+      },
+      {
+       "peak_id": 6,
+       "proton_count": 0,
+       "environment": "OCH3"
+      }
+     ],
+     "confidence": 0.03
+    },
+    "canonical_smiles": "COC(=O)c1ccc2c(C(=O)OC)c(C(=O)OC)ccc2c1C(=O)OC",
+    "inchikey": "JHNDQFVIEWZLLS-UHFFFAOYSA-N",
+    "formula": "C18H16O8",
+    "exact_mass": 360.0845,
+    "degree_of_unsaturation": 11,
+    "rules": [
+     {
+      "rule_id": "V01_smiles_valid",
+      "status": "pass",
+      "severity": "hard",
+      "message": "parsed and sanitized; neutral",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V02_formula_match",
+      "status": "pass",
+      "severity": "hard",
+      "message": "C18H16O8 == C18H16O8",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V03_dou_consistency",
+      "status": "pass",
+      "severity": "hard",
+      "message": "structure DoU 11 == formula DoU 11",
+      "evidence": {
+       "structural": 11,
+       "expected": 11.0,
+       "basis": "formula"
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V04_exact_mass",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "no observed exact mass supplied",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V05_proton_accounting",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "not every analyte 1H peak carries an integral",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V06_c13_environment_count",
+      "status": "fail",
+      "severity": "soft",
+      "message": "4 observed 13C signals vs 9 distinct carbons (allowed 7..10)",
+      "evidence": {
+       "observed": 4,
+       "unique_carbons": 9,
+       "too_many": false,
+       "blocking": false
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V07_h_environment_count",
+      "status": "pass",
+      "severity": "soft",
+      "message": "2 non-exchangeable 1H signals vs 4 distinct H environments (allowed up to +2)",
+      "evidence": {
+       "observed": 2,
+       "environments": 4,
+       "diastereotopic_allowance": 0
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V08_structure_demands_peaks",
+      "status": "pass",
+      "severity": "soft",
+      "message": "required evidence present for 4 matched group(s)",
+      "evidence": {
+       "ester": {
+        "1H": {
+         "peak_ids": [
+          2
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          3
+         ]
+        }
+       },
+       "methoxy": {
+        "1H": {
+         "peak_ids": [
+          2
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          6
+         ]
+        }
+       },
+       "aromatic_ring": {
+        "1H": {
+         "peak_ids": [
+          1
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          4,
+          5
+         ]
+        }
+       },
+       "methyl": {
+        "1H": {
+         "peak_ids": [
+          2
+         ]
+        }
+       }
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Process NMR Associates, Table 2 - 13C NMR; Organic Chemistry (OpenStax) \u00a713.11"
+     },
+     {
+      "rule_id": "V09_peaks_explained_by_structure",
+      "status": "pass",
+      "severity": "soft",
+      "message": "every analyte 1H peak falls in a range for an environment present",
+      "evidence": {
+       "unexplained_peak_ids": [],
+       "tainted_evidence_peak_ids": [],
+       "catch_all_peak_ids": []
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Skoog et al., Principles of Instrumental Analysis, 7th ed., ch. 19 (Fig. 19-17 converted tau\u2192delta; Fig. 19-29 visual); NMRShiftDB2 experimental spectra; distributions computed 2026-10-09 by bench/nmrshiftdb2_shift_distributions.py (n and percentiles in its output file)"
+     },
+     {
+      "rule_id": "V10_claimed_groups_consistent",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "the model's claims describe candidate 1, not this one",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V11_distinct_connectivity",
+      "status": "pass",
+      "severity": "info",
+      "message": "distinct connectivity",
+      "evidence": {},
+      "source": null
+     }
+    ],
+    "verifier_score": 0.6,
+    "final_confidence": 0.5145,
+    "claims_checked": false,
+    "status": "accepted"
+   }
+  ],
+  "memory_cases": []
+ },
+ "cost_usd": 0.069547,
+ "llm_calls": 1,
+ "timing_ms": {
+  "prompt": 0,
+  "llm": 29329,
+  "verify": 30,
+  "total": 29367
+ },
+ "warnings": []
+}

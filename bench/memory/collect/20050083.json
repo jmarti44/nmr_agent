@@ -1,0 +1,1211 @@
+{
+ "id": "20050083",
+ "stratum": "11-20",
+ "position": 52,
+ "truth": "Cc1cc(C2N(C)CCN2C)oc1C",
+ "truth_inchikey": "VGBIIXJPVOHYFJ-UHFFFAOYSA-N",
+ "solvent": null,
+ "formula": "C11H18N2O",
+ "h_integrals_given": false,
+ "request_sha256": "d7a0ba957050d1ee9042278fba46cc61a04be3fb1a92b4eaf0321932768ed1ac",
+ "collected_on": "2026-11-16",
+ "outcome_config": {
+  "model_id": "claude-opus-5-5",
+  "prompt_version": "2026.11.1+shifts.2026.11.1",
+  "settings_hash": "2bb0d0ca67ec316062df7dc89a03d65e1b83ea75a0f86352c0a7a64abae0178d"
+ },
+ "status": "missed",
+ "candidates": [
+  {
+   "smiles": "CN1CCCN(C)C1c1ccc(C)o1",
+   "model_rank": 3,
+   "status": "accepted",
+   "score": 1.0,
+   "confidence": 0.865
+  },
+  {
+   "smiles": "CN1CCN(C)C1c1cc(C)oc1C",
+   "model_rank": 1,
+   "status": "accepted",
+   "score": 0.6,
+   "confidence": 0.585
+  },
+  {
+   "smiles": "CN1CCN(C)C1c1oc(C)cc1C",
+   "model_rank": 2,
+   "status": "accepted",
+   "score": 0.6,
+   "confidence": 0.5475
+  }
+ ],
+ "trace": {
+  "table": {
+   "peaks": [
+    {
+     "id": 1,
+     "nucleus": "1H",
+     "shift_ppm": 6.27,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 2,
+     "nucleus": "1H",
+     "shift_ppm": 3.56,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 3,
+     "nucleus": "1H",
+     "shift_ppm": 3.35,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 4,
+     "nucleus": "1H",
+     "shift_ppm": 2.55,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 5,
+     "nucleus": "1H",
+     "shift_ppm": 2.28,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 6,
+     "nucleus": "1H",
+     "shift_ppm": 2.2,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 7,
+     "nucleus": "1H",
+     "shift_ppm": 1.87,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 8,
+     "nucleus": "13C",
+     "shift_ppm": 153.0,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 9,
+     "nucleus": "13C",
+     "shift_ppm": 151.2,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 10,
+     "nucleus": "13C",
+     "shift_ppm": 112.5,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 11,
+     "nucleus": "13C",
+     "shift_ppm": 111.8,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 12,
+     "nucleus": "13C",
+     "shift_ppm": 84.8,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 13,
+     "nucleus": "13C",
+     "shift_ppm": 52.9,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 14,
+     "nucleus": "13C",
+     "shift_ppm": 39.6,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 15,
+     "nucleus": "13C",
+     "shift_ppm": 13.6,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 16,
+     "nucleus": "13C",
+     "shift_ppm": 11.6,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    }
+   ],
+   "nucleus_frequencies_mhz": {},
+   "solvent": null,
+   "referencing": "as_supplied",
+   "noise_sigma": {},
+   "integral_normalization": "none",
+   "processing_log": [
+    "integrals not normalised: not every analyte 1H peak has one"
+   ]
+  },
+  "context": {
+   "molecular_formula": "C11H18N2O",
+   "observed_exact_mass": null,
+   "solvent": null,
+   "spectrometer_mhz": null,
+   "starting_material_smiles": null,
+   "d2o_exchange_performed": false,
+   "notes": null
+  },
+  "first": {
+   "formula_inferred": "C11H18N2O",
+   "degree_of_unsaturation": 4,
+   "functional_groups": [
+    {
+     "group": "heteroaromatic_ring",
+     "present": true,
+     "confidence": 0.7,
+     "evidence": {
+      "peak_ids": [
+       1,
+       8,
+       9,
+       10,
+       11
+      ],
+      "note": "Two O-bearing furan carbons (153.0, 151.2), two furan C at ~112, and a single ring H at 6.27."
+     }
+    },
+    {
+     "group": "amine_tertiary",
+     "present": true,
+     "confidence": 0.7,
+     "evidence": {
+      "peak_ids": [
+       12,
+       13,
+       14,
+       6,
+       2
+      ],
+      "note": "N-CH-N aminal C at 84.8 (H 3.56), NCH2 at 52.9 and N-CH3 at 39.6 (H 2.20) indicate two tertiary amine N atoms."
+     }
+    },
+    {
+     "group": "methyl",
+     "present": true,
+     "confidence": 0.85,
+     "evidence": {
+      "peak_ids": [
+       15,
+       16,
+       5,
+       7,
+       6,
+       14
+      ],
+      "note": "Furan methyls at 13.6/11.6 ppm and N-CH3 at 39.6 ppm."
+     }
+    },
+    {
+     "group": "aromatic_ring",
+     "present": false,
+     "confidence": 0.7,
+     "evidence": {
+      "peak_ids": [
+       1
+      ],
+      "note": "Only one aromatic-type H; four sp2 C fit a furan, not a benzene ring."
+     }
+    },
+    {
+     "group": "ketone",
+     "present": false,
+     "confidence": 0.8,
+     "evidence": {
+      "peak_ids": [
+       8,
+       9
+      ],
+      "note": "No 13C signal above 160 ppm; 153/151 are furan C-O carbons."
+     }
+    }
+   ],
+   "candidates": [
+    {
+     "rank": 1,
+     "smiles": "CN1CCN(C)C1c1cc(C)oc1C",
+     "name": "2-(2,5-dimethylfuran-3-yl)-1,3-dimethylimidazolidine",
+     "rationale": "9 13C signals for 11 C need symmetry: equivalent NCH2CH2N (52.9) and NMe (39.6). Aminal NCHN 84.8 / 3.56. Furan C-O 153.0/151.2, C3/C4 112.5/111.8, furan CH3 13.6/11.6. Ring H 6.27. Diastereotopic ring CH2 3.35/2.55. NMe 2.20, furan CH3 2.28/1.87. DoU: furan 3 plus imidazolidine 1 = 4.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 1,
+       "environment": "furan H-4"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 1,
+       "environment": "N-CH(Ar)-N aminal"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 2,
+       "environment": "ring NCH2 (one face)"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 2,
+       "environment": "ring NCH2 (other face)"
+      },
+      {
+       "peak_id": 5,
+       "proton_count": 3,
+       "environment": "furan 5-CH3"
+      },
+      {
+       "peak_id": 6,
+       "proton_count": 6,
+       "environment": "2 x N-CH3"
+      },
+      {
+       "peak_id": 7,
+       "proton_count": 3,
+       "environment": "furan 2-CH3"
+      },
+      {
+       "peak_id": 8,
+       "proton_count": 0,
+       "environment": "furan C-5 (C-O)"
+      },
+      {
+       "peak_id": 9,
+       "proton_count": 0,
+       "environment": "furan C-2 (C-O)"
+      },
+      {
+       "peak_id": 10,
+       "proton_count": 0,
+       "environment": "furan C-3"
+      },
+      {
+       "peak_id": 11,
+       "proton_count": 0,
+       "environment": "furan C-4 H"
+      },
+      {
+       "peak_id": 12,
+       "proton_count": 0,
+       "environment": "aminal NCN"
+      },
+      {
+       "peak_id": 13,
+       "proton_count": 0,
+       "environment": "NCH2CH2N"
+      },
+      {
+       "peak_id": 14,
+       "proton_count": 0,
+       "environment": "N-CH3"
+      },
+      {
+       "peak_id": 15,
+       "proton_count": 0,
+       "environment": "furan 5-CH3"
+      },
+      {
+       "peak_id": 16,
+       "proton_count": 0,
+       "environment": "furan 2-CH3"
+      }
+     ],
+     "confidence": 0.5
+    },
+    {
+     "rank": 2,
+     "smiles": "CN1CCN(C)C1c1oc(C)cc1C",
+     "name": "2-(3,5-dimethylfuran-2-yl)-1,3-dimethylimidazolidine",
+     "rationale": "Isomeric furan substitution with the same symmetric 1,3-dimethylimidazolidine aminal: 84.8, 52.9 and 39.6 ppm. Furan C-O 153.0/151.2, C3/C4 ~112, CH3 13.6/11.6, single furan H 6.27. Also gives 9 carbon environments.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 1,
+       "environment": "furan H-4"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 1,
+       "environment": "aminal CH"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 2,
+       "environment": "ring NCH2"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 2,
+       "environment": "ring NCH2"
+      },
+      {
+       "peak_id": 5,
+       "proton_count": 3,
+       "environment": "furan 5-CH3"
+      },
+      {
+       "peak_id": 6,
+       "proton_count": 6,
+       "environment": "N-CH3 x2"
+      },
+      {
+       "peak_id": 7,
+       "proton_count": 3,
+       "environment": "furan 3-CH3"
+      }
+     ],
+     "confidence": 0.25
+    },
+    {
+     "rank": 3,
+     "smiles": "CN1CCCN(C)C1c1ccc(C)o1",
+     "name": "2-(5-methylfuran-2-yl)-1,3-dimethylhexahydropyrimidine",
+     "rationale": "Alternative aminal in a six-membered ring. Equivalent NCH2 at 52.9, NMe at 39.6, NCHN at 84.8, 5-methylfuryl carbons 153/151/112/111.8 and CH3 at 13.6. Ring C5 would be expected near 22 ppm, not 11.6, so this candidate fits worse.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 2,
+       "environment": "furan H-3/H-4"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 1,
+       "environment": "aminal CH"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 2,
+       "environment": "NCH2 eq"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 2,
+       "environment": "NCH2 ax"
+      },
+      {
+       "peak_id": 5,
+       "proton_count": 3,
+       "environment": "furan CH3"
+      },
+      {
+       "peak_id": 6,
+       "proton_count": 6,
+       "environment": "N-CH3 x2"
+      },
+      {
+       "peak_id": 7,
+       "proton_count": 2,
+       "environment": "ring C5 CH2"
+      }
+     ],
+     "confidence": 0.1
+    }
+   ],
+   "unexplained_peak_ids": [],
+   "reasoning_summary": "DoU 4 with no carbonyl (nothing above 153 ppm). The 13C pair at 153.0/151.2 plus the pair at 112.5/111.8 fits a 2,3,5-trisubstituted furan (DoU 3), with a lone ring H at 6.27 and methyls at 13.6/11.6. That leaves one ring and N2. The 84.8 ppm signal (H 3.56) fits an N-CH(Ar)-N aminal. Signals at 52.9 (NCH2) and 39.6 (NCH3) point to a symmetric 1,3-dimethylimidazolidine, which reduces 11 carbons to 9 observed signals. The 1H peaks at 3.35/2.55 are the diastereotopic ring CH2 protons, 2.20 is NMe2, and 2.28/1.87 are the furan methyls. The 1.87 ppm value is low for a furan methyl, possibly a solvent effect (e.g., C6D6); with no integrals or solvent given, assignments are tentative."
+  },
+  "repaired": null,
+  "verified_untrimmed": [
+   {
+    "candidate": {
+     "rank": 3,
+     "smiles": "CN1CCCN(C)C1c1ccc(C)o1",
+     "name": "2-(5-methylfuran-2-yl)-1,3-dimethylhexahydropyrimidine",
+     "rationale": "Alternative aminal in a six-membered ring. Equivalent NCH2 at 52.9, NMe at 39.6, NCHN at 84.8, 5-methylfuryl carbons 153/151/112/111.8 and CH3 at 13.6. Ring C5 would be expected near 22 ppm, not 11.6, so this candidate fits worse.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 2,
+       "environment": "furan H-3/H-4"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 1,
+       "environment": "aminal CH"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 2,
+       "environment": "NCH2 eq"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 2,
+       "environment": "NCH2 ax"
+      },
+      {
+       "peak_id": 5,
+       "proton_count": 3,
+       "environment": "furan CH3"
+      },
+      {
+       "peak_id": 6,
+       "proton_count": 6,
+       "environment": "N-CH3 x2"
+      },
+      {
+       "peak_id": 7,
+       "proton_count": 2,
+       "environment": "ring C5 CH2"
+      }
+     ],
+     "confidence": 0.1
+    },
+    "canonical_smiles": "Cc1ccc(C2N(C)CCCN2C)o1",
+    "inchikey": "NARWUTAQHVSGQS-UHFFFAOYSA-N",
+    "formula": "C11H18N2O",
+    "exact_mass": 194.1419,
+    "degree_of_unsaturation": 4,
+    "rules": [
+     {
+      "rule_id": "V01_smiles_valid",
+      "status": "pass",
+      "severity": "hard",
+      "message": "parsed and sanitized; neutral",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V02_formula_match",
+      "status": "pass",
+      "severity": "hard",
+      "message": "C11H18N2O == C11H18N2O",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V03_dou_consistency",
+      "status": "pass",
+      "severity": "hard",
+      "message": "structure DoU 4 == formula DoU 4",
+      "evidence": {
+       "structural": 4,
+       "expected": 4.0,
+       "basis": "formula"
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V04_exact_mass",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "no observed exact mass supplied",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V05_proton_accounting",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "not every analyte 1H peak carries an integral",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V06_c13_environment_count",
+      "status": "pass",
+      "severity": "soft",
+      "message": "9 observed 13C signals vs 9 distinct carbons (allowed 7..10)",
+      "evidence": {
+       "observed": 9,
+       "unique_carbons": 9,
+       "too_many": false,
+       "blocking": false
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V07_h_environment_count",
+      "status": "pass",
+      "severity": "soft",
+      "message": "7 non-exchangeable 1H signals vs 7 distinct H environments (allowed up to +2)",
+      "evidence": {
+       "observed": 7,
+       "environments": 7,
+       "diastereotopic_allowance": 2
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V08_structure_demands_peaks",
+      "status": "pass",
+      "severity": "soft",
+      "message": "required evidence present for 3 matched group(s)",
+      "evidence": {
+       "amine_tertiary": {
+        "1H": {
+         "peak_ids": [
+          2,
+          3,
+          4,
+          5,
+          6
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          13,
+          14
+         ]
+        }
+       },
+       "heteroaromatic_ring": {
+        "1H": {
+         "peak_ids": [
+          1
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          8,
+          9,
+          10,
+          11
+         ]
+        }
+       },
+       "methyl": {
+        "1H": {
+         "peak_ids": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+         ]
+        }
+       }
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Process NMR Associates, Table 2 - 13C NMR; Organic Chemistry (OpenStax) \u00a713.11"
+     },
+     {
+      "rule_id": "V09_peaks_explained_by_structure",
+      "status": "pass",
+      "severity": "soft",
+      "message": "every analyte 1H peak falls in a range for an environment present",
+      "evidence": {
+       "unexplained_peak_ids": [],
+       "tainted_evidence_peak_ids": [],
+       "catch_all_peak_ids": []
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Skoog et al., Principles of Instrumental Analysis, 7th ed., ch. 19 (Fig. 19-17 converted tau\u2192delta; Fig. 19-29 visual); NMRShiftDB2 experimental spectra; distributions computed 2026-10-09 by bench/nmrshiftdb2_shift_distributions.py (n and percentiles in its output file)"
+     },
+     {
+      "rule_id": "V10_claimed_groups_consistent",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "the model's claims describe candidate 1, not this one",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V11_distinct_connectivity",
+      "status": "pass",
+      "severity": "info",
+      "message": "distinct connectivity",
+      "evidence": {},
+      "source": null
+     }
+    ],
+    "verifier_score": 1.0,
+    "final_confidence": 0.865,
+    "claims_checked": false,
+    "status": "accepted"
+   },
+   {
+    "candidate": {
+     "rank": 1,
+     "smiles": "CN1CCN(C)C1c1cc(C)oc1C",
+     "name": "2-(2,5-dimethylfuran-3-yl)-1,3-dimethylimidazolidine",
+     "rationale": "9 13C signals for 11 C need symmetry: equivalent NCH2CH2N (52.9) and NMe (39.6). Aminal NCHN 84.8 / 3.56. Furan C-O 153.0/151.2, C3/C4 112.5/111.8, furan CH3 13.6/11.6. Ring H 6.27. Diastereotopic ring CH2 3.35/2.55. NMe 2.20, furan CH3 2.28/1.87. DoU: furan 3 plus imidazolidine 1 = 4.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 1,
+       "environment": "furan H-4"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 1,
+       "environment": "N-CH(Ar)-N aminal"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 2,
+       "environment": "ring NCH2 (one face)"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 2,
+       "environment": "ring NCH2 (other face)"
+      },
+      {
+       "peak_id": 5,
+       "proton_count": 3,
+       "environment": "furan 5-CH3"
+      },
+      {
+       "peak_id": 6,
+       "proton_count": 6,
+       "environment": "2 x N-CH3"
+      },
+      {
+       "peak_id": 7,
+       "proton_count": 3,
+       "environment": "furan 2-CH3"
+      },
+      {
+       "peak_id": 8,
+       "proton_count": 0,
+       "environment": "furan C-5 (C-O)"
+      },
+      {
+       "peak_id": 9,
+       "proton_count": 0,
+       "environment": "furan C-2 (C-O)"
+      },
+      {
+       "peak_id": 10,
+       "proton_count": 0,
+       "environment": "furan C-3"
+      },
+      {
+       "peak_id": 11,
+       "proton_count": 0,
+       "environment": "furan C-4 H"
+      },
+      {
+       "peak_id": 12,
+       "proton_count": 0,
+       "environment": "aminal NCN"
+      },
+      {
+       "peak_id": 13,
+       "proton_count": 0,
+       "environment": "NCH2CH2N"
+      },
+      {
+       "peak_id": 14,
+       "proton_count": 0,
+       "environment": "N-CH3"
+      },
+      {
+       "peak_id": 15,
+       "proton_count": 0,
+       "environment": "furan 5-CH3"
+      },
+      {
+       "peak_id": 16,
+       "proton_count": 0,
+       "environment": "furan 2-CH3"
+      }
+     ],
+     "confidence": 0.5
+    },
+    "canonical_smiles": "Cc1cc(C2N(C)CCN2C)c(C)o1",
+    "inchikey": "JEQSFBDIAATKSI-UHFFFAOYSA-N",
+    "formula": "C11H18N2O",
+    "exact_mass": 194.1419,
+    "degree_of_unsaturation": 4,
+    "rules": [
+     {
+      "rule_id": "V01_smiles_valid",
+      "status": "pass",
+      "severity": "hard",
+      "message": "parsed and sanitized; neutral",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V02_formula_match",
+      "status": "pass",
+      "severity": "hard",
+      "message": "C11H18N2O == C11H18N2O",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V03_dou_consistency",
+      "status": "pass",
+      "severity": "hard",
+      "message": "structure DoU 4 == formula DoU 4",
+      "evidence": {
+       "structural": 4,
+       "expected": 4.0,
+       "basis": "formula"
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V04_exact_mass",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "no observed exact mass supplied",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V05_proton_accounting",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "not every analyte 1H peak carries an integral",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V06_c13_environment_count",
+      "status": "pass",
+      "severity": "soft",
+      "message": "9 observed 13C signals vs 9 distinct carbons (allowed 7..10)",
+      "evidence": {
+       "observed": 9,
+       "unique_carbons": 9,
+       "too_many": false,
+       "blocking": false
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V07_h_environment_count",
+      "status": "pass",
+      "severity": "soft",
+      "message": "7 non-exchangeable 1H signals vs 6 distinct H environments (allowed up to +2)",
+      "evidence": {
+       "observed": 7,
+       "environments": 6,
+       "diastereotopic_allowance": 1
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V08_structure_demands_peaks",
+      "status": "pass",
+      "severity": "soft",
+      "message": "required evidence present for 3 matched group(s)",
+      "evidence": {
+       "amine_tertiary": {
+        "1H": {
+         "peak_ids": [
+          2,
+          3,
+          4,
+          5,
+          6
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          13,
+          14
+         ]
+        }
+       },
+       "heteroaromatic_ring": {
+        "1H": {
+         "peak_ids": [
+          1
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          8,
+          9,
+          10,
+          11
+         ]
+        }
+       },
+       "methyl": {
+        "1H": {
+         "peak_ids": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+         ]
+        }
+       }
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Process NMR Associates, Table 2 - 13C NMR; Organic Chemistry (OpenStax) \u00a713.11"
+     },
+     {
+      "rule_id": "V09_peaks_explained_by_structure",
+      "status": "fail",
+      "severity": "soft",
+      "message": "1H peaks not explained by the structure: [7]",
+      "evidence": {
+       "unexplained_peak_ids": [
+        7
+       ],
+       "tainted_evidence_peak_ids": [],
+       "catch_all_peak_ids": []
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Skoog et al., Principles of Instrumental Analysis, 7th ed., ch. 19 (Fig. 19-17 converted tau\u2192delta; Fig. 19-29 visual); NMRShiftDB2 experimental spectra; distributions computed 2026-10-09 by bench/nmrshiftdb2_shift_distributions.py (n and percentiles in its output file)"
+     },
+     {
+      "rule_id": "V10_claimed_groups_consistent",
+      "status": "pass",
+      "severity": "soft",
+      "message": "5 claim(s) consistent with the structure and cited peaks",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V11_distinct_connectivity",
+      "status": "pass",
+      "severity": "info",
+      "message": "distinct connectivity",
+      "evidence": {},
+      "source": null
+     }
+    ],
+    "verifier_score": 0.6,
+    "final_confidence": 0.585,
+    "claims_checked": true,
+    "status": "accepted"
+   },
+   {
+    "candidate": {
+     "rank": 2,
+     "smiles": "CN1CCN(C)C1c1oc(C)cc1C",
+     "name": "2-(3,5-dimethylfuran-2-yl)-1,3-dimethylimidazolidine",
+     "rationale": "Isomeric furan substitution with the same symmetric 1,3-dimethylimidazolidine aminal: 84.8, 52.9 and 39.6 ppm. Furan C-O 153.0/151.2, C3/C4 ~112, CH3 13.6/11.6, single furan H 6.27. Also gives 9 carbon environments.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 1,
+       "environment": "furan H-4"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 1,
+       "environment": "aminal CH"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 2,
+       "environment": "ring NCH2"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 2,
+       "environment": "ring NCH2"
+      },
+      {
+       "peak_id": 5,
+       "proton_count": 3,
+       "environment": "furan 5-CH3"
+      },
+      {
+       "peak_id": 6,
+       "proton_count": 6,
+       "environment": "N-CH3 x2"
+      },
+      {
+       "peak_id": 7,
+       "proton_count": 3,
+       "environment": "furan 3-CH3"
+      }
+     ],
+     "confidence": 0.25
+    },
+    "canonical_smiles": "Cc1cc(C)c(C2N(C)CCN2C)o1",
+    "inchikey": "ASXXKHKNTXITHD-UHFFFAOYSA-N",
+    "formula": "C11H18N2O",
+    "exact_mass": 194.1419,
+    "degree_of_unsaturation": 4,
+    "rules": [
+     {
+      "rule_id": "V01_smiles_valid",
+      "status": "pass",
+      "severity": "hard",
+      "message": "parsed and sanitized; neutral",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V02_formula_match",
+      "status": "pass",
+      "severity": "hard",
+      "message": "C11H18N2O == C11H18N2O",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V03_dou_consistency",
+      "status": "pass",
+      "severity": "hard",
+      "message": "structure DoU 4 == formula DoU 4",
+      "evidence": {
+       "structural": 4,
+       "expected": 4.0,
+       "basis": "formula"
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V04_exact_mass",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "no observed exact mass supplied",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V05_proton_accounting",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "not every analyte 1H peak carries an integral",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V06_c13_environment_count",
+      "status": "pass",
+      "severity": "soft",
+      "message": "9 observed 13C signals vs 9 distinct carbons (allowed 7..10)",
+      "evidence": {
+       "observed": 9,
+       "unique_carbons": 9,
+       "too_many": false,
+       "blocking": false
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V07_h_environment_count",
+      "status": "pass",
+      "severity": "soft",
+      "message": "7 non-exchangeable 1H signals vs 6 distinct H environments (allowed up to +2)",
+      "evidence": {
+       "observed": 7,
+       "environments": 6,
+       "diastereotopic_allowance": 1
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V08_structure_demands_peaks",
+      "status": "pass",
+      "severity": "soft",
+      "message": "required evidence present for 3 matched group(s)",
+      "evidence": {
+       "amine_tertiary": {
+        "1H": {
+         "peak_ids": [
+          2,
+          3,
+          4,
+          5,
+          6
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          13,
+          14
+         ]
+        }
+       },
+       "heteroaromatic_ring": {
+        "1H": {
+         "peak_ids": [
+          1
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          8,
+          9,
+          10,
+          11
+         ]
+        }
+       },
+       "methyl": {
+        "1H": {
+         "peak_ids": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+         ]
+        }
+       }
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Process NMR Associates, Table 2 - 13C NMR; Organic Chemistry (OpenStax) \u00a713.11"
+     },
+     {
+      "rule_id": "V09_peaks_explained_by_structure",
+      "status": "fail",
+      "severity": "soft",
+      "message": "1H peaks not explained by the structure: [7]",
+      "evidence": {
+       "unexplained_peak_ids": [
+        7
+       ],
+       "tainted_evidence_peak_ids": [],
+       "catch_all_peak_ids": []
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Skoog et al., Principles of Instrumental Analysis, 7th ed., ch. 19 (Fig. 19-17 converted tau\u2192delta; Fig. 19-29 visual); NMRShiftDB2 experimental spectra; distributions computed 2026-10-09 by bench/nmrshiftdb2_shift_distributions.py (n and percentiles in its output file)"
+     },
+     {
+      "rule_id": "V10_claimed_groups_consistent",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "the model's claims describe candidate 1, not this one",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V11_distinct_connectivity",
+      "status": "pass",
+      "severity": "info",
+      "message": "distinct connectivity",
+      "evidence": {},
+      "source": null
+     }
+    ],
+    "verifier_score": 0.6,
+    "final_confidence": 0.5475,
+    "claims_checked": false,
+    "status": "accepted"
+   }
+  ],
+  "memory_cases": []
+ },
+ "cost_usd": 0.152431,
+ "llm_calls": 1,
+ "timing_ms": {
+  "prompt": 0,
+  "llm": 70517,
+  "verify": 20,
+  "total": 70546
+ },
+ "warnings": []
+}

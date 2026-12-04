@@ -1,0 +1,1033 @@
+{
+ "id": "10021773",
+ "stratum": ">20",
+ "position": 31,
+ "truth": "Cc1ccc2c(c1)OCCOCCOCCOCCOc1cc(C)ccc1/C=C/2",
+ "truth_inchikey": "FWHHRCGCGPFRGU-BQYQJAHWSA-N",
+ "solvent": null,
+ "formula": "C24H30O5",
+ "h_integrals_given": true,
+ "request_sha256": "d4e206c292ed55e251664784c3dc53650b34a976f400182ab910681f46b809d6",
+ "collected_on": "2026-11-16",
+ "outcome_config": {
+  "model_id": "claude-opus-5-5",
+  "prompt_version": "2026.11.1+shifts.2026.11.1",
+  "settings_hash": "2bb0d0ca67ec316062df7dc89a03d65e1b83ea75a0f86352c0a7a64abae0178d"
+ },
+ "status": "solved",
+ "candidates": [
+  {
+   "smiles": "Cc1ccc2C=Cc3ccc(C)cc3OCCOCCOCCOCCOc2c1",
+   "model_rank": 1,
+   "status": "accepted",
+   "score": 1.0,
+   "confidence": 0.94
+  },
+  {
+   "smiles": "Cc1ccc2OCCOCCOCCOCCOc3ccc(C)cc3C=Cc2c1",
+   "model_rank": 2,
+   "status": "accepted",
+   "score": 1.0,
+   "confidence": 0.88
+  }
+ ],
+ "trace": {
+  "table": {
+   "peaks": [
+    {
+     "id": 1,
+     "nucleus": "1H",
+     "shift_ppm": 7.34,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": 2.0,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 2,
+     "nucleus": "1H",
+     "shift_ppm": 7.31,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": 2.0,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 3,
+     "nucleus": "1H",
+     "shift_ppm": 6.76,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": 2.0,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 4,
+     "nucleus": "1H",
+     "shift_ppm": 6.69,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": 2.0,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 5,
+     "nucleus": "1H",
+     "shift_ppm": 4.17,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": 4.0,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 6,
+     "nucleus": "1H",
+     "shift_ppm": 3.99,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": 4.0,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 7,
+     "nucleus": "1H",
+     "shift_ppm": 3.71,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": 8.0,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 8,
+     "nucleus": "1H",
+     "shift_ppm": 2.33,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": 6.0,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 9,
+     "nucleus": "13C",
+     "shift_ppm": 156.4,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 10,
+     "nucleus": "13C",
+     "shift_ppm": 138.0,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 11,
+     "nucleus": "13C",
+     "shift_ppm": 128.6,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 12,
+     "nucleus": "13C",
+     "shift_ppm": 126.4,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 13,
+     "nucleus": "13C",
+     "shift_ppm": 125.0,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 14,
+     "nucleus": "13C",
+     "shift_ppm": 121.5,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 15,
+     "nucleus": "13C",
+     "shift_ppm": 112.9,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 16,
+     "nucleus": "13C",
+     "shift_ppm": 71.5,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 17,
+     "nucleus": "13C",
+     "shift_ppm": 71.2,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 18,
+     "nucleus": "13C",
+     "shift_ppm": 69.9,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 19,
+     "nucleus": "13C",
+     "shift_ppm": 67.7,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 20,
+     "nucleus": "13C",
+     "shift_ppm": 21.6,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    }
+   ],
+   "nucleus_frequencies_mhz": {},
+   "solvent": null,
+   "referencing": "as_supplied",
+   "noise_sigma": {},
+   "integral_normalization": "formula_H",
+   "processing_log": [
+    "integrals sum to 30 and look like proton counts, consistent with H = 30: kept"
+   ]
+  },
+  "context": {
+   "molecular_formula": "C24H30O5",
+   "observed_exact_mass": null,
+   "solvent": null,
+   "spectrometer_mhz": null,
+   "starting_material_smiles": null,
+   "d2o_exchange_performed": false,
+   "notes": null
+  },
+  "first": {
+   "formula_inferred": "C24H30O5",
+   "degree_of_unsaturation": 10,
+   "functional_groups": [
+    {
+     "group": "aromatic_ring",
+     "present": true,
+     "confidence": 0.9,
+     "evidence": {
+      "peak_ids": [
+       1,
+       2,
+       3,
+       4,
+       9,
+       10,
+       11,
+       12,
+       14,
+       15
+      ],
+      "note": "8 sp2 CH protons; six aromatic carbon environments incl. ArC-O at 156.4."
+     }
+    },
+    {
+     "group": "alkene",
+     "present": true,
+     "confidence": 0.75,
+     "evidence": {
+      "peak_ids": [
+       1,
+       13
+      ],
+      "note": "Stilbene CH=CH within the 7.3 ppm cluster; seventh sp2 carbon signal."
+     }
+    },
+    {
+     "group": "ether",
+     "present": true,
+     "confidence": 0.9,
+     "evidence": {
+      "peak_ids": [
+       5,
+       6,
+       7,
+       16,
+       17,
+       18,
+       19,
+       9
+      ],
+      "note": "16 OCH2 protons (3.7-4.2) and four OCH2 carbons at 67.7-71.5; ArO at 4.17."
+     }
+    },
+    {
+     "group": "methyl",
+     "present": true,
+     "confidence": 0.9,
+     "evidence": {
+      "peak_ids": [
+       8,
+       20
+      ],
+      "note": "6H at 2.33 / 21.6 ppm = two aryl CH3."
+     }
+    }
+   ],
+   "candidates": [
+    {
+     "rank": 1,
+     "smiles": "Cc1ccc2C=Cc3ccc(C)cc3OCCOCCOCCOCCOc2c1",
+     "name": "Stilbene-bridged crown ether (2,2'-bis-tetraethyleneglycol linked 4,4''-dimethylstilbene macrocycle)",
+     "rationale": "C2-symmetric: half = 3 ArH + 1 vinyl H (peaks 1-4, 2H each), ArCH3 (8, 20), 4 OCH2 (5-7; 16-19). DoU 10 = 2 rings + C=C + macrocycle. 7 sp2 carbons (9-15): 156.4 C-O, 138.0 C-Me meta to O, 112.9 CH ortho to O, 121.5 CH. Total 30 H.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 2,
+       "environment": "vinyl CH=CH"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 2,
+       "environment": "ArH-6 (ortho to vinyl)"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 2,
+       "environment": "ArH-5"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 2,
+       "environment": "ArH-3 (ortho to O)"
+      },
+      {
+       "peak_id": 5,
+       "proton_count": 4,
+       "environment": "ArOCH2"
+      },
+      {
+       "peak_id": 6,
+       "proton_count": 4,
+       "environment": "ArOCH2CH2O"
+      },
+      {
+       "peak_id": 7,
+       "proton_count": 8,
+       "environment": "OCH2CH2O central"
+      },
+      {
+       "peak_id": 8,
+       "proton_count": 6,
+       "environment": "ArCH3"
+      }
+     ],
+     "confidence": 0.6
+    },
+    {
+     "rank": 2,
+     "smiles": "Cc1ccc2OCCOCCOCCOCCOc3ccc(C)cc3C=Cc2c1",
+     "name": "5,5'-dimethyl stilbene crown isomer",
+     "rationale": "Same macrocyclic stilbene skeleton with methyl para to O; fits integrals and carbon count, but 138.0 fits C-Me meta to O better.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 2,
+       "environment": "vinyl CH"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 2,
+       "environment": "ArH-6"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 2,
+       "environment": "ArH-4"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 2,
+       "environment": "ArH-3"
+      },
+      {
+       "peak_id": 5,
+       "proton_count": 4,
+       "environment": "ArOCH2"
+      },
+      {
+       "peak_id": 6,
+       "proton_count": 4,
+       "environment": "OCH2"
+      },
+      {
+       "peak_id": 7,
+       "proton_count": 8,
+       "environment": "OCH2"
+      },
+      {
+       "peak_id": 8,
+       "proton_count": 6,
+       "environment": "ArCH3"
+      }
+     ],
+     "confidence": 0.2
+    },
+    {
+     "rank": 3,
+     "smiles": "Cc1cc2C=Cc3cc(C)ccc3OCCOCCOCCOCCOc2cc1",
+     "name": "4,4'-dialkoxy-3,3'-? positional isomer (methyl para to vinyl ortho-O chain)",
+     "rationale": "Alternative regiochemistry of the same symmetric stilbene-crown; less consistent with 112.9/138.0 pattern.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 2,
+       "environment": "vinyl CH"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 2,
+       "environment": "ArH"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 2,
+       "environment": "ArH"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 2,
+       "environment": "ArH ortho to O"
+      },
+      {
+       "peak_id": 5,
+       "proton_count": 4,
+       "environment": "ArOCH2"
+      },
+      {
+       "peak_id": 6,
+       "proton_count": 4,
+       "environment": "OCH2"
+      },
+      {
+       "peak_id": 7,
+       "proton_count": 8,
+       "environment": "OCH2"
+      },
+      {
+       "peak_id": 8,
+       "proton_count": 6,
+       "environment": "ArCH3"
+      }
+     ],
+     "confidence": 0.1
+    }
+   ],
+   "unexplained_peak_ids": [],
+   "reasoning_summary": "30 H all observed: 8 sp2 H, 16 OCH2 H, 6 CH3 H. Carbons: 2 Me + 8 OCH2 + 14 sp2 = 24 with only 12 signals, so the molecule is C2-symmetric. 7 sp2 signals = 6 aromatic + 1 vinyl, i.e. a stilbene. DoU 10 = 2 benzene (8) + C=C (1) + one macrocycle (1). Five O = two aryl ethers + tetraethylene glycol chain (3 internal O, 8 CH2, 4 signals 67.7-71.5). 156.4 = ArC-O, 138.0 = ArC-Me meta to O, 112.9 = CH ortho to O, supporting a 2-alkoxy-4-methylstilbene unit bridged into a crown ether. E/Z not assignable without J."
+  },
+  "repaired": null,
+  "verified_untrimmed": [
+   {
+    "candidate": {
+     "rank": 1,
+     "smiles": "Cc1ccc2C=Cc3ccc(C)cc3OCCOCCOCCOCCOc2c1",
+     "name": "Stilbene-bridged crown ether (2,2'-bis-tetraethyleneglycol linked 4,4''-dimethylstilbene macrocycle)",
+     "rationale": "C2-symmetric: half = 3 ArH + 1 vinyl H (peaks 1-4, 2H each), ArCH3 (8, 20), 4 OCH2 (5-7; 16-19). DoU 10 = 2 rings + C=C + macrocycle. 7 sp2 carbons (9-15): 156.4 C-O, 138.0 C-Me meta to O, 112.9 CH ortho to O, 121.5 CH. Total 30 H.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 2,
+       "environment": "vinyl CH=CH"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 2,
+       "environment": "ArH-6 (ortho to vinyl)"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 2,
+       "environment": "ArH-5"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 2,
+       "environment": "ArH-3 (ortho to O)"
+      },
+      {
+       "peak_id": 5,
+       "proton_count": 4,
+       "environment": "ArOCH2"
+      },
+      {
+       "peak_id": 6,
+       "proton_count": 4,
+       "environment": "ArOCH2CH2O"
+      },
+      {
+       "peak_id": 7,
+       "proton_count": 8,
+       "environment": "OCH2CH2O central"
+      },
+      {
+       "peak_id": 8,
+       "proton_count": 6,
+       "environment": "ArCH3"
+      }
+     ],
+     "confidence": 0.6
+    },
+    "canonical_smiles": "Cc1ccc2c(c1)OCCOCCOCCOCCOc1cc(C)ccc1C=C2",
+    "inchikey": "FWHHRCGCGPFRGU-UHFFFAOYSA-N",
+    "formula": "C24H30O5",
+    "exact_mass": 398.2093,
+    "degree_of_unsaturation": 10,
+    "rules": [
+     {
+      "rule_id": "V01_smiles_valid",
+      "status": "pass",
+      "severity": "hard",
+      "message": "parsed and sanitized; neutral",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V02_formula_match",
+      "status": "pass",
+      "severity": "hard",
+      "message": "C24H30O5 == C24H30O5",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V03_dou_consistency",
+      "status": "pass",
+      "severity": "hard",
+      "message": "structure DoU 10 == formula DoU 10",
+      "evidence": {
+       "structural": 10,
+       "expected": 10.0,
+       "basis": "formula"
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V04_exact_mass",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "no observed exact mass supplied",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V05_proton_accounting",
+      "status": "pass",
+      "severity": "hard",
+      "message": "integrals sum to 30; candidate has 30 H",
+      "evidence": {
+       "candidate_H": 30,
+       "exchangeable_H": 0,
+       "integral_sum": 30.0,
+       "tolerance": 1.0
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V06_c13_environment_count",
+      "status": "pass",
+      "severity": "soft",
+      "message": "12 observed 13C signals vs 12 distinct carbons (allowed 10..13)",
+      "evidence": {
+       "observed": 12,
+       "unique_carbons": 12,
+       "too_many": false,
+       "blocking": false
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V07_h_environment_count",
+      "status": "pass",
+      "severity": "soft",
+      "message": "8 non-exchangeable 1H signals vs 9 distinct H environments (allowed up to +2)",
+      "evidence": {
+       "observed": 8,
+       "environments": 9,
+       "diastereotopic_allowance": 4
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V08_structure_demands_peaks",
+      "status": "pass",
+      "severity": "soft",
+      "message": "required evidence present for 4 matched group(s)",
+      "evidence": {
+       "ether": {
+        "1H": {
+         "peak_ids": [
+          5,
+          6,
+          7
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          16,
+          17,
+          18,
+          19
+         ]
+        }
+       },
+       "aromatic_ring": {
+        "1H": {
+         "peak_ids": [
+          1,
+          2,
+          3,
+          4
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+         ]
+        }
+       },
+       "alkene": {
+        "1H": {
+         "peak_ids": [
+          1,
+          2,
+          3,
+          4
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+         ]
+        }
+       },
+       "methyl": {
+        "1H": {
+         "peak_ids": [
+          5,
+          6,
+          7,
+          8
+         ]
+        }
+       }
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Process NMR Associates, Table 2 - 13C NMR; Organic Chemistry (OpenStax) \u00a713.11"
+     },
+     {
+      "rule_id": "V09_peaks_explained_by_structure",
+      "status": "pass",
+      "severity": "soft",
+      "message": "every analyte 1H peak falls in a range for an environment present",
+      "evidence": {
+       "unexplained_peak_ids": [],
+       "tainted_evidence_peak_ids": [],
+       "catch_all_peak_ids": []
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Skoog et al., Principles of Instrumental Analysis, 7th ed., ch. 19 (Fig. 19-17 converted tau\u2192delta; Fig. 19-29 visual); NMRShiftDB2 experimental spectra; distributions computed 2026-10-09 by bench/nmrshiftdb2_shift_distributions.py (n and percentiles in its output file)"
+     },
+     {
+      "rule_id": "V10_claimed_groups_consistent",
+      "status": "pass",
+      "severity": "soft",
+      "message": "4 claim(s) consistent with the structure and cited peaks",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V11_distinct_connectivity",
+      "status": "pass",
+      "severity": "info",
+      "message": "distinct connectivity",
+      "evidence": {},
+      "source": null
+     }
+    ],
+    "verifier_score": 1.0,
+    "final_confidence": 0.94,
+    "claims_checked": true,
+    "status": "accepted"
+   },
+   {
+    "candidate": {
+     "rank": 2,
+     "smiles": "Cc1ccc2OCCOCCOCCOCCOc3ccc(C)cc3C=Cc2c1",
+     "name": "5,5'-dimethyl stilbene crown isomer",
+     "rationale": "Same macrocyclic stilbene skeleton with methyl para to O; fits integrals and carbon count, but 138.0 fits C-Me meta to O better.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 2,
+       "environment": "vinyl CH"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 2,
+       "environment": "ArH-6"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 2,
+       "environment": "ArH-4"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 2,
+       "environment": "ArH-3"
+      },
+      {
+       "peak_id": 5,
+       "proton_count": 4,
+       "environment": "ArOCH2"
+      },
+      {
+       "peak_id": 6,
+       "proton_count": 4,
+       "environment": "OCH2"
+      },
+      {
+       "peak_id": 7,
+       "proton_count": 8,
+       "environment": "OCH2"
+      },
+      {
+       "peak_id": 8,
+       "proton_count": 6,
+       "environment": "ArCH3"
+      }
+     ],
+     "confidence": 0.2
+    },
+    "canonical_smiles": "Cc1ccc2c(c1)C=Cc1cc(C)ccc1OCCOCCOCCOCCO2",
+    "inchikey": "SSXKJUPRZJAPDB-UHFFFAOYSA-N",
+    "formula": "C24H30O5",
+    "exact_mass": 398.2093,
+    "degree_of_unsaturation": 10,
+    "rules": [
+     {
+      "rule_id": "V01_smiles_valid",
+      "status": "pass",
+      "severity": "hard",
+      "message": "parsed and sanitized; neutral",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V02_formula_match",
+      "status": "pass",
+      "severity": "hard",
+      "message": "C24H30O5 == C24H30O5",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V03_dou_consistency",
+      "status": "pass",
+      "severity": "hard",
+      "message": "structure DoU 10 == formula DoU 10",
+      "evidence": {
+       "structural": 10,
+       "expected": 10.0,
+       "basis": "formula"
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V04_exact_mass",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "no observed exact mass supplied",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V05_proton_accounting",
+      "status": "pass",
+      "severity": "hard",
+      "message": "integrals sum to 30; candidate has 30 H",
+      "evidence": {
+       "candidate_H": 30,
+       "exchangeable_H": 0,
+       "integral_sum": 30.0,
+       "tolerance": 1.0
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V06_c13_environment_count",
+      "status": "pass",
+      "severity": "soft",
+      "message": "12 observed 13C signals vs 12 distinct carbons (allowed 10..13)",
+      "evidence": {
+       "observed": 12,
+       "unique_carbons": 12,
+       "too_many": false,
+       "blocking": false
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V07_h_environment_count",
+      "status": "pass",
+      "severity": "soft",
+      "message": "8 non-exchangeable 1H signals vs 9 distinct H environments (allowed up to +2)",
+      "evidence": {
+       "observed": 8,
+       "environments": 9,
+       "diastereotopic_allowance": 4
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V08_structure_demands_peaks",
+      "status": "pass",
+      "severity": "soft",
+      "message": "required evidence present for 4 matched group(s)",
+      "evidence": {
+       "ether": {
+        "1H": {
+         "peak_ids": [
+          5,
+          6,
+          7
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          16,
+          17,
+          18,
+          19
+         ]
+        }
+       },
+       "aromatic_ring": {
+        "1H": {
+         "peak_ids": [
+          1,
+          2,
+          3,
+          4
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+         ]
+        }
+       },
+       "alkene": {
+        "1H": {
+         "peak_ids": [
+          1,
+          2,
+          3,
+          4
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+         ]
+        }
+       },
+       "methyl": {
+        "1H": {
+         "peak_ids": [
+          5,
+          6,
+          7,
+          8
+         ]
+        }
+       }
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Process NMR Associates, Table 2 - 13C NMR; Organic Chemistry (OpenStax) \u00a713.11"
+     },
+     {
+      "rule_id": "V09_peaks_explained_by_structure",
+      "status": "pass",
+      "severity": "soft",
+      "message": "every analyte 1H peak falls in a range for an environment present",
+      "evidence": {
+       "unexplained_peak_ids": [],
+       "tainted_evidence_peak_ids": [],
+       "catch_all_peak_ids": []
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Skoog et al., Principles of Instrumental Analysis, 7th ed., ch. 19 (Fig. 19-17 converted tau\u2192delta; Fig. 19-29 visual); NMRShiftDB2 experimental spectra; distributions computed 2026-10-09 by bench/nmrshiftdb2_shift_distributions.py (n and percentiles in its output file)"
+     },
+     {
+      "rule_id": "V10_claimed_groups_consistent",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "the model's claims describe candidate 1, not this one",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V11_distinct_connectivity",
+      "status": "pass",
+      "severity": "info",
+      "message": "merged duplicate connectivity from rank(s) [3]",
+      "evidence": {},
+      "source": null
+     }
+    ],
+    "verifier_score": 1.0,
+    "final_confidence": 0.88,
+    "claims_checked": false,
+    "status": "accepted"
+   }
+  ],
+  "memory_cases": []
+ },
+ "cost_usd": 0.083919,
+ "llm_calls": 1,
+ "timing_ms": {
+  "prompt": 0,
+  "llm": 39075,
+  "verify": 31,
+  "total": 39116
+ },
+ "warnings": []
+}

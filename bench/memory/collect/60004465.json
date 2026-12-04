@@ -1,0 +1,1533 @@
+{
+ "id": "60004465",
+ "stratum": ">20",
+ "position": 8,
+ "truth": "CC(C)[C@@H]1CC[C@@]2(O)[C@@H]3[C@@H]4[C@@H](CC[C@@H]4C)[C@]3(C)CC[C@@]12C",
+ "truth_inchikey": "TVHDWMKLZRFWQY-FLSWDFCDSA-N",
+ "solvent": "CDCl3",
+ "formula": "C20H34O",
+ "h_integrals_given": true,
+ "request_sha256": "c08705e936561798ef31eddcccef1d0ba25f4751c50ae83d9ce81608b9f60b46",
+ "collected_on": "2026-11-16",
+ "outcome_config": {
+  "model_id": "claude-opus-5-5",
+  "prompt_version": "2026.11.1+shifts.2026.11.1",
+  "settings_hash": "2bb0d0ca67ec316062df7dc89a03d65e1b83ea75a0f86352c0a7a64abae0178d"
+ },
+ "status": "missed",
+ "candidates": [
+  {
+   "smiles": "CC12CCCC(C)(C)C1CCC34CC(C)C(CC23)C4(C)O",
+   "model_rank": 1,
+   "status": "rejected",
+   "score": 0.0,
+   "confidence": 0.045
+  },
+  {
+   "smiles": "CC12CCCC(C)(C)C1CCC34CC(C)(O)C(CC23)C4C",
+   "model_rank": 2,
+   "status": "rejected",
+   "score": 0.0,
+   "confidence": 0.0225
+  },
+  {
+   "smiles": "CC1(C)CCCC2(C)C1CCC13CC(CCC23)C(C)(O)C1",
+   "model_rank": 3,
+   "status": "rejected",
+   "score": 0.0,
+   "confidence": 0.015
+  }
+ ],
+ "trace": {
+  "table": {
+   "peaks": [
+    {
+     "id": 1,
+     "nucleus": "1H",
+     "shift_ppm": 2.38,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": 1.0,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 2,
+     "nucleus": "1H",
+     "shift_ppm": 2.2,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": 1.0,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 3,
+     "nucleus": "1H",
+     "shift_ppm": 1.81,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": 2.0,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 4,
+     "nucleus": "1H",
+     "shift_ppm": 1.7,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": 1.0,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 5,
+     "nucleus": "1H",
+     "shift_ppm": 1.67,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": 1.0,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 6,
+     "nucleus": "1H",
+     "shift_ppm": 1.65,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": 2.0,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 7,
+     "nucleus": "1H",
+     "shift_ppm": 1.58,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": 2.0,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "water",
+     "exchangeable_hint": false,
+     "label": "CDCl3 water/HOD"
+    },
+    {
+     "id": 8,
+     "nucleus": "1H",
+     "shift_ppm": 1.53,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": 1.0,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "water",
+     "exchangeable_hint": false,
+     "label": "CDCl3 water/HOD"
+    },
+    {
+     "id": 9,
+     "nucleus": "1H",
+     "shift_ppm": 1.46,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": 1.0,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 10,
+     "nucleus": "1H",
+     "shift_ppm": 1.44,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": 2.0,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 11,
+     "nucleus": "1H",
+     "shift_ppm": 1.35,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": 1.0,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 12,
+     "nucleus": "1H",
+     "shift_ppm": 1.31,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": 1.0,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 13,
+     "nucleus": "1H",
+     "shift_ppm": 1.3,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": 1.0,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 14,
+     "nucleus": "1H",
+     "shift_ppm": 1.17,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": 1.0,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 15,
+     "nucleus": "1H",
+     "shift_ppm": 1.07,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": 3.0,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 16,
+     "nucleus": "1H",
+     "shift_ppm": 1.02,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": 1.0,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 17,
+     "nucleus": "1H",
+     "shift_ppm": 0.96,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": 3.0,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 18,
+     "nucleus": "1H",
+     "shift_ppm": 0.95,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": 3.0,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 19,
+     "nucleus": "1H",
+     "shift_ppm": 0.89,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": 3.0,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 20,
+     "nucleus": "1H",
+     "shift_ppm": 0.87,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": 3.0,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 21,
+     "nucleus": "13C",
+     "shift_ppm": 81.6,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 22,
+     "nucleus": "13C",
+     "shift_ppm": 55.9,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 23,
+     "nucleus": "13C",
+     "shift_ppm": 46.2,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 24,
+     "nucleus": "13C",
+     "shift_ppm": 44.8,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 25,
+     "nucleus": "13C",
+     "shift_ppm": 44.2,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 26,
+     "nucleus": "13C",
+     "shift_ppm": 42.0,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 27,
+     "nucleus": "13C",
+     "shift_ppm": 41.2,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 28,
+     "nucleus": "13C",
+     "shift_ppm": 36.7,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 29,
+     "nucleus": "13C",
+     "shift_ppm": 35.1,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 30,
+     "nucleus": "13C",
+     "shift_ppm": 35.0,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 31,
+     "nucleus": "13C",
+     "shift_ppm": 34.0,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 32,
+     "nucleus": "13C",
+     "shift_ppm": 32.7,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 33,
+     "nucleus": "13C",
+     "shift_ppm": 28.2,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 34,
+     "nucleus": "13C",
+     "shift_ppm": 27.3,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 35,
+     "nucleus": "13C",
+     "shift_ppm": 27.0,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 36,
+     "nucleus": "13C",
+     "shift_ppm": 24.0,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 37,
+     "nucleus": "13C",
+     "shift_ppm": 23.5,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 38,
+     "nucleus": "13C",
+     "shift_ppm": 22.8,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 39,
+     "nucleus": "13C",
+     "shift_ppm": 21.1,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 40,
+     "nucleus": "13C",
+     "shift_ppm": 14.3,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    }
+   ],
+   "nucleus_frequencies_mhz": {},
+   "solvent": "CDCl3",
+   "referencing": "as_supplied",
+   "noise_sigma": {},
+   "integral_normalization": "formula_H",
+   "processing_log": [
+    "1H 1.58 ppm tagged water: CDCl3 water/HOD",
+    "1H 1.53 ppm tagged water: CDCl3 water/HOD",
+    "integrals sum to 31 and look like proton counts, consistent with H = 34: kept",
+    "1H 1.58 ppm is tagged water but would be 2.00 H; left tagged (it may overlap an analyte signal)",
+    "1H 1.53 ppm is tagged water but would be 1.00 H; left tagged (it may overlap an analyte signal)"
+   ]
+  },
+  "context": {
+   "molecular_formula": "C20H34O",
+   "observed_exact_mass": null,
+   "solvent": "CDCl3",
+   "spectrometer_mhz": null,
+   "starting_material_smiles": null,
+   "d2o_exchange_performed": false,
+   "notes": null
+  },
+  "first": {
+   "formula_inferred": "C20H34O",
+   "degree_of_unsaturation": 4,
+   "functional_groups": [
+    {
+     "group": "alcohol",
+     "present": true,
+     "confidence": 0.8,
+     "evidence": {
+      "peak_ids": [
+       21
+      ],
+      "note": "Only heteroatom-bearing carbon at 81.6 ppm with no OCH proton above 2.4 ppm indicates a tertiary C-OH."
+     }
+    },
+    {
+     "group": "methyl",
+     "present": true,
+     "confidence": 0.9,
+     "evidence": {
+      "peak_ids": [
+       15,
+       17,
+       18,
+       19,
+       20,
+       40,
+       39
+      ],
+      "note": "Five 3H signals at 0.87-1.07 ppm and high-field carbons such as 14.3 and 21.1 ppm."
+     }
+    },
+    {
+     "group": "alkene",
+     "present": false,
+     "confidence": 0.9,
+     "evidence": {
+      "peak_ids": [
+       1,
+       21
+      ],
+      "note": "No 1H above 2.4 ppm and no 13C between 100 and 160 ppm, so all four DoU are rings."
+     }
+    },
+    {
+     "group": "ketone",
+     "present": false,
+     "confidence": 0.95,
+     "evidence": {
+      "peak_ids": [
+       21
+      ],
+      "note": "The lowest-field carbon is 81.6 ppm, so no carbonyl is present."
+     }
+    }
+   ],
+   "candidates": [
+    {
+     "rank": 1,
+     "smiles": "CC12CCCC(C)(C)C1CCC34CC(C)C(CC23)C4(C)O",
+     "name": "tetracyclic diterpene tertiary alcohol (bridged bicyclo[2.2.1] D-ring, 5 methyls)",
+     "rationale": "All 20 carbons are sp3, so the 4 DoU are four rings. C-O 81.6 (21) has no carbinol H, so it is a tertiary alcohol whose methyl is the 1.07 singlet (15). Four further methyls (17-20) fit a gem-dimethyl, an angular methyl and a secondary methyl. CH and CH2 signals at 1.0-2.4 ppm fit the skeleton. The 2 H missing from the integral total are presumably under the water peaks (7, 8). There are 20 distinct carbons, matching the 20 13C signals.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 1,
+       "environment": "bridgehead CH"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 1,
+       "environment": "ring CH"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 2,
+       "environment": "ring CH2"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 1,
+       "environment": "ring CH2 (Ha)"
+      },
+      {
+       "peak_id": 5,
+       "proton_count": 1,
+       "environment": "CH-CH3"
+      },
+      {
+       "peak_id": 6,
+       "proton_count": 2,
+       "environment": "ring CH2"
+      },
+      {
+       "peak_id": 7,
+       "proton_count": 1,
+       "environment": "ring CH2 (Hb) hidden under water"
+      },
+      {
+       "peak_id": 8,
+       "proton_count": 1,
+       "environment": "ring CH2 hidden under water"
+      },
+      {
+       "peak_id": 9,
+       "proton_count": 1,
+       "environment": "ring CH2"
+      },
+      {
+       "peak_id": 10,
+       "proton_count": 2,
+       "environment": "ring CH2"
+      },
+      {
+       "peak_id": 11,
+       "proton_count": 1,
+       "environment": "ring CH2"
+      },
+      {
+       "peak_id": 12,
+       "proton_count": 1,
+       "environment": "ring CH2"
+      },
+      {
+       "peak_id": 13,
+       "proton_count": 1,
+       "environment": "ring CH2"
+      },
+      {
+       "peak_id": 14,
+       "proton_count": 1,
+       "environment": "ring CH2"
+      },
+      {
+       "peak_id": 15,
+       "proton_count": 3,
+       "environment": "CH3-C(OH)"
+      },
+      {
+       "peak_id": 16,
+       "proton_count": 1,
+       "environment": "H-5 CH"
+      },
+      {
+       "peak_id": 17,
+       "proton_count": 3,
+       "environment": "secondary CH3"
+      },
+      {
+       "peak_id": 18,
+       "proton_count": 3,
+       "environment": "angular CH3"
+      },
+      {
+       "peak_id": 19,
+       "proton_count": 3,
+       "environment": "gem-dimethyl CH3"
+      },
+      {
+       "peak_id": 20,
+       "proton_count": 3,
+       "environment": "gem-dimethyl CH3"
+      },
+      {
+       "peak_id": 21,
+       "proton_count": 0,
+       "environment": "C-OH quaternary"
+      },
+      {
+       "peak_id": 22,
+       "proton_count": 0,
+       "environment": "C-5 CH"
+      },
+      {
+       "peak_id": 40,
+       "proton_count": 0,
+       "environment": "secondary CH3 carbon"
+      }
+     ],
+     "confidence": 0.3
+    },
+    {
+     "rank": 2,
+     "smiles": "CC12CCCC(C)(C)C1CCC34CC(C)(O)C(CC23)C4C",
+     "name": "regioisomeric tetracyclic diterpene tertiary alcohol",
+     "rationale": "Same skeleton as rank 1, with the tertiary carbinol (21 at 81.6; CH3 singlet 15 at 1.07) moved to the two-carbon bridge and the secondary methyl on the one-carbon bridge. It explains the same five methyl signals (15, 17-20) and the 20 carbons equally well.",
+     "assignments": [
+      {
+       "peak_id": 15,
+       "proton_count": 3,
+       "environment": "CH3-C(OH)"
+      },
+      {
+       "peak_id": 17,
+       "proton_count": 3,
+       "environment": "secondary CH3"
+      },
+      {
+       "peak_id": 18,
+       "proton_count": 3,
+       "environment": "angular CH3"
+      },
+      {
+       "peak_id": 19,
+       "proton_count": 3,
+       "environment": "gem-dimethyl CH3"
+      },
+      {
+       "peak_id": 20,
+       "proton_count": 3,
+       "environment": "gem-dimethyl CH3"
+      },
+      {
+       "peak_id": 21,
+       "proton_count": 0,
+       "environment": "C-OH"
+      }
+     ],
+     "confidence": 0.15
+    },
+    {
+     "rank": 3,
+     "smiles": "CC1(C)CCCC2(C)C1CCC13CC(CCC23)C(C)(O)C1",
+     "name": "kauran-16-ol",
+     "rationale": "A known tetracyclic C20H34O alcohol: C-16 tertiary carbinol (21) bearing a methyl singlet (15), with 20 distinct carbons. However it has only four methyls, so one of the 3H signals (17-20) would be left unexplained. It is therefore ranked lower.",
+     "assignments": [
+      {
+       "peak_id": 15,
+       "proton_count": 3,
+       "environment": "H3-17 on C-16(OH)"
+      },
+      {
+       "peak_id": 18,
+       "proton_count": 3,
+       "environment": "H3-20"
+      },
+      {
+       "peak_id": 19,
+       "proton_count": 3,
+       "environment": "H3-18"
+      },
+      {
+       "peak_id": 20,
+       "proton_count": 3,
+       "environment": "H3-19"
+      },
+      {
+       "peak_id": 21,
+       "proton_count": 0,
+       "environment": "C-16"
+      },
+      {
+       "peak_id": 22,
+       "proton_count": 0,
+       "environment": "C-5"
+      }
+     ],
+     "confidence": 0.1
+    }
+   ],
+   "unexplained_peak_ids": [],
+   "reasoning_summary": "C20H34O has DoU 4. All 20 13C signals are below 82 ppm and no 1H signal lies above 2.4 ppm, so there are no C=C or C=O bonds and the molecule must be tetracyclic. The single heteroatom carbon (21, 81.6) has no carbinol proton, which indicates a tertiary alcohol. The methyl singlet at 1.07 (15) sits on that carbinol carbon. Four more methyls (17-20, 0.87-0.96) suggest a terpenoid with a 4,4-gem-dimethyl, an angular methyl and a secondary methyl. The listed integrals total 31 H; the remaining 2 C-H are presumed hidden under the water peaks (7, 8), and the OH is not observed. The proposed skeletons are tentative tetracyclic diterpenols. Kauran-16-ol is included as a known formula match despite having only four methyls."
+  },
+  "repaired": {
+   "formula_inferred": "C20H34O",
+   "degree_of_unsaturation": 4,
+   "functional_groups": [
+    {
+     "group": "alcohol",
+     "present": true,
+     "confidence": 0.8,
+     "evidence": {
+      "peak_ids": [
+       21
+      ],
+      "note": "Carbon at 81.6 ppm with no 1H signal in the 3.2-4.5 ppm carbinol range indicates a tertiary C-OH."
+     }
+    },
+    {
+     "group": "methyl",
+     "present": true,
+     "confidence": 0.9,
+     "evidence": {
+      "peak_ids": [
+       15,
+       17,
+       18,
+       19,
+       20
+      ],
+      "note": "Five 3H signals between 0.87 and 1.07 ppm."
+     }
+    },
+    {
+     "group": "alkene",
+     "present": false,
+     "confidence": 0.9,
+     "evidence": {
+      "peak_ids": [
+       1,
+       21
+      ],
+      "note": "No 1H signal above 2.38 ppm and no 13C signal in the sp2 range."
+     }
+    },
+    {
+     "group": "ketone",
+     "present": false,
+     "confidence": 0.95,
+     "evidence": {
+      "peak_ids": [
+       21
+      ],
+      "note": "The lowest-field carbon is 81.6 ppm, so there is no carbonyl."
+     }
+    }
+   ],
+   "candidates": [
+    {
+     "rank": 1,
+     "smiles": "CC12CCCC(C)(C)C1CCC34CC(C)C(CC23)C4(C)O",
+     "name": "tetracyclic diterpene tertiary alcohol (5 methyls)",
+     "rationale": "The formula fixes 34 H, so any isomer exceeds the listed integral total of 31. The missing 2 C-H are assumed hidden under the water peaks 7 and 8, and the OH is not observed. This assumption is unverified. All carbons are sp3, so the 4 DoU are rings. 81.6 (21) is a tertiary C-OH whose methyl gives the singlet 15. Methyls 17-20 fit a gem-dimethyl, an angular methyl and a secondary methyl. 20 distinct carbons match the 20 observed signals.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 1,
+       "environment": "bridgehead CH"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 1,
+       "environment": "ring CH"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 2,
+       "environment": "ring CH2"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 1,
+       "environment": "ring CH2 Ha"
+      },
+      {
+       "peak_id": 5,
+       "proton_count": 1,
+       "environment": "CH-CH3"
+      },
+      {
+       "peak_id": 6,
+       "proton_count": 2,
+       "environment": "ring CH2"
+      },
+      {
+       "peak_id": 7,
+       "proton_count": 1,
+       "environment": "ring CH2 under water"
+      },
+      {
+       "peak_id": 8,
+       "proton_count": 1,
+       "environment": "ring CH2 under water"
+      },
+      {
+       "peak_id": 9,
+       "proton_count": 1,
+       "environment": "ring CH2"
+      },
+      {
+       "peak_id": 10,
+       "proton_count": 2,
+       "environment": "ring CH2"
+      },
+      {
+       "peak_id": 11,
+       "proton_count": 1,
+       "environment": "ring CH2"
+      },
+      {
+       "peak_id": 12,
+       "proton_count": 1,
+       "environment": "ring CH2"
+      },
+      {
+       "peak_id": 13,
+       "proton_count": 1,
+       "environment": "ring CH2"
+      },
+      {
+       "peak_id": 14,
+       "proton_count": 1,
+       "environment": "ring CH2"
+      },
+      {
+       "peak_id": 15,
+       "proton_count": 3,
+       "environment": "CH3-C(OH)"
+      },
+      {
+       "peak_id": 16,
+       "proton_count": 1,
+       "environment": "H-5"
+      },
+      {
+       "peak_id": 17,
+       "proton_count": 3,
+       "environment": "secondary CH3"
+      },
+      {
+       "peak_id": 18,
+       "proton_count": 3,
+       "environment": "angular CH3"
+      },
+      {
+       "peak_id": 19,
+       "proton_count": 3,
+       "environment": "gem CH3"
+      },
+      {
+       "peak_id": 20,
+       "proton_count": 3,
+       "environment": "gem CH3"
+      },
+      {
+       "peak_id": 21,
+       "proton_count": 0,
+       "environment": "C-OH"
+      }
+     ],
+     "confidence": 0.2
+    },
+    {
+     "rank": 2,
+     "smiles": "CC12CCCC(C)(C)C1CCC34CC(C)(O)C(CC23)C4C",
+     "name": "regioisomeric tetracyclic diterpenol",
+     "rationale": "Same skeleton as rank 1, with the carbinol moved to the two-carbon bridge. It explains the same signals (15, 17-20, 21). The formula requires 34 H against 31 listed; the 2 H shortfall is attributed to protons under water peaks 7 and 8.",
+     "assignments": [
+      {
+       "peak_id": 7,
+       "proton_count": 1,
+       "environment": "CH2 under water"
+      },
+      {
+       "peak_id": 8,
+       "proton_count": 1,
+       "environment": "CH2 under water"
+      },
+      {
+       "peak_id": 15,
+       "proton_count": 3,
+       "environment": "CH3-C(OH)"
+      },
+      {
+       "peak_id": 17,
+       "proton_count": 3,
+       "environment": "secondary CH3"
+      },
+      {
+       "peak_id": 18,
+       "proton_count": 3,
+       "environment": "angular CH3"
+      },
+      {
+       "peak_id": 19,
+       "proton_count": 3,
+       "environment": "gem CH3"
+      },
+      {
+       "peak_id": 20,
+       "proton_count": 3,
+       "environment": "gem CH3"
+      }
+     ],
+     "confidence": 0.1
+    },
+    {
+     "rank": 3,
+     "smiles": "CC1(C)CCCC2(C)C1CCC13CC(CCC23)C(C)(O)C1",
+     "name": "kauran-16-ol",
+     "rationale": "A known C20H34O tertiary alcohol with C-16 at about 80 ppm (21) and methyl singlet 15. It has only four methyls, so one of the 3H signals 17-20 is unexplained, which ranks it last. The same 2 H shortfall is attributed to the water peaks 7 and 8.",
+     "assignments": [
+      {
+       "peak_id": 7,
+       "proton_count": 1,
+       "environment": "CH2 under water"
+      },
+      {
+       "peak_id": 8,
+       "proton_count": 1,
+       "environment": "CH2 under water"
+      },
+      {
+       "peak_id": 15,
+       "proton_count": 3,
+       "environment": "H3-17"
+      },
+      {
+       "peak_id": 18,
+       "proton_count": 3,
+       "environment": "H3-20"
+      },
+      {
+       "peak_id": 19,
+       "proton_count": 3,
+       "environment": "H3-18"
+      },
+      {
+       "peak_id": 20,
+       "proton_count": 3,
+       "environment": "H3-19"
+      }
+     ],
+     "confidence": 0.05
+    }
+   ],
+   "unexplained_peak_ids": [],
+   "reasoning_summary": "The HRMS formula C20H34O fixes 34 H for every candidate. The listed analyte integrals sum to only 31, so no isomer can meet the checker's lower limit of 32 from the integrals alone. I keep the formula and assume the missing 2 C-H lie under the water peaks 7 and 8, with the OH unobserved; this assumption is not proven. DoU 4 with no sp2 carbons (all 13C below 82 ppm) means four rings. 81.6 ppm (21) is a tertiary carbinol carbon bearing the 1.07 methyl (15). Four further methyls (17-20) favour a 5-methyl tetracyclic diterpenol over kauranol. The exact skeleton is tentative and needs 2D NMR to confirm."
+  },
+  "verified_untrimmed": [
+   {
+    "candidate": {
+     "rank": 1,
+     "smiles": "CC12CCCC(C)(C)C1CCC34CC(C)C(CC23)C4(C)O",
+     "name": "tetracyclic diterpene tertiary alcohol (bridged bicyclo[2.2.1] D-ring, 5 methyls)",
+     "rationale": "All 20 carbons are sp3, so the 4 DoU are four rings. C-O 81.6 (21) has no carbinol H, so it is a tertiary alcohol whose methyl is the 1.07 singlet (15). Four further methyls (17-20) fit a gem-dimethyl, an angular methyl and a secondary methyl. CH and CH2 signals at 1.0-2.4 ppm fit the skeleton. The 2 H missing from the integral total are presumably under the water peaks (7, 8). There are 20 distinct carbons, matching the 20 13C signals.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 1,
+       "environment": "bridgehead CH"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 1,
+       "environment": "ring CH"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 2,
+       "environment": "ring CH2"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 1,
+       "environment": "ring CH2 (Ha)"
+      },
+      {
+       "peak_id": 5,
+       "proton_count": 1,
+       "environment": "CH-CH3"
+      },
+      {
+       "peak_id": 6,
+       "proton_count": 2,
+       "environment": "ring CH2"
+      },
+      {
+       "peak_id": 7,
+       "proton_count": 1,
+       "environment": "ring CH2 (Hb) hidden under water"
+      },
+      {
+       "peak_id": 8,
+       "proton_count": 1,
+       "environment": "ring CH2 hidden under water"
+      },
+      {
+       "peak_id": 9,
+       "proton_count": 1,
+       "environment": "ring CH2"
+      },
+      {
+       "peak_id": 10,
+       "proton_count": 2,
+       "environment": "ring CH2"
+      },
+      {
+       "peak_id": 11,
+       "proton_count": 1,
+       "environment": "ring CH2"
+      },
+      {
+       "peak_id": 12,
+       "proton_count": 1,
+       "environment": "ring CH2"
+      },
+      {
+       "peak_id": 13,
+       "proton_count": 1,
+       "environment": "ring CH2"
+      },
+      {
+       "peak_id": 14,
+       "proton_count": 1,
+       "environment": "ring CH2"
+      },
+      {
+       "peak_id": 15,
+       "proton_count": 3,
+       "environment": "CH3-C(OH)"
+      },
+      {
+       "peak_id": 16,
+       "proton_count": 1,
+       "environment": "H-5 CH"
+      },
+      {
+       "peak_id": 17,
+       "proton_count": 3,
+       "environment": "secondary CH3"
+      },
+      {
+       "peak_id": 18,
+       "proton_count": 3,
+       "environment": "angular CH3"
+      },
+      {
+       "peak_id": 19,
+       "proton_count": 3,
+       "environment": "gem-dimethyl CH3"
+      },
+      {
+       "peak_id": 20,
+       "proton_count": 3,
+       "environment": "gem-dimethyl CH3"
+      },
+      {
+       "peak_id": 21,
+       "proton_count": 0,
+       "environment": "C-OH quaternary"
+      },
+      {
+       "peak_id": 22,
+       "proton_count": 0,
+       "environment": "C-5 CH"
+      },
+      {
+       "peak_id": 40,
+       "proton_count": 0,
+       "environment": "secondary CH3 carbon"
+      }
+     ],
+     "confidence": 0.3
+    },
+    "canonical_smiles": "CC1CC23CCC4C(C)(C)CCCC4(C)C2CC1C3(C)O",
+    "inchikey": "HJAPTMNTZLWCDD-UHFFFAOYSA-N",
+    "formula": "C20H34O",
+    "exact_mass": 290.261,
+    "degree_of_unsaturation": 4,
+    "rules": [
+     {
+      "rule_id": "V01_smiles_valid",
+      "status": "pass",
+      "severity": "hard",
+      "message": "parsed and sanitized; neutral",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V02_formula_match",
+      "status": "pass",
+      "severity": "hard",
+      "message": "C20H34O == C20H34O",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V03_dou_consistency",
+      "status": "pass",
+      "severity": "hard",
+      "message": "structure DoU 4 == formula DoU 4",
+      "evidence": {
+       "structural": 4,
+       "expected": 4.0,
+       "basis": "formula"
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V04_exact_mass",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "no observed exact mass supplied",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V05_proton_accounting",
+      "status": "fail",
+      "severity": "hard",
+      "message": "integrals sum to 31; candidate has 34 H (1 exchangeable), allowed [32, 35]",
+      "evidence": {
+       "candidate_H": 34,
+       "exchangeable_H": 1,
+       "integral_sum": 31.0,
+       "tolerance": 1.0
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V11_distinct_connectivity",
+      "status": "pass",
+      "severity": "info",
+      "message": "merged duplicate connectivity from rank(s) [4]",
+      "evidence": {},
+      "source": null
+     }
+    ],
+    "verifier_score": 0.0,
+    "final_confidence": 0.045,
+    "claims_checked": true,
+    "status": "rejected"
+   },
+   {
+    "candidate": {
+     "rank": 2,
+     "smiles": "CC12CCCC(C)(C)C1CCC34CC(C)(O)C(CC23)C4C",
+     "name": "regioisomeric tetracyclic diterpene tertiary alcohol",
+     "rationale": "Same skeleton as rank 1, with the tertiary carbinol (21 at 81.6; CH3 singlet 15 at 1.07) moved to the two-carbon bridge and the secondary methyl on the one-carbon bridge. It explains the same five methyl signals (15, 17-20) and the 20 carbons equally well.",
+     "assignments": [
+      {
+       "peak_id": 15,
+       "proton_count": 3,
+       "environment": "CH3-C(OH)"
+      },
+      {
+       "peak_id": 17,
+       "proton_count": 3,
+       "environment": "secondary CH3"
+      },
+      {
+       "peak_id": 18,
+       "proton_count": 3,
+       "environment": "angular CH3"
+      },
+      {
+       "peak_id": 19,
+       "proton_count": 3,
+       "environment": "gem-dimethyl CH3"
+      },
+      {
+       "peak_id": 20,
+       "proton_count": 3,
+       "environment": "gem-dimethyl CH3"
+      },
+      {
+       "peak_id": 21,
+       "proton_count": 0,
+       "environment": "C-OH"
+      }
+     ],
+     "confidence": 0.15
+    },
+    "canonical_smiles": "CC1C2CC3C4(C)CCCC(C)(C)C4CCC13CC2(C)O",
+    "inchikey": "NEEUXGBOVHTCGU-UHFFFAOYSA-N",
+    "formula": "C20H34O",
+    "exact_mass": 290.261,
+    "degree_of_unsaturation": 4,
+    "rules": [
+     {
+      "rule_id": "V01_smiles_valid",
+      "status": "pass",
+      "severity": "hard",
+      "message": "parsed and sanitized; neutral",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V02_formula_match",
+      "status": "pass",
+      "severity": "hard",
+      "message": "C20H34O == C20H34O",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V03_dou_consistency",
+      "status": "pass",
+      "severity": "hard",
+      "message": "structure DoU 4 == formula DoU 4",
+      "evidence": {
+       "structural": 4,
+       "expected": 4.0,
+       "basis": "formula"
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V04_exact_mass",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "no observed exact mass supplied",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V05_proton_accounting",
+      "status": "fail",
+      "severity": "hard",
+      "message": "integrals sum to 31; candidate has 34 H (1 exchangeable), allowed [32, 35]",
+      "evidence": {
+       "candidate_H": 34,
+       "exchangeable_H": 1,
+       "integral_sum": 31.0,
+       "tolerance": 1.0
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V11_distinct_connectivity",
+      "status": "pass",
+      "severity": "info",
+      "message": "merged duplicate connectivity from rank(s) [5]",
+      "evidence": {},
+      "source": null
+     }
+    ],
+    "verifier_score": 0.0,
+    "final_confidence": 0.0225,
+    "claims_checked": false,
+    "status": "rejected"
+   },
+   {
+    "candidate": {
+     "rank": 3,
+     "smiles": "CC1(C)CCCC2(C)C1CCC13CC(CCC23)C(C)(O)C1",
+     "name": "kauran-16-ol",
+     "rationale": "A known tetracyclic C20H34O alcohol: C-16 tertiary carbinol (21) bearing a methyl singlet (15), with 20 distinct carbons. However it has only four methyls, so one of the 3H signals (17-20) would be left unexplained. It is therefore ranked lower.",
+     "assignments": [
+      {
+       "peak_id": 15,
+       "proton_count": 3,
+       "environment": "H3-17 on C-16(OH)"
+      },
+      {
+       "peak_id": 18,
+       "proton_count": 3,
+       "environment": "H3-20"
+      },
+      {
+       "peak_id": 19,
+       "proton_count": 3,
+       "environment": "H3-18"
+      },
+      {
+       "peak_id": 20,
+       "proton_count": 3,
+       "environment": "H3-19"
+      },
+      {
+       "peak_id": 21,
+       "proton_count": 0,
+       "environment": "C-16"
+      },
+      {
+       "peak_id": 22,
+       "proton_count": 0,
+       "environment": "C-5"
+      }
+     ],
+     "confidence": 0.1
+    },
+    "canonical_smiles": "CC1(C)CCCC2(C)C1CCC13CC(CCC12)C(C)(O)C3",
+    "inchikey": "FZSRMADKTOBCNT-UHFFFAOYSA-N",
+    "formula": "C20H34O",
+    "exact_mass": 290.261,
+    "degree_of_unsaturation": 4,
+    "rules": [
+     {
+      "rule_id": "V01_smiles_valid",
+      "status": "pass",
+      "severity": "hard",
+      "message": "parsed and sanitized; neutral",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V02_formula_match",
+      "status": "pass",
+      "severity": "hard",
+      "message": "C20H34O == C20H34O",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V03_dou_consistency",
+      "status": "pass",
+      "severity": "hard",
+      "message": "structure DoU 4 == formula DoU 4",
+      "evidence": {
+       "structural": 4,
+       "expected": 4.0,
+       "basis": "formula"
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V04_exact_mass",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "no observed exact mass supplied",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V05_proton_accounting",
+      "status": "fail",
+      "severity": "hard",
+      "message": "integrals sum to 31; candidate has 34 H (1 exchangeable), allowed [32, 35]",
+      "evidence": {
+       "candidate_H": 34,
+       "exchangeable_H": 1,
+       "integral_sum": 31.0,
+       "tolerance": 1.0
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V11_distinct_connectivity",
+      "status": "pass",
+      "severity": "info",
+      "message": "merged duplicate connectivity from rank(s) [6]",
+      "evidence": {},
+      "source": null
+     }
+    ],
+    "verifier_score": 0.0,
+    "final_confidence": 0.015,
+    "claims_checked": false,
+    "status": "rejected"
+   }
+  ],
+  "memory_cases": []
+ },
+ "cost_usd": 0.256722,
+ "llm_calls": 2,
+ "timing_ms": {
+  "prompt": 0,
+  "llm": 100606,
+  "verify": 15,
+  "total": 100626
+ },
+ "warnings": [
+  "no candidate was accepted; one repair round was used"
+ ]
+}

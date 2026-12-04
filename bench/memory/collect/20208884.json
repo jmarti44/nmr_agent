@@ -1,0 +1,25 @@
+{
+ "id": "20208884",
+ "stratum": ">20",
+ "position": 6,
+ "truth": "CCN(CC)CCOC(=O)C1(C2CCCCC2)CCCCC1",
+ "truth_inchikey": "CURUTKGFNZGFSE-UHFFFAOYSA-N",
+ "solvent": null,
+ "formula": "C19H35NO2",
+ "h_integrals_given": false,
+ "collected_on": "2026-11-15",
+ "outcome_config": {
+  "model_id": "claude-opus-5-5",
+  "prompt_version": "2026.11.1+shifts.2026.11.1",
+  "settings_hash": "2bb0d0ca67ec316062df7dc89a03d65e1b83ea75a0f86352c0a7a64abae0178d"
+ },
+ "status": "no_answer",
+ "error": "LLMUnavailable: timeout: the model call timed out",
+ "candidates": [],
+ "trace": {},
+ "cost_usd": 0,
+ "llm_calls": 0,
+ "timing_ms": {},
+ "warnings": [],
+ "request_sha256": "7e004b4c16d20c5f82fc307a6712529482b538fe95d91220bb4c3286e6fe2589"
+}

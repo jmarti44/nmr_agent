@@ -1,0 +1,727 @@
+{
+ "id": "20209123",
+ "stratum": "<=10",
+ "position": 5,
+ "truth": "CCN(CC)CCC(=O)O",
+ "truth_inchikey": "DIOYEFVIHLBWJX-UHFFFAOYSA-N",
+ "solvent": null,
+ "formula": "C7H15NO2",
+ "h_integrals_given": false,
+ "collected_on": "2026-11-15",
+ "outcome_config": {
+  "model_id": "claude-opus-5-5",
+  "prompt_version": "2026.11.1+shifts.2026.11.1",
+  "settings_hash": "2bb0d0ca67ec316062df7dc89a03d65e1b83ea75a0f86352c0a7a64abae0178d"
+ },
+ "status": "solved",
+ "candidates": [
+  {
+   "smiles": "CCN(CC)CCC(=O)O",
+   "model_rank": 1,
+   "status": "accepted",
+   "score": 0.85,
+   "confidence": 0.8425
+  },
+  {
+   "smiles": "CCN(CC)C(C)C(=O)O",
+   "model_rank": 2,
+   "status": "accepted",
+   "score": 0.85,
+   "confidence": 0.7345
+  }
+ ],
+ "trace": {
+  "table": {
+   "peaks": [
+    {
+     "id": 1,
+     "nucleus": "1H",
+     "shift_ppm": 3.22,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 2,
+     "nucleus": "1H",
+     "shift_ppm": 3.08,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 3,
+     "nucleus": "1H",
+     "shift_ppm": 2.83,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 4,
+     "nucleus": "1H",
+     "shift_ppm": 1.22,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 5,
+     "nucleus": "13C",
+     "shift_ppm": 171.3,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 6,
+     "nucleus": "13C",
+     "shift_ppm": 46.2,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 7,
+     "nucleus": "13C",
+     "shift_ppm": 46.1,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 8,
+     "nucleus": "13C",
+     "shift_ppm": 28.2,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 9,
+     "nucleus": "13C",
+     "shift_ppm": 8.3,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    }
+   ],
+   "nucleus_frequencies_mhz": {},
+   "solvent": null,
+   "referencing": "as_supplied",
+   "noise_sigma": {},
+   "integral_normalization": "none",
+   "processing_log": [
+    "integrals not normalised: not every analyte 1H peak has one"
+   ]
+  },
+  "context": {
+   "molecular_formula": "C7H15NO2",
+   "observed_exact_mass": null,
+   "solvent": null,
+   "spectrometer_mhz": null,
+   "starting_material_smiles": null,
+   "d2o_exchange_performed": false,
+   "notes": null
+  },
+  "first": {
+   "formula_inferred": "C7H15NO2",
+   "degree_of_unsaturation": 1,
+   "functional_groups": [
+    {
+     "group": "carboxylic_acid",
+     "present": true,
+     "confidence": 0.8,
+     "evidence": {
+      "peak_ids": [
+       5,
+       3
+      ],
+      "note": "C=O at 171.3 is in the acid range; the CH2 at 2.83 sits alpha to the carbonyl. The COOH proton is unlisted, likely exchanged."
+     }
+    },
+    {
+     "group": "amine_tertiary",
+     "present": true,
+     "confidence": 0.85,
+     "evidence": {
+      "peak_ids": [
+       6,
+       7,
+       1,
+       2
+      ],
+      "note": "Two N-CH2 carbons near 46 ppm and 1H signals at 3.22 and 3.08 fit CH2 groups on a protonated tertiary N."
+     }
+    },
+    {
+     "group": "methyl",
+     "present": true,
+     "confidence": 0.85,
+     "evidence": {
+      "peak_ids": [
+       4,
+       9
+      ],
+      "note": "Equivalent ethyl CH3 groups appear at 1.22 ppm (1H) and 8.3 ppm (13C), typical of N-ethyl on an ammonium."
+     }
+    },
+    {
+     "group": "ester",
+     "present": false,
+     "confidence": 0.7,
+     "evidence": {
+      "peak_ids": [
+       6,
+       7
+      ],
+      "note": "No O-CH carbon at 55-70 ppm, so an alkyl ester is ruled out."
+     }
+    }
+   ],
+   "candidates": [
+    {
+     "rank": 1,
+     "smiles": "CCN(CC)CCC(=O)O",
+     "name": "3-(diethylamino)propanoic acid",
+     "rationale": "DoU 1 is the acid C=O (5). Only 5 C signals for 7 C means two equivalent ethyls: NCH2 at 46.1/46.2 and CH3 at 8.3 (6/7, 9), with 1H at 3.08 (2) and 1.22 (4). The chain N-CH2 is at 3.22 (1). CH2-COOH is at 2.83 (3) and 28.2 (8). The shifts suit a zwitterion or ammonium salt. Five environments match five signals.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 2,
+       "environment": "N-CH2 (chain, beta to COOH)"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 4,
+       "environment": "N(CH2CH3)2"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 2,
+       "environment": "CH2-COOH"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 6,
+       "environment": "N(CH2CH3)2"
+      },
+      {
+       "peak_id": 5,
+       "proton_count": 0,
+       "environment": "COOH"
+      },
+      {
+       "peak_id": 6,
+       "proton_count": 0,
+       "environment": "N-CH2 chain"
+      },
+      {
+       "peak_id": 7,
+       "proton_count": 0,
+       "environment": "N(CH2)2 ethyl"
+      },
+      {
+       "peak_id": 8,
+       "proton_count": 0,
+       "environment": "CH2-COOH"
+      },
+      {
+       "peak_id": 9,
+       "proton_count": 0,
+       "environment": "ethyl CH3"
+      }
+     ],
+     "confidence": 0.8
+    },
+    {
+     "rank": 2,
+     "smiles": "CCN(CC)C(C)C(=O)O",
+     "name": "2-(diethylamino)propanoic acid",
+     "rationale": "This isomer has the same N,N-diethyl acid motif (2, 4, 6/7, 9). However, it needs an N-CH carbon near 60 ppm and a CH3 doublet, neither observed. It also lacks the CH2 alpha to C=O at 28.2 (8), so the fit is poor.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 1,
+       "environment": "N-CH(CH3)COOH"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 4,
+       "environment": "N(CH2CH3)2"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 0,
+       "environment": "unassigned"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 9,
+       "environment": "CH3 groups"
+      }
+     ],
+     "confidence": 0.08
+    }
+   ],
+   "unexplained_peak_ids": [],
+   "reasoning_summary": "The formula C7H15NO2 has DoU 1, which the C=O at 171.3 (5) accounts for. Seven carbons give only five 13C signals, implying two equivalent ethyl groups. N-ethyl on a protonated tertiary amine gives about 46 (CH2) and 8.3 (CH3) (6/7, 9), matching the 1H signals at 3.08 and 1.22. The remaining NCH2CH2COOH chain fits 3.22/46 for N-CH2 and 2.83/28.2 for CH2C=O (1, 3, 8). No O-CH2 carbon is present, which excludes ester isomers. The best fit is 3-(diethylamino)propanoic acid, likely a zwitterion or salt. 1H integrals are not supplied; the assigned counts total 14 H plus the exchangeable COOH."
+  },
+  "repaired": null,
+  "verified_untrimmed": [
+   {
+    "candidate": {
+     "rank": 1,
+     "smiles": "CCN(CC)CCC(=O)O",
+     "name": "3-(diethylamino)propanoic acid",
+     "rationale": "DoU 1 is the acid C=O (5). Only 5 C signals for 7 C means two equivalent ethyls: NCH2 at 46.1/46.2 and CH3 at 8.3 (6/7, 9), with 1H at 3.08 (2) and 1.22 (4). The chain N-CH2 is at 3.22 (1). CH2-COOH is at 2.83 (3) and 28.2 (8). The shifts suit a zwitterion or ammonium salt. Five environments match five signals.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 2,
+       "environment": "N-CH2 (chain, beta to COOH)"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 4,
+       "environment": "N(CH2CH3)2"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 2,
+       "environment": "CH2-COOH"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 6,
+       "environment": "N(CH2CH3)2"
+      },
+      {
+       "peak_id": 5,
+       "proton_count": 0,
+       "environment": "COOH"
+      },
+      {
+       "peak_id": 6,
+       "proton_count": 0,
+       "environment": "N-CH2 chain"
+      },
+      {
+       "peak_id": 7,
+       "proton_count": 0,
+       "environment": "N(CH2)2 ethyl"
+      },
+      {
+       "peak_id": 8,
+       "proton_count": 0,
+       "environment": "CH2-COOH"
+      },
+      {
+       "peak_id": 9,
+       "proton_count": 0,
+       "environment": "ethyl CH3"
+      }
+     ],
+     "confidence": 0.8
+    },
+    "canonical_smiles": "CCN(CC)CCC(=O)O",
+    "inchikey": "DIOYEFVIHLBWJX-UHFFFAOYSA-N",
+    "formula": "C7H15NO2",
+    "exact_mass": 145.1103,
+    "degree_of_unsaturation": 1,
+    "rules": [
+     {
+      "rule_id": "V01_smiles_valid",
+      "status": "pass",
+      "severity": "hard",
+      "message": "parsed and sanitized; neutral",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V02_formula_match",
+      "status": "pass",
+      "severity": "hard",
+      "message": "C7H15NO2 == C7H15NO2",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V03_dou_consistency",
+      "status": "pass",
+      "severity": "hard",
+      "message": "structure DoU 1 == formula DoU 1",
+      "evidence": {
+       "structural": 1,
+       "expected": 1.0,
+       "basis": "formula"
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V04_exact_mass",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "no observed exact mass supplied",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V05_proton_accounting",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "not every analyte 1H peak carries an integral",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V06_c13_environment_count",
+      "status": "pass",
+      "severity": "soft",
+      "message": "5 observed 13C signals vs 5 distinct carbons (allowed 3..6)",
+      "evidence": {
+       "observed": 5,
+       "unique_carbons": 5,
+       "too_many": false,
+       "blocking": false
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V07_h_environment_count",
+      "status": "pass",
+      "severity": "soft",
+      "message": "4 non-exchangeable 1H signals vs 4 distinct H environments (allowed up to +2)",
+      "evidence": {
+       "observed": 4,
+       "environments": 4,
+       "diastereotopic_allowance": 0
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V08_structure_demands_peaks",
+      "status": "warn",
+      "severity": "soft",
+      "message": "carboxylic_acid: no 1H peak in h_carboxylic_acid",
+      "evidence": {
+       "carboxylic_acid": {
+        "1H": {
+         "missing": [
+          "h_carboxylic_acid"
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          5
+         ]
+        }
+       },
+       "amine_tertiary": {
+        "1H": {
+         "peak_ids": [
+          1,
+          2,
+          3
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          6,
+          7,
+          8
+         ]
+        }
+       },
+       "methyl": {
+        "1H": {
+         "peak_ids": [
+          1,
+          2,
+          3,
+          4
+         ]
+        }
+       }
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Process NMR Associates, Table 2 - 13C NMR; Organic Chemistry (OpenStax) \u00a713.11"
+     },
+     {
+      "rule_id": "V09_peaks_explained_by_structure",
+      "status": "pass",
+      "severity": "soft",
+      "message": "every analyte 1H peak falls in a range for an environment present",
+      "evidence": {
+       "unexplained_peak_ids": [],
+       "tainted_evidence_peak_ids": [],
+       "catch_all_peak_ids": []
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Skoog et al., Principles of Instrumental Analysis, 7th ed., ch. 19 (Fig. 19-17 converted tau\u2192delta; Fig. 19-29 visual); NMRShiftDB2 experimental spectra; distributions computed 2026-10-09 by bench/nmrshiftdb2_shift_distributions.py (n and percentiles in its output file)"
+     },
+     {
+      "rule_id": "V10_claimed_groups_consistent",
+      "status": "pass",
+      "severity": "soft",
+      "message": "4 claim(s) consistent with the structure and cited peaks",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V11_distinct_connectivity",
+      "status": "pass",
+      "severity": "info",
+      "message": "distinct connectivity",
+      "evidence": {},
+      "source": null
+     }
+    ],
+    "verifier_score": 0.85,
+    "final_confidence": 0.8425,
+    "claims_checked": true,
+    "status": "accepted"
+   },
+   {
+    "candidate": {
+     "rank": 2,
+     "smiles": "CCN(CC)C(C)C(=O)O",
+     "name": "2-(diethylamino)propanoic acid",
+     "rationale": "This isomer has the same N,N-diethyl acid motif (2, 4, 6/7, 9). However, it needs an N-CH carbon near 60 ppm and a CH3 doublet, neither observed. It also lacks the CH2 alpha to C=O at 28.2 (8), so the fit is poor.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 1,
+       "environment": "N-CH(CH3)COOH"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 4,
+       "environment": "N(CH2CH3)2"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 0,
+       "environment": "unassigned"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 9,
+       "environment": "CH3 groups"
+      }
+     ],
+     "confidence": 0.08
+    },
+    "canonical_smiles": "CCN(CC)C(C)C(=O)O",
+    "inchikey": "YHZCTZGJKHNVQY-UHFFFAOYSA-N",
+    "formula": "C7H15NO2",
+    "exact_mass": 145.1103,
+    "degree_of_unsaturation": 1,
+    "rules": [
+     {
+      "rule_id": "V01_smiles_valid",
+      "status": "pass",
+      "severity": "hard",
+      "message": "parsed and sanitized; neutral",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V02_formula_match",
+      "status": "pass",
+      "severity": "hard",
+      "message": "C7H15NO2 == C7H15NO2",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V03_dou_consistency",
+      "status": "pass",
+      "severity": "hard",
+      "message": "structure DoU 1 == formula DoU 1",
+      "evidence": {
+       "structural": 1,
+       "expected": 1.0,
+       "basis": "formula"
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V04_exact_mass",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "no observed exact mass supplied",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V05_proton_accounting",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "not every analyte 1H peak carries an integral",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V06_c13_environment_count",
+      "status": "pass",
+      "severity": "soft",
+      "message": "5 observed 13C signals vs 5 distinct carbons (allowed 3..6)",
+      "evidence": {
+       "observed": 5,
+       "unique_carbons": 5,
+       "too_many": false,
+       "blocking": false
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V07_h_environment_count",
+      "status": "pass",
+      "severity": "soft",
+      "message": "4 non-exchangeable 1H signals vs 4 distinct H environments (allowed up to +2)",
+      "evidence": {
+       "observed": 4,
+       "environments": 4,
+       "diastereotopic_allowance": 1
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V08_structure_demands_peaks",
+      "status": "warn",
+      "severity": "soft",
+      "message": "carboxylic_acid: no 1H peak in h_carboxylic_acid",
+      "evidence": {
+       "carboxylic_acid": {
+        "1H": {
+         "missing": [
+          "h_carboxylic_acid"
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          5
+         ]
+        }
+       },
+       "amine_tertiary": {
+        "1H": {
+         "peak_ids": [
+          1,
+          2,
+          3
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          6,
+          7,
+          8
+         ]
+        }
+       },
+       "methyl": {
+        "1H": {
+         "peak_ids": [
+          1,
+          2,
+          3,
+          4
+         ]
+        }
+       }
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Process NMR Associates, Table 2 - 13C NMR; Organic Chemistry (OpenStax) \u00a713.11"
+     },
+     {
+      "rule_id": "V09_peaks_explained_by_structure",
+      "status": "pass",
+      "severity": "soft",
+      "message": "every analyte 1H peak falls in a range for an environment present",
+      "evidence": {
+       "unexplained_peak_ids": [],
+       "tainted_evidence_peak_ids": [],
+       "catch_all_peak_ids": []
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Skoog et al., Principles of Instrumental Analysis, 7th ed., ch. 19 (Fig. 19-17 converted tau\u2192delta; Fig. 19-29 visual); NMRShiftDB2 experimental spectra; distributions computed 2026-10-09 by bench/nmrshiftdb2_shift_distributions.py (n and percentiles in its output file)"
+     },
+     {
+      "rule_id": "V10_claimed_groups_consistent",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "the model's claims describe candidate 1, not this one",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V11_distinct_connectivity",
+      "status": "pass",
+      "severity": "info",
+      "message": "distinct connectivity",
+      "evidence": {},
+      "source": null
+     }
+    ],
+    "verifier_score": 0.85,
+    "final_confidence": 0.7345,
+    "claims_checked": false,
+    "status": "accepted"
+   }
+  ],
+  "memory_cases": []
+ },
+ "cost_usd": 0.068147,
+ "llm_calls": 1,
+ "timing_ms": {
+  "prompt": 0,
+  "llm": 32840,
+  "verify": 25,
+  "total": 32877
+ },
+ "warnings": [],
+ "request_sha256": "6b084d2ba693604f3519e9f16b850f65c94637b138c97c173c8fa27b0ca20286"
+}

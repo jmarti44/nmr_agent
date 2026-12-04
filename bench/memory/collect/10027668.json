@@ -1,0 +1,1004 @@
+{
+ "id": "10027668",
+ "stratum": "11-20",
+ "position": 94,
+ "truth": "C=C1C2CCC(C2)C1(C)CC/C=C(\\C)C(=O)O",
+ "truth_inchikey": "PMCPDNGTLRPFQQ-BJMVGYQFSA-N",
+ "solvent": "CDCl3",
+ "formula": "C15H22O2",
+ "h_integrals_given": true,
+ "request_sha256": "6762f16d08db69d4dcae2d029d32b5460624f4cbf978aaa3186f4a0d8640e7f4",
+ "collected_on": "2026-11-16",
+ "outcome_config": {
+  "model_id": "claude-opus-5-5",
+  "prompt_version": "2026.11.1+shifts.2026.11.1",
+  "settings_hash": "2bb0d0ca67ec316062df7dc89a03d65e1b83ea75a0f86352c0a7a64abae0178d"
+ },
+ "status": "solved",
+ "candidates": [
+  {
+   "smiles": "OC(=O)/C(C)=C/CCC1(C)C2CCC(C2)C1=C",
+   "model_rank": 1,
+   "status": "accepted",
+   "score": 0.85,
+   "confidence": 0.8425
+  }
+ ],
+ "trace": {
+  "table": {
+   "peaks": [
+    {
+     "id": 1,
+     "nucleus": "1H",
+     "shift_ppm": 6.88,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": 1.0,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 2,
+     "nucleus": "1H",
+     "shift_ppm": 4.76,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": 1.0,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 3,
+     "nucleus": "1H",
+     "shift_ppm": 4.47,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": 1.0,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 4,
+     "nucleus": "1H",
+     "shift_ppm": 2.68,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": 1.0,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 5,
+     "nucleus": "1H",
+     "shift_ppm": 2.18,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": 2.0,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 6,
+     "nucleus": "1H",
+     "shift_ppm": 2.11,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": 1.0,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 7,
+     "nucleus": "1H",
+     "shift_ppm": 1.84,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": 3.0,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 8,
+     "nucleus": "1H",
+     "shift_ppm": 1.69,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": 1.0,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 9,
+     "nucleus": "1H",
+     "shift_ppm": 1.68,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": 1.0,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 10,
+     "nucleus": "1H",
+     "shift_ppm": 1.66,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": 1.0,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 11,
+     "nucleus": "1H",
+     "shift_ppm": 1.49,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": 1.0,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 12,
+     "nucleus": "1H",
+     "shift_ppm": 1.42,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": 1.0,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 13,
+     "nucleus": "1H",
+     "shift_ppm": 1.32,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": 1.0,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 14,
+     "nucleus": "1H",
+     "shift_ppm": 1.26,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": 1.0,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 15,
+     "nucleus": "1H",
+     "shift_ppm": 1.2,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": 1.0,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 16,
+     "nucleus": "1H",
+     "shift_ppm": 1.06,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": 3.0,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 17,
+     "nucleus": "13C",
+     "shift_ppm": 172.5,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 18,
+     "nucleus": "13C",
+     "shift_ppm": 165.7,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 19,
+     "nucleus": "13C",
+     "shift_ppm": 145.5,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 20,
+     "nucleus": "13C",
+     "shift_ppm": 126.4,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 21,
+     "nucleus": "13C",
+     "shift_ppm": 100.1,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 22,
+     "nucleus": "13C",
+     "shift_ppm": 46.7,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 23,
+     "nucleus": "13C",
+     "shift_ppm": 44.7,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 24,
+     "nucleus": "13C",
+     "shift_ppm": 39.3,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 25,
+     "nucleus": "13C",
+     "shift_ppm": 37.1,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 26,
+     "nucleus": "13C",
+     "shift_ppm": 29.6,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 27,
+     "nucleus": "13C",
+     "shift_ppm": 24.7,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 28,
+     "nucleus": "13C",
+     "shift_ppm": 23.7,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 29,
+     "nucleus": "13C",
+     "shift_ppm": 22.6,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 30,
+     "nucleus": "13C",
+     "shift_ppm": 12.0,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    }
+   ],
+   "nucleus_frequencies_mhz": {},
+   "solvent": "CDCl3",
+   "referencing": "as_supplied",
+   "noise_sigma": {},
+   "integral_normalization": "formula_H",
+   "processing_log": [
+    "integrals sum to 21 and look like proton counts, consistent with H = 22: kept"
+   ]
+  },
+  "context": {
+   "molecular_formula": "C15H22O2",
+   "observed_exact_mass": null,
+   "solvent": "CDCl3",
+   "spectrometer_mhz": null,
+   "starting_material_smiles": null,
+   "d2o_exchange_performed": false,
+   "notes": null
+  },
+  "first": {
+   "formula_inferred": "C15H22O2",
+   "degree_of_unsaturation": 5,
+   "functional_groups": [
+    {
+     "group": "carboxylic_acid",
+     "present": true,
+     "confidence": 0.85,
+     "evidence": {
+      "peak_ids": [
+       17
+      ],
+      "note": "172.5 ppm conjugated acid C=O; the COOH proton is unlisted, consistent with 21 of 22 H observed."
+     }
+    },
+    {
+     "group": "alkene",
+     "present": true,
+     "confidence": 0.9,
+     "evidence": {
+      "peak_ids": [
+       1,
+       19,
+       20,
+       18,
+       21,
+       2,
+       3
+      ],
+      "note": "Trisubstituted enoic CH at 6.88/145.5 and 126.4; camphene-type exomethylene at 165.7/100.1 with =CH2 at 4.76/4.47."
+     }
+    },
+    {
+     "group": "methyl",
+     "present": true,
+     "confidence": 0.9,
+     "evidence": {
+      "peak_ids": [
+       7,
+       16,
+       30
+      ],
+      "note": "Vinyl CH3 at 1.84 (12.0 ppm, E-alpha-methyl) and quaternary C-CH3 at 1.06."
+     }
+    },
+    {
+     "group": "aromatic_ring",
+     "present": false,
+     "confidence": 0.9,
+     "evidence": {
+      "peak_ids": [
+       1,
+       21
+      ],
+      "note": "Only 4 sp2 C besides C=O; 100.1 ppm is an exocyclic =CH2, not aromatic."
+     }
+    }
+   ],
+   "candidates": [
+    {
+     "rank": 1,
+     "smiles": "OC(=O)/C(C)=C/CCC1(C)C2CCC(C2)C1=C",
+     "name": "(E)-beta-santalenic acid",
+     "rationale": "Camphene-like exomethylene on norbornane (18:165.7, 21:100.1; H 2,3). (E)-2-methyl-2-enoic acid (17:172.5, 19:145.5, 20:126.4; H1 6.88, CH3 H7 1.84 / 30:12.0). Quaternary C-CH3 at 1.06 (H16). Bridgehead allylic H at 2.68 (H4) and 2.11 (H6), allylic CH2 at 2.18 (H5); remaining CH2s at 1.2-1.7. 14 C signals for 15 C. H count 21 plus COOH = 22.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 1,
+       "environment": "=CH beta to COOH"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 1,
+       "environment": "exo =CH2 Ha"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 1,
+       "environment": "exo =CH2 Hb"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 1,
+       "environment": "bridgehead CH allylic to exomethylene"
+      },
+      {
+       "peak_id": 5,
+       "proton_count": 2,
+       "environment": "allylic CH2 of side chain"
+      },
+      {
+       "peak_id": 6,
+       "proton_count": 1,
+       "environment": "bridgehead CH next to quaternary C"
+      },
+      {
+       "peak_id": 7,
+       "proton_count": 3,
+       "environment": "vinyl CH3 alpha to COOH"
+      },
+      {
+       "peak_id": 8,
+       "proton_count": 1,
+       "environment": "ring CH2"
+      },
+      {
+       "peak_id": 9,
+       "proton_count": 1,
+       "environment": "ring CH2"
+      },
+      {
+       "peak_id": 10,
+       "proton_count": 1,
+       "environment": "ring CH2"
+      },
+      {
+       "peak_id": 11,
+       "proton_count": 1,
+       "environment": "side chain CH2"
+      },
+      {
+       "peak_id": 12,
+       "proton_count": 1,
+       "environment": "side chain CH2"
+      },
+      {
+       "peak_id": 13,
+       "proton_count": 1,
+       "environment": "ring CH2"
+      },
+      {
+       "peak_id": 14,
+       "proton_count": 1,
+       "environment": "ring CH2"
+      },
+      {
+       "peak_id": 15,
+       "proton_count": 1,
+       "environment": "bridge CH2"
+      },
+      {
+       "peak_id": 16,
+       "proton_count": 3,
+       "environment": "quaternary C-CH3"
+      },
+      {
+       "peak_id": 17,
+       "proton_count": 0,
+       "environment": "COOH"
+      },
+      {
+       "peak_id": 18,
+       "proton_count": 0,
+       "environment": "exocyclic C= quaternary"
+      },
+      {
+       "peak_id": 19,
+       "proton_count": 0,
+       "environment": "=CH beta"
+      },
+      {
+       "peak_id": 20,
+       "proton_count": 0,
+       "environment": "=C(CH3) alpha"
+      },
+      {
+       "peak_id": 21,
+       "proton_count": 0,
+       "environment": "=CH2"
+      },
+      {
+       "peak_id": 22,
+       "proton_count": 0,
+       "environment": "bridgehead CH"
+      },
+      {
+       "peak_id": 23,
+       "proton_count": 0,
+       "environment": "bridgehead CH / quaternary C"
+      },
+      {
+       "peak_id": 24,
+       "proton_count": 0,
+       "environment": "side chain CH2"
+      },
+      {
+       "peak_id": 25,
+       "proton_count": 0,
+       "environment": "bridge CH2"
+      },
+      {
+       "peak_id": 26,
+       "proton_count": 0,
+       "environment": "ring CH2"
+      },
+      {
+       "peak_id": 27,
+       "proton_count": 0,
+       "environment": "ring CH2"
+      },
+      {
+       "peak_id": 28,
+       "proton_count": 0,
+       "environment": "allylic CH2"
+      },
+      {
+       "peak_id": 29,
+       "proton_count": 0,
+       "environment": "C-CH3"
+      },
+      {
+       "peak_id": 30,
+       "proton_count": 0,
+       "environment": "vinyl CH3"
+      }
+     ],
+     "confidence": 0.8
+    }
+   ],
+   "unexplained_peak_ids": [],
+   "reasoning_summary": "Of the 5 DoU, an acid C=O (172.5) and a trisubstituted enoic C=C (145.5/126.4, H 6.88, CH3 1.84/12.0 indicating E) account for two. The 165.7/100.1 pair with =CH2 at 4.76/4.47 is diagnostic of a camphene-type 2-methylenenorbornane, which accounts for one C=C and two rings. Only one saturated methyl (1.06 s-type) remains, matching the beta-santalene skeleton, with its terminal methyl oxidized to COOH: (E)-beta-santalenic acid, C15H22O2. Allylic bridgehead H at 2.68 and 2.11 and an allylic CH2 at 2.18 fit. Observed H total is 21 plus the unlisted COOH proton."
+  },
+  "repaired": null,
+  "verified_untrimmed": [
+   {
+    "candidate": {
+     "rank": 1,
+     "smiles": "OC(=O)/C(C)=C/CCC1(C)C2CCC(C2)C1=C",
+     "name": "(E)-beta-santalenic acid",
+     "rationale": "Camphene-like exomethylene on norbornane (18:165.7, 21:100.1; H 2,3). (E)-2-methyl-2-enoic acid (17:172.5, 19:145.5, 20:126.4; H1 6.88, CH3 H7 1.84 / 30:12.0). Quaternary C-CH3 at 1.06 (H16). Bridgehead allylic H at 2.68 (H4) and 2.11 (H6), allylic CH2 at 2.18 (H5); remaining CH2s at 1.2-1.7. 14 C signals for 15 C. H count 21 plus COOH = 22.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 1,
+       "environment": "=CH beta to COOH"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 1,
+       "environment": "exo =CH2 Ha"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 1,
+       "environment": "exo =CH2 Hb"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 1,
+       "environment": "bridgehead CH allylic to exomethylene"
+      },
+      {
+       "peak_id": 5,
+       "proton_count": 2,
+       "environment": "allylic CH2 of side chain"
+      },
+      {
+       "peak_id": 6,
+       "proton_count": 1,
+       "environment": "bridgehead CH next to quaternary C"
+      },
+      {
+       "peak_id": 7,
+       "proton_count": 3,
+       "environment": "vinyl CH3 alpha to COOH"
+      },
+      {
+       "peak_id": 8,
+       "proton_count": 1,
+       "environment": "ring CH2"
+      },
+      {
+       "peak_id": 9,
+       "proton_count": 1,
+       "environment": "ring CH2"
+      },
+      {
+       "peak_id": 10,
+       "proton_count": 1,
+       "environment": "ring CH2"
+      },
+      {
+       "peak_id": 11,
+       "proton_count": 1,
+       "environment": "side chain CH2"
+      },
+      {
+       "peak_id": 12,
+       "proton_count": 1,
+       "environment": "side chain CH2"
+      },
+      {
+       "peak_id": 13,
+       "proton_count": 1,
+       "environment": "ring CH2"
+      },
+      {
+       "peak_id": 14,
+       "proton_count": 1,
+       "environment": "ring CH2"
+      },
+      {
+       "peak_id": 15,
+       "proton_count": 1,
+       "environment": "bridge CH2"
+      },
+      {
+       "peak_id": 16,
+       "proton_count": 3,
+       "environment": "quaternary C-CH3"
+      },
+      {
+       "peak_id": 17,
+       "proton_count": 0,
+       "environment": "COOH"
+      },
+      {
+       "peak_id": 18,
+       "proton_count": 0,
+       "environment": "exocyclic C= quaternary"
+      },
+      {
+       "peak_id": 19,
+       "proton_count": 0,
+       "environment": "=CH beta"
+      },
+      {
+       "peak_id": 20,
+       "proton_count": 0,
+       "environment": "=C(CH3) alpha"
+      },
+      {
+       "peak_id": 21,
+       "proton_count": 0,
+       "environment": "=CH2"
+      },
+      {
+       "peak_id": 22,
+       "proton_count": 0,
+       "environment": "bridgehead CH"
+      },
+      {
+       "peak_id": 23,
+       "proton_count": 0,
+       "environment": "bridgehead CH / quaternary C"
+      },
+      {
+       "peak_id": 24,
+       "proton_count": 0,
+       "environment": "side chain CH2"
+      },
+      {
+       "peak_id": 25,
+       "proton_count": 0,
+       "environment": "bridge CH2"
+      },
+      {
+       "peak_id": 26,
+       "proton_count": 0,
+       "environment": "ring CH2"
+      },
+      {
+       "peak_id": 27,
+       "proton_count": 0,
+       "environment": "ring CH2"
+      },
+      {
+       "peak_id": 28,
+       "proton_count": 0,
+       "environment": "allylic CH2"
+      },
+      {
+       "peak_id": 29,
+       "proton_count": 0,
+       "environment": "C-CH3"
+      },
+      {
+       "peak_id": 30,
+       "proton_count": 0,
+       "environment": "vinyl CH3"
+      }
+     ],
+     "confidence": 0.8
+    },
+    "canonical_smiles": "C=C1C2CCC(C2)C1(C)CC/C=C(\\C)C(=O)O",
+    "inchikey": "PMCPDNGTLRPFQQ-BJMVGYQFSA-N",
+    "formula": "C15H22O2",
+    "exact_mass": 234.162,
+    "degree_of_unsaturation": 5,
+    "rules": [
+     {
+      "rule_id": "V01_smiles_valid",
+      "status": "pass",
+      "severity": "hard",
+      "message": "parsed and sanitized; neutral",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V02_formula_match",
+      "status": "pass",
+      "severity": "hard",
+      "message": "C15H22O2 == C15H22O2",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V03_dou_consistency",
+      "status": "pass",
+      "severity": "hard",
+      "message": "structure DoU 5 == formula DoU 5",
+      "evidence": {
+       "structural": 5,
+       "expected": 5.0,
+       "basis": "formula"
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V04_exact_mass",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "no observed exact mass supplied",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V05_proton_accounting",
+      "status": "pass",
+      "severity": "hard",
+      "message": "integrals sum to 21; candidate has 22 H",
+      "evidence": {
+       "candidate_H": 22,
+       "exchangeable_H": 1,
+       "integral_sum": 21.0,
+       "tolerance": 1.0
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V06_c13_environment_count",
+      "status": "pass",
+      "severity": "soft",
+      "message": "14 observed 13C signals vs 15 distinct carbons (allowed 13..16)",
+      "evidence": {
+       "observed": 14,
+       "unique_carbons": 15,
+       "too_many": false,
+       "blocking": false
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V07_h_environment_count",
+      "status": "pass",
+      "severity": "soft",
+      "message": "16 non-exchangeable 1H signals vs 11 distinct H environments (allowed up to +2)",
+      "evidence": {
+       "observed": 16,
+       "environments": 11,
+       "diastereotopic_allowance": 6
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V08_structure_demands_peaks",
+      "status": "warn",
+      "severity": "soft",
+      "message": "carboxylic_acid: no 1H peak in h_carboxylic_acid",
+      "evidence": {
+       "carboxylic_acid": {
+        "1H": {
+         "missing": [
+          "h_carboxylic_acid"
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          17,
+          18
+         ]
+        }
+       },
+       "alkene": {
+        "1H": {
+         "peak_ids": [
+          1,
+          2,
+          3
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          19,
+          20,
+          21
+         ]
+        }
+       },
+       "methyl": {
+        "1H": {
+         "peak_ids": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          13,
+          14,
+          15,
+          16
+         ]
+        }
+       }
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Process NMR Associates, Table 2 - 13C NMR; Organic Chemistry (OpenStax) \u00a713.11"
+     },
+     {
+      "rule_id": "V09_peaks_explained_by_structure",
+      "status": "pass",
+      "severity": "soft",
+      "message": "every analyte 1H peak falls in a range for an environment present",
+      "evidence": {
+       "unexplained_peak_ids": [],
+       "tainted_evidence_peak_ids": [],
+       "catch_all_peak_ids": []
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Skoog et al., Principles of Instrumental Analysis, 7th ed., ch. 19 (Fig. 19-17 converted tau\u2192delta; Fig. 19-29 visual); NMRShiftDB2 experimental spectra; distributions computed 2026-10-09 by bench/nmrshiftdb2_shift_distributions.py (n and percentiles in its output file)"
+     },
+     {
+      "rule_id": "V10_claimed_groups_consistent",
+      "status": "pass",
+      "severity": "soft",
+      "message": "4 claim(s) consistent with the structure and cited peaks",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V11_distinct_connectivity",
+      "status": "pass",
+      "severity": "info",
+      "message": "distinct connectivity",
+      "evidence": {},
+      "source": null
+     }
+    ],
+    "verifier_score": 0.85,
+    "final_confidence": 0.8425,
+    "claims_checked": true,
+    "status": "accepted"
+   }
+  ],
+  "memory_cases": []
+ },
+ "cost_usd": 0.082863,
+ "llm_calls": 1,
+ "timing_ms": {
+  "prompt": 0,
+  "llm": 37312,
+  "verify": 10,
+  "total": 37331
+ },
+ "warnings": []
+}

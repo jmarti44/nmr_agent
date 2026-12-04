@@ -1,0 +1,2344 @@
+{
+ "id": "20099224",
+ "stratum": ">20",
+ "position": 276,
+ "truth": "CC#CC#C/C=C1/O[C@@]2(OC=C[C@H]2OC(C)=O)[C@@H](O)[C@@H]1Cl",
+ "truth_inchikey": "OMTKEJWBQVTEHK-ZLGGFXMGSA-N",
+ "solvent": "C6D6",
+ "formula": "C15H13ClO5",
+ "h_integrals_given": true,
+ "request_sha256": "cfdf7688bd82aa75146c7cb1d7c623739c442978e05061e086428bb8de554a03",
+ "collected_on": "2026-11-16",
+ "outcome_config": {
+  "model_id": "claude-opus-5-5",
+  "prompt_version": "2026.11.1+shifts.2026.11.1",
+  "settings_hash": "2bb0d0ca67ec316062df7dc89a03d65e1b83ea75a0f86352c0a7a64abae0178d"
+ },
+ "status": "missed",
+ "candidates": [
+  {
+   "smiles": "CC#CC#CC=C1OC2(C=C1Cl)OC(OC(C)=O)CC2O",
+   "model_rank": 4,
+   "status": "accepted",
+   "score": 1.0,
+   "confidence": 0.88
+  },
+  {
+   "smiles": "CC#CC#CC=C1OC2(C(Cl)=C1)OC(OC(C)=O)CC2O",
+   "model_rank": 5,
+   "status": "accepted",
+   "score": 1.0,
+   "confidence": 0.868
+  },
+  {
+   "smiles": "CC#CC#CC=C1OC2(C(Cl)C1OC(C)=O)OC=CC2O",
+   "model_rank": 1,
+   "status": "flagged",
+   "score": 0.6,
+   "confidence": 0.5625
+  }
+ ],
+ "trace": {
+  "table": {
+   "peaks": [
+    {
+     "id": 1,
+     "nucleus": "1H",
+     "shift_ppm": 5.95,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": 1.0,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 2,
+     "nucleus": "1H",
+     "shift_ppm": 5.75,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": 1.0,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 3,
+     "nucleus": "1H",
+     "shift_ppm": 5.39,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": 1.0,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 4,
+     "nucleus": "1H",
+     "shift_ppm": 4.83,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": 1.0,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 5,
+     "nucleus": "1H",
+     "shift_ppm": 4.73,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": 1.0,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 6,
+     "nucleus": "1H",
+     "shift_ppm": 4.69,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": 1.0,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 7,
+     "nucleus": "1H",
+     "shift_ppm": 1.98,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": 1.0,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 8,
+     "nucleus": "1H",
+     "shift_ppm": 1.72,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": 3.0,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 9,
+     "nucleus": "1H",
+     "shift_ppm": 1.48,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": 3.0,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 10,
+     "nucleus": "13C",
+     "shift_ppm": 170.2,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 11,
+     "nucleus": "13C",
+     "shift_ppm": 164.9,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 12,
+     "nucleus": "13C",
+     "shift_ppm": 147.9,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 13,
+     "nucleus": "13C",
+     "shift_ppm": 110.7,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 14,
+     "nucleus": "13C",
+     "shift_ppm": 101.5,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 15,
+     "nucleus": "13C",
+     "shift_ppm": 87.7,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 16,
+     "nucleus": "13C",
+     "shift_ppm": 82.5,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 17,
+     "nucleus": "13C",
+     "shift_ppm": 81.6,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 18,
+     "nucleus": "13C",
+     "shift_ppm": 81.4,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 19,
+     "nucleus": "13C",
+     "shift_ppm": 75.4,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 20,
+     "nucleus": "13C",
+     "shift_ppm": 68.3,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 21,
+     "nucleus": "13C",
+     "shift_ppm": 65.7,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 22,
+     "nucleus": "13C",
+     "shift_ppm": 57.7,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 23,
+     "nucleus": "13C",
+     "shift_ppm": 19.9,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 24,
+     "nucleus": "13C",
+     "shift_ppm": 4.0,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    }
+   ],
+   "nucleus_frequencies_mhz": {},
+   "solvent": "C6D6",
+   "referencing": "as_supplied",
+   "noise_sigma": {},
+   "integral_normalization": "formula_H",
+   "processing_log": [
+    "integrals sum to 13 and look like proton counts, consistent with H = 13: kept"
+   ]
+  },
+  "context": {
+   "molecular_formula": "C15H13ClO5",
+   "observed_exact_mass": null,
+   "solvent": "C6D6",
+   "spectrometer_mhz": null,
+   "starting_material_smiles": null,
+   "d2o_exchange_performed": false,
+   "notes": null
+  },
+  "first": {
+   "formula_inferred": "C15H13ClO5",
+   "degree_of_unsaturation": 9,
+   "functional_groups": [
+    {
+     "group": "ester",
+     "present": true,
+     "confidence": 0.75,
+     "evidence": {
+      "peak_ids": [
+       10,
+       23,
+       8
+      ],
+      "note": "170.2 C=O, 19.9 CH3 and the 3H singlet-type signal at 1.72 fit an O-acetate."
+     }
+    },
+    {
+     "group": "acetyl",
+     "present": true,
+     "confidence": 0.75,
+     "evidence": {
+      "peak_ids": [
+       8,
+       10,
+       23
+      ],
+      "note": "An acetyl CH3 at 1.72/19.9 ppm is attached to the 170.2 ppm carbonyl."
+     }
+    },
+    {
+     "group": "alkyne_internal",
+     "present": true,
+     "confidence": 0.75,
+     "evidence": {
+      "peak_ids": [
+       9,
+       24,
+       16,
+       17,
+       18,
+       19,
+       20,
+       21,
+       22
+      ],
+      "note": "CH3 at 1.48/4.0 ppm fits CH3-C#C; several quaternary signals at 57-88 ppm fit a conjugated diyne."
+     }
+    },
+    {
+     "group": "alkene",
+     "present": true,
+     "confidence": 0.7,
+     "evidence": {
+      "peak_ids": [
+       11,
+       12,
+       13,
+       14,
+       1,
+       2,
+       3
+      ],
+      "note": "164.9 (O-C=) with an exocyclic =CH, and 147.9/101.5 for an O-CH=CH enol ether."
+     }
+    },
+    {
+     "group": "alkyl_halide",
+     "present": true,
+     "confidence": 0.55,
+     "evidence": {
+      "peak_ids": [
+       22,
+       4
+      ],
+      "note": "The CHCl carbon is near 57.7 ppm, with its proton in the 4.7-4.8 ppm region."
+     }
+    },
+    {
+     "group": "alcohol",
+     "present": true,
+     "confidence": 0.5,
+     "evidence": {
+      "peak_ids": [
+       7
+      ],
+      "note": "The 1H signal at 1.98 is assigned to an exchangeable OH; the formula requires a fifth O."
+     }
+    },
+    {
+     "group": "methyl",
+     "present": true,
+     "confidence": 0.85,
+     "evidence": {
+      "peak_ids": [
+       8,
+       9
+      ],
+      "note": "Two 3H methyl signals."
+     }
+    }
+   ],
+   "candidates": [
+    {
+     "rank": 1,
+     "smiles": "CC#CC#CC=C1OC2(C(Cl)C1OC(C)=O)OC=CC2O",
+     "name": "Chlorinated, acetoxylated, hydroxylated tonghaosu-type 2-(hexa-2,4-diynylidene)-1,6-dioxaspiro[4.4]non-7-ene",
+     "rationale": "A CH3-C#C-C#C unit (9, 24) is conjugated to an exocyclic enol-ether CH (3; C 11 at 164.9). Ring B is a dihydrofuran enol ether: O-CH= at 147.9 and =CH at 101.5 (protons 1, 4); C13 at 110.7 is the spiroketal carbon. CH(OAc) (10, 23, 8), CHCl (C22) and CH(OH) (7 = OH) give 9 DoU with 2 rings. The positions of Cl, OAc and OH are tentative.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 1,
+       "environment": "O-CH= (ring B enol ether)"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 1,
+       "environment": "CH-OAc"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 1,
+       "environment": "exocyclic =CH-C#C"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 1,
+       "environment": "=CH beta of enol ether"
+      },
+      {
+       "peak_id": 5,
+       "proton_count": 1,
+       "environment": "CH-Cl"
+      },
+      {
+       "peak_id": 6,
+       "proton_count": 1,
+       "environment": "CH-OH (allylic)"
+      },
+      {
+       "peak_id": 7,
+       "proton_count": 1,
+       "environment": "OH"
+      },
+      {
+       "peak_id": 8,
+       "proton_count": 3,
+       "environment": "OC(O)CH3"
+      },
+      {
+       "peak_id": 9,
+       "proton_count": 3,
+       "environment": "CH3-C#C"
+      }
+     ],
+     "confidence": 0.35
+    },
+    {
+     "rank": 2,
+     "smiles": "CC#CC#CC=C1OC2(C(O)C1OC(C)=O)OC=CC2Cl",
+     "name": null,
+     "rationale": "Same spiroketal enol-ether diyne skeleton (11, 12, 13, 14, 24). The substituents are rearranged: OH sits on ring A next to the spiro carbon and Cl on the allylic CH of ring B (22 at 57.7). This is equally consistent with protons 1-9.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 1,
+       "environment": "O-CH="
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 1,
+       "environment": "CH-OAc"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 1,
+       "environment": "exocyclic =CH"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 1,
+       "environment": "=CH"
+      },
+      {
+       "peak_id": 5,
+       "proton_count": 1,
+       "environment": "CH-Cl"
+      },
+      {
+       "peak_id": 6,
+       "proton_count": 1,
+       "environment": "CH-OH"
+      },
+      {
+       "peak_id": 7,
+       "proton_count": 1,
+       "environment": "OH"
+      },
+      {
+       "peak_id": 8,
+       "proton_count": 3,
+       "environment": "OAc CH3"
+      },
+      {
+       "peak_id": 9,
+       "proton_count": 3,
+       "environment": "CH3-C#C"
+      }
+     ],
+     "confidence": 0.2
+    },
+    {
+     "rank": 3,
+     "smiles": "CC#CC#CC=C1OC2(C(Cl)C1O)OC=CC2OC(C)=O",
+     "name": null,
+     "rationale": "This variant places a chlorohydrin on ring A and the acetate on the allylic CH of ring B. The skeleton evidence is the same as above (10, 11, 12, 13, 14, 22, 24).",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 1,
+       "environment": "O-CH="
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 1,
+       "environment": "CH-OAc allylic"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 1,
+       "environment": "exocyclic =CH"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 1,
+       "environment": "=CH"
+      },
+      {
+       "peak_id": 5,
+       "proton_count": 1,
+       "environment": "CH-Cl"
+      },
+      {
+       "peak_id": 6,
+       "proton_count": 1,
+       "environment": "CH-OH"
+      },
+      {
+       "peak_id": 7,
+       "proton_count": 1,
+       "environment": "OH"
+      },
+      {
+       "peak_id": 8,
+       "proton_count": 3,
+       "environment": "OAc CH3"
+      },
+      {
+       "peak_id": 9,
+       "proton_count": 3,
+       "environment": "CH3-C#C"
+      }
+     ],
+     "confidence": 0.15
+    }
+   ],
+   "unexplained_peak_ids": [],
+   "reasoning_summary": "The skeleton is a hexadiynylidene spiroketal enol ether (tonghaosu-type) carrying Cl, OAc and OH; the substituent positions are uncertain. Fragments: CH3 at 1.48/4.0 ppm indicates CH3-C#C-C#C. The acetate shows as 1.72/19.9/170.2. The 164.9 quaternary carbon plus an exocyclic =CH (5.39) fit a 2-alkylidene enol ether as in tonghaosu. The 147.9/101.5 pair fits a dihydrofuran O-CH=CH, and 110.7 is the spiroketal carbon. The remaining three ring CH groups carry Cl (C ~57.7), OAc and OH (1.98, exchangeable). Starting from tonghaosu (C13H12O2) and replacing three ring hydrogens with Cl, OAc and OH gives exactly C15H13ClO5. The count of 9 DoU is reached with 2 rings, 2 C=C, 2 C#C and 1 C=O. Fifteen carbons are matched to 15 signals."
+  },
+  "repaired": {
+   "formula_inferred": "C15H13ClO5",
+   "degree_of_unsaturation": 9,
+   "functional_groups": [
+    {
+     "group": "ester",
+     "present": true,
+     "confidence": 0.65,
+     "evidence": {
+      "peak_ids": [
+       10,
+       23,
+       8
+      ],
+      "note": "170.2 C=O, 19.9 CH3 and the 3H signal at 1.72 fit an O-acetate."
+     }
+    },
+    {
+     "group": "acetyl",
+     "present": true,
+     "confidence": 0.65,
+     "evidence": {
+      "peak_ids": [
+       8,
+       10,
+       23
+      ],
+      "note": "An acetyl CH3 at 1.72/19.9 ppm is attached to the 170.2 ppm carbonyl."
+     }
+    },
+    {
+     "group": "alkyne_internal",
+     "present": true,
+     "confidence": 0.7,
+     "evidence": {
+      "peak_ids": [
+       9,
+       24,
+       17,
+       18,
+       21,
+       22
+      ],
+      "note": "CH3-C#C at 1.48/4.0 ppm with diyne carbons between 57 and 82 ppm."
+     }
+    },
+    {
+     "group": "alkene",
+     "present": true,
+     "confidence": 0.6,
+     "evidence": {
+      "peak_ids": [
+       11,
+       12,
+       13,
+       1,
+       3
+      ],
+      "note": "Enol-ether C=C at 164.9 with an exocyclic =CH, plus a chlorinated ring alkene."
+     }
+    },
+    {
+     "group": "aryl_halide",
+     "present": false,
+     "confidence": 0.8,
+     "evidence": {
+      "peak_ids": [
+       12
+      ],
+      "note": "There is no aromatic ring, so the Cl is vinylic rather than aryl."
+     }
+    },
+    {
+     "group": "methyl",
+     "present": true,
+     "confidence": 0.85,
+     "evidence": {
+      "peak_ids": [
+       8,
+       9
+      ],
+      "note": "Two 3H methyl signals."
+     }
+    }
+   ],
+   "candidates": [
+    {
+     "rank": 1,
+     "smiles": "CC#CC#CC=C1OC2(C=C1Cl)OC(OC(C)=O)CC2O",
+     "name": null,
+     "rationale": "A diyne-ylidene spiroketal enol ether (9, 24, 11, 3). Cl sits on a ring alkene carbon (12), which is consistent with the absence of any CHCl proton below 4.2 ppm. The other ring carries an O-CH(OAc)-O acylal (14 at 101.5, 2) and a CH2 plus CH-OH (6, 7). 13 at 110.7 is the spiro carbon. All six of the 4.6-6 ppm protons are on O-bearing or sp2 carbons.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 1,
+       "environment": "ring =CH next to C-Cl"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 1,
+       "environment": "O-CH(OAc)-O acylal"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 1,
+       "environment": "exocyclic =CH-C#C"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 1,
+       "environment": "CH2 Ha"
+      },
+      {
+       "peak_id": 5,
+       "proton_count": 1,
+       "environment": "CH2 Hb"
+      },
+      {
+       "peak_id": 6,
+       "proton_count": 1,
+       "environment": "CH-OH"
+      },
+      {
+       "peak_id": 7,
+       "proton_count": 1,
+       "environment": "OH"
+      },
+      {
+       "peak_id": 8,
+       "proton_count": 3,
+       "environment": "OAc CH3"
+      },
+      {
+       "peak_id": 9,
+       "proton_count": 3,
+       "environment": "CH3-C#C"
+      }
+     ],
+     "confidence": 0.2
+    },
+    {
+     "rank": 2,
+     "smiles": "CC#CC#CC=C1OC2(C(Cl)=C1)OC(OC(C)=O)CC2O",
+     "name": null,
+     "rationale": "Same skeleton (9, 24, 11, 13, 14), but the vinylic Cl is on the alkene carbon next to the spiro centre.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 1,
+       "environment": "ring =CH"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 1,
+       "environment": "acylal CH"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 1,
+       "environment": "exocyclic =CH"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 1,
+       "environment": "CH2"
+      },
+      {
+       "peak_id": 5,
+       "proton_count": 1,
+       "environment": "CH2"
+      },
+      {
+       "peak_id": 6,
+       "proton_count": 1,
+       "environment": "CH-OH"
+      },
+      {
+       "peak_id": 7,
+       "proton_count": 1,
+       "environment": "OH"
+      },
+      {
+       "peak_id": 8,
+       "proton_count": 3,
+       "environment": "OAc CH3"
+      },
+      {
+       "peak_id": 9,
+       "proton_count": 3,
+       "environment": "CH3-C#C"
+      }
+     ],
+     "confidence": 0.12
+    }
+   ],
+   "unexplained_peak_ids": [],
+   "reasoning_summary": "The checker showed that no proton lies in the CHCl (2.2-4.2 ppm) range, so Cl is placed on a vinylic carbon rather than an sp3 CH. The diyne (CH3 at 1.48/4.0 ppm), the acetate (1.72/170.2 ppm) and the exocyclic enol ether (164.9 ppm, H at 5.39) are kept. Other assignments: 101.5 ppm is an O-CH(OAc)-O acylal, 110.7 ppm the spiro carbon, and 1.98 an OH. Both candidates match C15H13ClO5 with 9 DoU. The CH-OH proton still falls above the 3.2-4.5 ppm alpha-oxygen range, so the alcohol may again be flagged. Confidence is low for both candidates."
+  },
+  "verified_untrimmed": [
+   {
+    "candidate": {
+     "rank": 4,
+     "smiles": "CC#CC#CC=C1OC2(C=C1Cl)OC(OC(C)=O)CC2O",
+     "name": null,
+     "rationale": "A diyne-ylidene spiroketal enol ether (9, 24, 11, 3). Cl sits on a ring alkene carbon (12), which is consistent with the absence of any CHCl proton below 4.2 ppm. The other ring carries an O-CH(OAc)-O acylal (14 at 101.5, 2) and a CH2 plus CH-OH (6, 7). 13 at 110.7 is the spiro carbon. All six of the 4.6-6 ppm protons are on O-bearing or sp2 carbons.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 1,
+       "environment": "ring =CH next to C-Cl"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 1,
+       "environment": "O-CH(OAc)-O acylal"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 1,
+       "environment": "exocyclic =CH-C#C"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 1,
+       "environment": "CH2 Ha"
+      },
+      {
+       "peak_id": 5,
+       "proton_count": 1,
+       "environment": "CH2 Hb"
+      },
+      {
+       "peak_id": 6,
+       "proton_count": 1,
+       "environment": "CH-OH"
+      },
+      {
+       "peak_id": 7,
+       "proton_count": 1,
+       "environment": "OH"
+      },
+      {
+       "peak_id": 8,
+       "proton_count": 3,
+       "environment": "OAc CH3"
+      },
+      {
+       "peak_id": 9,
+       "proton_count": 3,
+       "environment": "CH3-C#C"
+      }
+     ],
+     "confidence": 0.2
+    },
+    "canonical_smiles": "CC#CC#CC=C1OC2(C=C1Cl)OC(OC(C)=O)CC2O",
+    "inchikey": "DOROLWRVCALKDH-UHFFFAOYSA-N",
+    "formula": "C15H13ClO5",
+    "exact_mass": 308.0452,
+    "degree_of_unsaturation": 9,
+    "rules": [
+     {
+      "rule_id": "V01_smiles_valid",
+      "status": "pass",
+      "severity": "hard",
+      "message": "parsed and sanitized; neutral",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V02_formula_match",
+      "status": "pass",
+      "severity": "hard",
+      "message": "C15H13ClO5 == C15H13ClO5",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V03_dou_consistency",
+      "status": "pass",
+      "severity": "hard",
+      "message": "structure DoU 9 == formula DoU 9",
+      "evidence": {
+       "structural": 9,
+       "expected": 9.0,
+       "basis": "formula"
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V04_exact_mass",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "no observed exact mass supplied",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V05_proton_accounting",
+      "status": "pass",
+      "severity": "hard",
+      "message": "integrals sum to 13; candidate has 13 H",
+      "evidence": {
+       "candidate_H": 13,
+       "exchangeable_H": 1,
+       "integral_sum": 13.0,
+       "tolerance": 1.0
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V06_c13_environment_count",
+      "status": "pass",
+      "severity": "soft",
+      "message": "15 observed 13C signals vs 15 distinct carbons (allowed 13..16)",
+      "evidence": {
+       "observed": 15,
+       "unique_carbons": 15,
+       "too_many": false,
+       "blocking": false
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V07_h_environment_count",
+      "status": "pass",
+      "severity": "soft",
+      "message": "9 non-exchangeable 1H signals vs 7 distinct H environments (allowed up to +2)",
+      "evidence": {
+       "observed": 9,
+       "environments": 7,
+       "diastereotopic_allowance": 1
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V08_structure_demands_peaks",
+      "status": "pass",
+      "severity": "soft",
+      "message": "required evidence present for 7 matched group(s)",
+      "evidence": {
+       "ester": {
+        "1H": {
+         "peak_ids": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          10,
+          11
+         ]
+        }
+       },
+       "alcohol": {
+        "1H": {
+         "peak_ids": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22
+         ]
+        }
+       },
+       "ether": {
+        "1H": {
+         "peak_ids": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22
+         ]
+        }
+       },
+       "alkene": {
+        "1H": {
+         "peak_ids": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          12,
+          13,
+          14
+         ]
+        }
+       },
+       "alkyne_internal": {
+        "13C": {
+         "peak_ids": [
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21
+         ]
+        }
+       },
+       "methyl": {
+        "1H": {
+         "peak_ids": [
+          7,
+          8
+         ]
+        }
+       },
+       "acetyl": {
+        "1H": {
+         "peak_ids": [
+          7
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          10,
+          11
+         ]
+        }
+       }
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Process NMR Associates, Table 2 - 13C NMR; Organic Chemistry (OpenStax) \u00a713.11"
+     },
+     {
+      "rule_id": "V09_peaks_explained_by_structure",
+      "status": "pass",
+      "severity": "soft",
+      "message": "every analyte 1H peak falls in a range for an environment present",
+      "evidence": {
+       "unexplained_peak_ids": [],
+       "tainted_evidence_peak_ids": [],
+       "catch_all_peak_ids": []
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Skoog et al., Principles of Instrumental Analysis, 7th ed., ch. 19 (Fig. 19-17 converted tau\u2192delta; Fig. 19-29 visual); NMRShiftDB2 experimental spectra; distributions computed 2026-10-09 by bench/nmrshiftdb2_shift_distributions.py (n and percentiles in its output file)"
+     },
+     {
+      "rule_id": "V10_claimed_groups_consistent",
+      "status": "pass",
+      "severity": "soft",
+      "message": "6 claim(s) consistent with the structure and cited peaks",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V11_distinct_connectivity",
+      "status": "pass",
+      "severity": "info",
+      "message": "distinct connectivity",
+      "evidence": {},
+      "source": null
+     }
+    ],
+    "verifier_score": 1.0,
+    "final_confidence": 0.88,
+    "claims_checked": true,
+    "status": "accepted"
+   },
+   {
+    "candidate": {
+     "rank": 5,
+     "smiles": "CC#CC#CC=C1OC2(C(Cl)=C1)OC(OC(C)=O)CC2O",
+     "name": null,
+     "rationale": "Same skeleton (9, 24, 11, 13, 14), but the vinylic Cl is on the alkene carbon next to the spiro centre.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 1,
+       "environment": "ring =CH"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 1,
+       "environment": "acylal CH"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 1,
+       "environment": "exocyclic =CH"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 1,
+       "environment": "CH2"
+      },
+      {
+       "peak_id": 5,
+       "proton_count": 1,
+       "environment": "CH2"
+      },
+      {
+       "peak_id": 6,
+       "proton_count": 1,
+       "environment": "CH-OH"
+      },
+      {
+       "peak_id": 7,
+       "proton_count": 1,
+       "environment": "OH"
+      },
+      {
+       "peak_id": 8,
+       "proton_count": 3,
+       "environment": "OAc CH3"
+      },
+      {
+       "peak_id": 9,
+       "proton_count": 3,
+       "environment": "CH3-C#C"
+      }
+     ],
+     "confidence": 0.12
+    },
+    "canonical_smiles": "CC#CC#CC=C1C=C(Cl)C2(O1)OC(OC(C)=O)CC2O",
+    "inchikey": "IFSHJMCLIFJEEZ-UHFFFAOYSA-N",
+    "formula": "C15H13ClO5",
+    "exact_mass": 308.0452,
+    "degree_of_unsaturation": 9,
+    "rules": [
+     {
+      "rule_id": "V01_smiles_valid",
+      "status": "pass",
+      "severity": "hard",
+      "message": "parsed and sanitized; neutral",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V02_formula_match",
+      "status": "pass",
+      "severity": "hard",
+      "message": "C15H13ClO5 == C15H13ClO5",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V03_dou_consistency",
+      "status": "pass",
+      "severity": "hard",
+      "message": "structure DoU 9 == formula DoU 9",
+      "evidence": {
+       "structural": 9,
+       "expected": 9.0,
+       "basis": "formula"
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V04_exact_mass",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "no observed exact mass supplied",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V05_proton_accounting",
+      "status": "pass",
+      "severity": "hard",
+      "message": "integrals sum to 13; candidate has 13 H",
+      "evidence": {
+       "candidate_H": 13,
+       "exchangeable_H": 1,
+       "integral_sum": 13.0,
+       "tolerance": 1.0
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V06_c13_environment_count",
+      "status": "pass",
+      "severity": "soft",
+      "message": "15 observed 13C signals vs 15 distinct carbons (allowed 13..16)",
+      "evidence": {
+       "observed": 15,
+       "unique_carbons": 15,
+       "too_many": false,
+       "blocking": false
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V07_h_environment_count",
+      "status": "pass",
+      "severity": "soft",
+      "message": "9 non-exchangeable 1H signals vs 7 distinct H environments (allowed up to +2)",
+      "evidence": {
+       "observed": 9,
+       "environments": 7,
+       "diastereotopic_allowance": 1
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V08_structure_demands_peaks",
+      "status": "pass",
+      "severity": "soft",
+      "message": "required evidence present for 7 matched group(s)",
+      "evidence": {
+       "ester": {
+        "1H": {
+         "peak_ids": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          10,
+          11
+         ]
+        }
+       },
+       "alcohol": {
+        "1H": {
+         "peak_ids": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22
+         ]
+        }
+       },
+       "ether": {
+        "1H": {
+         "peak_ids": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22
+         ]
+        }
+       },
+       "alkene": {
+        "1H": {
+         "peak_ids": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          12,
+          13,
+          14
+         ]
+        }
+       },
+       "alkyne_internal": {
+        "13C": {
+         "peak_ids": [
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21
+         ]
+        }
+       },
+       "methyl": {
+        "1H": {
+         "peak_ids": [
+          7,
+          8
+         ]
+        }
+       },
+       "acetyl": {
+        "1H": {
+         "peak_ids": [
+          7
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          10,
+          11
+         ]
+        }
+       }
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Process NMR Associates, Table 2 - 13C NMR; Organic Chemistry (OpenStax) \u00a713.11"
+     },
+     {
+      "rule_id": "V09_peaks_explained_by_structure",
+      "status": "pass",
+      "severity": "soft",
+      "message": "every analyte 1H peak falls in a range for an environment present",
+      "evidence": {
+       "unexplained_peak_ids": [],
+       "tainted_evidence_peak_ids": [],
+       "catch_all_peak_ids": []
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Skoog et al., Principles of Instrumental Analysis, 7th ed., ch. 19 (Fig. 19-17 converted tau\u2192delta; Fig. 19-29 visual); NMRShiftDB2 experimental spectra; distributions computed 2026-10-09 by bench/nmrshiftdb2_shift_distributions.py (n and percentiles in its output file)"
+     },
+     {
+      "rule_id": "V10_claimed_groups_consistent",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "the model's claims describe candidate 4, not this one",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V11_distinct_connectivity",
+      "status": "pass",
+      "severity": "info",
+      "message": "distinct connectivity",
+      "evidence": {},
+      "source": null
+     }
+    ],
+    "verifier_score": 1.0,
+    "final_confidence": 0.868,
+    "claims_checked": false,
+    "status": "accepted"
+   },
+   {
+    "candidate": {
+     "rank": 1,
+     "smiles": "CC#CC#CC=C1OC2(C(Cl)C1OC(C)=O)OC=CC2O",
+     "name": "Chlorinated, acetoxylated, hydroxylated tonghaosu-type 2-(hexa-2,4-diynylidene)-1,6-dioxaspiro[4.4]non-7-ene",
+     "rationale": "A CH3-C#C-C#C unit (9, 24) is conjugated to an exocyclic enol-ether CH (3; C 11 at 164.9). Ring B is a dihydrofuran enol ether: O-CH= at 147.9 and =CH at 101.5 (protons 1, 4); C13 at 110.7 is the spiroketal carbon. CH(OAc) (10, 23, 8), CHCl (C22) and CH(OH) (7 = OH) give 9 DoU with 2 rings. The positions of Cl, OAc and OH are tentative.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 1,
+       "environment": "O-CH= (ring B enol ether)"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 1,
+       "environment": "CH-OAc"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 1,
+       "environment": "exocyclic =CH-C#C"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 1,
+       "environment": "=CH beta of enol ether"
+      },
+      {
+       "peak_id": 5,
+       "proton_count": 1,
+       "environment": "CH-Cl"
+      },
+      {
+       "peak_id": 6,
+       "proton_count": 1,
+       "environment": "CH-OH (allylic)"
+      },
+      {
+       "peak_id": 7,
+       "proton_count": 1,
+       "environment": "OH"
+      },
+      {
+       "peak_id": 8,
+       "proton_count": 3,
+       "environment": "OC(O)CH3"
+      },
+      {
+       "peak_id": 9,
+       "proton_count": 3,
+       "environment": "CH3-C#C"
+      }
+     ],
+     "confidence": 0.35
+    },
+    "canonical_smiles": "CC#CC#CC=C1OC2(OC=CC2O)C(Cl)C1OC(C)=O",
+    "inchikey": "SIIONUWIIYDABO-UHFFFAOYSA-N",
+    "formula": "C15H13ClO5",
+    "exact_mass": 308.0452,
+    "degree_of_unsaturation": 9,
+    "rules": [
+     {
+      "rule_id": "V01_smiles_valid",
+      "status": "pass",
+      "severity": "hard",
+      "message": "parsed and sanitized; neutral",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V02_formula_match",
+      "status": "pass",
+      "severity": "hard",
+      "message": "C15H13ClO5 == C15H13ClO5",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V03_dou_consistency",
+      "status": "pass",
+      "severity": "hard",
+      "message": "structure DoU 9 == formula DoU 9",
+      "evidence": {
+       "structural": 9,
+       "expected": 9.0,
+       "basis": "formula"
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V04_exact_mass",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "no observed exact mass supplied",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V05_proton_accounting",
+      "status": "pass",
+      "severity": "hard",
+      "message": "integrals sum to 13; candidate has 13 H",
+      "evidence": {
+       "candidate_H": 13,
+       "exchangeable_H": 1,
+       "integral_sum": 13.0,
+       "tolerance": 1.0
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V06_c13_environment_count",
+      "status": "pass",
+      "severity": "soft",
+      "message": "15 observed 13C signals vs 15 distinct carbons (allowed 13..16)",
+      "evidence": {
+       "observed": 15,
+       "unique_carbons": 15,
+       "too_many": false,
+       "blocking": false
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V07_h_environment_count",
+      "status": "pass",
+      "severity": "soft",
+      "message": "9 non-exchangeable 1H signals vs 8 distinct H environments (allowed up to +2)",
+      "evidence": {
+       "observed": 9,
+       "environments": 8,
+       "diastereotopic_allowance": 0
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V08_structure_demands_peaks",
+      "status": "fail",
+      "severity": "soft",
+      "message": "alkyl_halide: no 1H peak in h_alpha_halide",
+      "evidence": {
+       "ester": {
+        "1H": {
+         "peak_ids": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          10,
+          11
+         ]
+        }
+       },
+       "alcohol": {
+        "1H": {
+         "peak_ids": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22
+         ]
+        }
+       },
+       "alkene": {
+        "1H": {
+         "peak_ids": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          12,
+          13,
+          14
+         ]
+        }
+       },
+       "alkyne_internal": {
+        "13C": {
+         "peak_ids": [
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21
+         ]
+        }
+       },
+       "alkyl_halide": {
+        "1H": {
+         "missing": [
+          "h_alpha_halide"
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          19,
+          20,
+          21,
+          22,
+          23
+         ]
+        }
+       },
+       "methyl": {
+        "1H": {
+         "peak_ids": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+         ]
+        }
+       },
+       "acetyl": {
+        "1H": {
+         "peak_ids": [
+          7
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          10,
+          11
+         ]
+        }
+       }
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Process NMR Associates, Table 2 - 13C NMR; Organic Chemistry (OpenStax) \u00a713.11"
+     },
+     {
+      "rule_id": "V09_peaks_explained_by_structure",
+      "status": "pass",
+      "severity": "soft",
+      "message": "every analyte 1H peak falls in a range for an environment present",
+      "evidence": {
+       "unexplained_peak_ids": [],
+       "tainted_evidence_peak_ids": [],
+       "catch_all_peak_ids": []
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Skoog et al., Principles of Instrumental Analysis, 7th ed., ch. 19 (Fig. 19-17 converted tau\u2192delta; Fig. 19-29 visual); NMRShiftDB2 experimental spectra; distributions computed 2026-10-09 by bench/nmrshiftdb2_shift_distributions.py (n and percentiles in its output file)"
+     },
+     {
+      "rule_id": "V10_claimed_groups_consistent",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "the model's claims describe candidate 4, not this one",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V11_distinct_connectivity",
+      "status": "pass",
+      "severity": "info",
+      "message": "distinct connectivity",
+      "evidence": {},
+      "source": null
+     }
+    ],
+    "verifier_score": 0.6,
+    "final_confidence": 0.5625,
+    "claims_checked": false,
+    "status": "flagged"
+   },
+   {
+    "candidate": {
+     "rank": 2,
+     "smiles": "CC#CC#CC=C1OC2(C(O)C1OC(C)=O)OC=CC2Cl",
+     "name": null,
+     "rationale": "Same spiroketal enol-ether diyne skeleton (11, 12, 13, 14, 24). The substituents are rearranged: OH sits on ring A next to the spiro carbon and Cl on the allylic CH of ring B (22 at 57.7). This is equally consistent with protons 1-9.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 1,
+       "environment": "O-CH="
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 1,
+       "environment": "CH-OAc"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 1,
+       "environment": "exocyclic =CH"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 1,
+       "environment": "=CH"
+      },
+      {
+       "peak_id": 5,
+       "proton_count": 1,
+       "environment": "CH-Cl"
+      },
+      {
+       "peak_id": 6,
+       "proton_count": 1,
+       "environment": "CH-OH"
+      },
+      {
+       "peak_id": 7,
+       "proton_count": 1,
+       "environment": "OH"
+      },
+      {
+       "peak_id": 8,
+       "proton_count": 3,
+       "environment": "OAc CH3"
+      },
+      {
+       "peak_id": 9,
+       "proton_count": 3,
+       "environment": "CH3-C#C"
+      }
+     ],
+     "confidence": 0.2
+    },
+    "canonical_smiles": "CC#CC#CC=C1OC2(OC=CC2Cl)C(O)C1OC(C)=O",
+    "inchikey": "PVASPKBOCCQVPM-UHFFFAOYSA-N",
+    "formula": "C15H13ClO5",
+    "exact_mass": 308.0452,
+    "degree_of_unsaturation": 9,
+    "rules": [
+     {
+      "rule_id": "V01_smiles_valid",
+      "status": "pass",
+      "severity": "hard",
+      "message": "parsed and sanitized; neutral",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V02_formula_match",
+      "status": "pass",
+      "severity": "hard",
+      "message": "C15H13ClO5 == C15H13ClO5",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V03_dou_consistency",
+      "status": "pass",
+      "severity": "hard",
+      "message": "structure DoU 9 == formula DoU 9",
+      "evidence": {
+       "structural": 9,
+       "expected": 9.0,
+       "basis": "formula"
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V04_exact_mass",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "no observed exact mass supplied",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V05_proton_accounting",
+      "status": "pass",
+      "severity": "hard",
+      "message": "integrals sum to 13; candidate has 13 H",
+      "evidence": {
+       "candidate_H": 13,
+       "exchangeable_H": 1,
+       "integral_sum": 13.0,
+       "tolerance": 1.0
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V06_c13_environment_count",
+      "status": "pass",
+      "severity": "soft",
+      "message": "15 observed 13C signals vs 15 distinct carbons (allowed 13..16)",
+      "evidence": {
+       "observed": 15,
+       "unique_carbons": 15,
+       "too_many": false,
+       "blocking": false
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V07_h_environment_count",
+      "status": "pass",
+      "severity": "soft",
+      "message": "9 non-exchangeable 1H signals vs 8 distinct H environments (allowed up to +2)",
+      "evidence": {
+       "observed": 9,
+       "environments": 8,
+       "diastereotopic_allowance": 0
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V08_structure_demands_peaks",
+      "status": "fail",
+      "severity": "soft",
+      "message": "alcohol: no 1H peak in h_alpha_oxygen",
+      "evidence": {
+       "ester": {
+        "1H": {
+         "peak_ids": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          10,
+          11
+         ]
+        }
+       },
+       "alcohol": {
+        "1H": {
+         "missing": [
+          "h_alpha_oxygen"
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22
+         ]
+        }
+       },
+       "alkene": {
+        "1H": {
+         "peak_ids": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          12,
+          13,
+          14
+         ]
+        }
+       },
+       "alkyne_internal": {
+        "13C": {
+         "peak_ids": [
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21
+         ]
+        }
+       },
+       "alkyl_halide": {
+        "1H": {
+         "peak_ids": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          19,
+          20,
+          21,
+          22,
+          23
+         ]
+        }
+       },
+       "methyl": {
+        "1H": {
+         "peak_ids": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+         ]
+        }
+       },
+       "acetyl": {
+        "1H": {
+         "peak_ids": [
+          7
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          10,
+          11
+         ]
+        }
+       }
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Process NMR Associates, Table 2 - 13C NMR; Organic Chemistry (OpenStax) \u00a713.11"
+     },
+     {
+      "rule_id": "V09_peaks_explained_by_structure",
+      "status": "pass",
+      "severity": "soft",
+      "message": "every analyte 1H peak falls in a range for an environment present",
+      "evidence": {
+       "unexplained_peak_ids": [],
+       "tainted_evidence_peak_ids": [],
+       "catch_all_peak_ids": []
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Skoog et al., Principles of Instrumental Analysis, 7th ed., ch. 19 (Fig. 19-17 converted tau\u2192delta; Fig. 19-29 visual); NMRShiftDB2 experimental spectra; distributions computed 2026-10-09 by bench/nmrshiftdb2_shift_distributions.py (n and percentiles in its output file)"
+     },
+     {
+      "rule_id": "V10_claimed_groups_consistent",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "the model's claims describe candidate 4, not this one",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V11_distinct_connectivity",
+      "status": "pass",
+      "severity": "info",
+      "message": "distinct connectivity",
+      "evidence": {},
+      "source": null
+     }
+    ],
+    "verifier_score": 0.6,
+    "final_confidence": 0.54,
+    "claims_checked": false,
+    "status": "flagged"
+   },
+   {
+    "candidate": {
+     "rank": 3,
+     "smiles": "CC#CC#CC=C1OC2(C(Cl)C1O)OC=CC2OC(C)=O",
+     "name": null,
+     "rationale": "This variant places a chlorohydrin on ring A and the acetate on the allylic CH of ring B. The skeleton evidence is the same as above (10, 11, 12, 13, 14, 22, 24).",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 1,
+       "environment": "O-CH="
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 1,
+       "environment": "CH-OAc allylic"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 1,
+       "environment": "exocyclic =CH"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 1,
+       "environment": "=CH"
+      },
+      {
+       "peak_id": 5,
+       "proton_count": 1,
+       "environment": "CH-Cl"
+      },
+      {
+       "peak_id": 6,
+       "proton_count": 1,
+       "environment": "CH-OH"
+      },
+      {
+       "peak_id": 7,
+       "proton_count": 1,
+       "environment": "OH"
+      },
+      {
+       "peak_id": 8,
+       "proton_count": 3,
+       "environment": "OAc CH3"
+      },
+      {
+       "peak_id": 9,
+       "proton_count": 3,
+       "environment": "CH3-C#C"
+      }
+     ],
+     "confidence": 0.15
+    },
+    "canonical_smiles": "CC#CC#CC=C1OC2(OC=CC2OC(C)=O)C(Cl)C1O",
+    "inchikey": "GJXVMCQCLNLKIL-UHFFFAOYSA-N",
+    "formula": "C15H13ClO5",
+    "exact_mass": 308.0452,
+    "degree_of_unsaturation": 9,
+    "rules": [
+     {
+      "rule_id": "V01_smiles_valid",
+      "status": "pass",
+      "severity": "hard",
+      "message": "parsed and sanitized; neutral",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V02_formula_match",
+      "status": "pass",
+      "severity": "hard",
+      "message": "C15H13ClO5 == C15H13ClO5",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V03_dou_consistency",
+      "status": "pass",
+      "severity": "hard",
+      "message": "structure DoU 9 == formula DoU 9",
+      "evidence": {
+       "structural": 9,
+       "expected": 9.0,
+       "basis": "formula"
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V04_exact_mass",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "no observed exact mass supplied",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V05_proton_accounting",
+      "status": "pass",
+      "severity": "hard",
+      "message": "integrals sum to 13; candidate has 13 H",
+      "evidence": {
+       "candidate_H": 13,
+       "exchangeable_H": 1,
+       "integral_sum": 13.0,
+       "tolerance": 1.0
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V06_c13_environment_count",
+      "status": "pass",
+      "severity": "soft",
+      "message": "15 observed 13C signals vs 15 distinct carbons (allowed 13..16)",
+      "evidence": {
+       "observed": 15,
+       "unique_carbons": 15,
+       "too_many": false,
+       "blocking": false
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V07_h_environment_count",
+      "status": "pass",
+      "severity": "soft",
+      "message": "9 non-exchangeable 1H signals vs 8 distinct H environments (allowed up to +2)",
+      "evidence": {
+       "observed": 9,
+       "environments": 8,
+       "diastereotopic_allowance": 0
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V08_structure_demands_peaks",
+      "status": "fail",
+      "severity": "soft",
+      "message": "alkyl_halide: no 1H peak in h_alpha_halide",
+      "evidence": {
+       "ester": {
+        "1H": {
+         "peak_ids": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          10,
+          11
+         ]
+        }
+       },
+       "alcohol": {
+        "1H": {
+         "peak_ids": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22
+         ]
+        }
+       },
+       "alkene": {
+        "1H": {
+         "peak_ids": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          12,
+          13,
+          14
+         ]
+        }
+       },
+       "alkyne_internal": {
+        "13C": {
+         "peak_ids": [
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21
+         ]
+        }
+       },
+       "alkyl_halide": {
+        "1H": {
+         "missing": [
+          "h_alpha_halide"
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          19,
+          20,
+          21,
+          22,
+          23
+         ]
+        }
+       },
+       "methyl": {
+        "1H": {
+         "peak_ids": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+         ]
+        }
+       },
+       "acetyl": {
+        "1H": {
+         "peak_ids": [
+          7
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          10,
+          11
+         ]
+        }
+       }
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Process NMR Associates, Table 2 - 13C NMR; Organic Chemistry (OpenStax) \u00a713.11"
+     },
+     {
+      "rule_id": "V09_peaks_explained_by_structure",
+      "status": "pass",
+      "severity": "soft",
+      "message": "every analyte 1H peak falls in a range for an environment present",
+      "evidence": {
+       "unexplained_peak_ids": [],
+       "tainted_evidence_peak_ids": [],
+       "catch_all_peak_ids": []
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Skoog et al., Principles of Instrumental Analysis, 7th ed., ch. 19 (Fig. 19-17 converted tau\u2192delta; Fig. 19-29 visual); NMRShiftDB2 experimental spectra; distributions computed 2026-10-09 by bench/nmrshiftdb2_shift_distributions.py (n and percentiles in its output file)"
+     },
+     {
+      "rule_id": "V10_claimed_groups_consistent",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "the model's claims describe candidate 4, not this one",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V11_distinct_connectivity",
+      "status": "pass",
+      "severity": "info",
+      "message": "distinct connectivity",
+      "evidence": {},
+      "source": null
+     }
+    ],
+    "verifier_score": 0.6,
+    "final_confidence": 0.5325,
+    "claims_checked": false,
+    "status": "flagged"
+   }
+  ],
+  "memory_cases": []
+ },
+ "cost_usd": 0.364914,
+ "llm_calls": 2,
+ "timing_ms": {
+  "prompt": 0,
+  "llm": 151974,
+  "verify": 85,
+  "total": 152083
+ },
+ "warnings": [
+  "no candidate was accepted; one repair round was used"
+ ]
+}

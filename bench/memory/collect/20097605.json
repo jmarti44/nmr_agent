@@ -1,0 +1,1010 @@
+{
+ "id": "20097605",
+ "stratum": "<=10",
+ "position": 25,
+ "truth": "NC(=O)Cc1ccccc1",
+ "truth_inchikey": "LSBDFXRDZJMBSC-UHFFFAOYSA-N",
+ "solvent": null,
+ "formula": "C8H9NO",
+ "h_integrals_given": false,
+ "collected_on": "2026-11-15",
+ "outcome_config": {
+  "model_id": "claude-opus-5-5",
+  "prompt_version": "2026.11.1+shifts.2026.11.1",
+  "settings_hash": "2bb0d0ca67ec316062df7dc89a03d65e1b83ea75a0f86352c0a7a64abae0178d"
+ },
+ "status": "solved",
+ "candidates": [
+  {
+   "smiles": "NC(=O)Cc1ccccc1",
+   "model_rank": 1,
+   "status": "flagged",
+   "score": 0.6,
+   "confidence": 0.645
+  },
+  {
+   "smiles": "NC(=O)c1ccc(C)cc1",
+   "model_rank": 2,
+   "status": "flagged",
+   "score": 0.6,
+   "confidence": 0.516
+  },
+  {
+   "smiles": "CNC(=O)c1ccccc1",
+   "model_rank": 3,
+   "status": "flagged",
+   "score": 0.6,
+   "confidence": 0.513
+  }
+ ],
+ "trace": {
+  "table": {
+   "peaks": [
+    {
+     "id": 1,
+     "nucleus": "1H",
+     "shift_ppm": 5.9,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 2,
+     "nucleus": "1H",
+     "shift_ppm": 5.5,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 3,
+     "nucleus": "1H",
+     "shift_ppm": 3.57,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 4,
+     "nucleus": "13C",
+     "shift_ppm": 173.6,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 5,
+     "nucleus": "13C",
+     "shift_ppm": 134.9,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 6,
+     "nucleus": "13C",
+     "shift_ppm": 129.4,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 7,
+     "nucleus": "13C",
+     "shift_ppm": 129.1,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 8,
+     "nucleus": "13C",
+     "shift_ppm": 127.4,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 9,
+     "nucleus": "13C",
+     "shift_ppm": 43.4,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    }
+   ],
+   "nucleus_frequencies_mhz": {},
+   "solvent": null,
+   "referencing": "as_supplied",
+   "noise_sigma": {},
+   "integral_normalization": "none",
+   "processing_log": [
+    "integrals not normalised: not every analyte 1H peak has one"
+   ]
+  },
+  "context": {
+   "molecular_formula": "C8H9NO",
+   "observed_exact_mass": null,
+   "solvent": null,
+   "spectrometer_mhz": null,
+   "starting_material_smiles": null,
+   "d2o_exchange_performed": false,
+   "notes": null
+  },
+  "first": {
+   "formula_inferred": "C8H9NO",
+   "degree_of_unsaturation": 5,
+   "functional_groups": [
+    {
+     "group": "amide",
+     "present": true,
+     "confidence": 0.92,
+     "evidence": {
+      "peak_ids": [
+       4,
+       1,
+       2
+      ],
+      "note": "C=O at 173.6 is a primary amide; two separate broad NH signals at 5.90 and 5.50 suggest a CONH2."
+     }
+    },
+    {
+     "group": "aromatic_ring",
+     "present": true,
+     "confidence": 0.9,
+     "evidence": {
+      "peak_ids": [
+       5,
+       6,
+       7,
+       8
+      ],
+      "note": "One quaternary aromatic carbon (134.9) and three ArCH signals (129.4, 129.1, 127.4) fit a monosubstituted benzene."
+     }
+    },
+    {
+     "group": "ketone",
+     "present": false,
+     "confidence": 0.85,
+     "evidence": {
+      "peak_ids": [
+       4
+      ],
+      "note": "The only carbonyl, at 173.6, is too far upfield for a ketone."
+     }
+    }
+   ],
+   "candidates": [
+    {
+     "rank": 1,
+     "smiles": "NC(=O)Cc1ccccc1",
+     "name": "2-phenylacetamide",
+     "rationale": "Six 13C signals fit a monosubstituted phenyl (5-8), a benzylic CH2 alpha to C=O (9, 43.4) and an amide C=O (4, 173.6). The 1H peaks fit CH2 at 3.57 (3) and two inequivalent amide NH protons at 5.90 and 5.50 (1, 2), caused by restricted C-N rotation. The five aromatic protons are not listed in the table. Formula and DoU of 5 match (ring 4 + C=O 1).",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 1,
+       "environment": "CONH (anti)"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 1,
+       "environment": "CONH (syn)"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 2,
+       "environment": "PhCH2C=O"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 0,
+       "environment": "amide C=O"
+      },
+      {
+       "peak_id": 5,
+       "proton_count": 0,
+       "environment": "ipso C"
+      },
+      {
+       "peak_id": 6,
+       "proton_count": 0,
+       "environment": "ortho CH"
+      },
+      {
+       "peak_id": 7,
+       "proton_count": 0,
+       "environment": "meta CH"
+      },
+      {
+       "peak_id": 8,
+       "proton_count": 0,
+       "environment": "para CH"
+      },
+      {
+       "peak_id": 9,
+       "proton_count": 0,
+       "environment": "CH2"
+      }
+     ],
+     "confidence": 0.9
+    },
+    {
+     "rank": 2,
+     "smiles": "NC(=O)c1ccc(C)cc1",
+     "name": "4-methylbenzamide",
+     "rationale": "Same formula with a primary amide (two NH, 1 and 2). However, it would need a CH3 near 21 ppm and a C=O near 169, not the observed 43.4 (9) and 173.6 (4). It also gives no 3.57 CH2 signal (3). Poor fit.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 1,
+       "environment": "CONH"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 1,
+       "environment": "CONH"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 0,
+       "environment": "amide C=O"
+      }
+     ],
+     "confidence": 0.04
+    },
+    {
+     "rank": 3,
+     "smiles": "CNC(=O)c1ccccc1",
+     "name": "N-methylbenzamide",
+     "rationale": "Isomeric secondary amide. Its NCH3 would appear near 2.9 ppm and 27 ppm, which does not match 3.57 (3) or 43.4 (9). It also has only one NH, yet two NH-like peaks (1, 2) are observed. Poor fit.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 1,
+       "environment": "NH"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 0,
+       "environment": "amide C=O"
+      }
+     ],
+     "confidence": 0.02
+    }
+   ],
+   "unexplained_peak_ids": [],
+   "reasoning_summary": "DoU 5 indicates a benzene ring plus one C=O. The 13C signal at 173.6 (4) is a primary amide carbonyl. The aromatic signals (5-8: one quaternary and three CH environments) indicate a monosubstituted phenyl. The CH2 at 43.4 (9) and 3.57 ppm (3) is benzylic and alpha to the carbonyl. The two broad singlets at 5.90 and 5.50 (1, 2) are the inequivalent NH2 protons of a CONH2. Together these identify 2-phenylacetamide; the shifts match literature values (CDCl3). The aromatic 1H signals are absent from the table, so the listed protons account for 4 of 9 H."
+  },
+  "repaired": {
+   "formula_inferred": "C8H9NO",
+   "degree_of_unsaturation": 5,
+   "functional_groups": [
+    {
+     "group": "amide",
+     "present": true,
+     "confidence": 0.9,
+     "evidence": {
+      "peak_ids": [
+       4,
+       1,
+       2
+      ],
+      "note": "Amide C=O at 173.6 plus two inequivalent NH signals indicate a CONH2."
+     }
+    },
+    {
+     "group": "aromatic_ring",
+     "present": true,
+     "confidence": 0.85,
+     "evidence": {
+      "peak_ids": [
+       5,
+       6,
+       7,
+       8
+      ],
+      "note": "13C pattern of 1 quaternary + 3 CH aromatic carbons indicates a monosubstituted phenyl; its ArH are absent from the 1H table."
+     }
+    }
+   ],
+   "candidates": [
+    {
+     "rank": 1,
+     "smiles": "NC(=O)Cc1ccccc1",
+     "name": "2-phenylacetamide",
+     "rationale": "13C fits closely: amide C=O at 173.6 (4), monosubstituted phenyl (5-8) and benzylic CH2 at 43.4 (9). 1H: CH2 at 3.57 (3) and two NH at 5.90 and 5.50 (1, 2). The ArH signals (about 7.2-7.4) are missing from the table, likely omitted, so the aromatic-ring flag reflects an incomplete peak list. No non-aromatic C8H9NO isomer explains these 13C shifts.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 1,
+       "environment": "CONH"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 1,
+       "environment": "CONH"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 2,
+       "environment": "PhCH2C=O"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 0,
+       "environment": "amide C=O"
+      },
+      {
+       "peak_id": 5,
+       "proton_count": 0,
+       "environment": "ipso C"
+      },
+      {
+       "peak_id": 6,
+       "proton_count": 0,
+       "environment": "ortho CH"
+      },
+      {
+       "peak_id": 7,
+       "proton_count": 0,
+       "environment": "meta CH"
+      },
+      {
+       "peak_id": 8,
+       "proton_count": 0,
+       "environment": "para CH"
+      },
+      {
+       "peak_id": 9,
+       "proton_count": 0,
+       "environment": "CH2"
+      }
+     ],
+     "confidence": 0.85
+    },
+    {
+     "rank": 2,
+     "smiles": "NC(=O)c1ccc(C)cc1",
+     "name": "4-methylbenzamide",
+     "rationale": "Same formula with a primary amide (1, 2). Its CH3 (about 21 ppm) and C=O (about 169) do not match 43.4 (9) or 173.6 (4). It also lacks a 3.57 CH2 (3), so it is a poor fit.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 1,
+       "environment": "CONH"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 1,
+       "environment": "CONH"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 0,
+       "environment": "amide C=O"
+      }
+     ],
+     "confidence": 0.03
+    }
+   ],
+   "unexplained_peak_ids": [],
+   "reasoning_summary": "The table contains no aromatic 1H peaks, so the checker cannot confirm any aromatic ring. Still, DoU 5 and the 13C data (173.6 amide C=O; 134.9, 129.4, 129.1, 127.4 aromatic; 43.4 CH2) match 2-phenylacetamide literature values exactly. The 1H peaks at 5.90 and 5.50 (NH2) and 3.57 (CH2) also match. A non-aromatic isomer with DoU 5 and only 6 carbon environments, including three sp2 CH signals near 128 ppm, is implausible. The flag most likely results from aromatic proton signals omitted from the peak list. I therefore keep the best-supported structure rather than invent an inconsistent alternative."
+  },
+  "verified_untrimmed": [
+   {
+    "candidate": {
+     "rank": 1,
+     "smiles": "NC(=O)Cc1ccccc1",
+     "name": "2-phenylacetamide",
+     "rationale": "Six 13C signals fit a monosubstituted phenyl (5-8), a benzylic CH2 alpha to C=O (9, 43.4) and an amide C=O (4, 173.6). The 1H peaks fit CH2 at 3.57 (3) and two inequivalent amide NH protons at 5.90 and 5.50 (1, 2), caused by restricted C-N rotation. The five aromatic protons are not listed in the table. Formula and DoU of 5 match (ring 4 + C=O 1).",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 1,
+       "environment": "CONH (anti)"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 1,
+       "environment": "CONH (syn)"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 2,
+       "environment": "PhCH2C=O"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 0,
+       "environment": "amide C=O"
+      },
+      {
+       "peak_id": 5,
+       "proton_count": 0,
+       "environment": "ipso C"
+      },
+      {
+       "peak_id": 6,
+       "proton_count": 0,
+       "environment": "ortho CH"
+      },
+      {
+       "peak_id": 7,
+       "proton_count": 0,
+       "environment": "meta CH"
+      },
+      {
+       "peak_id": 8,
+       "proton_count": 0,
+       "environment": "para CH"
+      },
+      {
+       "peak_id": 9,
+       "proton_count": 0,
+       "environment": "CH2"
+      }
+     ],
+     "confidence": 0.9
+    },
+    "canonical_smiles": "NC(=O)Cc1ccccc1",
+    "inchikey": "LSBDFXRDZJMBSC-UHFFFAOYSA-N",
+    "formula": "C8H9NO",
+    "exact_mass": 135.0684,
+    "degree_of_unsaturation": 5,
+    "rules": [
+     {
+      "rule_id": "V01_smiles_valid",
+      "status": "pass",
+      "severity": "hard",
+      "message": "parsed and sanitized; neutral",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V02_formula_match",
+      "status": "pass",
+      "severity": "hard",
+      "message": "C8H9NO == C8H9NO",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V03_dou_consistency",
+      "status": "pass",
+      "severity": "hard",
+      "message": "structure DoU 5 == formula DoU 5",
+      "evidence": {
+       "structural": 5,
+       "expected": 5.0,
+       "basis": "formula"
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V04_exact_mass",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "no observed exact mass supplied",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V05_proton_accounting",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "not every analyte 1H peak carries an integral",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V06_c13_environment_count",
+      "status": "pass",
+      "severity": "soft",
+      "message": "6 observed 13C signals vs 6 distinct carbons (allowed 4..7)",
+      "evidence": {
+       "observed": 6,
+       "unique_carbons": 6,
+       "too_many": false,
+       "blocking": false
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V07_h_environment_count",
+      "status": "pass",
+      "severity": "soft",
+      "message": "3 non-exchangeable 1H signals vs 4 distinct H environments (allowed up to +2)",
+      "evidence": {
+       "observed": 3,
+       "environments": 4,
+       "diastereotopic_allowance": 1
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V08_structure_demands_peaks",
+      "status": "fail",
+      "severity": "soft",
+      "message": "aromatic_ring: no 1H peak in h_aromatic/h_heteroaromatic",
+      "evidence": {
+       "amide": {
+        "1H": {
+         "peak_ids": [
+          1,
+          2
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          4
+         ]
+        }
+       },
+       "aromatic_ring": {
+        "1H": {
+         "missing": [
+          "h_aromatic",
+          "h_heteroaromatic"
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          5,
+          6,
+          7,
+          8
+         ]
+        }
+       }
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Process NMR Associates, Table 2 - 13C NMR; Organic Chemistry (OpenStax) \u00a713.11"
+     },
+     {
+      "rule_id": "V09_peaks_explained_by_structure",
+      "status": "pass",
+      "severity": "soft",
+      "message": "every analyte 1H peak falls in a range for an environment present",
+      "evidence": {
+       "unexplained_peak_ids": [],
+       "tainted_evidence_peak_ids": [],
+       "catch_all_peak_ids": []
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Skoog et al., Principles of Instrumental Analysis, 7th ed., ch. 19 (Fig. 19-17 converted tau\u2192delta; Fig. 19-29 visual); NMRShiftDB2 experimental spectra; distributions computed 2026-10-09 by bench/nmrshiftdb2_shift_distributions.py (n and percentiles in its output file)"
+     },
+     {
+      "rule_id": "V10_claimed_groups_consistent",
+      "status": "pass",
+      "severity": "soft",
+      "message": "2 claim(s) consistent with the structure and cited peaks",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V11_distinct_connectivity",
+      "status": "pass",
+      "severity": "info",
+      "message": "merged duplicate connectivity from rank(s) [4]",
+      "evidence": {},
+      "source": null
+     }
+    ],
+    "verifier_score": 0.6,
+    "final_confidence": 0.645,
+    "claims_checked": true,
+    "status": "flagged"
+   },
+   {
+    "candidate": {
+     "rank": 2,
+     "smiles": "NC(=O)c1ccc(C)cc1",
+     "name": "4-methylbenzamide",
+     "rationale": "Same formula with a primary amide (two NH, 1 and 2). However, it would need a CH3 near 21 ppm and a C=O near 169, not the observed 43.4 (9) and 173.6 (4). It also gives no 3.57 CH2 signal (3). Poor fit.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 1,
+       "environment": "CONH"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 1,
+       "environment": "CONH"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 0,
+       "environment": "amide C=O"
+      }
+     ],
+     "confidence": 0.04
+    },
+    "canonical_smiles": "Cc1ccc(C(N)=O)cc1",
+    "inchikey": "UHBGYFCCKRAEHA-UHFFFAOYSA-N",
+    "formula": "C8H9NO",
+    "exact_mass": 135.0684,
+    "degree_of_unsaturation": 5,
+    "rules": [
+     {
+      "rule_id": "V01_smiles_valid",
+      "status": "pass",
+      "severity": "hard",
+      "message": "parsed and sanitized; neutral",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V02_formula_match",
+      "status": "pass",
+      "severity": "hard",
+      "message": "C8H9NO == C8H9NO",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V03_dou_consistency",
+      "status": "pass",
+      "severity": "hard",
+      "message": "structure DoU 5 == formula DoU 5",
+      "evidence": {
+       "structural": 5,
+       "expected": 5.0,
+       "basis": "formula"
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V04_exact_mass",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "no observed exact mass supplied",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V05_proton_accounting",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "not every analyte 1H peak carries an integral",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V06_c13_environment_count",
+      "status": "pass",
+      "severity": "soft",
+      "message": "6 observed 13C signals vs 6 distinct carbons (allowed 4..7)",
+      "evidence": {
+       "observed": 6,
+       "unique_carbons": 6,
+       "too_many": false,
+       "blocking": false
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V07_h_environment_count",
+      "status": "pass",
+      "severity": "soft",
+      "message": "3 non-exchangeable 1H signals vs 3 distinct H environments (allowed up to +2)",
+      "evidence": {
+       "observed": 3,
+       "environments": 3,
+       "diastereotopic_allowance": 0
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V08_structure_demands_peaks",
+      "status": "fail",
+      "severity": "soft",
+      "message": "aromatic_ring: no 1H peak in h_aromatic/h_heteroaromatic",
+      "evidence": {
+       "amide": {
+        "1H": {
+         "peak_ids": [
+          1,
+          2
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          4
+         ]
+        }
+       },
+       "aromatic_ring": {
+        "1H": {
+         "missing": [
+          "h_aromatic",
+          "h_heteroaromatic"
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          5,
+          6,
+          7,
+          8
+         ]
+        }
+       },
+       "methyl": {
+        "1H": {
+         "peak_ids": [
+          3
+         ]
+        }
+       }
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Process NMR Associates, Table 2 - 13C NMR; Organic Chemistry (OpenStax) \u00a713.11"
+     },
+     {
+      "rule_id": "V09_peaks_explained_by_structure",
+      "status": "pass",
+      "severity": "soft",
+      "message": "every analyte 1H peak falls in a range for an environment present",
+      "evidence": {
+       "unexplained_peak_ids": [],
+       "tainted_evidence_peak_ids": [],
+       "catch_all_peak_ids": []
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Skoog et al., Principles of Instrumental Analysis, 7th ed., ch. 19 (Fig. 19-17 converted tau\u2192delta; Fig. 19-29 visual); NMRShiftDB2 experimental spectra; distributions computed 2026-10-09 by bench/nmrshiftdb2_shift_distributions.py (n and percentiles in its output file)"
+     },
+     {
+      "rule_id": "V10_claimed_groups_consistent",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "the model's claims describe candidate 4, not this one",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V11_distinct_connectivity",
+      "status": "pass",
+      "severity": "info",
+      "message": "merged duplicate connectivity from rank(s) [5]",
+      "evidence": {},
+      "source": null
+     }
+    ],
+    "verifier_score": 0.6,
+    "final_confidence": 0.516,
+    "claims_checked": false,
+    "status": "flagged"
+   },
+   {
+    "candidate": {
+     "rank": 3,
+     "smiles": "CNC(=O)c1ccccc1",
+     "name": "N-methylbenzamide",
+     "rationale": "Isomeric secondary amide. Its NCH3 would appear near 2.9 ppm and 27 ppm, which does not match 3.57 (3) or 43.4 (9). It also has only one NH, yet two NH-like peaks (1, 2) are observed. Poor fit.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 1,
+       "environment": "NH"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 0,
+       "environment": "amide C=O"
+      }
+     ],
+     "confidence": 0.02
+    },
+    "canonical_smiles": "CNC(=O)c1ccccc1",
+    "inchikey": "NCCHARWOCKOHIH-UHFFFAOYSA-N",
+    "formula": "C8H9NO",
+    "exact_mass": 135.0684,
+    "degree_of_unsaturation": 5,
+    "rules": [
+     {
+      "rule_id": "V01_smiles_valid",
+      "status": "pass",
+      "severity": "hard",
+      "message": "parsed and sanitized; neutral",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V02_formula_match",
+      "status": "pass",
+      "severity": "hard",
+      "message": "C8H9NO == C8H9NO",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V03_dou_consistency",
+      "status": "pass",
+      "severity": "hard",
+      "message": "structure DoU 5 == formula DoU 5",
+      "evidence": {
+       "structural": 5,
+       "expected": 5.0,
+       "basis": "formula"
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V04_exact_mass",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "no observed exact mass supplied",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V05_proton_accounting",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "not every analyte 1H peak carries an integral",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V06_c13_environment_count",
+      "status": "pass",
+      "severity": "soft",
+      "message": "6 observed 13C signals vs 6 distinct carbons (allowed 4..7)",
+      "evidence": {
+       "observed": 6,
+       "unique_carbons": 6,
+       "too_many": false,
+       "blocking": false
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V07_h_environment_count",
+      "status": "pass",
+      "severity": "soft",
+      "message": "3 non-exchangeable 1H signals vs 4 distinct H environments (allowed up to +2)",
+      "evidence": {
+       "observed": 3,
+       "environments": 4,
+       "diastereotopic_allowance": 0
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V08_structure_demands_peaks",
+      "status": "fail",
+      "severity": "soft",
+      "message": "aromatic_ring: no 1H peak in h_aromatic/h_heteroaromatic",
+      "evidence": {
+       "amide": {
+        "1H": {
+         "peak_ids": [
+          1,
+          2
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          4
+         ]
+        }
+       },
+       "aromatic_ring": {
+        "1H": {
+         "missing": [
+          "h_aromatic",
+          "h_heteroaromatic"
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          5,
+          6,
+          7,
+          8
+         ]
+        }
+       },
+       "methyl": {
+        "1H": {
+         "peak_ids": [
+          3
+         ]
+        }
+       }
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Process NMR Associates, Table 2 - 13C NMR; Organic Chemistry (OpenStax) \u00a713.11"
+     },
+     {
+      "rule_id": "V09_peaks_explained_by_structure",
+      "status": "pass",
+      "severity": "soft",
+      "message": "every analyte 1H peak falls in a range for an environment present",
+      "evidence": {
+       "unexplained_peak_ids": [],
+       "tainted_evidence_peak_ids": [],
+       "catch_all_peak_ids": []
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Skoog et al., Principles of Instrumental Analysis, 7th ed., ch. 19 (Fig. 19-17 converted tau\u2192delta; Fig. 19-29 visual); NMRShiftDB2 experimental spectra; distributions computed 2026-10-09 by bench/nmrshiftdb2_shift_distributions.py (n and percentiles in its output file)"
+     },
+     {
+      "rule_id": "V10_claimed_groups_consistent",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "the model's claims describe candidate 4, not this one",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V11_distinct_connectivity",
+      "status": "pass",
+      "severity": "info",
+      "message": "distinct connectivity",
+      "evidence": {},
+      "source": null
+     }
+    ],
+    "verifier_score": 0.6,
+    "final_confidence": 0.513,
+    "claims_checked": false,
+    "status": "flagged"
+   }
+  ],
+  "memory_cases": []
+ },
+ "cost_usd": 0.080918,
+ "llm_calls": 2,
+ "timing_ms": {
+  "prompt": 0,
+  "llm": 29804,
+  "verify": 65,
+  "total": 29880
+ },
+ "warnings": [
+  "no candidate was accepted; one repair round was used"
+ ],
+ "request_sha256": "d2c8c1df63471683b799d2b9587e23ba0e927ea28d753208f2b7263763a4743b"
+}
