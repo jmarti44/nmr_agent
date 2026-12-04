@@ -1,0 +1,1064 @@
+{
+ "id": "20207536",
+ "stratum": "<=10",
+ "position": 20,
+ "truth": "BrCCC1OCCCO1",
+ "truth_inchikey": "WMDHQEHPOVOEOG-UHFFFAOYSA-N",
+ "solvent": null,
+ "formula": "C6H11BrO2",
+ "h_integrals_given": false,
+ "collected_on": "2026-11-15",
+ "outcome_config": {
+  "model_id": "claude-opus-5-5",
+  "prompt_version": "2026.11.1+shifts.2026.11.1",
+  "settings_hash": "2bb0d0ca67ec316062df7dc89a03d65e1b83ea75a0f86352c0a7a64abae0178d"
+ },
+ "status": "solved",
+ "candidates": [
+  {
+   "smiles": "BrCCC1OCCCO1",
+   "model_rank": 1,
+   "status": "accepted",
+   "score": 0.6,
+   "confidence": 0.642
+  },
+  {
+   "smiles": "BrCCCC1OCCO1",
+   "model_rank": 2,
+   "status": "accepted",
+   "score": 0.6,
+   "confidence": 0.522
+  },
+  {
+   "smiles": "CC(Br)C1(C)OCCO1",
+   "model_rank": 3,
+   "status": "accepted",
+   "score": 0.6,
+   "confidence": 0.513
+  }
+ ],
+ "trace": {
+  "table": {
+   "peaks": [
+    {
+     "id": 1,
+     "nucleus": "1H",
+     "shift_ppm": 4.7,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 2,
+     "nucleus": "1H",
+     "shift_ppm": 4.1,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 3,
+     "nucleus": "1H",
+     "shift_ppm": 3.78,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 4,
+     "nucleus": "1H",
+     "shift_ppm": 3.45,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 5,
+     "nucleus": "1H",
+     "shift_ppm": 2.13,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 6,
+     "nucleus": "1H",
+     "shift_ppm": 2.06,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 7,
+     "nucleus": "1H",
+     "shift_ppm": 1.35,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 8,
+     "nucleus": "13C",
+     "shift_ppm": 100.1,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 9,
+     "nucleus": "13C",
+     "shift_ppm": 66.8,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 10,
+     "nucleus": "13C",
+     "shift_ppm": 38.2,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 11,
+     "nucleus": "13C",
+     "shift_ppm": 27.7,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 12,
+     "nucleus": "13C",
+     "shift_ppm": 25.8,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    }
+   ],
+   "nucleus_frequencies_mhz": {},
+   "solvent": null,
+   "referencing": "as_supplied",
+   "noise_sigma": {},
+   "integral_normalization": "none",
+   "processing_log": [
+    "integrals not normalised: not every analyte 1H peak has one"
+   ]
+  },
+  "context": {
+   "molecular_formula": "C6H11BrO2",
+   "observed_exact_mass": null,
+   "solvent": null,
+   "spectrometer_mhz": null,
+   "starting_material_smiles": null,
+   "d2o_exchange_performed": false,
+   "notes": null
+  },
+  "first": {
+   "formula_inferred": "C6H11BrO2",
+   "degree_of_unsaturation": 1,
+   "functional_groups": [
+    {
+     "group": "ether",
+     "present": true,
+     "confidence": 0.9,
+     "evidence": {
+      "peak_ids": [
+       1,
+       2,
+       3,
+       8,
+       9
+      ],
+      "note": "Acetal CH at 100.1/4.70 and ring OCH2 at 66.8 (4.10/3.78) indicate a cyclic O-C-O acetal."
+     }
+    },
+    {
+     "group": "alkyl_halide",
+     "present": true,
+     "confidence": 0.85,
+     "evidence": {
+      "peak_ids": [
+       4,
+       11
+      ],
+      "note": "CH2Br at 3.45 ppm with carbon at 27.7 ppm."
+     }
+    },
+    {
+     "group": "aromatic_ring",
+     "present": false,
+     "confidence": 0.95,
+     "evidence": {
+      "peak_ids": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7
+      ],
+      "note": "No 1H signals above 4.7 ppm; the only unsaturation is the ring."
+     }
+    },
+    {
+     "group": "ketone",
+     "present": false,
+     "confidence": 0.9,
+     "evidence": {
+      "peak_ids": [
+       8,
+       9,
+       10,
+       11,
+       12
+      ],
+      "note": "No 13C signal above 101 ppm, so no carbonyl."
+     }
+    }
+   ],
+   "candidates": [
+    {
+     "rank": 1,
+     "smiles": "BrCCC1OCCCO1",
+     "name": "2-(2-bromoethyl)-1,3-dioxane",
+     "rationale": "DoU 1 equals the ring. 13C fits a 1,3-dioxane acetal: 100.1 acetal CH (8), 66.8 equivalent OCH2 (9), 38.2 CH2 next to the acetal (10), 27.7 CH2Br (11), 25.8 ring C5 (12). 1H: 4.70 acetal H (1), 4.10/3.78 eq/ax OCH2 (2,3), 3.45 CH2Br (4), 2.13 CH2 (5), 2.06/1.35 ax/eq C5-H (6,7). Five carbon environments match five signals.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 1,
+       "environment": "O-CH-O acetal"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 2,
+       "environment": "OCH2 equatorial H (C4/C6)"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 2,
+       "environment": "OCH2 axial H (C4/C6)"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 2,
+       "environment": "CH2Br"
+      },
+      {
+       "peak_id": 5,
+       "proton_count": 2,
+       "environment": "CH2 between acetal and CH2Br"
+      },
+      {
+       "peak_id": 6,
+       "proton_count": 1,
+       "environment": "ring C5-H axial"
+      },
+      {
+       "peak_id": 7,
+       "proton_count": 1,
+       "environment": "ring C5-H equatorial"
+      },
+      {
+       "peak_id": 8,
+       "proton_count": 0,
+       "environment": "acetal C2"
+      },
+      {
+       "peak_id": 9,
+       "proton_count": 0,
+       "environment": "OCH2 C4/C6"
+      },
+      {
+       "peak_id": 10,
+       "proton_count": 0,
+       "environment": "CH2 alpha to acetal"
+      },
+      {
+       "peak_id": 11,
+       "proton_count": 0,
+       "environment": "CH2Br"
+      },
+      {
+       "peak_id": 12,
+       "proton_count": 0,
+       "environment": "ring C5"
+      }
+     ],
+     "confidence": 0.88
+    },
+    {
+     "rank": 2,
+     "smiles": "BrCCCC1OCCO1",
+     "name": "2-(3-bromopropyl)-1,3-dioxolane",
+     "rationale": "Same formula with an acetal and CH2Br. However, a dioxolane acetal carbon is expected near 104 ppm and its OCH2 near 65 ppm. It also cannot explain the separate 1H ring signals at 2.06 and 1.35 (6,7).",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 1,
+       "environment": "acetal CH"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 2,
+       "environment": "OCH2"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 2,
+       "environment": "OCH2"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 2,
+       "environment": "CH2Br"
+      },
+      {
+       "peak_id": 5,
+       "proton_count": 2,
+       "environment": "CH2CH2Br"
+      },
+      {
+       "peak_id": 6,
+       "proton_count": 1,
+       "environment": "CH2 alpha to acetal"
+      },
+      {
+       "peak_id": 7,
+       "proton_count": 1,
+       "environment": "CH2 alpha to acetal"
+      }
+     ],
+     "confidence": 0.08
+    },
+    {
+     "rank": 3,
+     "smiles": "CC(Br)C1(C)OCCO1",
+     "name": "2-(1-bromoethyl)-2-methyl-1,3-dioxolane",
+     "rationale": "An isomeric ketal. It needs a quaternary ketal carbon near 110 ppm and two methyl signals, which are not observed; it is listed only as a low-likelihood alternative.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 1,
+       "environment": "CHBr"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 2,
+       "environment": "OCH2"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 2,
+       "environment": "OCH2"
+      },
+      {
+       "peak_id": 5,
+       "proton_count": 3,
+       "environment": "CH3 on CHBr"
+      },
+      {
+       "peak_id": 7,
+       "proton_count": 3,
+       "environment": "ketal CH3"
+      }
+     ],
+     "confidence": 0.02
+    }
+   ],
+   "unexplained_peak_ids": [],
+   "reasoning_summary": "The formula C6H11BrO2 has DoU 1, and no 13C signal lies above 101 ppm, so there is no C=O or C=C; the unsaturation must be a ring. The 100.1 ppm carbon (8) with a 4.70 ppm proton (1) is an acetal CH, and the 66.8 ppm carbon (9) is an OCH2. With only five carbon signals for six carbons, two OCH2 groups must be equivalent, which points to a symmetric 1,3-dioxane ring. The remaining fragment is a CH2CH2Br side chain: 38.2 ppm (10) with 2.13 ppm (5), and 27.7 ppm (11) with 3.45 ppm (4). The ring C5 carbon at 25.8 ppm (12) carries diastereotopic protons at 2.06 (6) and 1.35 (7). The OCH2 protons split into equatorial 4.10 (2) and axial 3.78 (3), which is the classic 1,3-dioxane pattern. Assigned protons sum to 11, matching the formula. Best fit: 2-(2-bromoethyl)-1,3-dioxane."
+  },
+  "repaired": null,
+  "verified_untrimmed": [
+   {
+    "candidate": {
+     "rank": 1,
+     "smiles": "BrCCC1OCCCO1",
+     "name": "2-(2-bromoethyl)-1,3-dioxane",
+     "rationale": "DoU 1 equals the ring. 13C fits a 1,3-dioxane acetal: 100.1 acetal CH (8), 66.8 equivalent OCH2 (9), 38.2 CH2 next to the acetal (10), 27.7 CH2Br (11), 25.8 ring C5 (12). 1H: 4.70 acetal H (1), 4.10/3.78 eq/ax OCH2 (2,3), 3.45 CH2Br (4), 2.13 CH2 (5), 2.06/1.35 ax/eq C5-H (6,7). Five carbon environments match five signals.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 1,
+       "environment": "O-CH-O acetal"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 2,
+       "environment": "OCH2 equatorial H (C4/C6)"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 2,
+       "environment": "OCH2 axial H (C4/C6)"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 2,
+       "environment": "CH2Br"
+      },
+      {
+       "peak_id": 5,
+       "proton_count": 2,
+       "environment": "CH2 between acetal and CH2Br"
+      },
+      {
+       "peak_id": 6,
+       "proton_count": 1,
+       "environment": "ring C5-H axial"
+      },
+      {
+       "peak_id": 7,
+       "proton_count": 1,
+       "environment": "ring C5-H equatorial"
+      },
+      {
+       "peak_id": 8,
+       "proton_count": 0,
+       "environment": "acetal C2"
+      },
+      {
+       "peak_id": 9,
+       "proton_count": 0,
+       "environment": "OCH2 C4/C6"
+      },
+      {
+       "peak_id": 10,
+       "proton_count": 0,
+       "environment": "CH2 alpha to acetal"
+      },
+      {
+       "peak_id": 11,
+       "proton_count": 0,
+       "environment": "CH2Br"
+      },
+      {
+       "peak_id": 12,
+       "proton_count": 0,
+       "environment": "ring C5"
+      }
+     ],
+     "confidence": 0.88
+    },
+    "canonical_smiles": "BrCCC1OCCCO1",
+    "inchikey": "WMDHQEHPOVOEOG-UHFFFAOYSA-N",
+    "formula": "C6H11BrO2",
+    "exact_mass": 193.9942,
+    "degree_of_unsaturation": 1,
+    "rules": [
+     {
+      "rule_id": "V01_smiles_valid",
+      "status": "pass",
+      "severity": "hard",
+      "message": "parsed and sanitized; neutral",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V02_formula_match",
+      "status": "pass",
+      "severity": "hard",
+      "message": "C6H11BrO2 == C6H11BrO2",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V03_dou_consistency",
+      "status": "pass",
+      "severity": "hard",
+      "message": "structure DoU 1 == formula DoU 1",
+      "evidence": {
+       "structural": 1,
+       "expected": 1.0,
+       "basis": "formula"
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V04_exact_mass",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "no observed exact mass supplied",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V05_proton_accounting",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "not every analyte 1H peak carries an integral",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V06_c13_environment_count",
+      "status": "pass",
+      "severity": "soft",
+      "message": "5 observed 13C signals vs 5 distinct carbons (allowed 3..6)",
+      "evidence": {
+       "observed": 5,
+       "unique_carbons": 5,
+       "too_many": false,
+       "blocking": false
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V07_h_environment_count",
+      "status": "pass",
+      "severity": "soft",
+      "message": "7 non-exchangeable 1H signals vs 5 distinct H environments (allowed up to +2)",
+      "evidence": {
+       "observed": 7,
+       "environments": 5,
+       "diastereotopic_allowance": 4
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V08_structure_demands_peaks",
+      "status": "pass",
+      "severity": "soft",
+      "message": "required evidence present for 2 matched group(s)",
+      "evidence": {
+       "ether": {
+        "1H": {
+         "peak_ids": [
+          2,
+          3,
+          4
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          9
+         ]
+        }
+       },
+       "alkyl_halide": {
+        "1H": {
+         "peak_ids": [
+          2,
+          3,
+          4
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          9,
+          10,
+          11,
+          12
+         ]
+        }
+       }
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Process NMR Associates, Table 2 - 13C NMR; Organic Chemistry (OpenStax) \u00a713.11"
+     },
+     {
+      "rule_id": "V09_peaks_explained_by_structure",
+      "status": "fail",
+      "severity": "soft",
+      "message": "1H peaks not explained by the structure: [1]",
+      "evidence": {
+       "unexplained_peak_ids": [
+        1
+       ],
+       "tainted_evidence_peak_ids": [],
+       "catch_all_peak_ids": []
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Skoog et al., Principles of Instrumental Analysis, 7th ed., ch. 19 (Fig. 19-17 converted tau\u2192delta; Fig. 19-29 visual); NMRShiftDB2 experimental spectra; distributions computed 2026-10-09 by bench/nmrshiftdb2_shift_distributions.py (n and percentiles in its output file)"
+     },
+     {
+      "rule_id": "V10_claimed_groups_consistent",
+      "status": "pass",
+      "severity": "soft",
+      "message": "4 claim(s) consistent with the structure and cited peaks",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V11_distinct_connectivity",
+      "status": "pass",
+      "severity": "info",
+      "message": "distinct connectivity",
+      "evidence": {},
+      "source": null
+     }
+    ],
+    "verifier_score": 0.6,
+    "final_confidence": 0.642,
+    "claims_checked": true,
+    "status": "accepted"
+   },
+   {
+    "candidate": {
+     "rank": 2,
+     "smiles": "BrCCCC1OCCO1",
+     "name": "2-(3-bromopropyl)-1,3-dioxolane",
+     "rationale": "Same formula with an acetal and CH2Br. However, a dioxolane acetal carbon is expected near 104 ppm and its OCH2 near 65 ppm. It also cannot explain the separate 1H ring signals at 2.06 and 1.35 (6,7).",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 1,
+       "environment": "acetal CH"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 2,
+       "environment": "OCH2"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 2,
+       "environment": "OCH2"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 2,
+       "environment": "CH2Br"
+      },
+      {
+       "peak_id": 5,
+       "proton_count": 2,
+       "environment": "CH2CH2Br"
+      },
+      {
+       "peak_id": 6,
+       "proton_count": 1,
+       "environment": "CH2 alpha to acetal"
+      },
+      {
+       "peak_id": 7,
+       "proton_count": 1,
+       "environment": "CH2 alpha to acetal"
+      }
+     ],
+     "confidence": 0.08
+    },
+    "canonical_smiles": "BrCCCC1OCCO1",
+    "inchikey": "IQIXIJRPYSOGPY-UHFFFAOYSA-N",
+    "formula": "C6H11BrO2",
+    "exact_mass": 193.9942,
+    "degree_of_unsaturation": 1,
+    "rules": [
+     {
+      "rule_id": "V01_smiles_valid",
+      "status": "pass",
+      "severity": "hard",
+      "message": "parsed and sanitized; neutral",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V02_formula_match",
+      "status": "pass",
+      "severity": "hard",
+      "message": "C6H11BrO2 == C6H11BrO2",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V03_dou_consistency",
+      "status": "pass",
+      "severity": "hard",
+      "message": "structure DoU 1 == formula DoU 1",
+      "evidence": {
+       "structural": 1,
+       "expected": 1.0,
+       "basis": "formula"
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V04_exact_mass",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "no observed exact mass supplied",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V05_proton_accounting",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "not every analyte 1H peak carries an integral",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V06_c13_environment_count",
+      "status": "pass",
+      "severity": "soft",
+      "message": "5 observed 13C signals vs 5 distinct carbons (allowed 3..6)",
+      "evidence": {
+       "observed": 5,
+       "unique_carbons": 5,
+       "too_many": false,
+       "blocking": false
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V07_h_environment_count",
+      "status": "pass",
+      "severity": "soft",
+      "message": "7 non-exchangeable 1H signals vs 5 distinct H environments (allowed up to +2)",
+      "evidence": {
+       "observed": 7,
+       "environments": 5,
+       "diastereotopic_allowance": 4
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V08_structure_demands_peaks",
+      "status": "pass",
+      "severity": "soft",
+      "message": "required evidence present for 2 matched group(s)",
+      "evidence": {
+       "ether": {
+        "1H": {
+         "peak_ids": [
+          2,
+          3,
+          4
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          9
+         ]
+        }
+       },
+       "alkyl_halide": {
+        "1H": {
+         "peak_ids": [
+          2,
+          3,
+          4
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          9,
+          10,
+          11,
+          12
+         ]
+        }
+       }
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Process NMR Associates, Table 2 - 13C NMR; Organic Chemistry (OpenStax) \u00a713.11"
+     },
+     {
+      "rule_id": "V09_peaks_explained_by_structure",
+      "status": "fail",
+      "severity": "soft",
+      "message": "1H peaks not explained by the structure: [1]",
+      "evidence": {
+       "unexplained_peak_ids": [
+        1
+       ],
+       "tainted_evidence_peak_ids": [],
+       "catch_all_peak_ids": []
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Skoog et al., Principles of Instrumental Analysis, 7th ed., ch. 19 (Fig. 19-17 converted tau\u2192delta; Fig. 19-29 visual); NMRShiftDB2 experimental spectra; distributions computed 2026-10-09 by bench/nmrshiftdb2_shift_distributions.py (n and percentiles in its output file)"
+     },
+     {
+      "rule_id": "V10_claimed_groups_consistent",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "the model's claims describe candidate 1, not this one",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V11_distinct_connectivity",
+      "status": "pass",
+      "severity": "info",
+      "message": "distinct connectivity",
+      "evidence": {},
+      "source": null
+     }
+    ],
+    "verifier_score": 0.6,
+    "final_confidence": 0.522,
+    "claims_checked": false,
+    "status": "accepted"
+   },
+   {
+    "candidate": {
+     "rank": 3,
+     "smiles": "CC(Br)C1(C)OCCO1",
+     "name": "2-(1-bromoethyl)-2-methyl-1,3-dioxolane",
+     "rationale": "An isomeric ketal. It needs a quaternary ketal carbon near 110 ppm and two methyl signals, which are not observed; it is listed only as a low-likelihood alternative.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 1,
+       "environment": "CHBr"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 2,
+       "environment": "OCH2"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 2,
+       "environment": "OCH2"
+      },
+      {
+       "peak_id": 5,
+       "proton_count": 3,
+       "environment": "CH3 on CHBr"
+      },
+      {
+       "peak_id": 7,
+       "proton_count": 3,
+       "environment": "ketal CH3"
+      }
+     ],
+     "confidence": 0.02
+    },
+    "canonical_smiles": "CC(Br)C1(C)OCCO1",
+    "inchikey": "PMXURPFPCOBBJV-UHFFFAOYSA-N",
+    "formula": "C6H11BrO2",
+    "exact_mass": 193.9942,
+    "degree_of_unsaturation": 1,
+    "rules": [
+     {
+      "rule_id": "V01_smiles_valid",
+      "status": "pass",
+      "severity": "hard",
+      "message": "parsed and sanitized; neutral",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V02_formula_match",
+      "status": "pass",
+      "severity": "hard",
+      "message": "C6H11BrO2 == C6H11BrO2",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V03_dou_consistency",
+      "status": "pass",
+      "severity": "hard",
+      "message": "structure DoU 1 == formula DoU 1",
+      "evidence": {
+       "structural": 1,
+       "expected": 1.0,
+       "basis": "formula"
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V04_exact_mass",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "no observed exact mass supplied",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V05_proton_accounting",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "not every analyte 1H peak carries an integral",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V06_c13_environment_count",
+      "status": "pass",
+      "severity": "soft",
+      "message": "5 observed 13C signals vs 5 distinct carbons (allowed 3..6)",
+      "evidence": {
+       "observed": 5,
+       "unique_carbons": 5,
+       "too_many": false,
+       "blocking": false
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V07_h_environment_count",
+      "status": "pass",
+      "severity": "soft",
+      "message": "7 non-exchangeable 1H signals vs 4 distinct H environments (allowed up to +2)",
+      "evidence": {
+       "observed": 7,
+       "environments": 4,
+       "diastereotopic_allowance": 1
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V08_structure_demands_peaks",
+      "status": "pass",
+      "severity": "soft",
+      "message": "required evidence present for 3 matched group(s)",
+      "evidence": {
+       "ether": {
+        "1H": {
+         "peak_ids": [
+          2,
+          3,
+          4
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          9
+         ]
+        }
+       },
+       "alkyl_halide": {
+        "1H": {
+         "peak_ids": [
+          2,
+          3,
+          4
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          9,
+          10,
+          11,
+          12
+         ]
+        }
+       },
+       "methyl": {
+        "1H": {
+         "peak_ids": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+         ]
+        }
+       }
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Process NMR Associates, Table 2 - 13C NMR; Organic Chemistry (OpenStax) \u00a713.11"
+     },
+     {
+      "rule_id": "V09_peaks_explained_by_structure",
+      "status": "fail",
+      "severity": "soft",
+      "message": "1H peaks not explained by the structure: [1]",
+      "evidence": {
+       "unexplained_peak_ids": [
+        1
+       ],
+       "tainted_evidence_peak_ids": [],
+       "catch_all_peak_ids": []
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Skoog et al., Principles of Instrumental Analysis, 7th ed., ch. 19 (Fig. 19-17 converted tau\u2192delta; Fig. 19-29 visual); NMRShiftDB2 experimental spectra; distributions computed 2026-10-09 by bench/nmrshiftdb2_shift_distributions.py (n and percentiles in its output file)"
+     },
+     {
+      "rule_id": "V10_claimed_groups_consistent",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "the model's claims describe candidate 1, not this one",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V11_distinct_connectivity",
+      "status": "pass",
+      "severity": "info",
+      "message": "distinct connectivity",
+      "evidence": {},
+      "source": null
+     }
+    ],
+    "verifier_score": 0.6,
+    "final_confidence": 0.513,
+    "claims_checked": false,
+    "status": "accepted"
+   }
+  ],
+  "memory_cases": []
+ },
+ "cost_usd": 0.058643,
+ "llm_calls": 1,
+ "timing_ms": {
+  "prompt": 0,
+  "llm": 23435,
+  "verify": 15,
+  "total": 23456
+ },
+ "warnings": [],
+ "request_sha256": "5dbb6628edae5939723199631583db6525baa408e67e58309f70f0e753b92428"
+}

@@ -1,0 +1,850 @@
+{
+ "id": "20209862",
+ "stratum": ">20",
+ "position": 186,
+ "truth": "Cc1ccc(/N=C/N(C)/C=N/c2ccc(C)cc2C)c(C)c1",
+ "truth_inchikey": "QXAITBQSYVNQDR-ZIOPAAQOSA-N",
+ "solvent": null,
+ "formula": "C19H23N3",
+ "h_integrals_given": false,
+ "request_sha256": "08b0ab826778791a0146ee6754d72d632254ec980ddb67a8a24b78679c8b7e33",
+ "collected_on": "2026-11-16",
+ "outcome_config": {
+  "model_id": "claude-opus-5-5",
+  "prompt_version": "2026.11.1+shifts.2026.11.1",
+  "settings_hash": "2bb0d0ca67ec316062df7dc89a03d65e1b83ea75a0f86352c0a7a64abae0178d"
+ },
+ "status": "solved",
+ "candidates": [
+  {
+   "smiles": "CN(C=Nc1ccc(C)cc1C)C=Nc1ccc(C)cc1C",
+   "model_rank": 1,
+   "status": "accepted",
+   "score": 1.0,
+   "confidence": 0.9775
+  },
+  {
+   "smiles": "CN(C=Nc1cc(C)ccc1C)C=Nc1cc(C)ccc1C",
+   "model_rank": 2,
+   "status": "accepted",
+   "score": 1.0,
+   "confidence": 0.865
+  }
+ ],
+ "trace": {
+  "table": {
+   "peaks": [
+    {
+     "id": 1,
+     "nucleus": "1H",
+     "shift_ppm": 7.94,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 2,
+     "nucleus": "1H",
+     "shift_ppm": 7.0,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 3,
+     "nucleus": "1H",
+     "shift_ppm": 6.94,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 4,
+     "nucleus": "1H",
+     "shift_ppm": 6.71,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 5,
+     "nucleus": "1H",
+     "shift_ppm": 3.49,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 6,
+     "nucleus": "1H",
+     "shift_ppm": 2.29,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 7,
+     "nucleus": "1H",
+     "shift_ppm": 2.27,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 8,
+     "nucleus": "13C",
+     "shift_ppm": 148.7,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 9,
+     "nucleus": "13C",
+     "shift_ppm": 146.0,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 10,
+     "nucleus": "13C",
+     "shift_ppm": 133.6,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 11,
+     "nucleus": "13C",
+     "shift_ppm": 131.2,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 12,
+     "nucleus": "13C",
+     "shift_ppm": 130.9,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 13,
+     "nucleus": "13C",
+     "shift_ppm": 126.9,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 14,
+     "nucleus": "13C",
+     "shift_ppm": 118.1,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 15,
+     "nucleus": "13C",
+     "shift_ppm": 29.7,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 16,
+     "nucleus": "13C",
+     "shift_ppm": 20.8,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 17,
+     "nucleus": "13C",
+     "shift_ppm": 17.8,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    }
+   ],
+   "nucleus_frequencies_mhz": {},
+   "solvent": null,
+   "referencing": "as_supplied",
+   "noise_sigma": {},
+   "integral_normalization": "none",
+   "processing_log": [
+    "integrals not normalised: not every analyte 1H peak has one"
+   ]
+  },
+  "context": {
+   "molecular_formula": "C19H23N3",
+   "observed_exact_mass": null,
+   "solvent": null,
+   "spectrometer_mhz": null,
+   "starting_material_smiles": null,
+   "d2o_exchange_performed": false,
+   "notes": null
+  },
+  "first": {
+   "formula_inferred": "C19H23N3",
+   "degree_of_unsaturation": 10,
+   "functional_groups": [
+    {
+     "group": "aromatic_ring",
+     "present": true,
+     "confidence": 0.9,
+     "evidence": {
+      "peak_ids": [
+       2,
+       3,
+       4,
+       8,
+       10,
+       11,
+       12,
+       13,
+       14
+      ],
+      "note": "Three ArH signals and six aromatic carbons fit a symmetric 1,2,4-trisubstituted ring pair."
+     }
+    },
+    {
+     "group": "methyl",
+     "present": true,
+     "confidence": 0.9,
+     "evidence": {
+      "peak_ids": [
+       5,
+       6,
+       7,
+       15,
+       16,
+       17
+      ],
+      "note": "An N-CH3 (3.49/29.7) and two Ar-CH3 (2.29, 2.27 / 20.8, 17.8) are present."
+     }
+    },
+    {
+     "group": "amine_tertiary",
+     "present": true,
+     "confidence": 0.6,
+     "evidence": {
+      "peak_ids": [
+       5,
+       15
+      ],
+      "note": "The central N bears CH3 and two amidine CH carbons; its N-CH3 appears at 3.49 / 29.7."
+     }
+    }
+   ],
+   "candidates": [
+    {
+     "rank": 1,
+     "smiles": "CN(C=Nc1ccc(C)cc1C)C=Nc1ccc(C)cc1C",
+     "name": "Amitraz (N'-(2,4-dimethylphenyl)-N-[(2,4-dimethylphenyl)iminomethyl]-N-methylmethanimidamide)",
+     "rationale": "C2-symmetric bis-amidine accounts for the few signals. N=CH at 7.94 (1) and 146.0/148.7. Aromatic H at 7.00, 6.94 and 6.71 (2-4). N-CH3 at 3.49/29.7 (5, 15). Two Ar-CH3 groups at 2.29 and 2.27 (6, 7) with 13C at 20.8 and 17.8 (16, 17). Aromatic C at 133.6-118.1. Formula and DoU of 10 match.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 2,
+       "environment": "N=CH-N"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 2,
+       "environment": "ArH H3"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 2,
+       "environment": "ArH H5"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 2,
+       "environment": "ArH H6 ortho to N"
+      },
+      {
+       "peak_id": 5,
+       "proton_count": 3,
+       "environment": "N-CH3"
+      },
+      {
+       "peak_id": 6,
+       "proton_count": 6,
+       "environment": "4-ArCH3"
+      },
+      {
+       "peak_id": 7,
+       "proton_count": 6,
+       "environment": "2-ArCH3"
+      }
+     ],
+     "confidence": 0.85
+    },
+    {
+     "rank": 2,
+     "smiles": "CN(C=Nc1cc(C)ccc1C)C=Nc1cc(C)ccc1C",
+     "name": "2,5-dimethylphenyl isomer of amitraz",
+     "rationale": "Same bis-amidine core but with 2,5-xylyl rings. It fits the signal counts (1-17) equally well, but the shift pattern is less typical than for the 2,4-isomer.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 2,
+       "environment": "N=CH-N"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 2,
+       "environment": "ArH H3"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 2,
+       "environment": "ArH H4"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 2,
+       "environment": "ArH H6"
+      },
+      {
+       "peak_id": 5,
+       "proton_count": 3,
+       "environment": "N-CH3"
+      },
+      {
+       "peak_id": 6,
+       "proton_count": 6,
+       "environment": "ArCH3"
+      },
+      {
+       "peak_id": 7,
+       "proton_count": 6,
+       "environment": "ArCH3"
+      }
+     ],
+     "confidence": 0.1
+    }
+   ],
+   "unexplained_peak_ids": [],
+   "reasoning_summary": "C19H23N3 has DoU 10. The 10 13C signals (7 sp2, 3 sp3) imply a symmetric molecule. Two xylyl rings (8 DoU) plus two C=N bonds give 10. The 7.94 signal fits N=CH amidine protons. The 3.49/29.7 pair fits an N-CH3, and 2.29/2.27 with 20.8/17.8 fit two Ar-CH3 groups. Three ArH signals fit a 1,2,4-trisubstitution pattern. Together these give amitraz, with H count 2+6+3+12 = 23."
+  },
+  "repaired": null,
+  "verified_untrimmed": [
+   {
+    "candidate": {
+     "rank": 1,
+     "smiles": "CN(C=Nc1ccc(C)cc1C)C=Nc1ccc(C)cc1C",
+     "name": "Amitraz (N'-(2,4-dimethylphenyl)-N-[(2,4-dimethylphenyl)iminomethyl]-N-methylmethanimidamide)",
+     "rationale": "C2-symmetric bis-amidine accounts for the few signals. N=CH at 7.94 (1) and 146.0/148.7. Aromatic H at 7.00, 6.94 and 6.71 (2-4). N-CH3 at 3.49/29.7 (5, 15). Two Ar-CH3 groups at 2.29 and 2.27 (6, 7) with 13C at 20.8 and 17.8 (16, 17). Aromatic C at 133.6-118.1. Formula and DoU of 10 match.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 2,
+       "environment": "N=CH-N"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 2,
+       "environment": "ArH H3"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 2,
+       "environment": "ArH H5"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 2,
+       "environment": "ArH H6 ortho to N"
+      },
+      {
+       "peak_id": 5,
+       "proton_count": 3,
+       "environment": "N-CH3"
+      },
+      {
+       "peak_id": 6,
+       "proton_count": 6,
+       "environment": "4-ArCH3"
+      },
+      {
+       "peak_id": 7,
+       "proton_count": 6,
+       "environment": "2-ArCH3"
+      }
+     ],
+     "confidence": 0.85
+    },
+    "canonical_smiles": "Cc1ccc(N=CN(C)C=Nc2ccc(C)cc2C)c(C)c1",
+    "inchikey": "QXAITBQSYVNQDR-UHFFFAOYSA-N",
+    "formula": "C19H23N3",
+    "exact_mass": 293.1892,
+    "degree_of_unsaturation": 10,
+    "rules": [
+     {
+      "rule_id": "V01_smiles_valid",
+      "status": "pass",
+      "severity": "hard",
+      "message": "parsed and sanitized; neutral",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V02_formula_match",
+      "status": "pass",
+      "severity": "hard",
+      "message": "C19H23N3 == C19H23N3",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V03_dou_consistency",
+      "status": "pass",
+      "severity": "hard",
+      "message": "structure DoU 10 == formula DoU 10",
+      "evidence": {
+       "structural": 10,
+       "expected": 10.0,
+       "basis": "formula"
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V04_exact_mass",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "no observed exact mass supplied",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V05_proton_accounting",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "not every analyte 1H peak carries an integral",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V06_c13_environment_count",
+      "status": "pass",
+      "severity": "soft",
+      "message": "10 observed 13C signals vs 10 distinct carbons (allowed 8..11)",
+      "evidence": {
+       "observed": 10,
+       "unique_carbons": 10,
+       "too_many": false,
+       "blocking": false
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V07_h_environment_count",
+      "status": "pass",
+      "severity": "soft",
+      "message": "7 non-exchangeable 1H signals vs 7 distinct H environments (allowed up to +2)",
+      "evidence": {
+       "observed": 7,
+       "environments": 7,
+       "diastereotopic_allowance": 0
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V08_structure_demands_peaks",
+      "status": "pass",
+      "severity": "soft",
+      "message": "required evidence present for 3 matched group(s)",
+      "evidence": {
+       "amine_tertiary": {
+        "1H": {
+         "peak_ids": [
+          5,
+          6,
+          7
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          15
+         ]
+        }
+       },
+       "aromatic_ring": {
+        "1H": {
+         "peak_ids": [
+          1,
+          2,
+          3,
+          4
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+         ]
+        }
+       },
+       "methyl": {
+        "1H": {
+         "peak_ids": [
+          5,
+          6,
+          7
+         ]
+        }
+       }
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Process NMR Associates, Table 2 - 13C NMR; Organic Chemistry (OpenStax) \u00a713.11"
+     },
+     {
+      "rule_id": "V09_peaks_explained_by_structure",
+      "status": "pass",
+      "severity": "soft",
+      "message": "every analyte 1H peak falls in a range for an environment present",
+      "evidence": {
+       "unexplained_peak_ids": [],
+       "tainted_evidence_peak_ids": [],
+       "catch_all_peak_ids": []
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Skoog et al., Principles of Instrumental Analysis, 7th ed., ch. 19 (Fig. 19-17 converted tau\u2192delta; Fig. 19-29 visual); NMRShiftDB2 experimental spectra; distributions computed 2026-10-09 by bench/nmrshiftdb2_shift_distributions.py (n and percentiles in its output file)"
+     },
+     {
+      "rule_id": "V10_claimed_groups_consistent",
+      "status": "pass",
+      "severity": "soft",
+      "message": "3 claim(s) consistent with the structure and cited peaks",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V11_distinct_connectivity",
+      "status": "pass",
+      "severity": "info",
+      "message": "distinct connectivity",
+      "evidence": {},
+      "source": null
+     }
+    ],
+    "verifier_score": 1.0,
+    "final_confidence": 0.9775,
+    "claims_checked": true,
+    "status": "accepted"
+   },
+   {
+    "candidate": {
+     "rank": 2,
+     "smiles": "CN(C=Nc1cc(C)ccc1C)C=Nc1cc(C)ccc1C",
+     "name": "2,5-dimethylphenyl isomer of amitraz",
+     "rationale": "Same bis-amidine core but with 2,5-xylyl rings. It fits the signal counts (1-17) equally well, but the shift pattern is less typical than for the 2,4-isomer.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 2,
+       "environment": "N=CH-N"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 2,
+       "environment": "ArH H3"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 2,
+       "environment": "ArH H4"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 2,
+       "environment": "ArH H6"
+      },
+      {
+       "peak_id": 5,
+       "proton_count": 3,
+       "environment": "N-CH3"
+      },
+      {
+       "peak_id": 6,
+       "proton_count": 6,
+       "environment": "ArCH3"
+      },
+      {
+       "peak_id": 7,
+       "proton_count": 6,
+       "environment": "ArCH3"
+      }
+     ],
+     "confidence": 0.1
+    },
+    "canonical_smiles": "Cc1ccc(C)c(N=CN(C)C=Nc2cc(C)ccc2C)c1",
+    "inchikey": "RVHFLIKSOOEQRC-UHFFFAOYSA-N",
+    "formula": "C19H23N3",
+    "exact_mass": 293.1892,
+    "degree_of_unsaturation": 10,
+    "rules": [
+     {
+      "rule_id": "V01_smiles_valid",
+      "status": "pass",
+      "severity": "hard",
+      "message": "parsed and sanitized; neutral",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V02_formula_match",
+      "status": "pass",
+      "severity": "hard",
+      "message": "C19H23N3 == C19H23N3",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V03_dou_consistency",
+      "status": "pass",
+      "severity": "hard",
+      "message": "structure DoU 10 == formula DoU 10",
+      "evidence": {
+       "structural": 10,
+       "expected": 10.0,
+       "basis": "formula"
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V04_exact_mass",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "no observed exact mass supplied",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V05_proton_accounting",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "not every analyte 1H peak carries an integral",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V06_c13_environment_count",
+      "status": "pass",
+      "severity": "soft",
+      "message": "10 observed 13C signals vs 10 distinct carbons (allowed 8..11)",
+      "evidence": {
+       "observed": 10,
+       "unique_carbons": 10,
+       "too_many": false,
+       "blocking": false
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V07_h_environment_count",
+      "status": "pass",
+      "severity": "soft",
+      "message": "7 non-exchangeable 1H signals vs 7 distinct H environments (allowed up to +2)",
+      "evidence": {
+       "observed": 7,
+       "environments": 7,
+       "diastereotopic_allowance": 0
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V08_structure_demands_peaks",
+      "status": "pass",
+      "severity": "soft",
+      "message": "required evidence present for 3 matched group(s)",
+      "evidence": {
+       "amine_tertiary": {
+        "1H": {
+         "peak_ids": [
+          5,
+          6,
+          7
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          15
+         ]
+        }
+       },
+       "aromatic_ring": {
+        "1H": {
+         "peak_ids": [
+          1,
+          2,
+          3,
+          4
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+         ]
+        }
+       },
+       "methyl": {
+        "1H": {
+         "peak_ids": [
+          5,
+          6,
+          7
+         ]
+        }
+       }
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Process NMR Associates, Table 2 - 13C NMR; Organic Chemistry (OpenStax) \u00a713.11"
+     },
+     {
+      "rule_id": "V09_peaks_explained_by_structure",
+      "status": "pass",
+      "severity": "soft",
+      "message": "every analyte 1H peak falls in a range for an environment present",
+      "evidence": {
+       "unexplained_peak_ids": [],
+       "tainted_evidence_peak_ids": [],
+       "catch_all_peak_ids": []
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Skoog et al., Principles of Instrumental Analysis, 7th ed., ch. 19 (Fig. 19-17 converted tau\u2192delta; Fig. 19-29 visual); NMRShiftDB2 experimental spectra; distributions computed 2026-10-09 by bench/nmrshiftdb2_shift_distributions.py (n and percentiles in its output file)"
+     },
+     {
+      "rule_id": "V10_claimed_groups_consistent",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "the model's claims describe candidate 1, not this one",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V11_distinct_connectivity",
+      "status": "pass",
+      "severity": "info",
+      "message": "distinct connectivity",
+      "evidence": {},
+      "source": null
+     }
+    ],
+    "verifier_score": 1.0,
+    "final_confidence": 0.865,
+    "claims_checked": false,
+    "status": "accepted"
+   }
+  ],
+  "memory_cases": []
+ },
+ "cost_usd": 0.047955,
+ "llm_calls": 1,
+ "timing_ms": {
+  "prompt": 0,
+  "llm": 20836,
+  "verify": 12,
+  "total": 20859
+ },
+ "warnings": []
+}

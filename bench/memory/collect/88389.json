@@ -1,0 +1,1012 @@
+{
+ "id": "88389",
+ "stratum": "11-20",
+ "position": 89,
+ "truth": "Cc1c(Br)cccc1[N+](=O)[O-]",
+ "truth_inchikey": "LYTNSGFSAXWBCA-UHFFFAOYSA-N",
+ "solvent": null,
+ "formula": "C7H6BrNO2",
+ "h_integrals_given": true,
+ "request_sha256": "a6cfa75fffb7485f4bd6c14cabdbc999b915e3ce1203221b7ac6c64aae77446f",
+ "collected_on": "2026-11-16",
+ "outcome_config": {
+  "model_id": "claude-opus-5-5",
+  "prompt_version": "2026.11.1+shifts.2026.11.1",
+  "settings_hash": "2bb0d0ca67ec316062df7dc89a03d65e1b83ea75a0f86352c0a7a64abae0178d"
+ },
+ "status": "solved",
+ "candidates": [
+  {
+   "smiles": "Cc1c(Br)cccc1N(=O)=O",
+   "model_rank": 1,
+   "status": "accepted",
+   "score": 1.0,
+   "confidence": 0.925
+  },
+  {
+   "smiles": "Cc1ccc(N(=O)=O)cc1Br",
+   "model_rank": 2,
+   "status": "accepted",
+   "score": 1.0,
+   "confidence": 0.8875
+  },
+  {
+   "smiles": "Cc1ccc(Br)cc1N(=O)=O",
+   "model_rank": 3,
+   "status": "accepted",
+   "score": 1.0,
+   "confidence": 0.8725
+  }
+ ],
+ "trace": {
+  "table": {
+   "peaks": [
+    {
+     "id": 1,
+     "nucleus": "1H",
+     "shift_ppm": 7.97,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": 1.0,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 2,
+     "nucleus": "1H",
+     "shift_ppm": 7.9,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": 1.0,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 3,
+     "nucleus": "1H",
+     "shift_ppm": 7.41,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": 1.0,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 4,
+     "nucleus": "1H",
+     "shift_ppm": 2.47,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": 3.0,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 5,
+     "nucleus": "13C",
+     "shift_ppm": 151.1,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 6,
+     "nucleus": "13C",
+     "shift_ppm": 136.5,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 7,
+     "nucleus": "13C",
+     "shift_ppm": 131.0,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 8,
+     "nucleus": "13C",
+     "shift_ppm": 128.5,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 9,
+     "nucleus": "13C",
+     "shift_ppm": 126.1,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 10,
+     "nucleus": "13C",
+     "shift_ppm": 123.3,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 11,
+     "nucleus": "13C",
+     "shift_ppm": 18.6,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    }
+   ],
+   "nucleus_frequencies_mhz": {},
+   "solvent": null,
+   "referencing": "as_supplied",
+   "noise_sigma": {},
+   "integral_normalization": "formula_H",
+   "processing_log": [
+    "integrals sum to 6 and look like proton counts, consistent with H = 6: kept"
+   ]
+  },
+  "context": {
+   "molecular_formula": "C7H6BrNO2",
+   "observed_exact_mass": null,
+   "solvent": null,
+   "spectrometer_mhz": null,
+   "starting_material_smiles": null,
+   "d2o_exchange_performed": false,
+   "notes": null
+  },
+  "first": {
+   "formula_inferred": "C7H6BrNO2",
+   "degree_of_unsaturation": 5,
+   "functional_groups": [
+    {
+     "group": "nitro",
+     "present": true,
+     "confidence": 0.8,
+     "evidence": {
+      "peak_ids": [
+       5,
+       1
+      ],
+      "note": "Quaternary C at 151.1 fits C-NO2; the downfield ArH at 7.97 fits a proton ortho to NO2."
+     }
+    },
+    {
+     "group": "aromatic_ring",
+     "present": true,
+     "confidence": 0.95,
+     "evidence": {
+      "peak_ids": [
+       1,
+       2,
+       3,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10
+      ],
+      "note": "Three ArH (7.4-8.0) and six distinct sp2 carbons (123-151) indicate a trisubstituted benzene."
+     }
+    },
+    {
+     "group": "aryl_halide",
+     "present": true,
+     "confidence": 0.85,
+     "evidence": {
+      "peak_ids": [
+       9
+      ],
+      "note": "Formula has Br; the C-Br ipso carbon fits 126.1."
+     }
+    },
+    {
+     "group": "methyl",
+     "present": true,
+     "confidence": 0.95,
+     "evidence": {
+      "peak_ids": [
+       4,
+       11
+      ],
+      "note": "3H singlet at 2.47 and C at 18.6 indicate an aryl CH3 flanked by ortho substituents."
+     }
+    }
+   ],
+   "candidates": [
+    {
+     "rank": 1,
+     "smiles": "Cc1c(Br)cccc1N(=O)=O",
+     "name": "1-bromo-2-methyl-3-nitrobenzene (2-bromo-6-nitrotoluene)",
+     "rationale": "DoU 5: benzene plus NO2. There are three ArH (1-3) and six distinct aromatic carbons (5-10), so the ring is 1,2,3-trisubstituted. The CH3 at 18.6 (11) is shielded, consistent with a methyl sandwiched between Br and NO2. C-NO2 is at 151.1 (5). ArH ortho to NO2 (7.97) and ortho to Br (7.90) are downfield; H5 is at 7.41.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 1,
+       "environment": "ArH ortho to NO2 (H4)"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 1,
+       "environment": "ArH ortho to Br (H6)"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 1,
+       "environment": "ArH meta to both (H5)"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 3,
+       "environment": "Ar-CH3 between Br and NO2"
+      },
+      {
+       "peak_id": 5,
+       "proton_count": 0,
+       "environment": "C-NO2"
+      },
+      {
+       "peak_id": 6,
+       "proton_count": 0,
+       "environment": "ArCH ortho to Br"
+      },
+      {
+       "peak_id": 7,
+       "proton_count": 0,
+       "environment": "C-CH3"
+      },
+      {
+       "peak_id": 8,
+       "proton_count": 0,
+       "environment": "ArCH (C5)"
+      },
+      {
+       "peak_id": 9,
+       "proton_count": 0,
+       "environment": "C-Br"
+      },
+      {
+       "peak_id": 10,
+       "proton_count": 0,
+       "environment": "ArCH ortho to NO2"
+      },
+      {
+       "peak_id": 11,
+       "proton_count": 0,
+       "environment": "Ar-CH3"
+      }
+     ],
+     "confidence": 0.5
+    },
+    {
+     "rank": 2,
+     "smiles": "Cc1ccc(N(=O)=O)cc1Br",
+     "name": "2-bromo-1-methyl-4-nitrobenzene",
+     "rationale": "This isomer has two ArH ortho to NO2 (7.97, 7.90) and an ArH ortho to CH3 (7.41). However, its CH3 carbon is expected near 23 ppm, not 18.6, and its C-NO2 near 147 ppm, not 151.1, so it fits less well.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 1,
+       "environment": "ArH between Br and NO2"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 1,
+       "environment": "ArH ortho to NO2"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 1,
+       "environment": "ArH ortho to CH3"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 3,
+       "environment": "Ar-CH3"
+      }
+     ],
+     "confidence": 0.25
+    },
+    {
+     "rank": 3,
+     "smiles": "Cc1ccc(Br)cc1N(=O)=O",
+     "name": "4-bromo-1-methyl-2-nitrobenzene",
+     "rationale": "This isomer has an ArH between NO2 and Br (7.97), an ArH ortho to Br (7.90?) and an ArH ortho to CH3 (7.41). The CH3 is ortho to NO2, giving a carbon near 20 ppm. The predicted pattern and shifts match less well.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 1,
+       "environment": "ArH between NO2 and Br"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 1,
+       "environment": "ArH ortho to Br"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 1,
+       "environment": "ArH ortho to CH3"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 3,
+       "environment": "Ar-CH3"
+      }
+     ],
+     "confidence": 0.15
+    }
+   ],
+   "unexplained_peak_ids": [],
+   "reasoning_summary": "C7H6BrNO2 with DoU 5, no carbonyl carbon and no OCH3, points to a bromonitrotoluene. The 1H integrals give 3 ArH (peaks 1-3) and a 3H singlet CH3 (peak 4) at 2.47, for 6H total. There are six distinct aromatic carbons (5-10), so the benzene is unsymmetrically trisubstituted. Peak 5 at 151.1 is C-NO2. The shielded methyl carbon at 18.6 (11) suggests a CH3 flanked by two ortho substituents, which favours 2-bromo-6-nitrotoluene. The 2-bromo-4-nitro and 4-bromo-2-nitro isomers are listed as alternatives. Multiplicities were not given, so substitution patterns could not be confirmed from coupling."
+  },
+  "repaired": null,
+  "verified_untrimmed": [
+   {
+    "candidate": {
+     "rank": 1,
+     "smiles": "Cc1c(Br)cccc1N(=O)=O",
+     "name": "1-bromo-2-methyl-3-nitrobenzene (2-bromo-6-nitrotoluene)",
+     "rationale": "DoU 5: benzene plus NO2. There are three ArH (1-3) and six distinct aromatic carbons (5-10), so the ring is 1,2,3-trisubstituted. The CH3 at 18.6 (11) is shielded, consistent with a methyl sandwiched between Br and NO2. C-NO2 is at 151.1 (5). ArH ortho to NO2 (7.97) and ortho to Br (7.90) are downfield; H5 is at 7.41.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 1,
+       "environment": "ArH ortho to NO2 (H4)"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 1,
+       "environment": "ArH ortho to Br (H6)"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 1,
+       "environment": "ArH meta to both (H5)"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 3,
+       "environment": "Ar-CH3 between Br and NO2"
+      },
+      {
+       "peak_id": 5,
+       "proton_count": 0,
+       "environment": "C-NO2"
+      },
+      {
+       "peak_id": 6,
+       "proton_count": 0,
+       "environment": "ArCH ortho to Br"
+      },
+      {
+       "peak_id": 7,
+       "proton_count": 0,
+       "environment": "C-CH3"
+      },
+      {
+       "peak_id": 8,
+       "proton_count": 0,
+       "environment": "ArCH (C5)"
+      },
+      {
+       "peak_id": 9,
+       "proton_count": 0,
+       "environment": "C-Br"
+      },
+      {
+       "peak_id": 10,
+       "proton_count": 0,
+       "environment": "ArCH ortho to NO2"
+      },
+      {
+       "peak_id": 11,
+       "proton_count": 0,
+       "environment": "Ar-CH3"
+      }
+     ],
+     "confidence": 0.5
+    },
+    "canonical_smiles": "Cc1c(Br)cccc1[N+](=O)[O-]",
+    "inchikey": "LYTNSGFSAXWBCA-UHFFFAOYSA-N",
+    "formula": "C7H6BrNO2",
+    "exact_mass": 214.9582,
+    "degree_of_unsaturation": 5,
+    "rules": [
+     {
+      "rule_id": "V01_smiles_valid",
+      "status": "pass",
+      "severity": "hard",
+      "message": "parsed and sanitized; neutral",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V02_formula_match",
+      "status": "pass",
+      "severity": "hard",
+      "message": "C7H6BrNO2 == C7H6BrNO2",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V03_dou_consistency",
+      "status": "pass",
+      "severity": "hard",
+      "message": "structure DoU 5 == formula DoU 5",
+      "evidence": {
+       "structural": 5,
+       "expected": 5.0,
+       "basis": "formula"
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V04_exact_mass",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "no observed exact mass supplied",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V05_proton_accounting",
+      "status": "pass",
+      "severity": "hard",
+      "message": "integrals sum to 6; candidate has 6 H",
+      "evidence": {
+       "candidate_H": 6,
+       "exchangeable_H": 0,
+       "integral_sum": 6.0,
+       "tolerance": 0.6000000000000001
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V06_c13_environment_count",
+      "status": "pass",
+      "severity": "soft",
+      "message": "7 observed 13C signals vs 7 distinct carbons (allowed 5..8)",
+      "evidence": {
+       "observed": 7,
+       "unique_carbons": 7,
+       "too_many": false,
+       "blocking": false
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V07_h_environment_count",
+      "status": "pass",
+      "severity": "soft",
+      "message": "4 non-exchangeable 1H signals vs 4 distinct H environments (allowed up to +2)",
+      "evidence": {
+       "observed": 4,
+       "environments": 4,
+       "diastereotopic_allowance": 0
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V08_structure_demands_peaks",
+      "status": "pass",
+      "severity": "soft",
+      "message": "required evidence present for 4 matched group(s)",
+      "evidence": {
+       "aromatic_ring": {
+        "1H": {
+         "peak_ids": [
+          1,
+          2,
+          3
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+         ]
+        }
+       },
+       "nitro": {},
+       "aryl_halide": {
+        "1H": {
+         "peak_ids": [
+          1,
+          2,
+          3
+         ]
+        }
+       },
+       "methyl": {
+        "1H": {
+         "peak_ids": [
+          4
+         ]
+        }
+       }
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Process NMR Associates, Table 2 - 13C NMR; Organic Chemistry (OpenStax) \u00a713.11"
+     },
+     {
+      "rule_id": "V09_peaks_explained_by_structure",
+      "status": "pass",
+      "severity": "soft",
+      "message": "every analyte 1H peak falls in a range for an environment present",
+      "evidence": {
+       "unexplained_peak_ids": [],
+       "tainted_evidence_peak_ids": [],
+       "catch_all_peak_ids": []
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Skoog et al., Principles of Instrumental Analysis, 7th ed., ch. 19 (Fig. 19-17 converted tau\u2192delta; Fig. 19-29 visual); NMRShiftDB2 experimental spectra; distributions computed 2026-10-09 by bench/nmrshiftdb2_shift_distributions.py (n and percentiles in its output file)"
+     },
+     {
+      "rule_id": "V10_claimed_groups_consistent",
+      "status": "fail",
+      "severity": "soft",
+      "message": "aryl_halide: cited peaks [9] not in a required shift range",
+      "evidence": {
+       "problems": [
+        "aryl_halide: cited peaks [9] not in a required shift range"
+       ]
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; Process NMR Associates, Table 2 - 13C NMR"
+     },
+     {
+      "rule_id": "V11_distinct_connectivity",
+      "status": "pass",
+      "severity": "info",
+      "message": "distinct connectivity",
+      "evidence": {},
+      "source": null
+     }
+    ],
+    "verifier_score": 1.0,
+    "final_confidence": 0.925,
+    "claims_checked": true,
+    "status": "accepted"
+   },
+   {
+    "candidate": {
+     "rank": 2,
+     "smiles": "Cc1ccc(N(=O)=O)cc1Br",
+     "name": "2-bromo-1-methyl-4-nitrobenzene",
+     "rationale": "This isomer has two ArH ortho to NO2 (7.97, 7.90) and an ArH ortho to CH3 (7.41). However, its CH3 carbon is expected near 23 ppm, not 18.6, and its C-NO2 near 147 ppm, not 151.1, so it fits less well.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 1,
+       "environment": "ArH between Br and NO2"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 1,
+       "environment": "ArH ortho to NO2"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 1,
+       "environment": "ArH ortho to CH3"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 3,
+       "environment": "Ar-CH3"
+      }
+     ],
+     "confidence": 0.25
+    },
+    "canonical_smiles": "Cc1ccc([N+](=O)[O-])cc1Br",
+    "inchikey": "XFZFJQHXWJIBQV-UHFFFAOYSA-N",
+    "formula": "C7H6BrNO2",
+    "exact_mass": 214.9582,
+    "degree_of_unsaturation": 5,
+    "rules": [
+     {
+      "rule_id": "V01_smiles_valid",
+      "status": "pass",
+      "severity": "hard",
+      "message": "parsed and sanitized; neutral",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V02_formula_match",
+      "status": "pass",
+      "severity": "hard",
+      "message": "C7H6BrNO2 == C7H6BrNO2",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V03_dou_consistency",
+      "status": "pass",
+      "severity": "hard",
+      "message": "structure DoU 5 == formula DoU 5",
+      "evidence": {
+       "structural": 5,
+       "expected": 5.0,
+       "basis": "formula"
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V04_exact_mass",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "no observed exact mass supplied",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V05_proton_accounting",
+      "status": "pass",
+      "severity": "hard",
+      "message": "integrals sum to 6; candidate has 6 H",
+      "evidence": {
+       "candidate_H": 6,
+       "exchangeable_H": 0,
+       "integral_sum": 6.0,
+       "tolerance": 0.6000000000000001
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V06_c13_environment_count",
+      "status": "pass",
+      "severity": "soft",
+      "message": "7 observed 13C signals vs 7 distinct carbons (allowed 5..8)",
+      "evidence": {
+       "observed": 7,
+       "unique_carbons": 7,
+       "too_many": false,
+       "blocking": false
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V07_h_environment_count",
+      "status": "pass",
+      "severity": "soft",
+      "message": "4 non-exchangeable 1H signals vs 4 distinct H environments (allowed up to +2)",
+      "evidence": {
+       "observed": 4,
+       "environments": 4,
+       "diastereotopic_allowance": 0
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V08_structure_demands_peaks",
+      "status": "pass",
+      "severity": "soft",
+      "message": "required evidence present for 4 matched group(s)",
+      "evidence": {
+       "aromatic_ring": {
+        "1H": {
+         "peak_ids": [
+          1,
+          2,
+          3
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+         ]
+        }
+       },
+       "nitro": {},
+       "aryl_halide": {
+        "1H": {
+         "peak_ids": [
+          1,
+          2,
+          3
+         ]
+        }
+       },
+       "methyl": {
+        "1H": {
+         "peak_ids": [
+          4
+         ]
+        }
+       }
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Process NMR Associates, Table 2 - 13C NMR; Organic Chemistry (OpenStax) \u00a713.11"
+     },
+     {
+      "rule_id": "V09_peaks_explained_by_structure",
+      "status": "pass",
+      "severity": "soft",
+      "message": "every analyte 1H peak falls in a range for an environment present",
+      "evidence": {
+       "unexplained_peak_ids": [],
+       "tainted_evidence_peak_ids": [],
+       "catch_all_peak_ids": []
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Skoog et al., Principles of Instrumental Analysis, 7th ed., ch. 19 (Fig. 19-17 converted tau\u2192delta; Fig. 19-29 visual); NMRShiftDB2 experimental spectra; distributions computed 2026-10-09 by bench/nmrshiftdb2_shift_distributions.py (n and percentiles in its output file)"
+     },
+     {
+      "rule_id": "V10_claimed_groups_consistent",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "the model's claims describe candidate 1, not this one",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V11_distinct_connectivity",
+      "status": "pass",
+      "severity": "info",
+      "message": "distinct connectivity",
+      "evidence": {},
+      "source": null
+     }
+    ],
+    "verifier_score": 1.0,
+    "final_confidence": 0.8875,
+    "claims_checked": false,
+    "status": "accepted"
+   },
+   {
+    "candidate": {
+     "rank": 3,
+     "smiles": "Cc1ccc(Br)cc1N(=O)=O",
+     "name": "4-bromo-1-methyl-2-nitrobenzene",
+     "rationale": "This isomer has an ArH between NO2 and Br (7.97), an ArH ortho to Br (7.90?) and an ArH ortho to CH3 (7.41). The CH3 is ortho to NO2, giving a carbon near 20 ppm. The predicted pattern and shifts match less well.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 1,
+       "environment": "ArH between NO2 and Br"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 1,
+       "environment": "ArH ortho to Br"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 1,
+       "environment": "ArH ortho to CH3"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 3,
+       "environment": "Ar-CH3"
+      }
+     ],
+     "confidence": 0.15
+    },
+    "canonical_smiles": "Cc1ccc(Br)cc1[N+](=O)[O-]",
+    "inchikey": "KZNXALJXBRSMFL-UHFFFAOYSA-N",
+    "formula": "C7H6BrNO2",
+    "exact_mass": 214.9582,
+    "degree_of_unsaturation": 5,
+    "rules": [
+     {
+      "rule_id": "V01_smiles_valid",
+      "status": "pass",
+      "severity": "hard",
+      "message": "parsed and sanitized; neutral",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V02_formula_match",
+      "status": "pass",
+      "severity": "hard",
+      "message": "C7H6BrNO2 == C7H6BrNO2",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V03_dou_consistency",
+      "status": "pass",
+      "severity": "hard",
+      "message": "structure DoU 5 == formula DoU 5",
+      "evidence": {
+       "structural": 5,
+       "expected": 5.0,
+       "basis": "formula"
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V04_exact_mass",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "no observed exact mass supplied",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V05_proton_accounting",
+      "status": "pass",
+      "severity": "hard",
+      "message": "integrals sum to 6; candidate has 6 H",
+      "evidence": {
+       "candidate_H": 6,
+       "exchangeable_H": 0,
+       "integral_sum": 6.0,
+       "tolerance": 0.6000000000000001
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V06_c13_environment_count",
+      "status": "pass",
+      "severity": "soft",
+      "message": "7 observed 13C signals vs 7 distinct carbons (allowed 5..8)",
+      "evidence": {
+       "observed": 7,
+       "unique_carbons": 7,
+       "too_many": false,
+       "blocking": false
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V07_h_environment_count",
+      "status": "pass",
+      "severity": "soft",
+      "message": "4 non-exchangeable 1H signals vs 4 distinct H environments (allowed up to +2)",
+      "evidence": {
+       "observed": 4,
+       "environments": 4,
+       "diastereotopic_allowance": 0
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V08_structure_demands_peaks",
+      "status": "pass",
+      "severity": "soft",
+      "message": "required evidence present for 4 matched group(s)",
+      "evidence": {
+       "aromatic_ring": {
+        "1H": {
+         "peak_ids": [
+          1,
+          2,
+          3
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+         ]
+        }
+       },
+       "nitro": {},
+       "aryl_halide": {
+        "1H": {
+         "peak_ids": [
+          1,
+          2,
+          3
+         ]
+        }
+       },
+       "methyl": {
+        "1H": {
+         "peak_ids": [
+          4
+         ]
+        }
+       }
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Process NMR Associates, Table 2 - 13C NMR; Organic Chemistry (OpenStax) \u00a713.11"
+     },
+     {
+      "rule_id": "V09_peaks_explained_by_structure",
+      "status": "pass",
+      "severity": "soft",
+      "message": "every analyte 1H peak falls in a range for an environment present",
+      "evidence": {
+       "unexplained_peak_ids": [],
+       "tainted_evidence_peak_ids": [],
+       "catch_all_peak_ids": []
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Skoog et al., Principles of Instrumental Analysis, 7th ed., ch. 19 (Fig. 19-17 converted tau\u2192delta; Fig. 19-29 visual); NMRShiftDB2 experimental spectra; distributions computed 2026-10-09 by bench/nmrshiftdb2_shift_distributions.py (n and percentiles in its output file)"
+     },
+     {
+      "rule_id": "V10_claimed_groups_consistent",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "the model's claims describe candidate 1, not this one",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V11_distinct_connectivity",
+      "status": "pass",
+      "severity": "info",
+      "message": "distinct connectivity",
+      "evidence": {},
+      "source": null
+     }
+    ],
+    "verifier_score": 1.0,
+    "final_confidence": 0.8725,
+    "claims_checked": false,
+    "status": "accepted"
+   }
+  ],
+  "memory_cases": []
+ },
+ "cost_usd": 0.088883,
+ "llm_calls": 1,
+ "timing_ms": {
+  "prompt": 0,
+  "llm": 38811,
+  "verify": 10,
+  "total": 38826
+ },
+ "warnings": []
+}

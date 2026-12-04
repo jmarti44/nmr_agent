@@ -1,0 +1,939 @@
+{
+ "id": "20209302",
+ "stratum": "<=10",
+ "position": 30,
+ "truth": "COC(=O)CCS",
+ "truth_inchikey": "LDTLDBDUBGAEDT-UHFFFAOYSA-N",
+ "solvent": null,
+ "formula": "C4H8O2S",
+ "h_integrals_given": true,
+ "request_sha256": "fdf6462dc890ba9cb9e6db229932530983ecfbaf8a992d7b946fd9a3858f6007",
+ "collected_on": "2026-11-16",
+ "outcome_config": {
+  "model_id": "claude-opus-5-5",
+  "prompt_version": "2026.11.1+shifts.2026.11.1",
+  "settings_hash": "2bb0d0ca67ec316062df7dc89a03d65e1b83ea75a0f86352c0a7a64abae0178d"
+ },
+ "status": "solved",
+ "candidates": [
+  {
+   "smiles": "COC(=O)CCS",
+   "model_rank": 1,
+   "status": "accepted",
+   "score": 1.0,
+   "confidence": 0.988
+  },
+  {
+   "smiles": "CC(S)C(=O)OC",
+   "model_rank": 2,
+   "status": "accepted",
+   "score": 1.0,
+   "confidence": 0.856
+  },
+  {
+   "smiles": "CC(=O)OCCS",
+   "model_rank": 3,
+   "status": "accepted",
+   "score": 1.0,
+   "confidence": 0.853
+  }
+ ],
+ "trace": {
+  "table": {
+   "peaks": [
+    {
+     "id": 1,
+     "nucleus": "1H",
+     "shift_ppm": 3.71,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": 3.0,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 2,
+     "nucleus": "1H",
+     "shift_ppm": 2.77,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": 2.0,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 3,
+     "nucleus": "1H",
+     "shift_ppm": 2.67,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": 2.0,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 4,
+     "nucleus": "1H",
+     "shift_ppm": 1.67,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": 1.0,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 5,
+     "nucleus": "13C",
+     "shift_ppm": 172.1,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 6,
+     "nucleus": "13C",
+     "shift_ppm": 51.8,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 7,
+     "nucleus": "13C",
+     "shift_ppm": 38.3,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 8,
+     "nucleus": "13C",
+     "shift_ppm": 19.7,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    }
+   ],
+   "nucleus_frequencies_mhz": {},
+   "solvent": null,
+   "referencing": "as_supplied",
+   "noise_sigma": {},
+   "integral_normalization": "formula_H",
+   "processing_log": [
+    "integrals sum to 8 and look like proton counts, consistent with H = 8: kept"
+   ]
+  },
+  "context": {
+   "molecular_formula": "C4H8O2S",
+   "observed_exact_mass": null,
+   "solvent": null,
+   "spectrometer_mhz": null,
+   "starting_material_smiles": null,
+   "d2o_exchange_performed": false,
+   "notes": null
+  },
+  "first": {
+   "formula_inferred": "C4H8O2S",
+   "degree_of_unsaturation": 1,
+   "functional_groups": [
+    {
+     "group": "ester",
+     "present": true,
+     "confidence": 0.95,
+     "evidence": {
+      "peak_ids": [
+       5,
+       6,
+       1
+      ],
+      "note": "C=O at 172.1 ppm with OCH3 at 51.8/3.71 ppm indicates a methyl ester."
+     }
+    },
+    {
+     "group": "methoxy",
+     "present": true,
+     "confidence": 0.95,
+     "evidence": {
+      "peak_ids": [
+       1,
+       6
+      ],
+      "note": "3H singlet at 3.71 ppm and carbon at 51.8 ppm are an ester OCH3."
+     }
+    },
+    {
+     "group": "methyl",
+     "present": true,
+     "confidence": 0.9,
+     "evidence": {
+      "peak_ids": [
+       1
+      ],
+      "note": "The only CH3 is the OCH3 at 3.71 ppm."
+     }
+    },
+    {
+     "group": "thioether",
+     "present": false,
+     "confidence": 0.85,
+     "evidence": {
+      "peak_ids": [
+       4,
+       8
+      ],
+      "note": "1H exchangeable-like signal at 1.67 ppm and CH2 at 19.7 ppm fit a free thiol (CH2-SH), not a thioether."
+     }
+    },
+    {
+     "group": "ketone",
+     "present": false,
+     "confidence": 0.9,
+     "evidence": {
+      "peak_ids": [
+       5
+      ],
+      "note": "Carbonyl at 172.1 ppm is an ester, not a ketone."
+     }
+    }
+   ],
+   "candidates": [
+    {
+     "rank": 1,
+     "smiles": "COC(=O)CCS",
+     "name": "methyl 3-mercaptopropanoate",
+     "rationale": "DoU 1 = ester C=O (5, 172.1). OCH3 (1, 3.71; 6, 51.8). Two CH2 (2, 2.77; 3, 2.67) form an S-CH2-CH2-C(=O) chain; CH2CO at 38.3 (7), CH2SH at 19.7 (8). 1H at 1.67 (4) is the SH. Four carbons, four signals; 8 H total.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 3,
+       "environment": "OCH3"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 2,
+       "environment": "CH2-SH"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 2,
+       "environment": "CH2-C(=O)"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 1,
+       "environment": "SH"
+      },
+      {
+       "peak_id": 5,
+       "proton_count": 0,
+       "environment": "ester C=O"
+      },
+      {
+       "peak_id": 6,
+       "proton_count": 0,
+       "environment": "OCH3"
+      },
+      {
+       "peak_id": 7,
+       "proton_count": 0,
+       "environment": "CH2C=O"
+      },
+      {
+       "peak_id": 8,
+       "proton_count": 0,
+       "environment": "CH2SH"
+      }
+     ],
+     "confidence": 0.92
+    },
+    {
+     "rank": 2,
+     "smiles": "CC(S)C(=O)OC",
+     "name": "methyl 2-mercaptopropanoate",
+     "rationale": "Same formula with ester (5) and OCH3 (1, 6), but would need a 3H CH3 doublet near 1.5 ppm and a 1H CH quartet near 3.5 ppm; the observed 2H/2H pattern (2, 3) does not fit.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 3,
+       "environment": "OCH3"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 2,
+       "environment": "CH (poor fit)"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 2,
+       "environment": "SH (poor fit)"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 1,
+       "environment": "CH3 (poor fit)"
+      }
+     ],
+     "confidence": 0.04
+    },
+    {
+     "rank": 3,
+     "smiles": "CC(=O)OCCS",
+     "name": "2-mercaptoethyl acetate",
+     "rationale": "Ester isomer; would show acetyl CH3 near 2.05 and OCH2 near 4.2 ppm (13C ~63); the 3.71 singlet (1) and 51.8 (6) fit OCH3 better, so disfavored.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 3,
+       "environment": "CH3 (poor fit)"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 2,
+       "environment": "OCH2 (poor fit)"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 2,
+       "environment": "CH2S"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 1,
+       "environment": "SH"
+      }
+     ],
+     "confidence": 0.02
+    }
+   ],
+   "unexplained_peak_ids": [],
+   "reasoning_summary": "C4H8O2S, DoU 1. 13C 172.1 (5) is an ester carbonyl; 3.71 (1, 3H) with 51.8 (6) is a methyl ester OCH3. Two 2H signals at 2.77 and 2.67 (2, 3) with carbons 38.3 (7) and 19.7 (8) form a CH2CH2 unit between C=O and sulfur. The remaining 1H at 1.67 (4) is a thiol SH, typical for an alkanethiol. This gives methyl 3-mercaptopropanoate, HSCH2CH2CO2CH3, matching all four 1H and four 13C signals. Isomers such as methyl 2-mercaptopropanoate or 2-mercaptoethyl acetate conflict with the integration pattern or the shifts."
+  },
+  "repaired": null,
+  "verified_untrimmed": [
+   {
+    "candidate": {
+     "rank": 1,
+     "smiles": "COC(=O)CCS",
+     "name": "methyl 3-mercaptopropanoate",
+     "rationale": "DoU 1 = ester C=O (5, 172.1). OCH3 (1, 3.71; 6, 51.8). Two CH2 (2, 2.77; 3, 2.67) form an S-CH2-CH2-C(=O) chain; CH2CO at 38.3 (7), CH2SH at 19.7 (8). 1H at 1.67 (4) is the SH. Four carbons, four signals; 8 H total.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 3,
+       "environment": "OCH3"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 2,
+       "environment": "CH2-SH"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 2,
+       "environment": "CH2-C(=O)"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 1,
+       "environment": "SH"
+      },
+      {
+       "peak_id": 5,
+       "proton_count": 0,
+       "environment": "ester C=O"
+      },
+      {
+       "peak_id": 6,
+       "proton_count": 0,
+       "environment": "OCH3"
+      },
+      {
+       "peak_id": 7,
+       "proton_count": 0,
+       "environment": "CH2C=O"
+      },
+      {
+       "peak_id": 8,
+       "proton_count": 0,
+       "environment": "CH2SH"
+      }
+     ],
+     "confidence": 0.92
+    },
+    "canonical_smiles": "COC(=O)CCS",
+    "inchikey": "LDTLDBDUBGAEDT-UHFFFAOYSA-N",
+    "formula": "C4H8O2S",
+    "exact_mass": 120.0245,
+    "degree_of_unsaturation": 1,
+    "rules": [
+     {
+      "rule_id": "V01_smiles_valid",
+      "status": "pass",
+      "severity": "hard",
+      "message": "parsed and sanitized; neutral",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V02_formula_match",
+      "status": "pass",
+      "severity": "hard",
+      "message": "C4H8O2S == C4H8O2S",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V03_dou_consistency",
+      "status": "pass",
+      "severity": "hard",
+      "message": "structure DoU 1 == formula DoU 1",
+      "evidence": {
+       "structural": 1,
+       "expected": 1.0,
+       "basis": "formula"
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V04_exact_mass",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "no observed exact mass supplied",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V05_proton_accounting",
+      "status": "pass",
+      "severity": "hard",
+      "message": "integrals sum to 8; candidate has 8 H",
+      "evidence": {
+       "candidate_H": 8,
+       "exchangeable_H": 1,
+       "integral_sum": 8.0,
+       "tolerance": 0.8
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V06_c13_environment_count",
+      "status": "pass",
+      "severity": "soft",
+      "message": "4 observed 13C signals vs 4 distinct carbons (allowed 2..5)",
+      "evidence": {
+       "observed": 4,
+       "unique_carbons": 4,
+       "too_many": false,
+       "blocking": false
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V07_h_environment_count",
+      "status": "pass",
+      "severity": "soft",
+      "message": "4 non-exchangeable 1H signals vs 3 distinct H environments (allowed up to +2)",
+      "evidence": {
+       "observed": 4,
+       "environments": 3,
+       "diastereotopic_allowance": 0
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V08_structure_demands_peaks",
+      "status": "pass",
+      "severity": "soft",
+      "message": "required evidence present for 3 matched group(s)",
+      "evidence": {
+       "ester": {
+        "1H": {
+         "peak_ids": [
+          1
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          5
+         ]
+        }
+       },
+       "methoxy": {
+        "1H": {
+         "peak_ids": [
+          1
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          6
+         ]
+        }
+       },
+       "methyl": {
+        "1H": {
+         "peak_ids": [
+          1,
+          2,
+          3,
+          4
+         ]
+        }
+       }
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Process NMR Associates, Table 2 - 13C NMR; Organic Chemistry (OpenStax) \u00a713.11"
+     },
+     {
+      "rule_id": "V09_peaks_explained_by_structure",
+      "status": "pass",
+      "severity": "soft",
+      "message": "every analyte 1H peak falls in a range for an environment present",
+      "evidence": {
+       "unexplained_peak_ids": [],
+       "tainted_evidence_peak_ids": [],
+       "catch_all_peak_ids": []
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Skoog et al., Principles of Instrumental Analysis, 7th ed., ch. 19 (Fig. 19-17 converted tau\u2192delta; Fig. 19-29 visual); NMRShiftDB2 experimental spectra; distributions computed 2026-10-09 by bench/nmrshiftdb2_shift_distributions.py (n and percentiles in its output file)"
+     },
+     {
+      "rule_id": "V10_claimed_groups_consistent",
+      "status": "pass",
+      "severity": "soft",
+      "message": "5 claim(s) consistent with the structure and cited peaks",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V11_distinct_connectivity",
+      "status": "pass",
+      "severity": "info",
+      "message": "distinct connectivity",
+      "evidence": {},
+      "source": null
+     }
+    ],
+    "verifier_score": 1.0,
+    "final_confidence": 0.988,
+    "claims_checked": true,
+    "status": "accepted"
+   },
+   {
+    "candidate": {
+     "rank": 2,
+     "smiles": "CC(S)C(=O)OC",
+     "name": "methyl 2-mercaptopropanoate",
+     "rationale": "Same formula with ester (5) and OCH3 (1, 6), but would need a 3H CH3 doublet near 1.5 ppm and a 1H CH quartet near 3.5 ppm; the observed 2H/2H pattern (2, 3) does not fit.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 3,
+       "environment": "OCH3"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 2,
+       "environment": "CH (poor fit)"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 2,
+       "environment": "SH (poor fit)"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 1,
+       "environment": "CH3 (poor fit)"
+      }
+     ],
+     "confidence": 0.04
+    },
+    "canonical_smiles": "COC(=O)C(C)S",
+    "inchikey": "SNWKNPMDQONHKK-UHFFFAOYSA-N",
+    "formula": "C4H8O2S",
+    "exact_mass": 120.0245,
+    "degree_of_unsaturation": 1,
+    "rules": [
+     {
+      "rule_id": "V01_smiles_valid",
+      "status": "pass",
+      "severity": "hard",
+      "message": "parsed and sanitized; neutral",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V02_formula_match",
+      "status": "pass",
+      "severity": "hard",
+      "message": "C4H8O2S == C4H8O2S",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V03_dou_consistency",
+      "status": "pass",
+      "severity": "hard",
+      "message": "structure DoU 1 == formula DoU 1",
+      "evidence": {
+       "structural": 1,
+       "expected": 1.0,
+       "basis": "formula"
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V04_exact_mass",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "no observed exact mass supplied",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V05_proton_accounting",
+      "status": "pass",
+      "severity": "hard",
+      "message": "integrals sum to 8; candidate has 8 H",
+      "evidence": {
+       "candidate_H": 8,
+       "exchangeable_H": 1,
+       "integral_sum": 8.0,
+       "tolerance": 0.8
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V06_c13_environment_count",
+      "status": "pass",
+      "severity": "soft",
+      "message": "4 observed 13C signals vs 4 distinct carbons (allowed 2..5)",
+      "evidence": {
+       "observed": 4,
+       "unique_carbons": 4,
+       "too_many": false,
+       "blocking": false
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V07_h_environment_count",
+      "status": "pass",
+      "severity": "soft",
+      "message": "4 non-exchangeable 1H signals vs 3 distinct H environments (allowed up to +2)",
+      "evidence": {
+       "observed": 4,
+       "environments": 3,
+       "diastereotopic_allowance": 0
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V08_structure_demands_peaks",
+      "status": "pass",
+      "severity": "soft",
+      "message": "required evidence present for 3 matched group(s)",
+      "evidence": {
+       "ester": {
+        "1H": {
+         "peak_ids": [
+          1
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          5
+         ]
+        }
+       },
+       "methoxy": {
+        "1H": {
+         "peak_ids": [
+          1
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          6
+         ]
+        }
+       },
+       "methyl": {
+        "1H": {
+         "peak_ids": [
+          1,
+          2,
+          3,
+          4
+         ]
+        }
+       }
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Process NMR Associates, Table 2 - 13C NMR; Organic Chemistry (OpenStax) \u00a713.11"
+     },
+     {
+      "rule_id": "V09_peaks_explained_by_structure",
+      "status": "pass",
+      "severity": "soft",
+      "message": "every analyte 1H peak falls in a range for an environment present",
+      "evidence": {
+       "unexplained_peak_ids": [],
+       "tainted_evidence_peak_ids": [],
+       "catch_all_peak_ids": []
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Skoog et al., Principles of Instrumental Analysis, 7th ed., ch. 19 (Fig. 19-17 converted tau\u2192delta; Fig. 19-29 visual); NMRShiftDB2 experimental spectra; distributions computed 2026-10-09 by bench/nmrshiftdb2_shift_distributions.py (n and percentiles in its output file)"
+     },
+     {
+      "rule_id": "V10_claimed_groups_consistent",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "the model's claims describe candidate 1, not this one",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V11_distinct_connectivity",
+      "status": "pass",
+      "severity": "info",
+      "message": "distinct connectivity",
+      "evidence": {},
+      "source": null
+     }
+    ],
+    "verifier_score": 1.0,
+    "final_confidence": 0.856,
+    "claims_checked": false,
+    "status": "accepted"
+   },
+   {
+    "candidate": {
+     "rank": 3,
+     "smiles": "CC(=O)OCCS",
+     "name": "2-mercaptoethyl acetate",
+     "rationale": "Ester isomer; would show acetyl CH3 near 2.05 and OCH2 near 4.2 ppm (13C ~63); the 3.71 singlet (1) and 51.8 (6) fit OCH3 better, so disfavored.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 3,
+       "environment": "CH3 (poor fit)"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 2,
+       "environment": "OCH2 (poor fit)"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 2,
+       "environment": "CH2S"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 1,
+       "environment": "SH"
+      }
+     ],
+     "confidence": 0.02
+    },
+    "canonical_smiles": "CC(=O)OCCS",
+    "inchikey": "YDLAHBBJAGGIJZ-UHFFFAOYSA-N",
+    "formula": "C4H8O2S",
+    "exact_mass": 120.0245,
+    "degree_of_unsaturation": 1,
+    "rules": [
+     {
+      "rule_id": "V01_smiles_valid",
+      "status": "pass",
+      "severity": "hard",
+      "message": "parsed and sanitized; neutral",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V02_formula_match",
+      "status": "pass",
+      "severity": "hard",
+      "message": "C4H8O2S == C4H8O2S",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V03_dou_consistency",
+      "status": "pass",
+      "severity": "hard",
+      "message": "structure DoU 1 == formula DoU 1",
+      "evidence": {
+       "structural": 1,
+       "expected": 1.0,
+       "basis": "formula"
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V04_exact_mass",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "no observed exact mass supplied",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V05_proton_accounting",
+      "status": "pass",
+      "severity": "hard",
+      "message": "integrals sum to 8; candidate has 8 H",
+      "evidence": {
+       "candidate_H": 8,
+       "exchangeable_H": 1,
+       "integral_sum": 8.0,
+       "tolerance": 0.8
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V06_c13_environment_count",
+      "status": "pass",
+      "severity": "soft",
+      "message": "4 observed 13C signals vs 4 distinct carbons (allowed 2..5)",
+      "evidence": {
+       "observed": 4,
+       "unique_carbons": 4,
+       "too_many": false,
+       "blocking": false
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V07_h_environment_count",
+      "status": "pass",
+      "severity": "soft",
+      "message": "4 non-exchangeable 1H signals vs 3 distinct H environments (allowed up to +2)",
+      "evidence": {
+       "observed": 4,
+       "environments": 3,
+       "diastereotopic_allowance": 0
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V08_structure_demands_peaks",
+      "status": "pass",
+      "severity": "soft",
+      "message": "required evidence present for 3 matched group(s)",
+      "evidence": {
+       "ester": {
+        "1H": {
+         "peak_ids": [
+          1
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          5
+         ]
+        }
+       },
+       "methyl": {
+        "1H": {
+         "peak_ids": [
+          1,
+          2,
+          3,
+          4
+         ]
+        }
+       },
+       "acetyl": {
+        "1H": {
+         "peak_ids": [
+          2,
+          3
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          5
+         ]
+        }
+       }
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Process NMR Associates, Table 2 - 13C NMR; Organic Chemistry (OpenStax) \u00a713.11"
+     },
+     {
+      "rule_id": "V09_peaks_explained_by_structure",
+      "status": "pass",
+      "severity": "soft",
+      "message": "every analyte 1H peak falls in a range for an environment present",
+      "evidence": {
+       "unexplained_peak_ids": [],
+       "tainted_evidence_peak_ids": [],
+       "catch_all_peak_ids": []
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Skoog et al., Principles of Instrumental Analysis, 7th ed., ch. 19 (Fig. 19-17 converted tau\u2192delta; Fig. 19-29 visual); NMRShiftDB2 experimental spectra; distributions computed 2026-10-09 by bench/nmrshiftdb2_shift_distributions.py (n and percentiles in its output file)"
+     },
+     {
+      "rule_id": "V10_claimed_groups_consistent",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "the model's claims describe candidate 1, not this one",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V11_distinct_connectivity",
+      "status": "pass",
+      "severity": "info",
+      "message": "distinct connectivity",
+      "evidence": {},
+      "source": null
+     }
+    ],
+    "verifier_score": 1.0,
+    "final_confidence": 0.853,
+    "claims_checked": false,
+    "status": "accepted"
+   }
+  ],
+  "memory_cases": []
+ },
+ "cost_usd": 0.043451,
+ "llm_calls": 1,
+ "timing_ms": {
+  "prompt": 0,
+  "llm": 17273,
+  "verify": 30,
+  "total": 17312
+ },
+ "warnings": []
+}

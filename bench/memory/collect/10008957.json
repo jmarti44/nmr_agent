@@ -1,0 +1,753 @@
+{
+ "id": "10008957",
+ "stratum": "11-20",
+ "position": 77,
+ "truth": "Cc1ccc2ccccc2c1",
+ "truth_inchikey": "QIMMUPPBPVKWKM-UHFFFAOYSA-N",
+ "solvent": "CDCl3",
+ "formula": "C11H10",
+ "h_integrals_given": true,
+ "request_sha256": "c75a8748cdf337be9dcf1269c9290ca3d67939beae49b1ee0bd1c1fe7395dcf5",
+ "collected_on": "2026-11-16",
+ "outcome_config": {
+  "model_id": "claude-opus-5-5",
+  "prompt_version": "2026.11.1+shifts.2026.11.1",
+  "settings_hash": "2bb0d0ca67ec316062df7dc89a03d65e1b83ea75a0f86352c0a7a64abae0178d"
+ },
+ "status": "solved",
+ "candidates": [
+  {
+   "smiles": "Cc1ccc2ccccc2c1",
+   "model_rank": 1,
+   "status": "accepted",
+   "score": 1.0,
+   "confidence": 0.9775
+  },
+  {
+   "smiles": "Cc1cccc2ccccc12",
+   "model_rank": 2,
+   "status": "accepted",
+   "score": 1.0,
+   "confidence": 0.865
+  }
+ ],
+ "trace": {
+  "table": {
+   "peaks": [
+    {
+     "id": 1,
+     "nucleus": "1H",
+     "shift_ppm": 7.75,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": 3.0,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 2,
+     "nucleus": "1H",
+     "shift_ppm": 7.6,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": 1.0,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 3,
+     "nucleus": "1H",
+     "shift_ppm": 7.41,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": 2.0,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 4,
+     "nucleus": "1H",
+     "shift_ppm": 7.31,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": 1.0,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "solvent",
+     "exchangeable_hint": false,
+     "label": "CDCl3 residual"
+    },
+    {
+     "id": 5,
+     "nucleus": "1H",
+     "shift_ppm": 2.51,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": 3.0,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 6,
+     "nucleus": "13C",
+     "shift_ppm": 133.5,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 7,
+     "nucleus": "13C",
+     "shift_ppm": 132.2,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 8,
+     "nucleus": "13C",
+     "shift_ppm": 130.3,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 9,
+     "nucleus": "13C",
+     "shift_ppm": 126.5,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 10,
+     "nucleus": "13C",
+     "shift_ppm": 126.1,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 11,
+     "nucleus": "13C",
+     "shift_ppm": 125.8,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 12,
+     "nucleus": "13C",
+     "shift_ppm": 125.4,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 13,
+     "nucleus": "13C",
+     "shift_ppm": 124.3,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 14,
+     "nucleus": "13C",
+     "shift_ppm": 123.4,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 15,
+     "nucleus": "13C",
+     "shift_ppm": 21.2,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    }
+   ],
+   "nucleus_frequencies_mhz": {},
+   "solvent": "CDCl3",
+   "referencing": "as_supplied",
+   "noise_sigma": {},
+   "integral_normalization": "formula_H",
+   "processing_log": [
+    "1H 7.31 ppm tagged solvent: CDCl3 residual",
+    "integrals sum to 9 and look like proton counts, consistent with H = 10: kept",
+    "1H 7.31 ppm is tagged solvent but would be 1.00 H; left tagged (it may overlap an analyte signal)"
+   ]
+  },
+  "context": {
+   "molecular_formula": "C11H10",
+   "observed_exact_mass": null,
+   "solvent": "CDCl3",
+   "spectrometer_mhz": null,
+   "starting_material_smiles": null,
+   "d2o_exchange_performed": false,
+   "notes": null
+  },
+  "first": {
+   "formula_inferred": "C11H10",
+   "degree_of_unsaturation": 7,
+   "functional_groups": [
+    {
+     "group": "aromatic_ring",
+     "present": true,
+     "confidence": 0.95,
+     "evidence": {
+      "peak_ids": [
+       1,
+       2,
+       3,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12,
+       13,
+       14
+      ],
+      "note": "Seven ArH near 7.3-7.8 ppm and nine sp2 carbons at 123-134 ppm indicate a naphthalene core."
+     }
+    },
+    {
+     "group": "methyl",
+     "present": true,
+     "confidence": 0.95,
+     "evidence": {
+      "peak_ids": [
+       5,
+       15
+      ],
+      "note": "A 3H singlet at 2.51 ppm with a carbon at 21.2 ppm is an aryl CH3."
+     }
+    }
+   ],
+   "candidates": [
+    {
+     "rank": 1,
+     "smiles": "Cc1ccc2ccccc2c1",
+     "name": "2-methylnaphthalene",
+     "rationale": "DoU 7 fits naphthalene plus CH3. ArCH3 is at 2.51/21.2 (5,15); the 21.2 ppm carbon fits a 2-methyl group, not a peri-strained 1-methyl (about 19.4). H1 appears as the isolated 7.60 signal (2). H4, H5 and H8 give the 7.75 signal (1) and H6/H7 give 7.41 (3). H3 is hidden under CHCl3 at 7.31 (4), which is needed to reach 10 H.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 3,
+       "environment": "ArH H4, H5, H8"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 1,
+       "environment": "ArH H1 (isolated)"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 2,
+       "environment": "ArH H6, H7"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 1,
+       "environment": "ArH H3 under CHCl3"
+      },
+      {
+       "peak_id": 5,
+       "proton_count": 3,
+       "environment": "Ar-CH3"
+      }
+     ],
+     "confidence": 0.85
+    },
+    {
+     "rank": 2,
+     "smiles": "Cc1cccc2ccccc12",
+     "name": "1-methylnaphthalene",
+     "rationale": "Same formula and also a methylnaphthalene. Disfavoured: the CH3 would be expected near 2.67/19.4 ppm, and the peri H8 near 8.0 ppm is absent (peaks 1-5).",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 3,
+       "environment": "ArH H4, H5, H8"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 1,
+       "environment": "ArH"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 2,
+       "environment": "ArH H6, H7"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 1,
+       "environment": "ArH under CHCl3"
+      },
+      {
+       "peak_id": 5,
+       "proton_count": 3,
+       "environment": "Ar-CH3"
+      }
+     ],
+     "confidence": 0.1
+    }
+   ],
+   "unexplained_peak_ids": [],
+   "reasoning_summary": "C11H10 has DoU 7, which fits a naphthalene (7) bearing a CH3. The aryl methyl appears at 2.51 ppm (peak 5, 3H) and 21.2 ppm (peak 15); these values match 2-methylnaphthalene better than 1-methylnaphthalene. The aromatic pattern fits the 2-methyl isomer: 3H at 7.75 (peak 1), the isolated H1 at 7.60 (peak 2) and 2H at 7.41 (peak 3). The seventh aromatic proton (H3, about 7.29) is hidden under the CHCl3 signal (peak 4), which is required to account for all 10 H. Nine aromatic 13C signals plus CH3 give 10 observed signals against 11 expected environments, within the allowed range (one overlap). The 1-methyl isomer is less likely: it lacks a peri proton near 8.0 ppm and its CH3 carbon would sit near 19.4 ppm."
+  },
+  "repaired": null,
+  "verified_untrimmed": [
+   {
+    "candidate": {
+     "rank": 1,
+     "smiles": "Cc1ccc2ccccc2c1",
+     "name": "2-methylnaphthalene",
+     "rationale": "DoU 7 fits naphthalene plus CH3. ArCH3 is at 2.51/21.2 (5,15); the 21.2 ppm carbon fits a 2-methyl group, not a peri-strained 1-methyl (about 19.4). H1 appears as the isolated 7.60 signal (2). H4, H5 and H8 give the 7.75 signal (1) and H6/H7 give 7.41 (3). H3 is hidden under CHCl3 at 7.31 (4), which is needed to reach 10 H.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 3,
+       "environment": "ArH H4, H5, H8"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 1,
+       "environment": "ArH H1 (isolated)"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 2,
+       "environment": "ArH H6, H7"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 1,
+       "environment": "ArH H3 under CHCl3"
+      },
+      {
+       "peak_id": 5,
+       "proton_count": 3,
+       "environment": "Ar-CH3"
+      }
+     ],
+     "confidence": 0.85
+    },
+    "canonical_smiles": "Cc1ccc2ccccc2c1",
+    "inchikey": "QIMMUPPBPVKWKM-UHFFFAOYSA-N",
+    "formula": "C11H10",
+    "exact_mass": 142.0783,
+    "degree_of_unsaturation": 7,
+    "rules": [
+     {
+      "rule_id": "V01_smiles_valid",
+      "status": "pass",
+      "severity": "hard",
+      "message": "parsed and sanitized; neutral",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V02_formula_match",
+      "status": "pass",
+      "severity": "hard",
+      "message": "C11H10 == C11H10",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V03_dou_consistency",
+      "status": "pass",
+      "severity": "hard",
+      "message": "structure DoU 7 == formula DoU 7",
+      "evidence": {
+       "structural": 7,
+       "expected": 7.0,
+       "basis": "formula"
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V04_exact_mass",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "no observed exact mass supplied",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V05_proton_accounting",
+      "status": "pass",
+      "severity": "hard",
+      "message": "integrals sum to 9; candidate has 10 H",
+      "evidence": {
+       "candidate_H": 10,
+       "exchangeable_H": 0,
+       "integral_sum": 9.0,
+       "tolerance": 1.0
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V06_c13_environment_count",
+      "status": "pass",
+      "severity": "soft",
+      "message": "10 observed 13C signals vs 11 distinct carbons (allowed 9..12)",
+      "evidence": {
+       "observed": 10,
+       "unique_carbons": 11,
+       "too_many": false,
+       "blocking": false
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V07_h_environment_count",
+      "status": "pass",
+      "severity": "soft",
+      "message": "4 non-exchangeable 1H signals vs 8 distinct H environments: fewer signals than environments (overlap is normal)",
+      "evidence": {
+       "observed": 4,
+       "environments": 8,
+       "diastereotopic_allowance": 0
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V08_structure_demands_peaks",
+      "status": "pass",
+      "severity": "soft",
+      "message": "required evidence present for 2 matched group(s)",
+      "evidence": {
+       "aromatic_ring": {
+        "1H": {
+         "peak_ids": [
+          1,
+          2,
+          3
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+         ]
+        }
+       },
+       "methyl": {
+        "1H": {
+         "peak_ids": [
+          5
+         ]
+        }
+       }
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Process NMR Associates, Table 2 - 13C NMR; Organic Chemistry (OpenStax) \u00a713.11"
+     },
+     {
+      "rule_id": "V09_peaks_explained_by_structure",
+      "status": "pass",
+      "severity": "soft",
+      "message": "every analyte 1H peak falls in a range for an environment present",
+      "evidence": {
+       "unexplained_peak_ids": [],
+       "tainted_evidence_peak_ids": [],
+       "catch_all_peak_ids": []
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Skoog et al., Principles of Instrumental Analysis, 7th ed., ch. 19 (Fig. 19-17 converted tau\u2192delta; Fig. 19-29 visual); NMRShiftDB2 experimental spectra; distributions computed 2026-10-09 by bench/nmrshiftdb2_shift_distributions.py (n and percentiles in its output file)"
+     },
+     {
+      "rule_id": "V10_claimed_groups_consistent",
+      "status": "pass",
+      "severity": "soft",
+      "message": "2 claim(s) consistent with the structure and cited peaks",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V11_distinct_connectivity",
+      "status": "pass",
+      "severity": "info",
+      "message": "distinct connectivity",
+      "evidence": {},
+      "source": null
+     }
+    ],
+    "verifier_score": 1.0,
+    "final_confidence": 0.9775,
+    "claims_checked": true,
+    "status": "accepted"
+   },
+   {
+    "candidate": {
+     "rank": 2,
+     "smiles": "Cc1cccc2ccccc12",
+     "name": "1-methylnaphthalene",
+     "rationale": "Same formula and also a methylnaphthalene. Disfavoured: the CH3 would be expected near 2.67/19.4 ppm, and the peri H8 near 8.0 ppm is absent (peaks 1-5).",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 3,
+       "environment": "ArH H4, H5, H8"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 1,
+       "environment": "ArH"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 2,
+       "environment": "ArH H6, H7"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 1,
+       "environment": "ArH under CHCl3"
+      },
+      {
+       "peak_id": 5,
+       "proton_count": 3,
+       "environment": "Ar-CH3"
+      }
+     ],
+     "confidence": 0.1
+    },
+    "canonical_smiles": "Cc1cccc2ccccc12",
+    "inchikey": "QPUYECUOLPXSFR-UHFFFAOYSA-N",
+    "formula": "C11H10",
+    "exact_mass": 142.0783,
+    "degree_of_unsaturation": 7,
+    "rules": [
+     {
+      "rule_id": "V01_smiles_valid",
+      "status": "pass",
+      "severity": "hard",
+      "message": "parsed and sanitized; neutral",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V02_formula_match",
+      "status": "pass",
+      "severity": "hard",
+      "message": "C11H10 == C11H10",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V03_dou_consistency",
+      "status": "pass",
+      "severity": "hard",
+      "message": "structure DoU 7 == formula DoU 7",
+      "evidence": {
+       "structural": 7,
+       "expected": 7.0,
+       "basis": "formula"
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V04_exact_mass",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "no observed exact mass supplied",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V05_proton_accounting",
+      "status": "pass",
+      "severity": "hard",
+      "message": "integrals sum to 9; candidate has 10 H",
+      "evidence": {
+       "candidate_H": 10,
+       "exchangeable_H": 0,
+       "integral_sum": 9.0,
+       "tolerance": 1.0
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V06_c13_environment_count",
+      "status": "pass",
+      "severity": "soft",
+      "message": "10 observed 13C signals vs 11 distinct carbons (allowed 9..12)",
+      "evidence": {
+       "observed": 10,
+       "unique_carbons": 11,
+       "too_many": false,
+       "blocking": false
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V07_h_environment_count",
+      "status": "pass",
+      "severity": "soft",
+      "message": "4 non-exchangeable 1H signals vs 8 distinct H environments: fewer signals than environments (overlap is normal)",
+      "evidence": {
+       "observed": 4,
+       "environments": 8,
+       "diastereotopic_allowance": 0
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V08_structure_demands_peaks",
+      "status": "pass",
+      "severity": "soft",
+      "message": "required evidence present for 2 matched group(s)",
+      "evidence": {
+       "aromatic_ring": {
+        "1H": {
+         "peak_ids": [
+          1,
+          2,
+          3
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+         ]
+        }
+       },
+       "methyl": {
+        "1H": {
+         "peak_ids": [
+          5
+         ]
+        }
+       }
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Process NMR Associates, Table 2 - 13C NMR; Organic Chemistry (OpenStax) \u00a713.11"
+     },
+     {
+      "rule_id": "V09_peaks_explained_by_structure",
+      "status": "pass",
+      "severity": "soft",
+      "message": "every analyte 1H peak falls in a range for an environment present",
+      "evidence": {
+       "unexplained_peak_ids": [],
+       "tainted_evidence_peak_ids": [],
+       "catch_all_peak_ids": []
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Skoog et al., Principles of Instrumental Analysis, 7th ed., ch. 19 (Fig. 19-17 converted tau\u2192delta; Fig. 19-29 visual); NMRShiftDB2 experimental spectra; distributions computed 2026-10-09 by bench/nmrshiftdb2_shift_distributions.py (n and percentiles in its output file)"
+     },
+     {
+      "rule_id": "V10_claimed_groups_consistent",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "the model's claims describe candidate 1, not this one",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V11_distinct_connectivity",
+      "status": "pass",
+      "severity": "info",
+      "message": "distinct connectivity",
+      "evidence": {},
+      "source": null
+     }
+    ],
+    "verifier_score": 1.0,
+    "final_confidence": 0.865,
+    "claims_checked": false,
+    "status": "accepted"
+   }
+  ],
+  "memory_cases": []
+ },
+ "cost_usd": 0.038027,
+ "llm_calls": 1,
+ "timing_ms": {
+  "prompt": 0,
+  "llm": 17005,
+  "verify": 9,
+  "total": 17020
+ },
+ "warnings": []
+}

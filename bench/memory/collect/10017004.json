@@ -1,0 +1,556 @@
+{
+ "id": "10017004",
+ "stratum": "<=10",
+ "position": 10,
+ "truth": "C[N+](=O)[O-]",
+ "truth_inchikey": "LYGJENNIWJXYER-UHFFFAOYSA-N",
+ "solvent": null,
+ "formula": "CH3NO2",
+ "h_integrals_given": true,
+ "collected_on": "2026-11-15",
+ "outcome_config": {
+  "model_id": "claude-opus-5-5",
+  "prompt_version": "2026.11.1+shifts.2026.11.1",
+  "settings_hash": "2bb0d0ca67ec316062df7dc89a03d65e1b83ea75a0f86352c0a7a64abae0178d"
+ },
+ "status": "solved",
+ "candidates": [
+  {
+   "smiles": "C[N+](=O)[O-]",
+   "model_rank": 1,
+   "status": "flagged",
+   "score": 0.6,
+   "confidence": 0.645
+  },
+  {
+   "smiles": "CON=O",
+   "model_rank": 2,
+   "status": "flagged",
+   "score": 0.6,
+   "confidence": 0.522
+  }
+ ],
+ "trace": {
+  "table": {
+   "peaks": [
+    {
+     "id": 1,
+     "nucleus": "1H",
+     "shift_ppm": 4.3,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": 3.0,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 2,
+     "nucleus": "13C",
+     "shift_ppm": 62.6,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    }
+   ],
+   "nucleus_frequencies_mhz": {},
+   "solvent": null,
+   "referencing": "as_supplied",
+   "noise_sigma": {},
+   "integral_normalization": "formula_H",
+   "processing_log": [
+    "integrals sum to 3 and look like proton counts, consistent with H = 3: kept"
+   ]
+  },
+  "context": {
+   "molecular_formula": "CH3NO2",
+   "observed_exact_mass": null,
+   "solvent": null,
+   "spectrometer_mhz": null,
+   "starting_material_smiles": null,
+   "d2o_exchange_performed": false,
+   "notes": null
+  },
+  "first": {
+   "formula_inferred": "CH3NO2",
+   "degree_of_unsaturation": 1,
+   "functional_groups": [
+    {
+     "group": "nitro",
+     "present": true,
+     "confidence": 0.9,
+     "evidence": {
+      "peak_ids": [
+       1,
+       2
+      ],
+      "note": "3H singlet at 4.30 and C at 62.6 fit CH3 directly on an electron-withdrawing NO2 group."
+     }
+    },
+    {
+     "group": "methyl",
+     "present": true,
+     "confidence": 0.85,
+     "evidence": {
+      "peak_ids": [
+       1,
+       2
+      ],
+      "note": "The single 3H singlet is one CH3 group, strongly deshielded by the attached nitro nitrogen."
+     }
+    }
+   ],
+   "candidates": [
+    {
+     "rank": 1,
+     "smiles": "C[N+](=O)[O-]",
+     "name": "nitromethane",
+     "rationale": "CH3NO2 with DoU 1, which is the N=O of the nitro group. One 3H singlet at 4.30 (peak 1) and one carbon at 62.6 (peak 2) match literature values for nitromethane (about 4.33 and 62.5 ppm in CDCl3).",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 3,
+       "environment": "CH3-NO2"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 0,
+       "environment": "CH3-NO2 carbon"
+      }
+     ],
+     "confidence": 0.9
+    },
+    {
+     "rank": 2,
+     "smiles": "CON=O",
+     "name": "methyl nitrite",
+     "rationale": "Isomeric CH3-O-N=O also has one CH3 singlet in the O-CH3 range (peak 1, 4.30) and one carbon (peak 2). The nitrite is less stable and less common; its 1H and 13C shifts fit less well than those of nitromethane.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 3,
+       "environment": "O-CH3 of nitrite"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 0,
+       "environment": "OCH3 carbon"
+      }
+     ],
+     "confidence": 0.08
+    }
+   ],
+   "unexplained_peak_ids": [],
+   "reasoning_summary": "The formula CH3NO2 gives DoU 1. All three H appear as one 3H singlet at 4.30 (peak 1), so they form a single CH3 on a strongly electron-withdrawing atom. The single 13C signal at 62.6 (peak 2) agrees. Both shifts match nitromethane (CH3NO2, about 4.33 / 62.5 ppm). Methyl nitrite (CH3ONO) is the only reasonable isomer with a CH3 group, but it fits less well. Every peak is assigned."
+  },
+  "repaired": {
+   "formula_inferred": "CH3NO2",
+   "degree_of_unsaturation": 1,
+   "functional_groups": [
+    {
+     "group": "nitro",
+     "present": true,
+     "confidence": 0.9,
+     "evidence": {
+      "peak_ids": [
+       1,
+       2
+      ],
+      "note": "The 3H singlet at 4.30 and the C at 62.6 fit a CH3 directly bonded to NO2."
+     }
+    }
+   ],
+   "candidates": [
+    {
+     "rank": 1,
+     "smiles": "C[N+](=O)[O-]",
+     "name": "nitromethane",
+     "rationale": "Nitromethane has formula CH3NO2 and DoU 1. Its literature shifts (1H ~4.33, 13C ~62.5) match the single 3H singlet (peak 1) and single carbon (peak 2). The checker's methyl ranges stop below 4.30 because they do not include CH3 on a nitro nitrogen.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 3,
+       "environment": "CH3-NO2"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 0,
+       "environment": "CH3-NO2 carbon"
+      }
+     ],
+     "confidence": 0.9
+    },
+    {
+     "rank": 2,
+     "smiles": "CON=O",
+     "name": "methyl nitrite",
+     "rationale": "Methyl nitrite is an isomer with one OCH3 group, which fits peaks 1 and 2. It is less likely than nitromethane because it is a volatile, less common compound.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 3,
+       "environment": "O-CH3"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 0,
+       "environment": "OCH3 carbon"
+      }
+     ],
+     "confidence": 0.08
+    }
+   ],
+   "unexplained_peak_ids": [],
+   "reasoning_summary": "Only two structures fit CH3NO2 with one CH3 group: nitromethane and methyl nitrite. The 3H singlet at 4.30 (peak 1) and the carbon at 62.6 (peak 2) match literature values for nitromethane. The checker flagged the CH3 group because its 1H ranges do not include CH3-NO2. That reflects the range table, not a misfit, so I keep nitromethane at rank 1 and have dropped the methyl claim. Methyl nitrite is also flagged by the methoxy range limits."
+  },
+  "verified_untrimmed": [
+   {
+    "candidate": {
+     "rank": 1,
+     "smiles": "C[N+](=O)[O-]",
+     "name": "nitromethane",
+     "rationale": "CH3NO2 with DoU 1, which is the N=O of the nitro group. One 3H singlet at 4.30 (peak 1) and one carbon at 62.6 (peak 2) match literature values for nitromethane (about 4.33 and 62.5 ppm in CDCl3).",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 3,
+       "environment": "CH3-NO2"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 0,
+       "environment": "CH3-NO2 carbon"
+      }
+     ],
+     "confidence": 0.9
+    },
+    "canonical_smiles": "C[N+](=O)[O-]",
+    "inchikey": "LYGJENNIWJXYER-UHFFFAOYSA-N",
+    "formula": "CH3NO2",
+    "exact_mass": 61.0164,
+    "degree_of_unsaturation": 1,
+    "rules": [
+     {
+      "rule_id": "V01_smiles_valid",
+      "status": "pass",
+      "severity": "hard",
+      "message": "parsed and sanitized; neutral",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V02_formula_match",
+      "status": "pass",
+      "severity": "hard",
+      "message": "CH3NO2 == CH3NO2",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V03_dou_consistency",
+      "status": "pass",
+      "severity": "hard",
+      "message": "structure DoU 1 == formula DoU 1",
+      "evidence": {
+       "structural": 1,
+       "expected": 1.0,
+       "basis": "formula"
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V04_exact_mass",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "no observed exact mass supplied",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V05_proton_accounting",
+      "status": "pass",
+      "severity": "hard",
+      "message": "integrals sum to 3; candidate has 3 H",
+      "evidence": {
+       "candidate_H": 3,
+       "exchangeable_H": 0,
+       "integral_sum": 3.0,
+       "tolerance": 0.5
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V06_c13_environment_count",
+      "status": "pass",
+      "severity": "soft",
+      "message": "1 observed 13C signals vs 1 distinct carbons (allowed -1..2)",
+      "evidence": {
+       "observed": 1,
+       "unique_carbons": 1,
+       "too_many": false,
+       "blocking": false
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V07_h_environment_count",
+      "status": "pass",
+      "severity": "soft",
+      "message": "1 non-exchangeable 1H signals vs 1 distinct H environments (allowed up to +2)",
+      "evidence": {
+       "observed": 1,
+       "environments": 1,
+       "diastereotopic_allowance": 0
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V08_structure_demands_peaks",
+      "status": "fail",
+      "severity": "soft",
+      "message": "methyl: no 1H peak in h_alkyl_ch3/h_benzylic/h_alpha_carbonyl/h_methoxy/h_alpha_amine/h_allylic/h_alpha_halide",
+      "evidence": {
+       "nitro": {},
+       "methyl": {
+        "1H": {
+         "missing": [
+          "h_alkyl_ch3",
+          "h_benzylic",
+          "h_alpha_carbonyl",
+          "h_methoxy",
+          "h_alpha_amine",
+          "h_allylic",
+          "h_alpha_halide"
+         ]
+        }
+       }
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Process NMR Associates, Table 2 - 13C NMR; Organic Chemistry (OpenStax) \u00a713.11"
+     },
+     {
+      "rule_id": "V09_peaks_explained_by_structure",
+      "status": "pass",
+      "severity": "soft",
+      "message": "every analyte 1H peak falls in a range for an environment present",
+      "evidence": {
+       "unexplained_peak_ids": [],
+       "tainted_evidence_peak_ids": [],
+       "catch_all_peak_ids": [
+        1
+       ]
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Skoog et al., Principles of Instrumental Analysis, 7th ed., ch. 19 (Fig. 19-17 converted tau\u2192delta; Fig. 19-29 visual); NMRShiftDB2 experimental spectra; distributions computed 2026-10-09 by bench/nmrshiftdb2_shift_distributions.py (n and percentiles in its output file)"
+     },
+     {
+      "rule_id": "V10_claimed_groups_consistent",
+      "status": "pass",
+      "severity": "soft",
+      "message": "1 claim(s) consistent with the structure and cited peaks",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V11_distinct_connectivity",
+      "status": "pass",
+      "severity": "info",
+      "message": "merged duplicate connectivity from rank(s) [3]",
+      "evidence": {},
+      "source": null
+     }
+    ],
+    "verifier_score": 0.6,
+    "final_confidence": 0.645,
+    "claims_checked": true,
+    "status": "flagged"
+   },
+   {
+    "candidate": {
+     "rank": 2,
+     "smiles": "CON=O",
+     "name": "methyl nitrite",
+     "rationale": "Isomeric CH3-O-N=O also has one CH3 singlet in the O-CH3 range (peak 1, 4.30) and one carbon (peak 2). The nitrite is less stable and less common; its 1H and 13C shifts fit less well than those of nitromethane.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 3,
+       "environment": "O-CH3 of nitrite"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 0,
+       "environment": "OCH3 carbon"
+      }
+     ],
+     "confidence": 0.08
+    },
+    "canonical_smiles": "CON=O",
+    "inchikey": "BLLFVUPNHCTMSV-UHFFFAOYSA-N",
+    "formula": "CH3NO2",
+    "exact_mass": 61.0164,
+    "degree_of_unsaturation": 1,
+    "rules": [
+     {
+      "rule_id": "V01_smiles_valid",
+      "status": "pass",
+      "severity": "hard",
+      "message": "parsed and sanitized; neutral",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V02_formula_match",
+      "status": "pass",
+      "severity": "hard",
+      "message": "CH3NO2 == CH3NO2",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V03_dou_consistency",
+      "status": "pass",
+      "severity": "hard",
+      "message": "structure DoU 1 == formula DoU 1",
+      "evidence": {
+       "structural": 1,
+       "expected": 1.0,
+       "basis": "formula"
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V04_exact_mass",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "no observed exact mass supplied",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V05_proton_accounting",
+      "status": "pass",
+      "severity": "hard",
+      "message": "integrals sum to 3; candidate has 3 H",
+      "evidence": {
+       "candidate_H": 3,
+       "exchangeable_H": 0,
+       "integral_sum": 3.0,
+       "tolerance": 0.5
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V06_c13_environment_count",
+      "status": "pass",
+      "severity": "soft",
+      "message": "1 observed 13C signals vs 1 distinct carbons (allowed -1..2)",
+      "evidence": {
+       "observed": 1,
+       "unique_carbons": 1,
+       "too_many": false,
+       "blocking": false
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V07_h_environment_count",
+      "status": "pass",
+      "severity": "soft",
+      "message": "1 non-exchangeable 1H signals vs 1 distinct H environments (allowed up to +2)",
+      "evidence": {
+       "observed": 1,
+       "environments": 1,
+       "diastereotopic_allowance": 0
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V08_structure_demands_peaks",
+      "status": "fail",
+      "severity": "soft",
+      "message": "methoxy: no 1H peak in h_methoxy; methyl: no 1H peak in h_alkyl_ch3/h_benzylic/h_alpha_carbonyl/h_methoxy/h_alpha_amine/h_allylic/h_alpha_halide",
+      "evidence": {
+       "methoxy": {
+        "1H": {
+         "missing": [
+          "h_methoxy"
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          2
+         ]
+        }
+       },
+       "methyl": {
+        "1H": {
+         "missing": [
+          "h_alkyl_ch3",
+          "h_benzylic",
+          "h_alpha_carbonyl",
+          "h_methoxy",
+          "h_alpha_amine",
+          "h_allylic",
+          "h_alpha_halide"
+         ]
+        }
+       }
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Process NMR Associates, Table 2 - 13C NMR; Organic Chemistry (OpenStax) \u00a713.11"
+     },
+     {
+      "rule_id": "V09_peaks_explained_by_structure",
+      "status": "pass",
+      "severity": "soft",
+      "message": "every analyte 1H peak falls in a range for an environment present",
+      "evidence": {
+       "unexplained_peak_ids": [],
+       "tainted_evidence_peak_ids": [],
+       "catch_all_peak_ids": []
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Skoog et al., Principles of Instrumental Analysis, 7th ed., ch. 19 (Fig. 19-17 converted tau\u2192delta; Fig. 19-29 visual); NMRShiftDB2 experimental spectra; distributions computed 2026-10-09 by bench/nmrshiftdb2_shift_distributions.py (n and percentiles in its output file)"
+     },
+     {
+      "rule_id": "V10_claimed_groups_consistent",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "the model's claims describe candidate 3, not this one",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V11_distinct_connectivity",
+      "status": "pass",
+      "severity": "info",
+      "message": "merged duplicate connectivity from rank(s) [4]",
+      "evidence": {},
+      "source": null
+     }
+    ],
+    "verifier_score": 0.6,
+    "final_confidence": 0.522,
+    "claims_checked": false,
+    "status": "flagged"
+   }
+  ],
+  "memory_cases": []
+ },
+ "cost_usd": 0.04859,
+ "llm_calls": 2,
+ "timing_ms": {
+  "prompt": 0,
+  "llm": 20350,
+  "verify": 41,
+  "total": 20400
+ },
+ "warnings": [
+  "no candidate was accepted; one repair round was used"
+ ],
+ "request_sha256": "df8b49da05e5d1ec255e075df67e24814d2cbcee8b341328cb7923a0ae8b174e"
+}

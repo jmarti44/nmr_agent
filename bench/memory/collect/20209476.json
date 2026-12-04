@@ -1,0 +1,702 @@
+{
+ "id": "20209476",
+ "stratum": "<=10",
+ "position": 55,
+ "truth": "FC(F)(F)C(Cl)Br",
+ "truth_inchikey": "BCQZXOMGPXTTIC-UHFFFAOYSA-N",
+ "solvent": null,
+ "formula": "C2HBrClF3",
+ "h_integrals_given": true,
+ "request_sha256": "308ea56e6cf82f82d0024a9cf99122b62450fa16dac411a2c2348e4d31863984",
+ "collected_on": "2026-11-16",
+ "outcome_config": {
+  "model_id": "claude-opus-5-5",
+  "prompt_version": "2026.11.1+shifts.2026.11.1",
+  "settings_hash": "2bb0d0ca67ec316062df7dc89a03d65e1b83ea75a0f86352c0a7a64abae0178d"
+ },
+ "status": "missed",
+ "candidates": [
+  {
+   "smiles": "FC(F)C(F)(Cl)Br",
+   "model_rank": 2,
+   "status": "accepted",
+   "score": 1.0,
+   "confidence": 0.8575
+  },
+  {
+   "smiles": "FC(Br)C(F)(F)Cl",
+   "model_rank": 3,
+   "status": "flagged",
+   "score": 0.6,
+   "confidence": 0.5145
+  },
+  {
+   "smiles": "FC(F)(F)C(Cl)Br",
+   "model_rank": 1,
+   "status": "flagged",
+   "score": 0.36,
+   "confidence": 0.441
+  }
+ ],
+ "trace": {
+  "table": {
+   "peaks": [
+    {
+     "id": 1,
+     "nucleus": "1H",
+     "shift_ppm": 5.81,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": 1.0,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 2,
+     "nucleus": "13C",
+     "shift_ppm": 121.2,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 3,
+     "nucleus": "13C",
+     "shift_ppm": 50.1,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    }
+   ],
+   "nucleus_frequencies_mhz": {},
+   "solvent": null,
+   "referencing": "as_supplied",
+   "noise_sigma": {},
+   "integral_normalization": "formula_H",
+   "processing_log": [
+    "integrals sum to 1 and look like proton counts, consistent with H = 1: kept"
+   ]
+  },
+  "context": {
+   "molecular_formula": "C2HBrClF3",
+   "observed_exact_mass": null,
+   "solvent": null,
+   "spectrometer_mhz": null,
+   "starting_material_smiles": null,
+   "d2o_exchange_performed": false,
+   "notes": null
+  },
+  "first": {
+   "formula_inferred": "C2HBrClF3",
+   "degree_of_unsaturation": 0,
+   "functional_groups": [
+    {
+     "group": "alkyl_halide",
+     "present": true,
+     "confidence": 0.97,
+     "evidence": {
+      "peak_ids": [
+       1,
+       3
+      ],
+      "note": "CH at 5.81 and a C at 50.1 fit a CHBrCl carbon carrying Br and Cl."
+     }
+    },
+    {
+     "group": "methyl",
+     "present": false,
+     "confidence": 0.95,
+     "evidence": {
+      "peak_ids": [
+       1
+      ],
+      "note": "The only proton is a single deshielded CH at 5.81, so there is no CH3."
+     }
+    }
+   ],
+   "candidates": [
+    {
+     "rank": 1,
+     "smiles": "FC(F)(F)C(Cl)Br",
+     "name": "2-bromo-2-chloro-1,1,1-trifluoroethane (halothane)",
+     "rationale": "DoU 0 with two carbons. The single 1H at 5.81 (peak 1) fits CHBrCl next to CF3, as in halothane (lit. ~5.76, q). In 13C, 121.2 (peak 2) is a typical CF3 and 50.1 (peak 3) is the CHBrCl carbon. This matches halothane well.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 1,
+       "environment": "CHBrCl adjacent to CF3"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 0,
+       "environment": "CF3"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 0,
+       "environment": "CHBrCl"
+      }
+     ],
+     "confidence": 0.9
+    },
+    {
+     "rank": 2,
+     "smiles": "FC(F)C(F)(Cl)Br",
+     "name": "2-bromo-2-chloro-1,1,2-trifluoroethane",
+     "rationale": "Same formula. A CHF2 proton would appear near 5.8-6.0 (td), but its carbon would be near 110-115 ppm. The CFBrCl carbon would also lie well above 50 ppm, so this fits peak 3 poorly.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 1,
+       "environment": "CHF2"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 0,
+       "environment": "CHF2"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 0,
+       "environment": "CFBrCl"
+      }
+     ],
+     "confidence": 0.05
+    },
+    {
+     "rank": 3,
+     "smiles": "FC(Br)C(F)(F)Cl",
+     "name": "1-bromo-2-chloro-1,2,2-trifluoroethane",
+     "rationale": "Isomer with a CHFBr group, whose proton would be near 6.3 ppm. The CHFBr carbon would be near 85 ppm, which is inconsistent with the 50.1 signal (peak 3).",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 1,
+       "environment": "CHFBr"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 0,
+       "environment": "CF2Cl"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 0,
+       "environment": "CHFBr"
+      }
+     ],
+     "confidence": 0.03
+    }
+   ],
+   "unexplained_peak_ids": [],
+   "reasoning_summary": "C2HBrClF3 has DoU 0 and a single proton. The 1H singlet at 5.81 (peak 1) is a CH bearing heavy halogens. The 13C signals at 121.2 (peak 2, CF3) and 50.1 (peak 3, CHBrCl) match halothane, CF3CHBrCl. The isomers with CHF2 or CHFBr groups would give C-H carbons near 110 or 85 ppm, which these data do not show."
+  },
+  "repaired": null,
+  "verified_untrimmed": [
+   {
+    "candidate": {
+     "rank": 2,
+     "smiles": "FC(F)C(F)(Cl)Br",
+     "name": "2-bromo-2-chloro-1,1,2-trifluoroethane",
+     "rationale": "Same formula. A CHF2 proton would appear near 5.8-6.0 (td), but its carbon would be near 110-115 ppm. The CFBrCl carbon would also lie well above 50 ppm, so this fits peak 3 poorly.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 1,
+       "environment": "CHF2"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 0,
+       "environment": "CHF2"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 0,
+       "environment": "CFBrCl"
+      }
+     ],
+     "confidence": 0.05
+    },
+    "canonical_smiles": "FC(F)C(F)(Cl)Br",
+    "inchikey": "UKVKWHBRTJVCPF-UHFFFAOYSA-N",
+    "formula": "C2HBrClF3",
+    "exact_mass": 195.8902,
+    "degree_of_unsaturation": 0,
+    "rules": [
+     {
+      "rule_id": "V01_smiles_valid",
+      "status": "pass",
+      "severity": "hard",
+      "message": "parsed and sanitized; neutral",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V02_formula_match",
+      "status": "pass",
+      "severity": "hard",
+      "message": "C2HBrClF3 == C2HBrClF3",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V03_dou_consistency",
+      "status": "pass",
+      "severity": "hard",
+      "message": "structure DoU 0 == formula DoU 0",
+      "evidence": {
+       "structural": 0,
+       "expected": 0.0,
+       "basis": "formula"
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V04_exact_mass",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "no observed exact mass supplied",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V05_proton_accounting",
+      "status": "pass",
+      "severity": "hard",
+      "message": "integrals sum to 1; candidate has 1 H",
+      "evidence": {
+       "candidate_H": 1,
+       "exchangeable_H": 0,
+       "integral_sum": 1.0,
+       "tolerance": 0.5
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V06_c13_environment_count",
+      "status": "pass",
+      "severity": "soft",
+      "message": "2 observed 13C signals vs 2 distinct carbons (allowed 0..3)",
+      "evidence": {
+       "observed": 2,
+       "unique_carbons": 2,
+       "too_many": false,
+       "blocking": false
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V07_h_environment_count",
+      "status": "pass",
+      "severity": "soft",
+      "message": "1 non-exchangeable 1H signals vs 1 distinct H environments (allowed up to +2)",
+      "evidence": {
+       "observed": 1,
+       "environments": 1,
+       "diastereotopic_allowance": 0
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V08_structure_demands_peaks",
+      "status": "pass",
+      "severity": "soft",
+      "message": "required evidence present for 1 matched group(s)",
+      "evidence": {
+       "alkyl_halide": {
+        "13C": {
+         "peak_ids": [
+          3
+         ]
+        }
+       }
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Process NMR Associates, Table 2 - 13C NMR; Organic Chemistry (OpenStax) \u00a713.11"
+     },
+     {
+      "rule_id": "V09_peaks_explained_by_structure",
+      "status": "pass",
+      "severity": "soft",
+      "message": "every analyte 1H peak falls in a range for an environment present",
+      "evidence": {
+       "unexplained_peak_ids": [],
+       "tainted_evidence_peak_ids": [],
+       "catch_all_peak_ids": [
+        1
+       ]
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Skoog et al., Principles of Instrumental Analysis, 7th ed., ch. 19 (Fig. 19-17 converted tau\u2192delta; Fig. 19-29 visual); NMRShiftDB2 experimental spectra; distributions computed 2026-10-09 by bench/nmrshiftdb2_shift_distributions.py (n and percentiles in its output file)"
+     },
+     {
+      "rule_id": "V10_claimed_groups_consistent",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "the model's claims describe candidate 1, not this one",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V11_distinct_connectivity",
+      "status": "pass",
+      "severity": "info",
+      "message": "distinct connectivity",
+      "evidence": {},
+      "source": null
+     }
+    ],
+    "verifier_score": 1.0,
+    "final_confidence": 0.8575,
+    "claims_checked": false,
+    "status": "accepted"
+   },
+   {
+    "candidate": {
+     "rank": 3,
+     "smiles": "FC(Br)C(F)(F)Cl",
+     "name": "1-bromo-2-chloro-1,2,2-trifluoroethane",
+     "rationale": "Isomer with a CHFBr group, whose proton would be near 6.3 ppm. The CHFBr carbon would be near 85 ppm, which is inconsistent with the 50.1 signal (peak 3).",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 1,
+       "environment": "CHFBr"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 0,
+       "environment": "CF2Cl"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 0,
+       "environment": "CHFBr"
+      }
+     ],
+     "confidence": 0.03
+    },
+    "canonical_smiles": "FC(Br)C(F)(F)Cl",
+    "inchikey": "PGJNMTLTRPYELM-UHFFFAOYSA-N",
+    "formula": "C2HBrClF3",
+    "exact_mass": 195.8902,
+    "degree_of_unsaturation": 0,
+    "rules": [
+     {
+      "rule_id": "V01_smiles_valid",
+      "status": "pass",
+      "severity": "hard",
+      "message": "parsed and sanitized; neutral",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V02_formula_match",
+      "status": "pass",
+      "severity": "hard",
+      "message": "C2HBrClF3 == C2HBrClF3",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V03_dou_consistency",
+      "status": "pass",
+      "severity": "hard",
+      "message": "structure DoU 0 == formula DoU 0",
+      "evidence": {
+       "structural": 0,
+       "expected": 0.0,
+       "basis": "formula"
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V04_exact_mass",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "no observed exact mass supplied",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V05_proton_accounting",
+      "status": "pass",
+      "severity": "hard",
+      "message": "integrals sum to 1; candidate has 1 H",
+      "evidence": {
+       "candidate_H": 1,
+       "exchangeable_H": 0,
+       "integral_sum": 1.0,
+       "tolerance": 0.5
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V06_c13_environment_count",
+      "status": "pass",
+      "severity": "soft",
+      "message": "2 observed 13C signals vs 2 distinct carbons (allowed 0..3)",
+      "evidence": {
+       "observed": 2,
+       "unique_carbons": 2,
+       "too_many": false,
+       "blocking": false
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V07_h_environment_count",
+      "status": "pass",
+      "severity": "soft",
+      "message": "1 non-exchangeable 1H signals vs 1 distinct H environments (allowed up to +2)",
+      "evidence": {
+       "observed": 1,
+       "environments": 1,
+       "diastereotopic_allowance": 0
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V08_structure_demands_peaks",
+      "status": "fail",
+      "severity": "soft",
+      "message": "alkyl_halide: no 1H peak in h_alpha_halide",
+      "evidence": {
+       "alkyl_halide": {
+        "1H": {
+         "missing": [
+          "h_alpha_halide"
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          3
+         ]
+        }
+       }
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Process NMR Associates, Table 2 - 13C NMR; Organic Chemistry (OpenStax) \u00a713.11"
+     },
+     {
+      "rule_id": "V09_peaks_explained_by_structure",
+      "status": "pass",
+      "severity": "soft",
+      "message": "every analyte 1H peak falls in a range for an environment present",
+      "evidence": {
+       "unexplained_peak_ids": [],
+       "tainted_evidence_peak_ids": [],
+       "catch_all_peak_ids": [
+        1
+       ]
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Skoog et al., Principles of Instrumental Analysis, 7th ed., ch. 19 (Fig. 19-17 converted tau\u2192delta; Fig. 19-29 visual); NMRShiftDB2 experimental spectra; distributions computed 2026-10-09 by bench/nmrshiftdb2_shift_distributions.py (n and percentiles in its output file)"
+     },
+     {
+      "rule_id": "V10_claimed_groups_consistent",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "the model's claims describe candidate 1, not this one",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V11_distinct_connectivity",
+      "status": "pass",
+      "severity": "info",
+      "message": "distinct connectivity",
+      "evidence": {},
+      "source": null
+     }
+    ],
+    "verifier_score": 0.6,
+    "final_confidence": 0.5145,
+    "claims_checked": false,
+    "status": "flagged"
+   },
+   {
+    "candidate": {
+     "rank": 1,
+     "smiles": "FC(F)(F)C(Cl)Br",
+     "name": "2-bromo-2-chloro-1,1,1-trifluoroethane (halothane)",
+     "rationale": "DoU 0 with two carbons. The single 1H at 5.81 (peak 1) fits CHBrCl next to CF3, as in halothane (lit. ~5.76, q). In 13C, 121.2 (peak 2) is a typical CF3 and 50.1 (peak 3) is the CHBrCl carbon. This matches halothane well.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 1,
+       "environment": "CHBrCl adjacent to CF3"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 0,
+       "environment": "CF3"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 0,
+       "environment": "CHBrCl"
+      }
+     ],
+     "confidence": 0.9
+    },
+    "canonical_smiles": "FC(F)(F)C(Cl)Br",
+    "inchikey": "BCQZXOMGPXTTIC-UHFFFAOYSA-N",
+    "formula": "C2HBrClF3",
+    "exact_mass": 195.8902,
+    "degree_of_unsaturation": 0,
+    "rules": [
+     {
+      "rule_id": "V01_smiles_valid",
+      "status": "pass",
+      "severity": "hard",
+      "message": "parsed and sanitized; neutral",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V02_formula_match",
+      "status": "pass",
+      "severity": "hard",
+      "message": "C2HBrClF3 == C2HBrClF3",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V03_dou_consistency",
+      "status": "pass",
+      "severity": "hard",
+      "message": "structure DoU 0 == formula DoU 0",
+      "evidence": {
+       "structural": 0,
+       "expected": 0.0,
+       "basis": "formula"
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V04_exact_mass",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "no observed exact mass supplied",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V05_proton_accounting",
+      "status": "pass",
+      "severity": "hard",
+      "message": "integrals sum to 1; candidate has 1 H",
+      "evidence": {
+       "candidate_H": 1,
+       "exchangeable_H": 0,
+       "integral_sum": 1.0,
+       "tolerance": 0.5
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V06_c13_environment_count",
+      "status": "pass",
+      "severity": "soft",
+      "message": "2 observed 13C signals vs 2 distinct carbons (allowed 0..3)",
+      "evidence": {
+       "observed": 2,
+       "unique_carbons": 2,
+       "too_many": false,
+       "blocking": false
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V07_h_environment_count",
+      "status": "pass",
+      "severity": "soft",
+      "message": "1 non-exchangeable 1H signals vs 1 distinct H environments (allowed up to +2)",
+      "evidence": {
+       "observed": 1,
+       "environments": 1,
+       "diastereotopic_allowance": 0
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V08_structure_demands_peaks",
+      "status": "fail",
+      "severity": "soft",
+      "message": "alkyl_halide: no 1H peak in h_alpha_halide",
+      "evidence": {
+       "alkyl_halide": {
+        "1H": {
+         "missing": [
+          "h_alpha_halide"
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          3
+         ]
+        }
+       }
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Process NMR Associates, Table 2 - 13C NMR; Organic Chemistry (OpenStax) \u00a713.11"
+     },
+     {
+      "rule_id": "V09_peaks_explained_by_structure",
+      "status": "fail",
+      "severity": "soft",
+      "message": "1H peaks not explained by the structure: [1]",
+      "evidence": {
+       "unexplained_peak_ids": [
+        1
+       ],
+       "tainted_evidence_peak_ids": [],
+       "catch_all_peak_ids": []
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Skoog et al., Principles of Instrumental Analysis, 7th ed., ch. 19 (Fig. 19-17 converted tau\u2192delta; Fig. 19-29 visual); NMRShiftDB2 experimental spectra; distributions computed 2026-10-09 by bench/nmrshiftdb2_shift_distributions.py (n and percentiles in its output file)"
+     },
+     {
+      "rule_id": "V10_claimed_groups_consistent",
+      "status": "pass",
+      "severity": "soft",
+      "message": "2 claim(s) consistent with the structure and cited peaks",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V11_distinct_connectivity",
+      "status": "pass",
+      "severity": "info",
+      "message": "distinct connectivity",
+      "evidence": {},
+      "source": null
+     }
+    ],
+    "verifier_score": 0.36,
+    "final_confidence": 0.441,
+    "claims_checked": true,
+    "status": "flagged"
+   }
+  ],
+  "memory_cases": []
+ },
+ "cost_usd": 0.029083,
+ "llm_calls": 1,
+ "timing_ms": {
+  "prompt": 0,
+  "llm": 12530,
+  "verify": 20,
+  "total": 12556
+ },
+ "warnings": []
+}

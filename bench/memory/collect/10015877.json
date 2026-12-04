@@ -1,0 +1,334 @@
+{
+ "id": "10015877",
+ "stratum": "<=10",
+ "position": 60,
+ "truth": "ClC=C(Cl)Cl",
+ "truth_inchikey": "XSTXAVWGXDQKEL-UHFFFAOYSA-N",
+ "solvent": null,
+ "formula": "C2HCl3",
+ "h_integrals_given": true,
+ "request_sha256": "307fbe4cbfc57a72614f629c26750976cd3f82cc84fae148def09f62fd186f99",
+ "collected_on": "2026-11-16",
+ "outcome_config": {
+  "model_id": "claude-opus-5-5",
+  "prompt_version": "2026.11.1+shifts.2026.11.1",
+  "settings_hash": "2bb0d0ca67ec316062df7dc89a03d65e1b83ea75a0f86352c0a7a64abae0178d"
+ },
+ "status": "solved",
+ "candidates": [
+  {
+   "smiles": "ClC=C(Cl)Cl",
+   "model_rank": 1,
+   "status": "accepted",
+   "score": 1.0,
+   "confidence": 0.9955
+  }
+ ],
+ "trace": {
+  "table": {
+   "peaks": [
+    {
+     "id": 1,
+     "nucleus": "1H",
+     "shift_ppm": 6.46,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": 1.0,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 2,
+     "nucleus": "13C",
+     "shift_ppm": 125.4,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 3,
+     "nucleus": "13C",
+     "shift_ppm": 116.8,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    }
+   ],
+   "nucleus_frequencies_mhz": {},
+   "solvent": null,
+   "referencing": "as_supplied",
+   "noise_sigma": {},
+   "integral_normalization": "formula_H",
+   "processing_log": [
+    "integrals sum to 1 and look like proton counts, consistent with H = 1: kept"
+   ]
+  },
+  "context": {
+   "molecular_formula": "C2HCl3",
+   "observed_exact_mass": null,
+   "solvent": null,
+   "spectrometer_mhz": null,
+   "starting_material_smiles": null,
+   "d2o_exchange_performed": false,
+   "notes": null
+  },
+  "first": {
+   "formula_inferred": "C2HCl3",
+   "degree_of_unsaturation": 1,
+   "functional_groups": [
+    {
+     "group": "alkene",
+     "present": true,
+     "confidence": 0.95,
+     "evidence": {
+      "peak_ids": [
+       1,
+       2,
+       3
+      ],
+      "note": "Vinyl H at 6.46 ppm and two sp2 carbons at 125.4 and 116.8 ppm indicate a C=C."
+     }
+    },
+    {
+     "group": "alkyl_halide",
+     "present": false,
+     "confidence": 0.9,
+     "evidence": {
+      "peak_ids": [
+       2,
+       3
+      ],
+      "note": "Both carbons are sp2 (116.8 and 125.4 ppm), so the Cl atoms are vinylic, not on sp3 carbon."
+     }
+    },
+    {
+     "group": "aromatic_ring",
+     "present": false,
+     "confidence": 0.95,
+     "evidence": {
+      "peak_ids": [
+       2,
+       3
+      ],
+      "note": "Only two carbons are present, which is too few for a ring; DoU 1 is a single C=C."
+     }
+    }
+   ],
+   "candidates": [
+    {
+     "rank": 1,
+     "smiles": "ClC=C(Cl)Cl",
+     "name": "trichloroethylene",
+     "rationale": "C2HCl3 with DoU 1 allows only one connectivity: CHCl=CCl2. The lone vinyl singlet at 6.46 (peak 1) is the CHCl proton. The two sp2 carbons are at 125.4 (peak 2, CCl2) and 116.8 (peak 3, CHCl), matching the literature values for trichloroethylene.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 1,
+       "environment": "vinyl CHCl"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 0,
+       "environment": "=CCl2"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 0,
+       "environment": "=CHCl"
+      }
+     ],
+     "confidence": 0.97
+    }
+   ],
+   "unexplained_peak_ids": [],
+   "reasoning_summary": "The formula C2HCl3 has DoU 1, which requires a C=C because two carbons cannot form a ring. Placing three Cl and one H on an ethene gives only trichloroethylene, ClCH=CCl2. Peak 1, a 1H singlet at 6.46 ppm, is the vinylic proton; it is deshielded by the geminal and vicinal chlorines. The two 13C signals fit the two sp2 carbons: peak 2 at 125.4 ppm is CCl2 and peak 3 at 116.8 ppm is CHCl. All peaks are explained."
+  },
+  "repaired": null,
+  "verified_untrimmed": [
+   {
+    "candidate": {
+     "rank": 1,
+     "smiles": "ClC=C(Cl)Cl",
+     "name": "trichloroethylene",
+     "rationale": "C2HCl3 with DoU 1 allows only one connectivity: CHCl=CCl2. The lone vinyl singlet at 6.46 (peak 1) is the CHCl proton. The two sp2 carbons are at 125.4 (peak 2, CCl2) and 116.8 (peak 3, CHCl), matching the literature values for trichloroethylene.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 1,
+       "environment": "vinyl CHCl"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 0,
+       "environment": "=CCl2"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 0,
+       "environment": "=CHCl"
+      }
+     ],
+     "confidence": 0.97
+    },
+    "canonical_smiles": "ClC=C(Cl)Cl",
+    "inchikey": "XSTXAVWGXDQKEL-UHFFFAOYSA-N",
+    "formula": "C2HCl3",
+    "exact_mass": 129.9144,
+    "degree_of_unsaturation": 1,
+    "rules": [
+     {
+      "rule_id": "V01_smiles_valid",
+      "status": "pass",
+      "severity": "hard",
+      "message": "parsed and sanitized; neutral",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V02_formula_match",
+      "status": "pass",
+      "severity": "hard",
+      "message": "C2HCl3 == C2HCl3",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V03_dou_consistency",
+      "status": "pass",
+      "severity": "hard",
+      "message": "structure DoU 1 == formula DoU 1",
+      "evidence": {
+       "structural": 1,
+       "expected": 1.0,
+       "basis": "formula"
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V04_exact_mass",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "no observed exact mass supplied",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V05_proton_accounting",
+      "status": "pass",
+      "severity": "hard",
+      "message": "integrals sum to 1; candidate has 1 H",
+      "evidence": {
+       "candidate_H": 1,
+       "exchangeable_H": 0,
+       "integral_sum": 1.0,
+       "tolerance": 0.5
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V06_c13_environment_count",
+      "status": "pass",
+      "severity": "soft",
+      "message": "2 observed 13C signals vs 2 distinct carbons (allowed 0..3)",
+      "evidence": {
+       "observed": 2,
+       "unique_carbons": 2,
+       "too_many": false,
+       "blocking": false
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V07_h_environment_count",
+      "status": "pass",
+      "severity": "soft",
+      "message": "1 non-exchangeable 1H signals vs 1 distinct H environments (allowed up to +2)",
+      "evidence": {
+       "observed": 1,
+       "environments": 1,
+       "diastereotopic_allowance": 0
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V08_structure_demands_peaks",
+      "status": "pass",
+      "severity": "soft",
+      "message": "required evidence present for 1 matched group(s)",
+      "evidence": {
+       "alkene": {
+        "1H": {
+         "peak_ids": [
+          1
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          2,
+          3
+         ]
+        }
+       }
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Process NMR Associates, Table 2 - 13C NMR; Organic Chemistry (OpenStax) \u00a713.11"
+     },
+     {
+      "rule_id": "V09_peaks_explained_by_structure",
+      "status": "pass",
+      "severity": "soft",
+      "message": "every analyte 1H peak falls in a range for an environment present",
+      "evidence": {
+       "unexplained_peak_ids": [],
+       "tainted_evidence_peak_ids": [],
+       "catch_all_peak_ids": []
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Skoog et al., Principles of Instrumental Analysis, 7th ed., ch. 19 (Fig. 19-17 converted tau\u2192delta; Fig. 19-29 visual); NMRShiftDB2 experimental spectra; distributions computed 2026-10-09 by bench/nmrshiftdb2_shift_distributions.py (n and percentiles in its output file)"
+     },
+     {
+      "rule_id": "V10_claimed_groups_consistent",
+      "status": "pass",
+      "severity": "soft",
+      "message": "3 claim(s) consistent with the structure and cited peaks",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V11_distinct_connectivity",
+      "status": "pass",
+      "severity": "info",
+      "message": "distinct connectivity",
+      "evidence": {},
+      "source": null
+     }
+    ],
+    "verifier_score": 1.0,
+    "final_confidence": 0.9955,
+    "claims_checked": true,
+    "status": "accepted"
+   }
+  ],
+  "memory_cases": []
+ },
+ "cost_usd": 0.022015,
+ "llm_calls": 1,
+ "timing_ms": {
+  "prompt": 0,
+  "llm": 9308,
+  "verify": 11,
+  "total": 9324
+ },
+ "warnings": []
+}

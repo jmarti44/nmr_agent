@@ -1,0 +1,1588 @@
+{
+ "id": "20093245",
+ "stratum": ">20",
+ "position": 273,
+ "truth": "CC(=O)OC/C=C(\\C)CCCC(C)CC[C@H]1[C@@H](C)CCCC1(C)C",
+ "truth_inchikey": "UMBAAYHFKZFIKK-RDFGKNDZSA-N",
+ "solvent": "CDCl3",
+ "formula": "C22H40O2",
+ "h_integrals_given": true,
+ "request_sha256": "4a76c76e85ab94e48ccd6cf86ae30c094a031dec3e0fb1a358f8e37da1e119bf",
+ "collected_on": "2026-11-16",
+ "outcome_config": {
+  "model_id": "claude-opus-5-5",
+  "prompt_version": "2026.11.1+shifts.2026.11.1",
+  "settings_hash": "2bb0d0ca67ec316062df7dc89a03d65e1b83ea75a0f86352c0a7a64abae0178d"
+ },
+ "status": "missed",
+ "candidates": [
+  {
+   "smiles": "CC(C)CCC(C)CCC(C)CCCC(=C)CCC(C)=CC(=O)O",
+   "model_rank": 3,
+   "status": "accepted",
+   "score": 0.85,
+   "confidence": 0.745
+  },
+  {
+   "smiles": "CC(=O)OCC=C(C)CCCC(C)C1CCC(C)C1CCC(C)C",
+   "model_rank": 1,
+   "status": "rejected",
+   "score": 0.0,
+   "confidence": 0.0525
+  },
+  {
+   "smiles": "CC(=O)OCC=C(C)CCCC1(C)CCCC(C)C1CCC(C)C",
+   "model_rank": 2,
+   "status": "rejected",
+   "score": 0.0,
+   "confidence": 0.03
+  }
+ ],
+ "trace": {
+  "table": {
+   "peaks": [
+    {
+     "id": 1,
+     "nucleus": "1H",
+     "shift_ppm": 5.32,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": 1.0,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 2,
+     "nucleus": "1H",
+     "shift_ppm": 4.57,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": 2.0,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 3,
+     "nucleus": "1H",
+     "shift_ppm": 2.04,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": 3.0,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 4,
+     "nucleus": "1H",
+     "shift_ppm": 2.01,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": 1.0,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 5,
+     "nucleus": "1H",
+     "shift_ppm": 1.68,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": 3.0,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 6,
+     "nucleus": "1H",
+     "shift_ppm": 1.52,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": 2.0,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "water",
+     "exchangeable_hint": false,
+     "label": "CDCl3 water/HOD"
+    },
+    {
+     "id": 7,
+     "nucleus": "1H",
+     "shift_ppm": 1.44,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": 1.0,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 8,
+     "nucleus": "1H",
+     "shift_ppm": 1.38,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": 1.0,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 9,
+     "nucleus": "1H",
+     "shift_ppm": 1.36,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": 2.0,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 10,
+     "nucleus": "1H",
+     "shift_ppm": 1.33,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": 2.0,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 11,
+     "nucleus": "1H",
+     "shift_ppm": 1.28,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": 1.0,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 12,
+     "nucleus": "1H",
+     "shift_ppm": 1.26,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": 5.0,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 13,
+     "nucleus": "1H",
+     "shift_ppm": 1.24,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": 2.0,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 14,
+     "nucleus": "1H",
+     "shift_ppm": 1.08,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": 1.0,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 15,
+     "nucleus": "1H",
+     "shift_ppm": 1.04,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": 1.0,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 16,
+     "nucleus": "1H",
+     "shift_ppm": 0.87,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": 3.0,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 17,
+     "nucleus": "1H",
+     "shift_ppm": 0.85,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": 3.0,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 18,
+     "nucleus": "1H",
+     "shift_ppm": 0.84,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": 6.0,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 19,
+     "nucleus": "13C",
+     "shift_ppm": 171.2,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 20,
+     "nucleus": "13C",
+     "shift_ppm": 142.9,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 21,
+     "nucleus": "13C",
+     "shift_ppm": 118.0,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 22,
+     "nucleus": "13C",
+     "shift_ppm": 61.5,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 23,
+     "nucleus": "13C",
+     "shift_ppm": 39.9,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 24,
+     "nucleus": "13C",
+     "shift_ppm": 39.5,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 25,
+     "nucleus": "13C",
+     "shift_ppm": 37.5,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 26,
+     "nucleus": "13C",
+     "shift_ppm": 37.4,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 27,
+     "nucleus": "13C",
+     "shift_ppm": 36.7,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 28,
+     "nucleus": "13C",
+     "shift_ppm": 32.9,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 29,
+     "nucleus": "13C",
+     "shift_ppm": 32.8,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 30,
+     "nucleus": "13C",
+     "shift_ppm": 28.1,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 31,
+     "nucleus": "13C",
+     "shift_ppm": 25.1,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 32,
+     "nucleus": "13C",
+     "shift_ppm": 24.9,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 33,
+     "nucleus": "13C",
+     "shift_ppm": 24.5,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 34,
+     "nucleus": "13C",
+     "shift_ppm": 22.8,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 35,
+     "nucleus": "13C",
+     "shift_ppm": 22.7,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 36,
+     "nucleus": "13C",
+     "shift_ppm": 21.2,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 37,
+     "nucleus": "13C",
+     "shift_ppm": 19.8,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 38,
+     "nucleus": "13C",
+     "shift_ppm": 16.4,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    }
+   ],
+   "nucleus_frequencies_mhz": {},
+   "solvent": "CDCl3",
+   "referencing": "as_supplied",
+   "noise_sigma": {},
+   "integral_normalization": "formula_H",
+   "processing_log": [
+    "1H 1.52 ppm tagged water: CDCl3 water/HOD",
+    "integrals sum to 38 and look like proton counts, consistent with H = 40: kept",
+    "1H 1.52 ppm is tagged water but would be 2.00 H; left tagged (it may overlap an analyte signal)"
+   ]
+  },
+  "context": {
+   "molecular_formula": "C22H40O2",
+   "observed_exact_mass": null,
+   "solvent": "CDCl3",
+   "spectrometer_mhz": null,
+   "starting_material_smiles": null,
+   "d2o_exchange_performed": false,
+   "notes": null
+  },
+  "first": {
+   "formula_inferred": "C22H40O2",
+   "degree_of_unsaturation": 3,
+   "functional_groups": [
+    {
+     "group": "ester",
+     "present": true,
+     "confidence": 0.9,
+     "evidence": {
+      "peak_ids": [
+       19,
+       22,
+       2
+      ],
+      "note": "Ester C=O at 171.2 ppm and OCH2 at 61.5 ppm / 4.57 (2H), typical of an allylic acetate."
+     }
+    },
+    {
+     "group": "acetyl",
+     "present": true,
+     "confidence": 0.9,
+     "evidence": {
+      "peak_ids": [
+       3,
+       36,
+       19
+      ],
+      "note": "3H singlet-like at 2.04 and CH3 at 21.2 ppm fit an acetate methyl."
+     }
+    },
+    {
+     "group": "alkene",
+     "present": true,
+     "confidence": 0.9,
+     "evidence": {
+      "peak_ids": [
+       1,
+       20,
+       21,
+       5
+      ],
+      "note": "Trisubstituted alkene: =CH at 5.32 (1H), carbons at 142.9 and 118.0, and a vinyl methyl at 1.68."
+     }
+    },
+    {
+     "group": "methyl",
+     "present": true,
+     "confidence": 0.9,
+     "evidence": {
+      "peak_ids": [
+       16,
+       17,
+       18,
+       5,
+       3
+      ],
+      "note": "Several methyls: 0.84-0.87 (12H total), vinyl methyl at 1.68 and acetyl methyl at 2.04."
+     }
+    },
+    {
+     "group": "aromatic_ring",
+     "present": false,
+     "confidence": 0.9,
+     "evidence": {
+      "peak_ids": [
+       1,
+       20,
+       21
+      ],
+      "note": "Only two sp2 CH/C carbons and one vinyl H are seen, so there is no aromatic ring."
+     }
+    }
+   ],
+   "candidates": [
+    {
+     "rank": 1,
+     "smiles": "CC(=O)OCC=C(C)CCCC(C)C1CCC(C)C1CCC(C)C",
+     "name": "Phytyl-acetate-like cyclopentane-containing isoprenoid allylic acetate",
+     "rationale": "Allylic acetate head group: C=O 171.2 (19), OCH2 61.5 / 4.57 (22, 2), =CH 5.32 (1), alkene carbons 142.9/118.0 (20, 21), vinyl CH3 1.68 (5) with 16.4 (38), acetyl 2.04 (3) with 21.2 (36). The aliphatic tail carries methyls at 0.84-0.87 (16-18), including an isopropyl end at 22.7/22.8/28.1 (34, 35, 30). The formula's third DoU requires a carbocycle, so this candidate places a cyclopentane in the phytyl-type chain.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 1,
+       "environment": "=CH vinyl"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 2,
+       "environment": "OCH2 allylic ester"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 3,
+       "environment": "OC(=O)CH3"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 2,
+       "environment": "allylic CH2"
+      },
+      {
+       "peak_id": 5,
+       "proton_count": 3,
+       "environment": "vinyl CH3"
+      },
+      {
+       "peak_id": 7,
+       "proton_count": 1,
+       "environment": "ring CH"
+      },
+      {
+       "peak_id": 8,
+       "proton_count": 1,
+       "environment": "ring CH"
+      },
+      {
+       "peak_id": 9,
+       "proton_count": 2,
+       "environment": "CH2"
+      },
+      {
+       "peak_id": 10,
+       "proton_count": 2,
+       "environment": "CH2"
+      },
+      {
+       "peak_id": 11,
+       "proton_count": 1,
+       "environment": "CH"
+      },
+      {
+       "peak_id": 12,
+       "proton_count": 5,
+       "environment": "CH2/CH chain"
+      },
+      {
+       "peak_id": 13,
+       "proton_count": 2,
+       "environment": "CH2"
+      },
+      {
+       "peak_id": 14,
+       "proton_count": 1,
+       "environment": "CH"
+      },
+      {
+       "peak_id": 15,
+       "proton_count": 2,
+       "environment": "CH2"
+      },
+      {
+       "peak_id": 16,
+       "proton_count": 3,
+       "environment": "CH-CH3"
+      },
+      {
+       "peak_id": 17,
+       "proton_count": 3,
+       "environment": "ring CH-CH3"
+      },
+      {
+       "peak_id": 18,
+       "proton_count": 6,
+       "environment": "isopropyl (CH3)2"
+      }
+     ],
+     "confidence": 0.35
+    },
+    {
+     "rank": 2,
+     "smiles": "CC(=O)OCC=C(C)CCCC1(C)CCCC(C)C1CCC(C)C",
+     "name": null,
+     "rationale": "Same allylic acetate head group (1, 2, 3, 5, 19-22, 36, 38) and isopropyl terminus (18, 30, 34, 35). Here the extra DoU is a cyclohexane ring that carries a quaternary methyl and a CH-methyl, giving methyl signals at 0.85-0.87 (16, 17).",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 1,
+       "environment": "=CH"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 2,
+       "environment": "OCH2"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 3,
+       "environment": "acetyl CH3"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 2,
+       "environment": "allylic CH2"
+      },
+      {
+       "peak_id": 5,
+       "proton_count": 3,
+       "environment": "vinyl CH3"
+      },
+      {
+       "peak_id": 7,
+       "proton_count": 1,
+       "environment": "CH"
+      },
+      {
+       "peak_id": 8,
+       "proton_count": 1,
+       "environment": "CH"
+      },
+      {
+       "peak_id": 9,
+       "proton_count": 2,
+       "environment": "CH2"
+      },
+      {
+       "peak_id": 10,
+       "proton_count": 2,
+       "environment": "CH2"
+      },
+      {
+       "peak_id": 11,
+       "proton_count": 1,
+       "environment": "CH"
+      },
+      {
+       "peak_id": 12,
+       "proton_count": 5,
+       "environment": "CH2 envelope"
+      },
+      {
+       "peak_id": 13,
+       "proton_count": 2,
+       "environment": "CH2"
+      },
+      {
+       "peak_id": 14,
+       "proton_count": 1,
+       "environment": "CH2 a"
+      },
+      {
+       "peak_id": 15,
+       "proton_count": 2,
+       "environment": "CH2"
+      },
+      {
+       "peak_id": 16,
+       "proton_count": 3,
+       "environment": "CH-CH3"
+      },
+      {
+       "peak_id": 17,
+       "proton_count": 3,
+       "environment": "quaternary C-CH3"
+      },
+      {
+       "peak_id": 18,
+       "proton_count": 6,
+       "environment": "isopropyl (CH3)2"
+      }
+     ],
+     "confidence": 0.2
+    }
+   ],
+   "unexplained_peak_ids": [],
+   "reasoning_summary": "The 13C/1H data closely match phytyl acetate: C=O 171.2, alkene carbons 142.9/118.0, OCH2 61.5 (4.57, 2H), =CH 5.32, vinyl CH3 1.68/16.4 and acetyl 2.04/21.2. The aliphatic carbons at 39.9, 39.5, 37.5, 37.4, 36.7, 32.9, 32.8, 28.1, 24.5-25.1, 22.7/22.8 and 19.8 and the methyls at 0.84-0.87 also fit an isoprenoid chain. However, the HRMS formula C22H40O2 (DoU 3) has two H fewer than phytyl acetate (C22H42O2). The alkene and ester account for only two DoU, so the third must be a carbocycle. I therefore propose phytyl-acetate-type skeletons with a saturated ring that keeps all six methyls. The observed 1H integral (38H) is slightly below 40, which is consistent with overlapping aliphatic envelopes. Ring position is uncertain, so confidence is low."
+  },
+  "repaired": {
+   "formula_inferred": "C22H40O2",
+   "degree_of_unsaturation": 3,
+   "functional_groups": [
+    {
+     "group": "carboxylic_acid",
+     "present": true,
+     "confidence": 0.4,
+     "evidence": {
+      "peak_ids": [
+       19
+      ],
+      "note": "C=O at 171.2 ppm fits an alpha,beta-unsaturated acid; the unlisted OH explains the 38H integral total against 40H."
+     }
+    },
+    {
+     "group": "alkene",
+     "present": true,
+     "confidence": 0.6,
+     "evidence": {
+      "peak_ids": [
+       1,
+       2,
+       20,
+       21
+      ],
+      "note": "=CH at 5.32 and =CH2 at 4.57 (2H); sp2 carbons at 142.9 and 118.0."
+     }
+    },
+    {
+     "group": "methyl",
+     "present": true,
+     "confidence": 0.8,
+     "evidence": {
+      "peak_ids": [
+       3,
+       16,
+       17,
+       18
+      ],
+      "note": "Methyl signals at 2.04 and 0.84-0.87."
+     }
+    },
+    {
+     "group": "aromatic_ring",
+     "present": false,
+     "confidence": 0.9,
+     "evidence": {
+      "peak_ids": [
+       1,
+       20,
+       21
+      ],
+      "note": "Too few sp2 signals for an aromatic ring."
+     }
+    }
+   ],
+   "candidates": [
+    {
+     "rank": 1,
+     "smiles": "CC(C)CCC(C)CCC(C)CCCC(=C)CCC(C)=CC(=O)O",
+     "name": null,
+     "rationale": "One exchangeable COOH H brings the 40H formula into line with the 38H integral sum. Acid C=O 171.2 (19); alkene CH 5.32 (1); exocyclic =CH2 4.57 (2); sp2 carbons 142.9/118.0 (20, 21); vinyl CH3 2.04 (3); isoprenoid methyls 0.84-0.87 (16-18). The DoU of 3 comes from COOH plus two C=C. Peak 22 (61.5 ppm) is poorly explained.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 1,
+       "environment": "=CH-COOH"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 2,
+       "environment": "=CH2"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 3,
+       "environment": "vinyl CH3"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 2,
+       "environment": "allylic CH2"
+      },
+      {
+       "peak_id": 5,
+       "proton_count": 3,
+       "environment": "allylic CH2/CH"
+      },
+      {
+       "peak_id": 7,
+       "proton_count": 1,
+       "environment": "CH"
+      },
+      {
+       "peak_id": 8,
+       "proton_count": 1,
+       "environment": "CH"
+      },
+      {
+       "peak_id": 9,
+       "proton_count": 2,
+       "environment": "CH2"
+      },
+      {
+       "peak_id": 10,
+       "proton_count": 2,
+       "environment": "CH2"
+      },
+      {
+       "peak_id": 11,
+       "proton_count": 1,
+       "environment": "CH"
+      },
+      {
+       "peak_id": 12,
+       "proton_count": 5,
+       "environment": "CH2 envelope"
+      },
+      {
+       "peak_id": 13,
+       "proton_count": 2,
+       "environment": "CH2"
+      },
+      {
+       "peak_id": 14,
+       "proton_count": 1,
+       "environment": "CH2 a"
+      },
+      {
+       "peak_id": 15,
+       "proton_count": 1,
+       "environment": "CH2 b"
+      },
+      {
+       "peak_id": 16,
+       "proton_count": 3,
+       "environment": "CH-CH3"
+      },
+      {
+       "peak_id": 17,
+       "proton_count": 3,
+       "environment": "CH-CH3"
+      },
+      {
+       "peak_id": 18,
+       "proton_count": 6,
+       "environment": "isopropyl (CH3)2"
+      }
+     ],
+     "confidence": 0.15
+    }
+   ],
+   "unexplained_peak_ids": [
+    22
+   ],
+   "reasoning_summary": "The 1H integrals sum to 38 while the formula has 40 H, so the structure must carry exchangeable protons. The DoU of 3 is assigned to a carboxylic acid plus two C=C. A trisubstituted conjugated acid alkene accounts for 5.32 (1H) and the vinyl CH3 at 2.04, and an exocyclic =CH2 accounts for 4.57 (2H). The remaining signals form an isoprenoid tail ending in an isopropyl group (0.84-0.87). The 13C data (61.5 OCH2, 171.2) fit phytyl acetate more naturally, but that structure (C22H42O2) is inconsistent with the HRMS formula. Confidence in this candidate is low."
+  },
+  "verified_untrimmed": [
+   {
+    "candidate": {
+     "rank": 3,
+     "smiles": "CC(C)CCC(C)CCC(C)CCCC(=C)CCC(C)=CC(=O)O",
+     "name": null,
+     "rationale": "One exchangeable COOH H brings the 40H formula into line with the 38H integral sum. Acid C=O 171.2 (19); alkene CH 5.32 (1); exocyclic =CH2 4.57 (2); sp2 carbons 142.9/118.0 (20, 21); vinyl CH3 2.04 (3); isoprenoid methyls 0.84-0.87 (16-18). The DoU of 3 comes from COOH plus two C=C. Peak 22 (61.5 ppm) is poorly explained.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 1,
+       "environment": "=CH-COOH"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 2,
+       "environment": "=CH2"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 3,
+       "environment": "vinyl CH3"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 2,
+       "environment": "allylic CH2"
+      },
+      {
+       "peak_id": 5,
+       "proton_count": 3,
+       "environment": "allylic CH2/CH"
+      },
+      {
+       "peak_id": 7,
+       "proton_count": 1,
+       "environment": "CH"
+      },
+      {
+       "peak_id": 8,
+       "proton_count": 1,
+       "environment": "CH"
+      },
+      {
+       "peak_id": 9,
+       "proton_count": 2,
+       "environment": "CH2"
+      },
+      {
+       "peak_id": 10,
+       "proton_count": 2,
+       "environment": "CH2"
+      },
+      {
+       "peak_id": 11,
+       "proton_count": 1,
+       "environment": "CH"
+      },
+      {
+       "peak_id": 12,
+       "proton_count": 5,
+       "environment": "CH2 envelope"
+      },
+      {
+       "peak_id": 13,
+       "proton_count": 2,
+       "environment": "CH2"
+      },
+      {
+       "peak_id": 14,
+       "proton_count": 1,
+       "environment": "CH2 a"
+      },
+      {
+       "peak_id": 15,
+       "proton_count": 1,
+       "environment": "CH2 b"
+      },
+      {
+       "peak_id": 16,
+       "proton_count": 3,
+       "environment": "CH-CH3"
+      },
+      {
+       "peak_id": 17,
+       "proton_count": 3,
+       "environment": "CH-CH3"
+      },
+      {
+       "peak_id": 18,
+       "proton_count": 6,
+       "environment": "isopropyl (CH3)2"
+      }
+     ],
+     "confidence": 0.15
+    },
+    "canonical_smiles": "C=C(CCCC(C)CCC(C)CCC(C)C)CCC(C)=CC(=O)O",
+    "inchikey": "HDQSEKMGQQUXCE-UHFFFAOYSA-N",
+    "formula": "C22H40O2",
+    "exact_mass": 336.3028,
+    "degree_of_unsaturation": 3,
+    "rules": [
+     {
+      "rule_id": "V01_smiles_valid",
+      "status": "pass",
+      "severity": "hard",
+      "message": "parsed and sanitized; neutral",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V02_formula_match",
+      "status": "pass",
+      "severity": "hard",
+      "message": "C22H40O2 == C22H40O2",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V03_dou_consistency",
+      "status": "pass",
+      "severity": "hard",
+      "message": "structure DoU 3 == formula DoU 3",
+      "evidence": {
+       "structural": 3,
+       "expected": 3.0,
+       "basis": "formula"
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V04_exact_mass",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "no observed exact mass supplied",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V05_proton_accounting",
+      "status": "pass",
+      "severity": "hard",
+      "message": "integrals sum to 38; candidate has 40 H",
+      "evidence": {
+       "candidate_H": 40,
+       "exchangeable_H": 1,
+       "integral_sum": 38.0,
+       "tolerance": 1.0
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V06_c13_environment_count",
+      "status": "pass",
+      "severity": "soft",
+      "message": "20 observed 13C signals vs 21 distinct carbons (allowed 19..22)",
+      "evidence": {
+       "observed": 20,
+       "unique_carbons": 21,
+       "too_many": false,
+       "blocking": false
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V07_h_environment_count",
+      "status": "pass",
+      "severity": "soft",
+      "message": "17 non-exchangeable 1H signals vs 18 distinct H environments (allowed up to +2)",
+      "evidence": {
+       "observed": 17,
+       "environments": 18,
+       "diastereotopic_allowance": 10
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V08_structure_demands_peaks",
+      "status": "warn",
+      "severity": "soft",
+      "message": "carboxylic_acid: no 1H peak in h_carboxylic_acid",
+      "evidence": {
+       "carboxylic_acid": {
+        "1H": {
+         "missing": [
+          "h_carboxylic_acid"
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          19
+         ]
+        }
+       },
+       "alkene": {
+        "1H": {
+         "peak_ids": [
+          1,
+          2
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          20,
+          21
+         ]
+        }
+       },
+       "methyl": {
+        "1H": {
+         "peak_ids": [
+          3,
+          4,
+          5,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+         ]
+        }
+       }
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Process NMR Associates, Table 2 - 13C NMR; Organic Chemistry (OpenStax) \u00a713.11"
+     },
+     {
+      "rule_id": "V09_peaks_explained_by_structure",
+      "status": "pass",
+      "severity": "soft",
+      "message": "every analyte 1H peak falls in a range for an environment present",
+      "evidence": {
+       "unexplained_peak_ids": [],
+       "tainted_evidence_peak_ids": [],
+       "catch_all_peak_ids": []
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Skoog et al., Principles of Instrumental Analysis, 7th ed., ch. 19 (Fig. 19-17 converted tau\u2192delta; Fig. 19-29 visual); NMRShiftDB2 experimental spectra; distributions computed 2026-10-09 by bench/nmrshiftdb2_shift_distributions.py (n and percentiles in its output file)"
+     },
+     {
+      "rule_id": "V10_claimed_groups_consistent",
+      "status": "pass",
+      "severity": "soft",
+      "message": "4 claim(s) consistent with the structure and cited peaks",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V11_distinct_connectivity",
+      "status": "pass",
+      "severity": "info",
+      "message": "distinct connectivity",
+      "evidence": {},
+      "source": null
+     }
+    ],
+    "verifier_score": 0.85,
+    "final_confidence": 0.745,
+    "claims_checked": true,
+    "status": "accepted"
+   },
+   {
+    "candidate": {
+     "rank": 1,
+     "smiles": "CC(=O)OCC=C(C)CCCC(C)C1CCC(C)C1CCC(C)C",
+     "name": "Phytyl-acetate-like cyclopentane-containing isoprenoid allylic acetate",
+     "rationale": "Allylic acetate head group: C=O 171.2 (19), OCH2 61.5 / 4.57 (22, 2), =CH 5.32 (1), alkene carbons 142.9/118.0 (20, 21), vinyl CH3 1.68 (5) with 16.4 (38), acetyl 2.04 (3) with 21.2 (36). The aliphatic tail carries methyls at 0.84-0.87 (16-18), including an isopropyl end at 22.7/22.8/28.1 (34, 35, 30). The formula's third DoU requires a carbocycle, so this candidate places a cyclopentane in the phytyl-type chain.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 1,
+       "environment": "=CH vinyl"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 2,
+       "environment": "OCH2 allylic ester"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 3,
+       "environment": "OC(=O)CH3"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 2,
+       "environment": "allylic CH2"
+      },
+      {
+       "peak_id": 5,
+       "proton_count": 3,
+       "environment": "vinyl CH3"
+      },
+      {
+       "peak_id": 7,
+       "proton_count": 1,
+       "environment": "ring CH"
+      },
+      {
+       "peak_id": 8,
+       "proton_count": 1,
+       "environment": "ring CH"
+      },
+      {
+       "peak_id": 9,
+       "proton_count": 2,
+       "environment": "CH2"
+      },
+      {
+       "peak_id": 10,
+       "proton_count": 2,
+       "environment": "CH2"
+      },
+      {
+       "peak_id": 11,
+       "proton_count": 1,
+       "environment": "CH"
+      },
+      {
+       "peak_id": 12,
+       "proton_count": 5,
+       "environment": "CH2/CH chain"
+      },
+      {
+       "peak_id": 13,
+       "proton_count": 2,
+       "environment": "CH2"
+      },
+      {
+       "peak_id": 14,
+       "proton_count": 1,
+       "environment": "CH"
+      },
+      {
+       "peak_id": 15,
+       "proton_count": 2,
+       "environment": "CH2"
+      },
+      {
+       "peak_id": 16,
+       "proton_count": 3,
+       "environment": "CH-CH3"
+      },
+      {
+       "peak_id": 17,
+       "proton_count": 3,
+       "environment": "ring CH-CH3"
+      },
+      {
+       "peak_id": 18,
+       "proton_count": 6,
+       "environment": "isopropyl (CH3)2"
+      }
+     ],
+     "confidence": 0.35
+    },
+    "canonical_smiles": "CC(=O)OCC=C(C)CCCC(C)C1CCC(C)C1CCC(C)C",
+    "inchikey": "VLORWDNWROYHDC-UHFFFAOYSA-N",
+    "formula": "C22H40O2",
+    "exact_mass": 336.3028,
+    "degree_of_unsaturation": 3,
+    "rules": [
+     {
+      "rule_id": "V01_smiles_valid",
+      "status": "pass",
+      "severity": "hard",
+      "message": "parsed and sanitized; neutral",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V02_formula_match",
+      "status": "pass",
+      "severity": "hard",
+      "message": "C22H40O2 == C22H40O2",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V03_dou_consistency",
+      "status": "pass",
+      "severity": "hard",
+      "message": "structure DoU 3 == formula DoU 3",
+      "evidence": {
+       "structural": 3,
+       "expected": 3.0,
+       "basis": "formula"
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V04_exact_mass",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "no observed exact mass supplied",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V05_proton_accounting",
+      "status": "fail",
+      "severity": "hard",
+      "message": "integrals sum to 38; candidate has 40 H (0 exchangeable), allowed [39, 41]",
+      "evidence": {
+       "candidate_H": 40,
+       "exchangeable_H": 0,
+       "integral_sum": 38.0,
+       "tolerance": 1.0
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V11_distinct_connectivity",
+      "status": "pass",
+      "severity": "info",
+      "message": "distinct connectivity",
+      "evidence": {},
+      "source": null
+     }
+    ],
+    "verifier_score": 0.0,
+    "final_confidence": 0.0525,
+    "claims_checked": false,
+    "status": "rejected"
+   },
+   {
+    "candidate": {
+     "rank": 2,
+     "smiles": "CC(=O)OCC=C(C)CCCC1(C)CCCC(C)C1CCC(C)C",
+     "name": null,
+     "rationale": "Same allylic acetate head group (1, 2, 3, 5, 19-22, 36, 38) and isopropyl terminus (18, 30, 34, 35). Here the extra DoU is a cyclohexane ring that carries a quaternary methyl and a CH-methyl, giving methyl signals at 0.85-0.87 (16, 17).",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 1,
+       "environment": "=CH"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 2,
+       "environment": "OCH2"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 3,
+       "environment": "acetyl CH3"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 2,
+       "environment": "allylic CH2"
+      },
+      {
+       "peak_id": 5,
+       "proton_count": 3,
+       "environment": "vinyl CH3"
+      },
+      {
+       "peak_id": 7,
+       "proton_count": 1,
+       "environment": "CH"
+      },
+      {
+       "peak_id": 8,
+       "proton_count": 1,
+       "environment": "CH"
+      },
+      {
+       "peak_id": 9,
+       "proton_count": 2,
+       "environment": "CH2"
+      },
+      {
+       "peak_id": 10,
+       "proton_count": 2,
+       "environment": "CH2"
+      },
+      {
+       "peak_id": 11,
+       "proton_count": 1,
+       "environment": "CH"
+      },
+      {
+       "peak_id": 12,
+       "proton_count": 5,
+       "environment": "CH2 envelope"
+      },
+      {
+       "peak_id": 13,
+       "proton_count": 2,
+       "environment": "CH2"
+      },
+      {
+       "peak_id": 14,
+       "proton_count": 1,
+       "environment": "CH2 a"
+      },
+      {
+       "peak_id": 15,
+       "proton_count": 2,
+       "environment": "CH2"
+      },
+      {
+       "peak_id": 16,
+       "proton_count": 3,
+       "environment": "CH-CH3"
+      },
+      {
+       "peak_id": 17,
+       "proton_count": 3,
+       "environment": "quaternary C-CH3"
+      },
+      {
+       "peak_id": 18,
+       "proton_count": 6,
+       "environment": "isopropyl (CH3)2"
+      }
+     ],
+     "confidence": 0.2
+    },
+    "canonical_smiles": "CC(=O)OCC=C(C)CCCC1(C)CCCC(C)C1CCC(C)C",
+    "inchikey": "YBSPKIVVSVFNPZ-UHFFFAOYSA-N",
+    "formula": "C22H40O2",
+    "exact_mass": 336.3028,
+    "degree_of_unsaturation": 3,
+    "rules": [
+     {
+      "rule_id": "V01_smiles_valid",
+      "status": "pass",
+      "severity": "hard",
+      "message": "parsed and sanitized; neutral",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V02_formula_match",
+      "status": "pass",
+      "severity": "hard",
+      "message": "C22H40O2 == C22H40O2",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V03_dou_consistency",
+      "status": "pass",
+      "severity": "hard",
+      "message": "structure DoU 3 == formula DoU 3",
+      "evidence": {
+       "structural": 3,
+       "expected": 3.0,
+       "basis": "formula"
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V04_exact_mass",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "no observed exact mass supplied",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V05_proton_accounting",
+      "status": "fail",
+      "severity": "hard",
+      "message": "integrals sum to 38; candidate has 40 H (0 exchangeable), allowed [39, 41]",
+      "evidence": {
+       "candidate_H": 40,
+       "exchangeable_H": 0,
+       "integral_sum": 38.0,
+       "tolerance": 1.0
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V11_distinct_connectivity",
+      "status": "pass",
+      "severity": "info",
+      "message": "distinct connectivity",
+      "evidence": {},
+      "source": null
+     }
+    ],
+    "verifier_score": 0.0,
+    "final_confidence": 0.03,
+    "claims_checked": false,
+    "status": "rejected"
+   }
+  ],
+  "memory_cases": []
+ },
+ "cost_usd": 0.210094,
+ "llm_calls": 2,
+ "timing_ms": {
+  "prompt": 0,
+  "llm": 83026,
+  "verify": 30,
+  "total": 83069
+ },
+ "warnings": [
+  "no candidate was accepted; one repair round was used"
+ ]
+}

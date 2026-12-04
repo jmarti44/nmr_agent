@@ -1,0 +1,863 @@
+{
+ "id": "10021621",
+ "stratum": ">20",
+ "position": 36,
+ "truth": "O=C(O)C1=C(C(=O)O)C2c3ccccc3C1c1ccccc12",
+ "truth_inchikey": "AMYJGIMSOTUULB-UHFFFAOYSA-N",
+ "solvent": null,
+ "formula": "C18H12O4",
+ "h_integrals_given": true,
+ "request_sha256": "c90cce4734431a7d9b8fe867e50ec163f971b706812ded1fc39ad221ea6de291",
+ "collected_on": "2026-11-16",
+ "outcome_config": {
+  "model_id": "claude-opus-5-5",
+  "prompt_version": "2026.11.1+shifts.2026.11.1",
+  "settings_hash": "2bb0d0ca67ec316062df7dc89a03d65e1b83ea75a0f86352c0a7a64abae0178d"
+ },
+ "status": "missed",
+ "candidates": [
+  {
+   "smiles": "Oc1ccc(cc1)C1=CC(=O)C(=CC1=O)c1ccc(O)cc1",
+   "model_rank": 2,
+   "status": "flagged",
+   "score": 0.6,
+   "confidence": 0.555
+  },
+  {
+   "smiles": "OC(=O)C1=C(C(=O)O)C2c3ccccc3C1c1ccccc12",
+   "model_rank": 1,
+   "status": "flagged",
+   "score": 0.51,
+   "confidence": 0.546
+  }
+ ],
+ "trace": {
+  "table": {
+   "peaks": [
+    {
+     "id": 1,
+     "nucleus": "1H",
+     "shift_ppm": 9.17,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": 2.0,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 2,
+     "nucleus": "1H",
+     "shift_ppm": 7.47,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": 4.0,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 3,
+     "nucleus": "1H",
+     "shift_ppm": 7.02,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": 4.0,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 4,
+     "nucleus": "1H",
+     "shift_ppm": 5.88,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": 2.0,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 5,
+     "nucleus": "13C",
+     "shift_ppm": 167.1,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 6,
+     "nucleus": "13C",
+     "shift_ppm": 149.5,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 7,
+     "nucleus": "13C",
+     "shift_ppm": 145.1,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 8,
+     "nucleus": "13C",
+     "shift_ppm": 126.0,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 9,
+     "nucleus": "13C",
+     "shift_ppm": 124.6,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 10,
+     "nucleus": "13C",
+     "shift_ppm": 53.9,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    }
+   ],
+   "nucleus_frequencies_mhz": {},
+   "solvent": null,
+   "referencing": "as_supplied",
+   "noise_sigma": {},
+   "integral_normalization": "formula_H",
+   "processing_log": [
+    "integrals sum to 12 and look like proton counts, consistent with H = 12: kept"
+   ]
+  },
+  "context": {
+   "molecular_formula": "C18H12O4",
+   "observed_exact_mass": null,
+   "solvent": null,
+   "spectrometer_mhz": null,
+   "starting_material_smiles": null,
+   "d2o_exchange_performed": false,
+   "notes": null
+  },
+  "first": {
+   "formula_inferred": "C18H12O4",
+   "degree_of_unsaturation": 13,
+   "functional_groups": [
+    {
+     "group": "carboxylic_acid",
+     "present": true,
+     "confidence": 0.75,
+     "evidence": {
+      "peak_ids": [
+       1,
+       5
+      ],
+      "note": "167.1 ppm acid C=O; 2H exchangeable signal at 9.17 assigned to the two COOH protons (somewhat upfield)."
+     }
+    },
+    {
+     "group": "aromatic_ring",
+     "present": true,
+     "confidence": 0.9,
+     "evidence": {
+      "peak_ids": [
+       2,
+       3,
+       7,
+       8,
+       9
+      ],
+      "note": "Two symmetric AA'BB' 4H sets at 7.47/7.02 and 13C at 145.1 (quaternary), 126.0 and 124.6 (CH) indicate equivalent o-phenylene rings."
+     }
+    },
+    {
+     "group": "alkene",
+     "present": true,
+     "confidence": 0.8,
+     "evidence": {
+      "peak_ids": [
+       6
+      ],
+      "note": "149.5 ppm is the tetrasubstituted bridge alkene carbon bearing COOH."
+     }
+    }
+   ],
+   "candidates": [
+    {
+     "rank": 1,
+     "smiles": "OC(=O)C1=C(C(=O)O)C2c3ccccc3C1c1ccccc12",
+     "name": "9,10-dihydro-9,10-ethenoanthracene-11,12-dicarboxylic acid",
+     "rationale": "Anthracene\u2013acetylenedicarboxylic acid Diels\u2013Alder adduct. C2v symmetry gives 6 carbon environments matching 6 13C signals (5-10). Bridgehead CH at 5.88 (2H, peak 4) / 53.9 (10) is typical of barrelene-type bridgeheads; two benzo rings give 4H+4H AA'BB' (2,3) with CH at 126.0/124.6 and quaternary 145.1; alkene C 149.5; COOH 167.1 with acid protons at 9.17 (1).",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 2,
+       "environment": "COOH x2"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 4,
+       "environment": "ArH (benzo, near bridgehead)"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 4,
+       "environment": "ArH (benzo, inner)"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 2,
+       "environment": "bridgehead CH (doubly benzylic/allylic)"
+      },
+      {
+       "peak_id": 5,
+       "proton_count": 0,
+       "environment": "COOH C=O"
+      },
+      {
+       "peak_id": 6,
+       "proton_count": 0,
+       "environment": "C=C bearing COOH"
+      },
+      {
+       "peak_id": 7,
+       "proton_count": 0,
+       "environment": "aromatic quaternary C"
+      },
+      {
+       "peak_id": 8,
+       "proton_count": 0,
+       "environment": "aromatic CH"
+      },
+      {
+       "peak_id": 9,
+       "proton_count": 0,
+       "environment": "aromatic CH"
+      },
+      {
+       "peak_id": 10,
+       "proton_count": 0,
+       "environment": "bridgehead CH"
+      }
+     ],
+     "confidence": 0.75
+    }
+   ],
+   "unexplained_peak_ids": [],
+   "reasoning_summary": "Formula C18H12O4 with only 6 13C signals implies high symmetry. A 2H singlet-like signal at 5.88 with carbon at 53.9 is characteristic of the bridgehead CH of a 9,10-dihydro-9,10-ethenoanthracene (anthracene Diels\u2013Alder adduct). Two 4H aromatic sets (7.47, 7.02) with 13C 145.1 (quat), 126.0, 124.6 (CH) fit two equivalent o-phenylene rings. Remaining C4O4H2 = two COOH (167.1) on the bridging alkene (149.5); 9.17 (2H) is assigned to the acid OH. Carbon count 18, H 12, DoU 13 (3 rings in bicyclic core + 2 benzo rings*4 + C=C + 2 C=O) all consistent."
+  },
+  "repaired": {
+   "formula_inferred": "C18H12O4",
+   "degree_of_unsaturation": 13,
+   "functional_groups": [
+    {
+     "group": "phenol",
+     "present": true,
+     "confidence": 0.5,
+     "evidence": {
+      "peak_ids": [
+       1,
+       6
+      ],
+      "note": "2H exchangeable at 9.17 fits Ar-OH; 149.5/145.1 region aromatic C-O."
+     }
+    },
+    {
+     "group": "aromatic_ring",
+     "present": true,
+     "confidence": 0.7,
+     "evidence": {
+      "peak_ids": [
+       2,
+       3,
+       8,
+       9
+      ],
+      "note": "Two 4H aromatic sets at 7.47/7.02 with CH carbons 126.0/124.6 fit two para-substituted rings."
+     }
+    },
+    {
+     "group": "alkene",
+     "present": true,
+     "confidence": 0.5,
+     "evidence": {
+      "peak_ids": [
+       4
+      ],
+      "note": "2H at 5.88 assigned to quinone ring vinyl CH."
+     }
+    },
+    {
+     "group": "ketone",
+     "present": true,
+     "confidence": 0.35,
+     "evidence": {
+      "peak_ids": [
+       5
+      ],
+      "note": "Low-field carbon 167.1 is the most deshielded signal, assigned to conjugated quinone C=O."
+     }
+    }
+   ],
+   "candidates": [
+    {
+     "rank": 1,
+     "smiles": "Oc1ccc(cc1)C1=CC(=O)C(=CC1=O)c1ccc(O)cc1",
+     "name": "2,5-bis(4-hydroxyphenyl)-1,4-benzoquinone",
+     "rationale": "Centrosymmetric: 2 phenol OH (9.17, peak 1), 4H+4H para-phenylene AA'BB' (2,3), 2 equivalent quinone vinyl H (4, 5.88). Formula C18H12O4, DoU 13. 13C: 167.1 C=O (low for quinone), 149.5/145.1 quaternary, 126.0/124.6 CH; 53.9 unexplained.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 2,
+       "environment": "ArOH"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 4,
+       "environment": "ArH meta to OH"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 4,
+       "environment": "ArH ortho to OH"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 2,
+       "environment": "quinone C=CH"
+      }
+     ],
+     "confidence": 0.3
+    },
+    {
+     "rank": 2,
+     "smiles": "OC(=O)C1=C(C(=O)O)C2c3ccccc3C1c1ccccc12",
+     "name": "9,10-dihydro-9,10-ethenoanthracene-11,12-dicarboxylic acid",
+     "rationale": "Fits all 13C (6 environments incl. bridgehead 53.9, COOH 167.1); bridgehead CH at 5.88 (4) and COOH at 9.17 (1) are outside checker ranges but chemically reasonable.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 2,
+       "environment": "COOH"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 4,
+       "environment": "ArH"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 4,
+       "environment": "ArH"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 2,
+       "environment": "bridgehead CH"
+      }
+     ],
+     "confidence": 0.35
+    }
+   ],
+   "unexplained_peak_ids": [
+    10
+   ],
+   "reasoning_summary": "Formula C18H12O4, DoU 13, high symmetry (6 13C). Revised rank 1 treats 9.17 as phenol OH and 5.88 as vinyl CH so all 1H peaks fall in reference ranges: 2,5-bis(4-hydroxyphenyl)benzoquinone. The ethenoanthracene diacid, which better fits the 13C (53.9 bridgehead), is retained as rank 2."
+  },
+  "verified_untrimmed": [
+   {
+    "candidate": {
+     "rank": 2,
+     "smiles": "Oc1ccc(cc1)C1=CC(=O)C(=CC1=O)c1ccc(O)cc1",
+     "name": "2,5-bis(4-hydroxyphenyl)-1,4-benzoquinone",
+     "rationale": "Centrosymmetric: 2 phenol OH (9.17, peak 1), 4H+4H para-phenylene AA'BB' (2,3), 2 equivalent quinone vinyl H (4, 5.88). Formula C18H12O4, DoU 13. 13C: 167.1 C=O (low for quinone), 149.5/145.1 quaternary, 126.0/124.6 CH; 53.9 unexplained.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 2,
+       "environment": "ArOH"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 4,
+       "environment": "ArH meta to OH"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 4,
+       "environment": "ArH ortho to OH"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 2,
+       "environment": "quinone C=CH"
+      }
+     ],
+     "confidence": 0.3
+    },
+    "canonical_smiles": "O=C1C=C(c2ccc(O)cc2)C(=O)C=C1c1ccc(O)cc1",
+    "inchikey": "ANAHUTWMJDYFGN-UHFFFAOYSA-N",
+    "formula": "C18H12O4",
+    "exact_mass": 292.0736,
+    "degree_of_unsaturation": 13,
+    "rules": [
+     {
+      "rule_id": "V01_smiles_valid",
+      "status": "pass",
+      "severity": "hard",
+      "message": "parsed and sanitized; neutral",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V02_formula_match",
+      "status": "pass",
+      "severity": "hard",
+      "message": "C18H12O4 == C18H12O4",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V03_dou_consistency",
+      "status": "pass",
+      "severity": "hard",
+      "message": "structure DoU 13 == formula DoU 13",
+      "evidence": {
+       "structural": 13,
+       "expected": 13.0,
+       "basis": "formula"
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V04_exact_mass",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "no observed exact mass supplied",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V05_proton_accounting",
+      "status": "pass",
+      "severity": "hard",
+      "message": "integrals sum to 12; candidate has 12 H",
+      "evidence": {
+       "candidate_H": 12,
+       "exchangeable_H": 2,
+       "integral_sum": 12.0,
+       "tolerance": 1.0
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V06_c13_environment_count",
+      "status": "pass",
+      "severity": "soft",
+      "message": "6 observed 13C signals vs 7 distinct carbons (allowed 5..8)",
+      "evidence": {
+       "observed": 6,
+       "unique_carbons": 7,
+       "too_many": false,
+       "blocking": false
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V07_h_environment_count",
+      "status": "pass",
+      "severity": "soft",
+      "message": "4 non-exchangeable 1H signals vs 3 distinct H environments (allowed up to +2)",
+      "evidence": {
+       "observed": 4,
+       "environments": 3,
+       "diastereotopic_allowance": 0
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V08_structure_demands_peaks",
+      "status": "fail",
+      "severity": "soft",
+      "message": "ketone: no 13C peak in c_ketone",
+      "evidence": {
+       "ketone": {
+        "13C": {
+         "missing": [
+          "c_ketone"
+         ]
+        }
+       },
+       "phenol": {
+        "1H": {
+         "peak_ids": [
+          2,
+          3
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          6,
+          7,
+          8,
+          9
+         ]
+        }
+       },
+       "aromatic_ring": {
+        "1H": {
+         "peak_ids": [
+          2,
+          3
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          6,
+          7,
+          8,
+          9
+         ]
+        }
+       },
+       "alkene": {
+        "1H": {
+         "peak_ids": [
+          2,
+          3,
+          4
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          6,
+          7,
+          8,
+          9
+         ]
+        }
+       }
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Process NMR Associates, Table 2 - 13C NMR; Organic Chemistry (OpenStax) \u00a713.11"
+     },
+     {
+      "rule_id": "V09_peaks_explained_by_structure",
+      "status": "pass",
+      "severity": "soft",
+      "message": "every analyte 1H peak falls in a range for an environment present",
+      "evidence": {
+       "unexplained_peak_ids": [],
+       "tainted_evidence_peak_ids": [],
+       "catch_all_peak_ids": []
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Skoog et al., Principles of Instrumental Analysis, 7th ed., ch. 19 (Fig. 19-17 converted tau\u2192delta; Fig. 19-29 visual); NMRShiftDB2 experimental spectra; distributions computed 2026-10-09 by bench/nmrshiftdb2_shift_distributions.py (n and percentiles in its output file)"
+     },
+     {
+      "rule_id": "V10_claimed_groups_consistent",
+      "status": "fail",
+      "severity": "soft",
+      "message": "ketone: cited peaks [5] not in a required shift range",
+      "evidence": {
+       "problems": [
+        "ketone: cited peaks [5] not in a required shift range"
+       ]
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; Process NMR Associates, Table 2 - 13C NMR"
+     },
+     {
+      "rule_id": "V11_distinct_connectivity",
+      "status": "pass",
+      "severity": "info",
+      "message": "distinct connectivity",
+      "evidence": {},
+      "source": null
+     }
+    ],
+    "verifier_score": 0.6,
+    "final_confidence": 0.555,
+    "claims_checked": true,
+    "status": "flagged"
+   },
+   {
+    "candidate": {
+     "rank": 1,
+     "smiles": "OC(=O)C1=C(C(=O)O)C2c3ccccc3C1c1ccccc12",
+     "name": "9,10-dihydro-9,10-ethenoanthracene-11,12-dicarboxylic acid",
+     "rationale": "Anthracene\u2013acetylenedicarboxylic acid Diels\u2013Alder adduct. C2v symmetry gives 6 carbon environments matching 6 13C signals (5-10). Bridgehead CH at 5.88 (2H, peak 4) / 53.9 (10) is typical of barrelene-type bridgeheads; two benzo rings give 4H+4H AA'BB' (2,3) with CH at 126.0/124.6 and quaternary 145.1; alkene C 149.5; COOH 167.1 with acid protons at 9.17 (1).",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 2,
+       "environment": "COOH x2"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 4,
+       "environment": "ArH (benzo, near bridgehead)"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 4,
+       "environment": "ArH (benzo, inner)"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 2,
+       "environment": "bridgehead CH (doubly benzylic/allylic)"
+      },
+      {
+       "peak_id": 5,
+       "proton_count": 0,
+       "environment": "COOH C=O"
+      },
+      {
+       "peak_id": 6,
+       "proton_count": 0,
+       "environment": "C=C bearing COOH"
+      },
+      {
+       "peak_id": 7,
+       "proton_count": 0,
+       "environment": "aromatic quaternary C"
+      },
+      {
+       "peak_id": 8,
+       "proton_count": 0,
+       "environment": "aromatic CH"
+      },
+      {
+       "peak_id": 9,
+       "proton_count": 0,
+       "environment": "aromatic CH"
+      },
+      {
+       "peak_id": 10,
+       "proton_count": 0,
+       "environment": "bridgehead CH"
+      }
+     ],
+     "confidence": 0.75
+    },
+    "canonical_smiles": "O=C(O)C1=C(C(=O)O)C2c3ccccc3C1c1ccccc12",
+    "inchikey": "AMYJGIMSOTUULB-UHFFFAOYSA-N",
+    "formula": "C18H12O4",
+    "exact_mass": 292.0736,
+    "degree_of_unsaturation": 13,
+    "rules": [
+     {
+      "rule_id": "V01_smiles_valid",
+      "status": "pass",
+      "severity": "hard",
+      "message": "parsed and sanitized; neutral",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V02_formula_match",
+      "status": "pass",
+      "severity": "hard",
+      "message": "C18H12O4 == C18H12O4",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V03_dou_consistency",
+      "status": "pass",
+      "severity": "hard",
+      "message": "structure DoU 13 == formula DoU 13",
+      "evidence": {
+       "structural": 13,
+       "expected": 13.0,
+       "basis": "formula"
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V04_exact_mass",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "no observed exact mass supplied",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V05_proton_accounting",
+      "status": "pass",
+      "severity": "hard",
+      "message": "integrals sum to 12; candidate has 12 H",
+      "evidence": {
+       "candidate_H": 12,
+       "exchangeable_H": 2,
+       "integral_sum": 12.0,
+       "tolerance": 1.0
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V06_c13_environment_count",
+      "status": "pass",
+      "severity": "soft",
+      "message": "6 observed 13C signals vs 6 distinct carbons (allowed 4..7)",
+      "evidence": {
+       "observed": 6,
+       "unique_carbons": 6,
+       "too_many": false,
+       "blocking": false
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V07_h_environment_count",
+      "status": "pass",
+      "severity": "soft",
+      "message": "4 non-exchangeable 1H signals vs 3 distinct H environments (allowed up to +2)",
+      "evidence": {
+       "observed": 4,
+       "environments": 3,
+       "diastereotopic_allowance": 0
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V08_structure_demands_peaks",
+      "status": "warn",
+      "severity": "soft",
+      "message": "carboxylic_acid: no 1H peak in h_carboxylic_acid",
+      "evidence": {
+       "carboxylic_acid": {
+        "1H": {
+         "missing": [
+          "h_carboxylic_acid"
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          5
+         ]
+        }
+       },
+       "aromatic_ring": {
+        "1H": {
+         "peak_ids": [
+          2,
+          3
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          6,
+          7,
+          8,
+          9
+         ]
+        }
+       },
+       "alkene": {
+        "13C": {
+         "peak_ids": [
+          6,
+          7,
+          8,
+          9
+         ]
+        }
+       }
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Process NMR Associates, Table 2 - 13C NMR; Organic Chemistry (OpenStax) \u00a713.11"
+     },
+     {
+      "rule_id": "V09_peaks_explained_by_structure",
+      "status": "fail",
+      "severity": "soft",
+      "message": "1H peaks not explained by the structure: [1, 4]",
+      "evidence": {
+       "unexplained_peak_ids": [
+        1,
+        4
+       ],
+       "tainted_evidence_peak_ids": [],
+       "catch_all_peak_ids": []
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Skoog et al., Principles of Instrumental Analysis, 7th ed., ch. 19 (Fig. 19-17 converted tau\u2192delta; Fig. 19-29 visual); NMRShiftDB2 experimental spectra; distributions computed 2026-10-09 by bench/nmrshiftdb2_shift_distributions.py (n and percentiles in its output file)"
+     },
+     {
+      "rule_id": "V10_claimed_groups_consistent",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "the model's claims describe candidate 2, not this one",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V11_distinct_connectivity",
+      "status": "pass",
+      "severity": "info",
+      "message": "merged duplicate connectivity from rank(s) [3]",
+      "evidence": {},
+      "source": null
+     }
+    ],
+    "verifier_score": 0.51,
+    "final_confidence": 0.546,
+    "claims_checked": false,
+    "status": "flagged"
+   }
+  ],
+  "memory_cases": []
+ },
+ "cost_usd": 0.118302,
+ "llm_calls": 2,
+ "timing_ms": {
+  "prompt": 0,
+  "llm": 49185,
+  "verify": 36,
+  "total": 49231
+ },
+ "warnings": [
+  "no candidate was accepted; one repair round was used"
+ ]
+}

@@ -1,0 +1,1050 @@
+{
+ "id": "20209496",
+ "stratum": "<=10",
+ "position": 35,
+ "truth": "Clc1cnnc(Cl)c1Cl",
+ "truth_inchikey": "GBAOOJAWDCNOGO-UHFFFAOYSA-N",
+ "solvent": null,
+ "formula": "C4HCl3N2",
+ "h_integrals_given": true,
+ "request_sha256": "b84362815d547450b2467bb8c449c02c55f2791727fbf864b136c01e9b8ca8c6",
+ "collected_on": "2026-11-16",
+ "outcome_config": {
+  "model_id": "claude-opus-5-5",
+  "prompt_version": "2026.11.1+shifts.2026.11.1",
+  "settings_hash": "2bb0d0ca67ec316062df7dc89a03d65e1b83ea75a0f86352c0a7a64abae0178d"
+ },
+ "status": "solved",
+ "candidates": [
+  {
+   "smiles": "Clc1cnnc(Cl)c1Cl",
+   "model_rank": 1,
+   "status": "flagged",
+   "score": 0.36,
+   "confidence": 0.411
+  },
+  {
+   "smiles": "Clc1ncc(Cl)c(Cl)n1",
+   "model_rank": 2,
+   "status": "flagged",
+   "score": 0.36,
+   "confidence": 0.3285
+  },
+  {
+   "smiles": "Clc1cnc(Cl)c(Cl)n1",
+   "model_rank": 3,
+   "status": "flagged",
+   "score": 0.36,
+   "confidence": 0.321
+  }
+ ],
+ "trace": {
+  "table": {
+   "peaks": [
+    {
+     "id": 1,
+     "nucleus": "1H",
+     "shift_ppm": 9.13,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": 1.0,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 2,
+     "nucleus": "13C",
+     "shift_ppm": 155.7,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 3,
+     "nucleus": "13C",
+     "shift_ppm": 150.6,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 4,
+     "nucleus": "13C",
+     "shift_ppm": 137.6,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 5,
+     "nucleus": "13C",
+     "shift_ppm": 135.9,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    }
+   ],
+   "nucleus_frequencies_mhz": {},
+   "solvent": null,
+   "referencing": "as_supplied",
+   "noise_sigma": {},
+   "integral_normalization": "formula_H",
+   "processing_log": [
+    "integrals sum to 1 and look like proton counts, consistent with H = 1: kept"
+   ]
+  },
+  "context": {
+   "molecular_formula": "C4HCl3N2",
+   "observed_exact_mass": null,
+   "solvent": null,
+   "spectrometer_mhz": null,
+   "starting_material_smiles": null,
+   "d2o_exchange_performed": false,
+   "notes": null
+  },
+  "first": {
+   "formula_inferred": "C4HCl3N2",
+   "degree_of_unsaturation": 4,
+   "functional_groups": [
+    {
+     "group": "heteroaromatic_ring",
+     "present": true,
+     "confidence": 0.9,
+     "evidence": {
+      "peak_ids": [
+       1,
+       2,
+       3,
+       4,
+       5
+      ],
+      "note": "Lone H at 9.13 and four sp2 carbons 135-156 fit a diazine ring."
+     }
+    },
+    {
+     "group": "aromatic_ring",
+     "present": true,
+     "confidence": 0.85,
+     "evidence": {
+      "peak_ids": [
+       1,
+       2,
+       3,
+       4,
+       5
+      ],
+      "note": "Six-membered aromatic diazine ring carbons at 135.9-155.7 ppm."
+     }
+    },
+    {
+     "group": "aryl_halide",
+     "present": true,
+     "confidence": 0.9,
+     "evidence": {
+      "peak_ids": [
+       2,
+       4,
+       5
+      ],
+      "note": "Three Cl on ring carbons; quaternary C-Cl at 155.7, 137.6, 135.9."
+     }
+    }
+   ],
+   "candidates": [
+    {
+     "rank": 1,
+     "smiles": "Clc1cnnc(Cl)c1Cl",
+     "name": "3,4,5-trichloropyridazine",
+     "rationale": "DoU 4 with N2 and 3 Cl implies trichlorodiazine. Four 13C signals (2-5) require an unsymmetrical ring, excluding 4,5,6-trichloropyrimidine. H6 next to N in pyridazine appears near 9.1-9.2 (peak 1), CH C6 ~150.6 (3), C3-Cl 155.7 (2), C4/C5 ~137.6/135.9 (4,5).",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 1,
+       "environment": "pyridazine H6 (N=CH)"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 0,
+       "environment": "C3-Cl adjacent to N"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 0,
+       "environment": "C6-H"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 0,
+       "environment": "C4-Cl"
+      },
+      {
+       "peak_id": 5,
+       "proton_count": 0,
+       "environment": "C5-Cl"
+      }
+     ],
+     "confidence": 0.7
+    },
+    {
+     "rank": 2,
+     "smiles": "Clc1ncc(Cl)c(Cl)n1",
+     "name": "2,4,5-trichloropyrimidine",
+     "rationale": "Unsymmetrical trichloropyrimidine with one CH (H6); four carbons. However H6 expected ~8.6 and C5 ~128, C4/C2/C6 near 157-160, fitting peaks 1-5 less well.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 1,
+       "environment": "pyrimidine H6"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 0,
+       "environment": "C2/C4-Cl"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 0,
+       "environment": "C6-H"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 0,
+       "environment": "C4-Cl"
+      },
+      {
+       "peak_id": 5,
+       "proton_count": 0,
+       "environment": "C5-Cl"
+      }
+     ],
+     "confidence": 0.15
+    },
+    {
+     "rank": 3,
+     "smiles": "Clc1cnc(Cl)c(Cl)n1",
+     "name": "2,3,5-trichloropyrazine",
+     "rationale": "Unsymmetrical trichloropyrazine with four carbons; H expected ~8.5, somewhat lower than peak 1 at 9.13.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 1,
+       "environment": "pyrazine H6"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 0,
+       "environment": "C-Cl"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 0,
+       "environment": "C-Cl"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 0,
+       "environment": "C-Cl"
+      },
+      {
+       "peak_id": 5,
+       "proton_count": 0,
+       "environment": "C6-H"
+      }
+     ],
+     "confidence": 0.1
+    }
+   ],
+   "unexplained_peak_ids": [],
+   "reasoning_summary": "C4HCl3N2, DoU 4: a diazine ring bearing three Cl and one H. Four distinct 13C signals (2-5) rule out symmetric 4,5,6-trichloropyrimidine. The single deshielded proton at 9.13 (1) best matches H adjacent to N in a pyridazine (pyridazine H3/H6 ~9.2), and the carbon pattern (155.7 C3-Cl, 150.6 C6H, 137.6/135.9 C4/C5-Cl) matches 3,4,5-trichloropyridazine. 2,4,5-Trichloropyrimidine and 2,3,5-trichloropyrazine are alternatives but predicted H shifts (~8.5-8.6) and carbon pattern fit less well."
+  },
+  "repaired": {
+   "formula_inferred": "C4HCl3N2",
+   "degree_of_unsaturation": 4,
+   "functional_groups": [
+    {
+     "group": "heteroaromatic_ring",
+     "present": true,
+     "confidence": 0.85,
+     "evidence": {
+      "peak_ids": [
+       1,
+       3
+      ],
+      "note": "Lone H at 9.13 (just above the listed 9 ppm limit, as is usual for H next to N in a diazine) on CH carbon 150.6."
+     }
+    },
+    {
+     "group": "aromatic_ring",
+     "present": true,
+     "confidence": 0.85,
+     "evidence": {
+      "peak_ids": [
+       2,
+       3,
+       4,
+       5
+      ],
+      "note": "Four sp2 ring carbons at 135.9-155.7 ppm form the aromatic diazine ring."
+     }
+    },
+    {
+     "group": "aryl_halide",
+     "present": true,
+     "confidence": 0.85,
+     "evidence": {
+      "peak_ids": [
+       2,
+       4,
+       5
+      ],
+      "note": "Quaternary aromatic carbons at 155.7, 137.6 and 135.9 ppm carry the three Cl atoms."
+     }
+    }
+   ],
+   "candidates": [
+    {
+     "rank": 1,
+     "smiles": "Clc1cnnc(Cl)c1Cl",
+     "name": "3,4,5-trichloropyridazine",
+     "rationale": "The formula requires a trichlorodiazine (DoU 4). Four 13C signals (2-5) need an unsymmetrical ring, which excludes 4,5,6-trichloropyrimidine. Pyridazine H6 next to N is expected near 9.1-9.2, matching peak 1. Carbons assign as C3 155.7 (2), C6H 150.6 (3) and C4/C5 137.6/135.9 (4,5). The 9.13 shift is genuine and only slightly above the tabulated 9 ppm limit.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 1,
+       "environment": "pyridazine H6 (N=CH)"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 0,
+       "environment": "C3-Cl"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 0,
+       "environment": "C6-H"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 0,
+       "environment": "C4-Cl"
+      },
+      {
+       "peak_id": 5,
+       "proton_count": 0,
+       "environment": "C5-Cl"
+      }
+     ],
+     "confidence": 0.7
+    },
+    {
+     "rank": 2,
+     "smiles": "Clc1ncc(Cl)c(Cl)n1",
+     "name": "2,4,5-trichloropyrimidine",
+     "rationale": "This unsymmetrical isomer also has four carbons and one CH (H6). However, H6 is expected near 8.6 ppm, and the carbon pattern fits peaks 2-5 less well.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 1,
+       "environment": "pyrimidine H6"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 0,
+       "environment": "C2-Cl"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 0,
+       "environment": "C6-H"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 0,
+       "environment": "C4-Cl"
+      },
+      {
+       "peak_id": 5,
+       "proton_count": 0,
+       "environment": "C5-Cl"
+      }
+     ],
+     "confidence": 0.15
+    },
+    {
+     "rank": 3,
+     "smiles": "Clc1cnc(Cl)c(Cl)n1",
+     "name": "2,3,5-trichloropyrazine",
+     "rationale": "This unsymmetrical trichloropyrazine has four carbons. Its ring H is expected near 8.5 ppm, lower than the observed 9.13 (peak 1).",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 1,
+       "environment": "pyrazine H6"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 0,
+       "environment": "C-Cl"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 0,
+       "environment": "C-Cl"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 0,
+       "environment": "C-Cl"
+      },
+      {
+       "peak_id": 5,
+       "proton_count": 0,
+       "environment": "C6-H"
+      }
+     ],
+     "confidence": 0.1
+    }
+   ],
+   "unexplained_peak_ids": [],
+   "reasoning_summary": "C4HCl3N2 (DoU 4) can only be a trichlorodiazine. With no O and a single H, the 9.13 ppm proton (peak 1) cannot be an aldehyde, NH or OH. It must be a ring CH next to nitrogen. That shift lies slightly above the checker's 9.0 ppm heteroaromatic limit, which is normal for diazines (pyridazine H3/H6 appears at about 9.2 ppm). No isomer with this formula can place the H inside the tabulated range, so the V08/V09 flags on peak 1 cannot be resolved by changing the structure. The four distinct 13C signals rule out symmetric 4,5,6-trichloropyrimidine. Both the 1H and 13C data (155.7, 150.6, 137.6, 135.9) best fit 3,4,5-trichloropyridazine."
+  },
+  "verified_untrimmed": [
+   {
+    "candidate": {
+     "rank": 1,
+     "smiles": "Clc1cnnc(Cl)c1Cl",
+     "name": "3,4,5-trichloropyridazine",
+     "rationale": "DoU 4 with N2 and 3 Cl implies trichlorodiazine. Four 13C signals (2-5) require an unsymmetrical ring, excluding 4,5,6-trichloropyrimidine. H6 next to N in pyridazine appears near 9.1-9.2 (peak 1), CH C6 ~150.6 (3), C3-Cl 155.7 (2), C4/C5 ~137.6/135.9 (4,5).",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 1,
+       "environment": "pyridazine H6 (N=CH)"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 0,
+       "environment": "C3-Cl adjacent to N"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 0,
+       "environment": "C6-H"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 0,
+       "environment": "C4-Cl"
+      },
+      {
+       "peak_id": 5,
+       "proton_count": 0,
+       "environment": "C5-Cl"
+      }
+     ],
+     "confidence": 0.7
+    },
+    "canonical_smiles": "Clc1cnnc(Cl)c1Cl",
+    "inchikey": "GBAOOJAWDCNOGO-UHFFFAOYSA-N",
+    "formula": "C4HCl3N2",
+    "exact_mass": 181.9205,
+    "degree_of_unsaturation": 4,
+    "rules": [
+     {
+      "rule_id": "V01_smiles_valid",
+      "status": "pass",
+      "severity": "hard",
+      "message": "parsed and sanitized; neutral",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V02_formula_match",
+      "status": "pass",
+      "severity": "hard",
+      "message": "C4HCl3N2 == C4HCl3N2",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V03_dou_consistency",
+      "status": "pass",
+      "severity": "hard",
+      "message": "structure DoU 4 == formula DoU 4",
+      "evidence": {
+       "structural": 4,
+       "expected": 4.0,
+       "basis": "formula"
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V04_exact_mass",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "no observed exact mass supplied",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V05_proton_accounting",
+      "status": "pass",
+      "severity": "hard",
+      "message": "integrals sum to 1; candidate has 1 H",
+      "evidence": {
+       "candidate_H": 1,
+       "exchangeable_H": 0,
+       "integral_sum": 1.0,
+       "tolerance": 0.5
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V06_c13_environment_count",
+      "status": "pass",
+      "severity": "soft",
+      "message": "4 observed 13C signals vs 4 distinct carbons (allowed 2..5)",
+      "evidence": {
+       "observed": 4,
+       "unique_carbons": 4,
+       "too_many": false,
+       "blocking": false
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V07_h_environment_count",
+      "status": "pass",
+      "severity": "soft",
+      "message": "1 non-exchangeable 1H signals vs 1 distinct H environments (allowed up to +2)",
+      "evidence": {
+       "observed": 1,
+       "environments": 1,
+       "diastereotopic_allowance": 0
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V08_structure_demands_peaks",
+      "status": "fail",
+      "severity": "soft",
+      "message": "aromatic_ring: no 1H peak in h_aromatic/h_heteroaromatic; heteroaromatic_ring: no 1H peak in h_heteroaromatic; aryl_halide: no 1H peak in h_aromatic/h_heteroaromatic",
+      "evidence": {
+       "aromatic_ring": {
+        "1H": {
+         "missing": [
+          "h_aromatic",
+          "h_heteroaromatic"
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          2,
+          3,
+          4,
+          5
+         ]
+        }
+       },
+       "heteroaromatic_ring": {
+        "1H": {
+         "missing": [
+          "h_heteroaromatic"
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          2,
+          3,
+          4,
+          5
+         ]
+        }
+       },
+       "aryl_halide": {
+        "1H": {
+         "missing": [
+          "h_aromatic",
+          "h_heteroaromatic"
+         ]
+        }
+       }
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Process NMR Associates, Table 2 - 13C NMR; Organic Chemistry (OpenStax) \u00a713.11"
+     },
+     {
+      "rule_id": "V09_peaks_explained_by_structure",
+      "status": "fail",
+      "severity": "soft",
+      "message": "1H peaks not explained by the structure: [1]",
+      "evidence": {
+       "unexplained_peak_ids": [
+        1
+       ],
+       "tainted_evidence_peak_ids": [],
+       "catch_all_peak_ids": []
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Skoog et al., Principles of Instrumental Analysis, 7th ed., ch. 19 (Fig. 19-17 converted tau\u2192delta; Fig. 19-29 visual); NMRShiftDB2 experimental spectra; distributions computed 2026-10-09 by bench/nmrshiftdb2_shift_distributions.py (n and percentiles in its output file)"
+     },
+     {
+      "rule_id": "V10_claimed_groups_consistent",
+      "status": "fail",
+      "severity": "soft",
+      "message": "aryl_halide: cited peaks [2, 4, 5] not in a required shift range",
+      "evidence": {
+       "problems": [
+        "aryl_halide: cited peaks [2, 4, 5] not in a required shift range"
+       ]
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; Process NMR Associates, Table 2 - 13C NMR"
+     },
+     {
+      "rule_id": "V11_distinct_connectivity",
+      "status": "pass",
+      "severity": "info",
+      "message": "merged duplicate connectivity from rank(s) [4]",
+      "evidence": {},
+      "source": null
+     }
+    ],
+    "verifier_score": 0.36,
+    "final_confidence": 0.411,
+    "claims_checked": true,
+    "status": "flagged"
+   },
+   {
+    "candidate": {
+     "rank": 2,
+     "smiles": "Clc1ncc(Cl)c(Cl)n1",
+     "name": "2,4,5-trichloropyrimidine",
+     "rationale": "Unsymmetrical trichloropyrimidine with one CH (H6); four carbons. However H6 expected ~8.6 and C5 ~128, C4/C2/C6 near 157-160, fitting peaks 1-5 less well.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 1,
+       "environment": "pyrimidine H6"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 0,
+       "environment": "C2/C4-Cl"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 0,
+       "environment": "C6-H"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 0,
+       "environment": "C4-Cl"
+      },
+      {
+       "peak_id": 5,
+       "proton_count": 0,
+       "environment": "C5-Cl"
+      }
+     ],
+     "confidence": 0.15
+    },
+    "canonical_smiles": "Clc1ncc(Cl)c(Cl)n1",
+    "inchikey": "GIKMWFAAEIACRF-UHFFFAOYSA-N",
+    "formula": "C4HCl3N2",
+    "exact_mass": 181.9205,
+    "degree_of_unsaturation": 4,
+    "rules": [
+     {
+      "rule_id": "V01_smiles_valid",
+      "status": "pass",
+      "severity": "hard",
+      "message": "parsed and sanitized; neutral",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V02_formula_match",
+      "status": "pass",
+      "severity": "hard",
+      "message": "C4HCl3N2 == C4HCl3N2",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V03_dou_consistency",
+      "status": "pass",
+      "severity": "hard",
+      "message": "structure DoU 4 == formula DoU 4",
+      "evidence": {
+       "structural": 4,
+       "expected": 4.0,
+       "basis": "formula"
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V04_exact_mass",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "no observed exact mass supplied",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V05_proton_accounting",
+      "status": "pass",
+      "severity": "hard",
+      "message": "integrals sum to 1; candidate has 1 H",
+      "evidence": {
+       "candidate_H": 1,
+       "exchangeable_H": 0,
+       "integral_sum": 1.0,
+       "tolerance": 0.5
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V06_c13_environment_count",
+      "status": "pass",
+      "severity": "soft",
+      "message": "4 observed 13C signals vs 4 distinct carbons (allowed 2..5)",
+      "evidence": {
+       "observed": 4,
+       "unique_carbons": 4,
+       "too_many": false,
+       "blocking": false
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V07_h_environment_count",
+      "status": "pass",
+      "severity": "soft",
+      "message": "1 non-exchangeable 1H signals vs 1 distinct H environments (allowed up to +2)",
+      "evidence": {
+       "observed": 1,
+       "environments": 1,
+       "diastereotopic_allowance": 0
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V08_structure_demands_peaks",
+      "status": "fail",
+      "severity": "soft",
+      "message": "aromatic_ring: no 1H peak in h_aromatic/h_heteroaromatic; heteroaromatic_ring: no 1H peak in h_heteroaromatic; aryl_halide: no 1H peak in h_aromatic/h_heteroaromatic",
+      "evidence": {
+       "aromatic_ring": {
+        "1H": {
+         "missing": [
+          "h_aromatic",
+          "h_heteroaromatic"
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          2,
+          3,
+          4,
+          5
+         ]
+        }
+       },
+       "heteroaromatic_ring": {
+        "1H": {
+         "missing": [
+          "h_heteroaromatic"
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          2,
+          3,
+          4,
+          5
+         ]
+        }
+       },
+       "aryl_halide": {
+        "1H": {
+         "missing": [
+          "h_aromatic",
+          "h_heteroaromatic"
+         ]
+        }
+       }
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Process NMR Associates, Table 2 - 13C NMR; Organic Chemistry (OpenStax) \u00a713.11"
+     },
+     {
+      "rule_id": "V09_peaks_explained_by_structure",
+      "status": "fail",
+      "severity": "soft",
+      "message": "1H peaks not explained by the structure: [1]",
+      "evidence": {
+       "unexplained_peak_ids": [
+        1
+       ],
+       "tainted_evidence_peak_ids": [],
+       "catch_all_peak_ids": []
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Skoog et al., Principles of Instrumental Analysis, 7th ed., ch. 19 (Fig. 19-17 converted tau\u2192delta; Fig. 19-29 visual); NMRShiftDB2 experimental spectra; distributions computed 2026-10-09 by bench/nmrshiftdb2_shift_distributions.py (n and percentiles in its output file)"
+     },
+     {
+      "rule_id": "V10_claimed_groups_consistent",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "the model's claims describe candidate 4, not this one",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V11_distinct_connectivity",
+      "status": "pass",
+      "severity": "info",
+      "message": "merged duplicate connectivity from rank(s) [5]",
+      "evidence": {},
+      "source": null
+     }
+    ],
+    "verifier_score": 0.36,
+    "final_confidence": 0.3285,
+    "claims_checked": false,
+    "status": "flagged"
+   },
+   {
+    "candidate": {
+     "rank": 3,
+     "smiles": "Clc1cnc(Cl)c(Cl)n1",
+     "name": "2,3,5-trichloropyrazine",
+     "rationale": "Unsymmetrical trichloropyrazine with four carbons; H expected ~8.5, somewhat lower than peak 1 at 9.13.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 1,
+       "environment": "pyrazine H6"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 0,
+       "environment": "C-Cl"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 0,
+       "environment": "C-Cl"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 0,
+       "environment": "C-Cl"
+      },
+      {
+       "peak_id": 5,
+       "proton_count": 0,
+       "environment": "C6-H"
+      }
+     ],
+     "confidence": 0.1
+    },
+    "canonical_smiles": "Clc1cnc(Cl)c(Cl)n1",
+    "inchikey": "VDCVWLBXEWOGCO-UHFFFAOYSA-N",
+    "formula": "C4HCl3N2",
+    "exact_mass": 181.9205,
+    "degree_of_unsaturation": 4,
+    "rules": [
+     {
+      "rule_id": "V01_smiles_valid",
+      "status": "pass",
+      "severity": "hard",
+      "message": "parsed and sanitized; neutral",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V02_formula_match",
+      "status": "pass",
+      "severity": "hard",
+      "message": "C4HCl3N2 == C4HCl3N2",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V03_dou_consistency",
+      "status": "pass",
+      "severity": "hard",
+      "message": "structure DoU 4 == formula DoU 4",
+      "evidence": {
+       "structural": 4,
+       "expected": 4.0,
+       "basis": "formula"
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V04_exact_mass",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "no observed exact mass supplied",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V05_proton_accounting",
+      "status": "pass",
+      "severity": "hard",
+      "message": "integrals sum to 1; candidate has 1 H",
+      "evidence": {
+       "candidate_H": 1,
+       "exchangeable_H": 0,
+       "integral_sum": 1.0,
+       "tolerance": 0.5
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V06_c13_environment_count",
+      "status": "pass",
+      "severity": "soft",
+      "message": "4 observed 13C signals vs 4 distinct carbons (allowed 2..5)",
+      "evidence": {
+       "observed": 4,
+       "unique_carbons": 4,
+       "too_many": false,
+       "blocking": false
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V07_h_environment_count",
+      "status": "pass",
+      "severity": "soft",
+      "message": "1 non-exchangeable 1H signals vs 1 distinct H environments (allowed up to +2)",
+      "evidence": {
+       "observed": 1,
+       "environments": 1,
+       "diastereotopic_allowance": 0
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V08_structure_demands_peaks",
+      "status": "fail",
+      "severity": "soft",
+      "message": "aromatic_ring: no 1H peak in h_aromatic/h_heteroaromatic; heteroaromatic_ring: no 1H peak in h_heteroaromatic; aryl_halide: no 1H peak in h_aromatic/h_heteroaromatic",
+      "evidence": {
+       "aromatic_ring": {
+        "1H": {
+         "missing": [
+          "h_aromatic",
+          "h_heteroaromatic"
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          2,
+          3,
+          4,
+          5
+         ]
+        }
+       },
+       "heteroaromatic_ring": {
+        "1H": {
+         "missing": [
+          "h_heteroaromatic"
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          2,
+          3,
+          4,
+          5
+         ]
+        }
+       },
+       "aryl_halide": {
+        "1H": {
+         "missing": [
+          "h_aromatic",
+          "h_heteroaromatic"
+         ]
+        }
+       }
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Process NMR Associates, Table 2 - 13C NMR; Organic Chemistry (OpenStax) \u00a713.11"
+     },
+     {
+      "rule_id": "V09_peaks_explained_by_structure",
+      "status": "fail",
+      "severity": "soft",
+      "message": "1H peaks not explained by the structure: [1]",
+      "evidence": {
+       "unexplained_peak_ids": [
+        1
+       ],
+       "tainted_evidence_peak_ids": [],
+       "catch_all_peak_ids": []
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Skoog et al., Principles of Instrumental Analysis, 7th ed., ch. 19 (Fig. 19-17 converted tau\u2192delta; Fig. 19-29 visual); NMRShiftDB2 experimental spectra; distributions computed 2026-10-09 by bench/nmrshiftdb2_shift_distributions.py (n and percentiles in its output file)"
+     },
+     {
+      "rule_id": "V10_claimed_groups_consistent",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "the model's claims describe candidate 4, not this one",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V11_distinct_connectivity",
+      "status": "pass",
+      "severity": "info",
+      "message": "merged duplicate connectivity from rank(s) [6]",
+      "evidence": {},
+      "source": null
+     }
+    ],
+    "verifier_score": 0.36,
+    "final_confidence": 0.321,
+    "claims_checked": false,
+    "status": "flagged"
+   }
+  ],
+  "memory_cases": []
+ },
+ "cost_usd": 0.098174,
+ "llm_calls": 2,
+ "timing_ms": {
+  "prompt": 0,
+  "llm": 36941,
+  "verify": 50,
+  "total": 36995
+ },
+ "warnings": [
+  "no candidate was accepted; one repair round was used"
+ ]
+}

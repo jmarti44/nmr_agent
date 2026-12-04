@@ -1,0 +1,1635 @@
+{
+ "id": "20126",
+ "stratum": ">20",
+ "position": 216,
+ "truth": "CC12C=CC(=O)C=C1CCC1C2C(=O)CC2(C)C1CCC2(O)C(=O)CO",
+ "truth_inchikey": "XOFYZVNMUHMLCC-UHFFFAOYSA-N",
+ "solvent": "DMSO-d6",
+ "formula": "C21H26O5",
+ "h_integrals_given": true,
+ "request_sha256": "75b685ec0082ec5ddbe730ad01532c41b5ba9ce1602c48ee7b9f3f6a4d3235e3",
+ "collected_on": "2026-11-16",
+ "outcome_config": {
+  "model_id": "claude-opus-5-5",
+  "prompt_version": "2026.11.1+shifts.2026.11.1",
+  "settings_hash": "2bb0d0ca67ec316062df7dc89a03d65e1b83ea75a0f86352c0a7a64abae0178d"
+ },
+ "status": "solved",
+ "candidates": [
+  {
+   "smiles": "O=C(CO)C1(O)CCC2C3CCC4=CC(=O)C=CC4(C)C3C(=O)CC21C",
+   "model_rank": 1,
+   "status": "accepted",
+   "score": 1.0,
+   "confidence": 0.982
+  },
+  {
+   "smiles": "O=C(CO)C1(O)CCC2C3C=CC4=CC(=O)CCC4(C)C3C(=O)CC21C",
+   "model_rank": 2,
+   "status": "accepted",
+   "score": 0.85,
+   "confidence": 0.73
+  }
+ ],
+ "trace": {
+  "table": {
+   "peaks": [
+    {
+     "id": 1,
+     "nucleus": "1H",
+     "shift_ppm": 7.59,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": 1.0,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 2,
+     "nucleus": "1H",
+     "shift_ppm": 6.09,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": 1.0,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 3,
+     "nucleus": "1H",
+     "shift_ppm": 6.0,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": 1.0,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 4,
+     "nucleus": "1H",
+     "shift_ppm": 5.56,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": 1.0,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 5,
+     "nucleus": "1H",
+     "shift_ppm": 4.64,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": 1.0,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 6,
+     "nucleus": "1H",
+     "shift_ppm": 4.45,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": 1.0,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 7,
+     "nucleus": "1H",
+     "shift_ppm": 4.08,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": 1.0,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 8,
+     "nucleus": "1H",
+     "shift_ppm": 2.88,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": 1.0,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 9,
+     "nucleus": "1H",
+     "shift_ppm": 2.56,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": 1.0,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 10,
+     "nucleus": "1H",
+     "shift_ppm": 2.5,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": 1.0,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "solvent",
+     "exchangeable_hint": false,
+     "label": "DMSO-d6 residual"
+    },
+    {
+     "id": 11,
+     "nucleus": "1H",
+     "shift_ppm": 2.36,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": 1.0,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 12,
+     "nucleus": "1H",
+     "shift_ppm": 2.32,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": 1.0,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 13,
+     "nucleus": "1H",
+     "shift_ppm": 2.14,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": 1.0,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 14,
+     "nucleus": "1H",
+     "shift_ppm": 2.0,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": 1.0,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 15,
+     "nucleus": "1H",
+     "shift_ppm": 1.98,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": 1.0,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 16,
+     "nucleus": "1H",
+     "shift_ppm": 1.96,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": 1.0,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 17,
+     "nucleus": "1H",
+     "shift_ppm": 1.76,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": 1.0,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 18,
+     "nucleus": "1H",
+     "shift_ppm": 1.61,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": 1.0,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 19,
+     "nucleus": "1H",
+     "shift_ppm": 1.34,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": 4.0,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 20,
+     "nucleus": "1H",
+     "shift_ppm": 1.18,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": 1.0,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 21,
+     "nucleus": "1H",
+     "shift_ppm": 0.49,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": 3.0,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 22,
+     "nucleus": "13C",
+     "shift_ppm": 211.3,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 23,
+     "nucleus": "13C",
+     "shift_ppm": 210.1,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 24,
+     "nucleus": "13C",
+     "shift_ppm": 185.0,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 25,
+     "nucleus": "13C",
+     "shift_ppm": 167.1,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 26,
+     "nucleus": "13C",
+     "shift_ppm": 155.0,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 27,
+     "nucleus": "13C",
+     "shift_ppm": 126.9,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 28,
+     "nucleus": "13C",
+     "shift_ppm": 123.7,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 29,
+     "nucleus": "13C",
+     "shift_ppm": 87.3,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 30,
+     "nucleus": "13C",
+     "shift_ppm": 66.0,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 31,
+     "nucleus": "13C",
+     "shift_ppm": 58.8,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 32,
+     "nucleus": "13C",
+     "shift_ppm": 50.4,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 33,
+     "nucleus": "13C",
+     "shift_ppm": 49.7,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 34,
+     "nucleus": "13C",
+     "shift_ppm": 48.7,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 35,
+     "nucleus": "13C",
+     "shift_ppm": 41.9,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 36,
+     "nucleus": "13C",
+     "shift_ppm": 35.5,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 37,
+     "nucleus": "13C",
+     "shift_ppm": 33.5,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 38,
+     "nucleus": "13C",
+     "shift_ppm": 33.1,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 39,
+     "nucleus": "13C",
+     "shift_ppm": 31.5,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 40,
+     "nucleus": "13C",
+     "shift_ppm": 22.8,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 41,
+     "nucleus": "13C",
+     "shift_ppm": 18.7,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 42,
+     "nucleus": "13C",
+     "shift_ppm": 15.4,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    }
+   ],
+   "nucleus_frequencies_mhz": {},
+   "solvent": "DMSO-d6",
+   "referencing": "as_supplied",
+   "noise_sigma": {},
+   "integral_normalization": "formula_H",
+   "processing_log": [
+    "1H 2.5 ppm tagged solvent: DMSO-d6 residual",
+    "integrals sum to 25 and look like proton counts, consistent with H = 26: kept",
+    "1H 2.5 ppm is tagged solvent but would be 1.00 H; left tagged (it may overlap an analyte signal)"
+   ]
+  },
+  "context": {
+   "molecular_formula": "C21H26O5",
+   "observed_exact_mass": null,
+   "solvent": "DMSO-d6",
+   "spectrometer_mhz": null,
+   "starting_material_smiles": null,
+   "d2o_exchange_performed": false,
+   "notes": null
+  },
+  "first": {
+   "formula_inferred": "C21H26O5",
+   "degree_of_unsaturation": 9,
+   "functional_groups": [
+    {
+     "group": "ketone",
+     "present": true,
+     "confidence": 0.95,
+     "evidence": {
+      "peak_ids": [
+       22,
+       23,
+       24
+      ],
+      "note": "C20 at 211.3, C11 at 210.1 and the conjugated dienone C3 at 185.0 ppm."
+     }
+    },
+    {
+     "group": "alkene",
+     "present": true,
+     "confidence": 0.95,
+     "evidence": {
+      "peak_ids": [
+       1,
+       2,
+       3,
+       25,
+       26,
+       27,
+       28
+      ],
+      "note": "Cross-conjugated 1,4-dien-3-one: H1 7.59, H2 6.09, H4 6.00; carbons at 167.1, 155.0, 126.9 and 123.7."
+     }
+    },
+    {
+     "group": "alcohol",
+     "present": true,
+     "confidence": 0.9,
+     "evidence": {
+      "peak_ids": [
+       4,
+       5,
+       29,
+       30
+      ],
+      "note": "17-OH at 5.56 and 21-OH at 4.64; C17 at 87.3 and C21 at 66.0."
+     }
+    },
+    {
+     "group": "methyl",
+     "present": true,
+     "confidence": 0.9,
+     "evidence": {
+      "peak_ids": [
+       19,
+       21,
+       41,
+       42
+      ],
+      "note": "C19-CH3 at 1.34 and C18-CH3 at 0.49 (shielded by the 11-ketone); carbons at 18.7 and 15.4."
+     }
+    }
+   ],
+   "candidates": [
+    {
+     "rank": 1,
+     "smiles": "O=C(CO)C1(O)CCC2C3CCC4=CC(=O)C=CC4(C)C3C(=O)CC21C",
+     "name": "prednisone (17,21-dihydroxypregna-1,4-diene-3,11,20-trione)",
+     "rationale": "Steroid with a 1,4-dien-3-one: H 7.59/6.09/6.00 and C 185.0, 167.1, 155.0, 126.9, 123.7. Two saturated ketones (211.3, 210.1) are C20 and C11. A 17-OH/21-OH ketol gives C17 87.3, C21 66.0, CH2 at 4.45/4.08 and OH at 5.56/4.64. Methyls at 1.34 and 0.49 (C18 shielded by the 11-C=O). There are 21 13C signals for 21 C. The integrals total 25 H; the one missing aliphatic H is presumably hidden under the DMSO signal at 2.50.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 1,
+       "environment": "H1 vinyl (dienone)"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 1,
+       "environment": "H2 vinyl alpha to C3=O"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 1,
+       "environment": "H4 vinyl"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 1,
+       "environment": "17-OH"
+      },
+      {
+       "peak_id": 5,
+       "proton_count": 1,
+       "environment": "21-OH"
+      },
+      {
+       "peak_id": 6,
+       "proton_count": 1,
+       "environment": "H21a OCH2-C=O"
+      },
+      {
+       "peak_id": 7,
+       "proton_count": 1,
+       "environment": "H21b OCH2-C=O"
+      },
+      {
+       "peak_id": 8,
+       "proton_count": 1,
+       "environment": "H12 alpha to C11=O"
+      },
+      {
+       "peak_id": 9,
+       "proton_count": 1,
+       "environment": "H16/H6 ring CH2"
+      },
+      {
+       "peak_id": 11,
+       "proton_count": 1,
+       "environment": "H6 allylic"
+      },
+      {
+       "peak_id": 12,
+       "proton_count": 1,
+       "environment": "H6 allylic"
+      },
+      {
+       "peak_id": 13,
+       "proton_count": 1,
+       "environment": "H12 alpha to C=O"
+      },
+      {
+       "peak_id": 14,
+       "proton_count": 1,
+       "environment": "H9 alpha to C11=O"
+      },
+      {
+       "peak_id": 15,
+       "proton_count": 1,
+       "environment": "H8"
+      },
+      {
+       "peak_id": 16,
+       "proton_count": 1,
+       "environment": "H14"
+      },
+      {
+       "peak_id": 17,
+       "proton_count": 1,
+       "environment": "H7/H15 CH2"
+      },
+      {
+       "peak_id": 18,
+       "proton_count": 1,
+       "environment": "H15/H16 CH2"
+      },
+      {
+       "peak_id": 19,
+       "proton_count": 4,
+       "environment": "C19-CH3 + one ring CH"
+      },
+      {
+       "peak_id": 20,
+       "proton_count": 1,
+       "environment": "H7 ring CH2"
+      },
+      {
+       "peak_id": 21,
+       "proton_count": 3,
+       "environment": "C18-CH3"
+      },
+      {
+       "peak_id": 22,
+       "proton_count": 0,
+       "environment": "C20 ketone"
+      },
+      {
+       "peak_id": 23,
+       "proton_count": 0,
+       "environment": "C11 ketone"
+      },
+      {
+       "peak_id": 24,
+       "proton_count": 0,
+       "environment": "C3 dienone"
+      },
+      {
+       "peak_id": 25,
+       "proton_count": 0,
+       "environment": "C5"
+      },
+      {
+       "peak_id": 26,
+       "proton_count": 0,
+       "environment": "C1"
+      },
+      {
+       "peak_id": 27,
+       "proton_count": 0,
+       "environment": "C2"
+      },
+      {
+       "peak_id": 28,
+       "proton_count": 0,
+       "environment": "C4"
+      },
+      {
+       "peak_id": 29,
+       "proton_count": 0,
+       "environment": "C17"
+      },
+      {
+       "peak_id": 30,
+       "proton_count": 0,
+       "environment": "C21"
+      },
+      {
+       "peak_id": 31,
+       "proton_count": 0,
+       "environment": "C9"
+      },
+      {
+       "peak_id": 32,
+       "proton_count": 0,
+       "environment": "C13"
+      },
+      {
+       "peak_id": 33,
+       "proton_count": 0,
+       "environment": "C12"
+      },
+      {
+       "peak_id": 34,
+       "proton_count": 0,
+       "environment": "C14"
+      },
+      {
+       "peak_id": 35,
+       "proton_count": 0,
+       "environment": "C10"
+      },
+      {
+       "peak_id": 36,
+       "proton_count": 0,
+       "environment": "C8"
+      },
+      {
+       "peak_id": 37,
+       "proton_count": 0,
+       "environment": "C16"
+      },
+      {
+       "peak_id": 38,
+       "proton_count": 0,
+       "environment": "C7"
+      },
+      {
+       "peak_id": 39,
+       "proton_count": 0,
+       "environment": "C6"
+      },
+      {
+       "peak_id": 40,
+       "proton_count": 0,
+       "environment": "C15"
+      },
+      {
+       "peak_id": 41,
+       "proton_count": 0,
+       "environment": "C19"
+      },
+      {
+       "peak_id": 42,
+       "proton_count": 0,
+       "environment": "C18"
+      }
+     ],
+     "confidence": 0.88
+    },
+    {
+     "rank": 2,
+     "smiles": "O=C(CO)C1(O)CCC2C3C=CC4=CC(=O)CCC4(C)C3C(=O)CC21C",
+     "name": "17,21-dihydroxypregna-4,6-diene-3,11,20-trione",
+     "rationale": "Isomeric linear 4,6-dien-3-one with the same formula and the same 11-, 20-ketone and 17,21-diol features (peaks 22, 23, 29, 30). However, the 185.0 ppm C3 and the 7.59 ppm H1-type proton (peaks 24, 1) fit a cross-conjugated 1,4-dienone better, so this candidate is less likely.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 1,
+       "environment": "vinyl H"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 1,
+       "environment": "vinyl H"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 1,
+       "environment": "H4 vinyl"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 1,
+       "environment": "17-OH"
+      },
+      {
+       "peak_id": 5,
+       "proton_count": 1,
+       "environment": "21-OH"
+      },
+      {
+       "peak_id": 6,
+       "proton_count": 1,
+       "environment": "H21a"
+      },
+      {
+       "peak_id": 7,
+       "proton_count": 1,
+       "environment": "H21b"
+      },
+      {
+       "peak_id": 21,
+       "proton_count": 3,
+       "environment": "C18-CH3"
+      },
+      {
+       "peak_id": 19,
+       "proton_count": 4,
+       "environment": "C19-CH3 + CH"
+      }
+     ],
+     "confidence": 0.05
+    }
+   ],
+   "unexplained_peak_ids": [],
+   "reasoning_summary": "DoU 9 = 4 rings + 3 C=O + 2 C=C, which points to a pregnane. The 13C shows two saturated ketones (211.3, 210.1), a cross-conjugated dienone (185.0 C=O; 167.1, 155.0, 126.9, 123.7), a tertiary carbinol (87.3), a primary CH2OH ketol (66.0) and two angular methyls (18.7, 15.4). In the 1H, H1/H2/H4 appear at 7.59/6.09/6.00, the OH protons at 5.56/4.64 and the H21 pair at 4.45/4.08. The methyls at 1.34 (C19) and 0.49 (C18, shielded by the 11-C=O) are diagnostic of prednisone. There are 21 carbon signals for 21 carbons. One aliphatic H is likely obscured by the DMSO peak at 2.50."
+  },
+  "repaired": null,
+  "verified_untrimmed": [
+   {
+    "candidate": {
+     "rank": 1,
+     "smiles": "O=C(CO)C1(O)CCC2C3CCC4=CC(=O)C=CC4(C)C3C(=O)CC21C",
+     "name": "prednisone (17,21-dihydroxypregna-1,4-diene-3,11,20-trione)",
+     "rationale": "Steroid with a 1,4-dien-3-one: H 7.59/6.09/6.00 and C 185.0, 167.1, 155.0, 126.9, 123.7. Two saturated ketones (211.3, 210.1) are C20 and C11. A 17-OH/21-OH ketol gives C17 87.3, C21 66.0, CH2 at 4.45/4.08 and OH at 5.56/4.64. Methyls at 1.34 and 0.49 (C18 shielded by the 11-C=O). There are 21 13C signals for 21 C. The integrals total 25 H; the one missing aliphatic H is presumably hidden under the DMSO signal at 2.50.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 1,
+       "environment": "H1 vinyl (dienone)"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 1,
+       "environment": "H2 vinyl alpha to C3=O"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 1,
+       "environment": "H4 vinyl"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 1,
+       "environment": "17-OH"
+      },
+      {
+       "peak_id": 5,
+       "proton_count": 1,
+       "environment": "21-OH"
+      },
+      {
+       "peak_id": 6,
+       "proton_count": 1,
+       "environment": "H21a OCH2-C=O"
+      },
+      {
+       "peak_id": 7,
+       "proton_count": 1,
+       "environment": "H21b OCH2-C=O"
+      },
+      {
+       "peak_id": 8,
+       "proton_count": 1,
+       "environment": "H12 alpha to C11=O"
+      },
+      {
+       "peak_id": 9,
+       "proton_count": 1,
+       "environment": "H16/H6 ring CH2"
+      },
+      {
+       "peak_id": 11,
+       "proton_count": 1,
+       "environment": "H6 allylic"
+      },
+      {
+       "peak_id": 12,
+       "proton_count": 1,
+       "environment": "H6 allylic"
+      },
+      {
+       "peak_id": 13,
+       "proton_count": 1,
+       "environment": "H12 alpha to C=O"
+      },
+      {
+       "peak_id": 14,
+       "proton_count": 1,
+       "environment": "H9 alpha to C11=O"
+      },
+      {
+       "peak_id": 15,
+       "proton_count": 1,
+       "environment": "H8"
+      },
+      {
+       "peak_id": 16,
+       "proton_count": 1,
+       "environment": "H14"
+      },
+      {
+       "peak_id": 17,
+       "proton_count": 1,
+       "environment": "H7/H15 CH2"
+      },
+      {
+       "peak_id": 18,
+       "proton_count": 1,
+       "environment": "H15/H16 CH2"
+      },
+      {
+       "peak_id": 19,
+       "proton_count": 4,
+       "environment": "C19-CH3 + one ring CH"
+      },
+      {
+       "peak_id": 20,
+       "proton_count": 1,
+       "environment": "H7 ring CH2"
+      },
+      {
+       "peak_id": 21,
+       "proton_count": 3,
+       "environment": "C18-CH3"
+      },
+      {
+       "peak_id": 22,
+       "proton_count": 0,
+       "environment": "C20 ketone"
+      },
+      {
+       "peak_id": 23,
+       "proton_count": 0,
+       "environment": "C11 ketone"
+      },
+      {
+       "peak_id": 24,
+       "proton_count": 0,
+       "environment": "C3 dienone"
+      },
+      {
+       "peak_id": 25,
+       "proton_count": 0,
+       "environment": "C5"
+      },
+      {
+       "peak_id": 26,
+       "proton_count": 0,
+       "environment": "C1"
+      },
+      {
+       "peak_id": 27,
+       "proton_count": 0,
+       "environment": "C2"
+      },
+      {
+       "peak_id": 28,
+       "proton_count": 0,
+       "environment": "C4"
+      },
+      {
+       "peak_id": 29,
+       "proton_count": 0,
+       "environment": "C17"
+      },
+      {
+       "peak_id": 30,
+       "proton_count": 0,
+       "environment": "C21"
+      },
+      {
+       "peak_id": 31,
+       "proton_count": 0,
+       "environment": "C9"
+      },
+      {
+       "peak_id": 32,
+       "proton_count": 0,
+       "environment": "C13"
+      },
+      {
+       "peak_id": 33,
+       "proton_count": 0,
+       "environment": "C12"
+      },
+      {
+       "peak_id": 34,
+       "proton_count": 0,
+       "environment": "C14"
+      },
+      {
+       "peak_id": 35,
+       "proton_count": 0,
+       "environment": "C10"
+      },
+      {
+       "peak_id": 36,
+       "proton_count": 0,
+       "environment": "C8"
+      },
+      {
+       "peak_id": 37,
+       "proton_count": 0,
+       "environment": "C16"
+      },
+      {
+       "peak_id": 38,
+       "proton_count": 0,
+       "environment": "C7"
+      },
+      {
+       "peak_id": 39,
+       "proton_count": 0,
+       "environment": "C6"
+      },
+      {
+       "peak_id": 40,
+       "proton_count": 0,
+       "environment": "C15"
+      },
+      {
+       "peak_id": 41,
+       "proton_count": 0,
+       "environment": "C19"
+      },
+      {
+       "peak_id": 42,
+       "proton_count": 0,
+       "environment": "C18"
+      }
+     ],
+     "confidence": 0.88
+    },
+    "canonical_smiles": "CC12C=CC(=O)C=C1CCC1C2C(=O)CC2(C)C1CCC2(O)C(=O)CO",
+    "inchikey": "XOFYZVNMUHMLCC-UHFFFAOYSA-N",
+    "formula": "C21H26O5",
+    "exact_mass": 358.178,
+    "degree_of_unsaturation": 9,
+    "rules": [
+     {
+      "rule_id": "V01_smiles_valid",
+      "status": "pass",
+      "severity": "hard",
+      "message": "parsed and sanitized; neutral",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V02_formula_match",
+      "status": "pass",
+      "severity": "hard",
+      "message": "C21H26O5 == C21H26O5",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V03_dou_consistency",
+      "status": "pass",
+      "severity": "hard",
+      "message": "structure DoU 9 == formula DoU 9",
+      "evidence": {
+       "structural": 9,
+       "expected": 9.0,
+       "basis": "formula"
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V04_exact_mass",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "no observed exact mass supplied",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V05_proton_accounting",
+      "status": "pass",
+      "severity": "hard",
+      "message": "integrals sum to 25; candidate has 26 H",
+      "evidence": {
+       "candidate_H": 26,
+       "exchangeable_H": 2,
+       "integral_sum": 25.0,
+       "tolerance": 1.0
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V06_c13_environment_count",
+      "status": "pass",
+      "severity": "soft",
+      "message": "21 observed 13C signals vs 21 distinct carbons (allowed 19..22)",
+      "evidence": {
+       "observed": 21,
+       "unique_carbons": 21,
+       "too_many": false,
+       "blocking": false
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V07_h_environment_count",
+      "status": "pass",
+      "severity": "soft",
+      "message": "20 non-exchangeable 1H signals vs 14 distinct H environments (allowed up to +2)",
+      "evidence": {
+       "observed": 20,
+       "environments": 14,
+       "diastereotopic_allowance": 6
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V08_structure_demands_peaks",
+      "status": "pass",
+      "severity": "soft",
+      "message": "required evidence present for 4 matched group(s)",
+      "evidence": {
+       "ketone": {
+        "13C": {
+         "peak_ids": [
+          22,
+          23,
+          24
+         ]
+        }
+       },
+       "alcohol": {
+        "1H": {
+         "peak_ids": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          29,
+          30,
+          31,
+          32,
+          33
+         ]
+        }
+       },
+       "alkene": {
+        "1H": {
+         "peak_ids": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          26,
+          27,
+          28
+         ]
+        }
+       },
+       "methyl": {
+        "1H": {
+         "peak_ids": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+         ]
+        }
+       }
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Process NMR Associates, Table 2 - 13C NMR; Organic Chemistry (OpenStax) \u00a713.11"
+     },
+     {
+      "rule_id": "V09_peaks_explained_by_structure",
+      "status": "pass",
+      "severity": "soft",
+      "message": "every analyte 1H peak falls in a range for an environment present",
+      "evidence": {
+       "unexplained_peak_ids": [],
+       "tainted_evidence_peak_ids": [],
+       "catch_all_peak_ids": []
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Skoog et al., Principles of Instrumental Analysis, 7th ed., ch. 19 (Fig. 19-17 converted tau\u2192delta; Fig. 19-29 visual); NMRShiftDB2 experimental spectra; distributions computed 2026-10-09 by bench/nmrshiftdb2_shift_distributions.py (n and percentiles in its output file)"
+     },
+     {
+      "rule_id": "V10_claimed_groups_consistent",
+      "status": "pass",
+      "severity": "soft",
+      "message": "4 claim(s) consistent with the structure and cited peaks",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V11_distinct_connectivity",
+      "status": "pass",
+      "severity": "info",
+      "message": "distinct connectivity",
+      "evidence": {},
+      "source": null
+     }
+    ],
+    "verifier_score": 1.0,
+    "final_confidence": 0.982,
+    "claims_checked": true,
+    "status": "accepted"
+   },
+   {
+    "candidate": {
+     "rank": 2,
+     "smiles": "O=C(CO)C1(O)CCC2C3C=CC4=CC(=O)CCC4(C)C3C(=O)CC21C",
+     "name": "17,21-dihydroxypregna-4,6-diene-3,11,20-trione",
+     "rationale": "Isomeric linear 4,6-dien-3-one with the same formula and the same 11-, 20-ketone and 17,21-diol features (peaks 22, 23, 29, 30). However, the 185.0 ppm C3 and the 7.59 ppm H1-type proton (peaks 24, 1) fit a cross-conjugated 1,4-dienone better, so this candidate is less likely.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 1,
+       "environment": "vinyl H"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 1,
+       "environment": "vinyl H"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 1,
+       "environment": "H4 vinyl"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 1,
+       "environment": "17-OH"
+      },
+      {
+       "peak_id": 5,
+       "proton_count": 1,
+       "environment": "21-OH"
+      },
+      {
+       "peak_id": 6,
+       "proton_count": 1,
+       "environment": "H21a"
+      },
+      {
+       "peak_id": 7,
+       "proton_count": 1,
+       "environment": "H21b"
+      },
+      {
+       "peak_id": 21,
+       "proton_count": 3,
+       "environment": "C18-CH3"
+      },
+      {
+       "peak_id": 19,
+       "proton_count": 4,
+       "environment": "C19-CH3 + CH"
+      }
+     ],
+     "confidence": 0.05
+    },
+    "canonical_smiles": "CC12CCC(=O)C=C1C=CC1C2C(=O)CC2(C)C1CCC2(O)C(=O)CO",
+    "inchikey": "PEINFHWRNKAGFZ-UHFFFAOYSA-N",
+    "formula": "C21H26O5",
+    "exact_mass": 358.178,
+    "degree_of_unsaturation": 9,
+    "rules": [
+     {
+      "rule_id": "V01_smiles_valid",
+      "status": "pass",
+      "severity": "hard",
+      "message": "parsed and sanitized; neutral",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V02_formula_match",
+      "status": "pass",
+      "severity": "hard",
+      "message": "C21H26O5 == C21H26O5",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V03_dou_consistency",
+      "status": "pass",
+      "severity": "hard",
+      "message": "structure DoU 9 == formula DoU 9",
+      "evidence": {
+       "structural": 9,
+       "expected": 9.0,
+       "basis": "formula"
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V04_exact_mass",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "no observed exact mass supplied",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V05_proton_accounting",
+      "status": "warn",
+      "severity": "hard",
+      "message": "integrals agree but model assignments account for 14 H of 26",
+      "evidence": {
+       "candidate_H": 26,
+       "exchangeable_H": 2,
+       "integral_sum": 25.0,
+       "tolerance": 1.0,
+       "assigned": 14
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V06_c13_environment_count",
+      "status": "pass",
+      "severity": "soft",
+      "message": "21 observed 13C signals vs 21 distinct carbons (allowed 19..22)",
+      "evidence": {
+       "observed": 21,
+       "unique_carbons": 21,
+       "too_many": false,
+       "blocking": false
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V07_h_environment_count",
+      "status": "pass",
+      "severity": "soft",
+      "message": "20 non-exchangeable 1H signals vs 14 distinct H environments (allowed up to +2)",
+      "evidence": {
+       "observed": 20,
+       "environments": 14,
+       "diastereotopic_allowance": 6
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V08_structure_demands_peaks",
+      "status": "pass",
+      "severity": "soft",
+      "message": "required evidence present for 4 matched group(s)",
+      "evidence": {
+       "ketone": {
+        "13C": {
+         "peak_ids": [
+          22,
+          23,
+          24
+         ]
+        }
+       },
+       "alcohol": {
+        "1H": {
+         "peak_ids": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          29,
+          30,
+          31,
+          32,
+          33
+         ]
+        }
+       },
+       "alkene": {
+        "1H": {
+         "peak_ids": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          26,
+          27,
+          28
+         ]
+        }
+       },
+       "methyl": {
+        "1H": {
+         "peak_ids": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+         ]
+        }
+       }
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Process NMR Associates, Table 2 - 13C NMR; Organic Chemistry (OpenStax) \u00a713.11"
+     },
+     {
+      "rule_id": "V09_peaks_explained_by_structure",
+      "status": "pass",
+      "severity": "soft",
+      "message": "every analyte 1H peak falls in a range for an environment present",
+      "evidence": {
+       "unexplained_peak_ids": [],
+       "tainted_evidence_peak_ids": [],
+       "catch_all_peak_ids": []
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Skoog et al., Principles of Instrumental Analysis, 7th ed., ch. 19 (Fig. 19-17 converted tau\u2192delta; Fig. 19-29 visual); NMRShiftDB2 experimental spectra; distributions computed 2026-10-09 by bench/nmrshiftdb2_shift_distributions.py (n and percentiles in its output file)"
+     },
+     {
+      "rule_id": "V10_claimed_groups_consistent",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "the model's claims describe candidate 1, not this one",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V11_distinct_connectivity",
+      "status": "pass",
+      "severity": "info",
+      "message": "distinct connectivity",
+      "evidence": {},
+      "source": null
+     }
+    ],
+    "verifier_score": 0.85,
+    "final_confidence": 0.73,
+    "claims_checked": false,
+    "status": "accepted"
+   }
+  ],
+  "memory_cases": []
+ },
+ "cost_usd": 0.084011,
+ "llm_calls": 1,
+ "timing_ms": {
+  "prompt": 0,
+  "llm": 32735,
+  "verify": 23,
+  "total": 32767
+ },
+ "warnings": []
+}
