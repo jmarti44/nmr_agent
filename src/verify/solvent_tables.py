@@ -11,6 +11,14 @@ from src.schemas import Nucleus, Peak, PeakRole, Solvent
 TOL_H = 0.05
 TOL_C = 0.5
 
+# A residual-solvent or water signal is a small fraction of a proton on the analyte's scale, so a tagged 1H peak
+# integrating to less than this is never taken for analyte signal.
+RESIDUAL_MAX_PROTONS = 0.5
+# Subsets of tagged peaks are tried exhaustively, so keep the search small.
+MAX_RESTORE_CANDIDATES = 4
+# HOD in these solvents is mostly solvent, so a water-tagged peak is never analyte there.
+_WATER_NEVER_ANALYTE_IN = (Solvent.D2O, Solvent.CD3OD)
+
 # solvent -> (residual 1H shifts, residual 13C shifts, water/HOD 1H shift). Source: UCSD (residual), FUL (water).
 SOLVENT_TABLE: dict[Solvent, dict] = {
     Solvent.CDCL3: {"h": (7.27,), "c": (77.2,), "water": 1.56},
@@ -99,6 +107,32 @@ def tag_peaks(
             p.model_copy(update={"role": role, "label": label}) if (role, label) != (p.role, p.label) else p
         )
     return out
+
+
+def count_like(values: list[float], tol: float = 0.15) -> bool:
+    """True if every value is within tol of a whole or half number, i.e. it looks like a proton count."""
+    return all(abs(v - round(v * 2) / 2) <= tol for v in values)
+
+
+def restorable_tagged_peaks(peaks: list[Peak], solvent: Solvent | None) -> list[int]:
+    """Indices of the tagged 1H peaks that may really be analyte signal; the one rule for "could this be analyte?".
+
+    A peak qualifies if it is a 1H peak with an integral of at least RESIDUAL_MAX_PROTONS and is tagged solvent
+    or reference, or water unless the solvent is D2O or CD3OD. At most MAX_RESTORE_CANDIDATES are returned, in
+    list order. The peak normalizer restores from this list when that makes the integrals fit the formula, and
+    V05 reads the same list to see whether a rejection hinges on one of these peaks.
+    """
+    never_water = solvent in _WATER_NEVER_ANALYTE_IN
+    return [
+        i
+        for i, p in enumerate(peaks)
+        if p.nucleus == Nucleus.H1
+        and p.integral is not None
+        and p.integral >= RESIDUAL_MAX_PROTONS
+        and (
+            p.role in (PeakRole.SOLVENT, PeakRole.REFERENCE) or (p.role == PeakRole.WATER and not never_water)
+        )
+    ][:MAX_RESTORE_CANDIDATES]
 
 
 def table_as_dict() -> dict:

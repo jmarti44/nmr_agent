@@ -640,3 +640,93 @@ def test_too_many_13c_signals_do_not_block_when_stereochemistry_is_unspecified()
     v06 = next(r for r in v.rules if r.rule_id.startswith("V06"))
     assert v06.status == RuleStatus.FAIL
     assert v06.evidence["too_many"] is True and v06.evidence["blocking"] is False
+
+
+# ---- V05: a real peak the normalizer left tagged as solvent / water / reference --------------------------
+
+C20H34O = "CC(C)[C@@H]1CC[C@@]2(O)[C@@H]3[C@@H]4[C@@H](CC[C@@H]4C)[C@]3(C)CC[C@@]12C"
+
+
+def _tagged_case(analyte, tagged, solvent="CDCl3", formula="C20H34O", smiles=C20H34O):
+    """A table with the given analyte integrals (1H) and (shift, role, integral) tagged peaks."""
+    peaks = [
+        Peak(id=i, nucleus=Nucleus.H1, shift_ppm=3.0 - 0.1 * i, integral=v) for i, v in enumerate(analyte, 1)
+    ]
+    for shift, role, integral in tagged:
+        peaks.append(
+            Peak(id=len(peaks) + 1, nucleus=Nucleus.H1, shift_ppm=shift, integral=integral, role=role)
+        )
+    from src.schemas import PeakTable
+
+    table = PeakTable(peaks=peaks, solvent=solvent)
+    return ctx(smiles=smiles, table=table, context=SampleContext(molecular_formula=formula, solvent=solvent))
+
+
+def test_v05_warns_instead_of_failing_when_a_solvent_tagged_peak_completes_the_count():
+    """C20H34O has one OH, so V05 allows [32, 35]; the analytes sum to 31 and the 3 H peak makes 34."""
+    c = _tagged_case([10, 10, 6, 5], [(7.27, PeakRole.SOLVENT, 3.0)])
+    r = v05_proton_accounting(c)
+    assert r.status == RuleStatus.WARN and r.severity == "hard"
+    assert "passes only if the 1H peak at 7.27 ppm tagged solvent is analyte" in r.message
+    assert r.evidence["tagged_peaks_needed"] == [
+        {"peak_id": 5, "shift_ppm": 7.27, "role": "solvent", "integral": 3.0}
+    ]
+    assert r.evidence["integral_sum"] == 31 and r.evidence["integral_sum_with_tagged"] == 34
+
+
+def test_v05_names_every_tagged_peak_it_needs_and_prefers_the_smallest_set():
+    two = _tagged_case([10, 10, 5, 4], [(7.27, PeakRole.SOLVENT, 2.0), (1.56, PeakRole.WATER, 3.0)])
+    r = v05_proton_accounting(two)  # 29 + 2 = 31 no, 29 + 3 = 32 yes (one peak), so the water peak alone
+    assert r.status == RuleStatus.WARN
+    assert [p["shift_ppm"] for p in r.evidence["tagged_peaks_needed"]] == [1.56]
+    both = _tagged_case([10, 10, 5, 2], [(7.27, PeakRole.SOLVENT, 2.0), (1.56, PeakRole.WATER, 2.0)])
+    r = v05_proton_accounting(both)  # 27 + 2 = 29, 27 + 4 = 31 no; needs more than the window: stays FAIL
+    assert r.status == RuleStatus.FAIL
+    both = _tagged_case([10, 10, 5, 3], [(7.27, PeakRole.SOLVENT, 2.0), (1.56, PeakRole.WATER, 2.0)])
+    r = v05_proton_accounting(both)  # 28: one peak gives 30 (no), both give 32 (yes)
+    assert r.status == RuleStatus.WARN and len(r.evidence["tagged_peaks_needed"]) == 2
+    assert "7.27 ppm tagged solvent and the 1H peak at 1.56 ppm tagged water are analyte" in r.message or (
+        "1.56 ppm tagged water" in r.message and "7.27 ppm tagged solvent" in r.message
+    )
+
+
+def test_v05_a_tagged_peak_does_not_change_a_count_that_already_fits():
+    c = _tagged_case([10, 10, 8, 5], [(7.27, PeakRole.SOLVENT, 1.0)])
+    r = v05_proton_accounting(c)  # 33 is inside [32, 35]
+    assert r.status == RuleStatus.PASS and "tagged_peaks_needed" not in r.evidence
+
+
+def test_v05_still_fails_when_no_subset_of_tagged_peaks_fits():
+    c = _tagged_case([10, 10, 5, 3], [(7.27, PeakRole.SOLVENT, 1.0)])  # 28 or 29, window [32, 35]
+    r = v05_proton_accounting(c)
+    assert r.status == RuleStatus.FAIL and r.severity == "hard"
+    assert "tagged_peaks_needed" not in r.evidence
+
+
+def test_v05_hod_in_d2o_or_cd3od_never_rescues_a_wrong_count():
+    for solvent in ("D2O", "CD3OD"):
+        c = _tagged_case([10, 10, 6, 5], [(4.8, PeakRole.WATER, 3.0)], solvent=solvent)
+        assert v05_proton_accounting(c).status == RuleStatus.FAIL, solvent
+    # the same peak in a non-exchanging solvent does rescue it
+    c = _tagged_case([10, 10, 6, 5], [(1.56, PeakRole.WATER, 3.0)])
+    assert v05_proton_accounting(c).status == RuleStatus.WARN
+
+
+def test_v05_a_residual_sized_tagged_peak_never_rescues_a_count():
+    c = _tagged_case([10, 10, 6, 5, 1], [(7.27, PeakRole.SOLVENT, 0.4)], smiles=C20H34O)
+    assert v05_proton_accounting(c).status == RuleStatus.PASS  # 32 fits without it
+    c = _tagged_case([10, 10, 5, 3, 3], [(7.27, PeakRole.SOLVENT, 0.4)])
+    assert v05_proton_accounting(c).status == RuleStatus.FAIL
+
+
+def test_v05_tagged_peaks_on_another_integral_scale_do_not_rescue():
+    c = _tagged_case([9.3, 9.3, 6.2, 6.2], [(7.27, PeakRole.SOLVENT, 3.0)])  # not proton counts
+    assert v05_proton_accounting(c).status == RuleStatus.FAIL
+
+
+def test_v05_tagged_rescue_still_reports_a_model_assignment_mismatch():
+    c = _tagged_case([10, 10, 6, 5], [(7.27, PeakRole.SOLVENT, 3.0)])
+    c.candidate.assignments = [PeakAssignment(peak_id=1, proton_count=3, environment="CH3")]
+    r = v05_proton_accounting(c)
+    assert r.status == RuleStatus.WARN
+    assert r.evidence["assigned"] == 3 and "model assignments account for 3 H of 34" in r.message
