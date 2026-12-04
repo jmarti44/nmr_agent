@@ -1,0 +1,51 @@
+collected molecules: 205; request built: 205; 1H peaks listed: 205; with 1H integrals (V05 applies): 107 (104 of them store cases); request differs from the collected one: 0
+
+(a) TRUE structure, V05 status (molecules with integrals): {'pass': 96, 'warn': 11}
+    overall status: {'accepted': 96, 'flagged': 11}
+    truths hard-rejected by V05: []
+    truths with V05 WARN naming a tagged peak: ['22088', 'mem-000008', 'mem-000021', 'mem-000078', 'mem-000084', 'mem-000137', 'mem-000179', 'mem-000190', 'mem-000193', 'mem-000197', 'mem-000199']
+    truths not accepted: {'mem-000137': ['V05:warn:hard', 'V06:fail:soft', 'V08:fail:soft'], 'mem-000010': ['V08:fail:soft'], 'mem-000036': ['V08:warn:soft', 'V09:fail:soft'], 'mem-000053': ['V08:fail:soft'], 'mem-000163': ['V08:warn:soft', 'V09:fail:soft'], 'mem-000191': ['V08:fail:soft'], 'mem-000170': ['V08:fail:soft'], 'mem-000015': ['V08:fail:soft'], 'mem-000029': ['V08:fail:soft'], 'mem-000055': ['V08:fail:soft', 'V09:fail:soft'], 'mem-000035': ['V08:fail:soft', 'V09:fail:soft']}
+
+    per molecule with a tagged 1H peak of >= 0.5 H (V05, overall status, score):
+    mem-000077 10008957 V05=pass accepted score=1.0 tagged=[(7.31, 'solvent', 1.0)]
+    mem-000137 10016311 V05=warn flagged score=0.306 tagged=[(1.6, 'water', 2.0), (1.58, 'water', 2.0)]
+    mem-000172 20042191 V05=pass accepted score=1.0 tagged=[(1.52, 'water', 1.0)]
+    mem-000078 20093244 V05=warn accepted score=0.85 tagged=[(1.53, 'water', 2.0)]
+    mem-000190 20093245 V05=warn accepted score=0.85 tagged=[(1.52, 'water', 2.0)]
+    mem-000084 20100346 V05=warn accepted score=0.7225 tagged=[(2.08, 'water', 2.0)]
+    mem-000113 20105583 V05=pass accepted score=1.0 tagged=[(2.03, 'solvent', 1.0), (2.01, 'solvent', 1.0)]
+    mem-000167 20126 V05=pass accepted score=1.0 tagged=[(2.5, 'solvent', 1.0)]
+    (replaced) 22088 V05=warn accepted score=0.85 tagged=[(1.55, 'water', 3.0)]
+    mem-000066 30080362 V05=pass accepted score=1.0 tagged=[(2.5, 'solvent', 2.0)]
+    mem-000101 30080731 V05=pass accepted score=1.0 tagged=[(1.54, 'water', 1.0)]
+    mem-000179 30083335 V05=warn accepted score=0.85 tagged=[(1.58, 'water', 1.0), (1.57, 'water', 1.0), (1.53, 'water', 1.0)]
+    mem-000197 40097862 V05=warn accepted score=0.85 tagged=[(7.23, 'solvent', 2.0)]
+    mem-000199 40104596 V05=warn accepted score=0.85 tagged=[(7.27, 'solvent', 2.0), (7.23, 'solvent', 2.0)]
+    mem-000008 60004465 V05=warn accepted score=0.85 tagged=[(1.58, 'water', 2.0), (1.53, 'water', 1.0)]
+    mem-000021 60005289 V05=warn accepted score=0.85 tagged=[(1.54, 'water', 3.0)]
+    mem-000193 80041911 V05=warn accepted score=0.85 tagged=[(1.53, 'water', 2.9)]
+    mem-000151 80041915 V05=pass accepted score=1.0 tagged=[(1.52, 'water', 5.75)]
+
+(b) wrong candidates: 753 instances; V05 {'pass': 484, None: 17, 'warn': 58, 'skipped': 188, 'fail': 6}; overall {'accepted': 645, 'rejected': 24, 'flagged': 84}
+    unique (record, SMILES): 693
+
+(c) see bench/verifier_nonbench_solvent_{before,after}_output.txt
+
+(d) named cases (verifier re-verification, no claims; 'recorded' is what the service stored):
+  mem-000008 (60004465): TRUTH V05=warn status=accepted score=0.85 not_pass=['V05:warn:hard']
+      wrong, model rank 1: V05=warn status=accepted score=0.85 (recorded rejected 0.0) CC12CCCC(C)(C)C1CCC34CC(C)C(CC23)C4(C)O
+      wrong, model rank 2: V05=warn status=accepted score=0.85 (recorded rejected 0.0) CC12CCCC(C)(C)C1CCC34CC(C)(O)C(CC23)C4C
+      wrong, model rank 3: V05=warn status=accepted score=0.85 (recorded rejected 0.0) CC1(C)CCCC2(C)C1CCC13CC(CCC23)C(C)(O)C1
+  mem-000078 (20093244): TRUTH V05=warn status=accepted score=0.85 not_pass=['V05:warn:hard']
+      wrong, model rank 1: V05=warn status=accepted score=0.85 (recorded rejected 0.0) OCC=C(C)CC1CC(C)CCC1C(C)CCCC(C)C
+      wrong, model rank 2: V05=warn status=accepted score=0.85 (recorded rejected 0.0) OCC=C(C)CCCC1(C)CCCC1(C)CCCC(C)C
+  mem-000084 (20100346): TRUTH V05=warn status=accepted score=0.7225 not_pass=['V05:warn:hard', 'V08:warn:soft']
+      wrong, model rank 4: V05=pass status=accepted score=1.0 (recorded accepted 0.85) CCC(O)C#CC#CC=C=CC1CCC(O)C1O
+      wrong, model rank 2: V05=warn status=accepted score=0.7225 (recorded rejected 0.0) OC(=O)CCCCC#CC#CC=C=CC(O)CC
+  mem-000190 (20093245): TRUTH V05=warn status=accepted score=0.85 not_pass=['V05:warn:hard']
+      wrong, model rank 3: V05=pass status=accepted score=0.85 (recorded accepted 0.85) CC(C)CCC(C)CCC(C)CCCC(=C)CCC(C)=CC(=O)O
+      wrong, model rank 1: V05=warn status=accepted score=0.85 (recorded rejected 0.0) CC(=O)OCC=C(C)CCCC(C)C1CCC(C)C1CCC(C)C
+      wrong, model rank 2: V05=warn status=accepted score=0.85 (recorded rejected 0.0) CC(=O)OCC=C(C)CCCC1(C)CCCC(C)C1CCC(C)C
+  mem-000197 (40097862): TRUTH V05=warn status=accepted score=0.85 not_pass=['V05:warn:hard']
+      wrong, model rank 3: V05=pass status=accepted score=1.0 (recorded accepted 0.85) CCOC(=O)C1=CC2C(C1c1ccccc1)C(=O)NC2=O
+      wrong, model rank 2: V05=warn status=accepted score=0.85 (recorded rejected 0.0) CCOC(=O)C1=CCC2C1C(=O)N(c1ccccc1)C2=O
