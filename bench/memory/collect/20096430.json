@@ -1,0 +1,912 @@
+{
+ "id": "20096430",
+ "stratum": "11-20",
+ "position": 97,
+ "truth": "O=[N+]([O-])c1ccc(Cl)c([N+](=O)[O-])c1",
+ "truth_inchikey": "VYZAHLCBVHPDDF-UHFFFAOYSA-N",
+ "solvent": "CDCl3",
+ "formula": "C6H3ClN2O4",
+ "h_integrals_given": true,
+ "request_sha256": "59713ad1c017a11fb83fa94e140ac94e683bb556dff775b10dbcbedb15b50a1c",
+ "collected_on": "2026-11-16",
+ "outcome_config": {
+  "model_id": "claude-opus-5-5",
+  "prompt_version": "2026.11.1+shifts.2026.11.1",
+  "settings_hash": "2bb0d0ca67ec316062df7dc89a03d65e1b83ea75a0f86352c0a7a64abae0178d"
+ },
+ "status": "solved",
+ "candidates": [
+  {
+   "smiles": "O=N(=O)c1ccc(Cl)c(N(=O)=O)c1",
+   "model_rank": 1,
+   "status": "accepted",
+   "score": 1.0,
+   "confidence": 0.9775
+  },
+  {
+   "smiles": "O=N(=O)c1ccc(Cl)cc1N(=O)=O",
+   "model_rank": 2,
+   "status": "accepted",
+   "score": 1.0,
+   "confidence": 0.865
+  },
+  {
+   "smiles": "O=N(=O)c1cccc(Cl)c1N(=O)=O",
+   "model_rank": 3,
+   "status": "accepted",
+   "score": 1.0,
+   "confidence": 0.8575
+  }
+ ],
+ "trace": {
+  "table": {
+   "peaks": [
+    {
+     "id": 1,
+     "nucleus": "1H",
+     "shift_ppm": 8.76,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": 1.0,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 2,
+     "nucleus": "1H",
+     "shift_ppm": 8.4,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": 1.0,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 3,
+     "nucleus": "1H",
+     "shift_ppm": 7.81,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": 1.0,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 4,
+     "nucleus": "13C",
+     "shift_ppm": 147.8,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 5,
+     "nucleus": "13C",
+     "shift_ppm": 146.3,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 6,
+     "nucleus": "13C",
+     "shift_ppm": 134.0,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 7,
+     "nucleus": "13C",
+     "shift_ppm": 133.2,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 8,
+     "nucleus": "13C",
+     "shift_ppm": 127.3,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 9,
+     "nucleus": "13C",
+     "shift_ppm": 121.1,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    }
+   ],
+   "nucleus_frequencies_mhz": {},
+   "solvent": "CDCl3",
+   "referencing": "as_supplied",
+   "noise_sigma": {},
+   "integral_normalization": "formula_H",
+   "processing_log": [
+    "integrals sum to 3 and look like proton counts, consistent with H = 3: kept"
+   ]
+  },
+  "context": {
+   "molecular_formula": "C6H3ClN2O4",
+   "observed_exact_mass": null,
+   "solvent": "CDCl3",
+   "spectrometer_mhz": null,
+   "starting_material_smiles": null,
+   "d2o_exchange_performed": false,
+   "notes": null
+  },
+  "first": {
+   "formula_inferred": "C6H3ClN2O4",
+   "degree_of_unsaturation": 6,
+   "functional_groups": [
+    {
+     "group": "aromatic_ring",
+     "present": true,
+     "confidence": 0.97,
+     "evidence": {
+      "peak_ids": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9
+      ],
+      "note": "Three ArH at 7.81-8.76 and six sp2 carbons at 121-148 ppm fit a trisubstituted benzene."
+     }
+    },
+    {
+     "group": "nitro",
+     "present": true,
+     "confidence": 0.93,
+     "evidence": {
+      "peak_ids": [
+       1,
+       2,
+       4,
+       5
+      ],
+      "note": "Two ipso C-NO2 carbons at 147.8 and 146.3 ppm plus strongly deshielded ArH at 8.76 and 8.40 fit two nitro groups."
+     }
+    },
+    {
+     "group": "aryl_halide",
+     "present": true,
+     "confidence": 0.85,
+     "evidence": {
+      "peak_ids": [
+       7,
+       3
+      ],
+      "note": "A C-Cl ipso carbon near 133 ppm and the formula's Cl indicate an aryl chloride."
+     }
+    }
+   ],
+   "candidates": [
+    {
+     "rank": 1,
+     "smiles": "O=N(=O)c1ccc(Cl)c(N(=O)=O)c1",
+     "name": "1-chloro-2,4-dinitrobenzene",
+     "rationale": "Formula C6H3ClN2O4 (DoU 6) gives a benzene ring with two NO2 groups and one Cl. Six distinct 13C signals (4-9) require an unsymmetrical substitution pattern. H3, between the two NO2 groups, is most deshielded (1, 8.76). H5 sits ortho to NO2 (2, 8.40). H6 sits ortho to Cl (3, 7.81). All shifts match literature values for 2,4-dinitrochlorobenzene.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 1,
+       "environment": "H3, between two NO2"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 1,
+       "environment": "H5, ortho to 4-NO2"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 1,
+       "environment": "H6, ortho to Cl"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 0,
+       "environment": "C2 or C4, C-NO2"
+      },
+      {
+       "peak_id": 5,
+       "proton_count": 0,
+       "environment": "C4 or C2, C-NO2"
+      },
+      {
+       "peak_id": 6,
+       "proton_count": 0,
+       "environment": "C6 CH"
+      },
+      {
+       "peak_id": 7,
+       "proton_count": 0,
+       "environment": "C1 C-Cl"
+      },
+      {
+       "peak_id": 8,
+       "proton_count": 0,
+       "environment": "C5 CH"
+      },
+      {
+       "peak_id": 9,
+       "proton_count": 0,
+       "environment": "C3 CH"
+      }
+     ],
+     "confidence": 0.85
+    },
+    {
+     "rank": 2,
+     "smiles": "O=N(=O)c1ccc(Cl)cc1N(=O)=O",
+     "name": "4-chloro-1,2-dinitrobenzene",
+     "rationale": "Same formula and unsymmetrical, so it also gives six carbons. However, the ArH between Cl and NO2 would not reach 8.76, and the C-NO2 shifts are expected to be lower (~141-143 ppm). It is therefore a weaker fit to peaks 1 and 4.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 1,
+       "environment": "H3, ortho to NO2"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 1,
+       "environment": "H6, ortho to NO2"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 1,
+       "environment": "H5, ortho to Cl"
+      }
+     ],
+     "confidence": 0.1
+    },
+    {
+     "rank": 3,
+     "smiles": "O=N(=O)c1cccc(Cl)c1N(=O)=O",
+     "name": "1-chloro-2,3-dinitrobenzene",
+     "rationale": "An unsymmetrical isomer with three contiguous ArH, giving six carbons. No proton is flanked by two NO2 groups, so the 8.76 ppm signal (1) is hard to explain.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 1,
+       "environment": "H4, ortho to NO2"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 1,
+       "environment": "H5"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 1,
+       "environment": "H6, ortho to Cl"
+      }
+     ],
+     "confidence": 0.05
+    }
+   ],
+   "unexplained_peak_ids": [],
+   "reasoning_summary": "The formula C6H3ClN2O4 (DoU 6) suggests a chlorodinitrobenzene: one ring (4 DoU) plus two NO2 groups (1 DoU each). There are three aromatic 1H (1-3) and six distinct 13C signals (4-9), which excludes the symmetric 2-chloro-1,3- and 1-chloro-3,5-dinitro isomers. The pattern of a very deshielded H at 8.76 (between two NO2), 8.40 and 7.81 (ortho to Cl) fits 1-chloro-2,4-dinitrobenzene. The 13C data agree: 147.8 and 146.3 (C-NO2), 134.0 and 127.3 (CH), 133.2 (C-Cl), and 121.1 (C3). These match literature values for this compound."
+  },
+  "repaired": null,
+  "verified_untrimmed": [
+   {
+    "candidate": {
+     "rank": 1,
+     "smiles": "O=N(=O)c1ccc(Cl)c(N(=O)=O)c1",
+     "name": "1-chloro-2,4-dinitrobenzene",
+     "rationale": "Formula C6H3ClN2O4 (DoU 6) gives a benzene ring with two NO2 groups and one Cl. Six distinct 13C signals (4-9) require an unsymmetrical substitution pattern. H3, between the two NO2 groups, is most deshielded (1, 8.76). H5 sits ortho to NO2 (2, 8.40). H6 sits ortho to Cl (3, 7.81). All shifts match literature values for 2,4-dinitrochlorobenzene.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 1,
+       "environment": "H3, between two NO2"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 1,
+       "environment": "H5, ortho to 4-NO2"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 1,
+       "environment": "H6, ortho to Cl"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 0,
+       "environment": "C2 or C4, C-NO2"
+      },
+      {
+       "peak_id": 5,
+       "proton_count": 0,
+       "environment": "C4 or C2, C-NO2"
+      },
+      {
+       "peak_id": 6,
+       "proton_count": 0,
+       "environment": "C6 CH"
+      },
+      {
+       "peak_id": 7,
+       "proton_count": 0,
+       "environment": "C1 C-Cl"
+      },
+      {
+       "peak_id": 8,
+       "proton_count": 0,
+       "environment": "C5 CH"
+      },
+      {
+       "peak_id": 9,
+       "proton_count": 0,
+       "environment": "C3 CH"
+      }
+     ],
+     "confidence": 0.85
+    },
+    "canonical_smiles": "O=[N+]([O-])c1ccc(Cl)c([N+](=O)[O-])c1",
+    "inchikey": "VYZAHLCBVHPDDF-UHFFFAOYSA-N",
+    "formula": "C6H3ClN2O4",
+    "exact_mass": 201.9781,
+    "degree_of_unsaturation": 6,
+    "rules": [
+     {
+      "rule_id": "V01_smiles_valid",
+      "status": "pass",
+      "severity": "hard",
+      "message": "parsed and sanitized; neutral",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V02_formula_match",
+      "status": "pass",
+      "severity": "hard",
+      "message": "C6H3ClN2O4 == C6H3ClN2O4",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V03_dou_consistency",
+      "status": "pass",
+      "severity": "hard",
+      "message": "structure DoU 6 == formula DoU 6",
+      "evidence": {
+       "structural": 6,
+       "expected": 6.0,
+       "basis": "formula"
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V04_exact_mass",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "no observed exact mass supplied",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V05_proton_accounting",
+      "status": "pass",
+      "severity": "hard",
+      "message": "integrals sum to 3; candidate has 3 H",
+      "evidence": {
+       "candidate_H": 3,
+       "exchangeable_H": 0,
+       "integral_sum": 3.0,
+       "tolerance": 0.5
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V06_c13_environment_count",
+      "status": "pass",
+      "severity": "soft",
+      "message": "6 observed 13C signals vs 6 distinct carbons (allowed 4..7)",
+      "evidence": {
+       "observed": 6,
+       "unique_carbons": 6,
+       "too_many": false,
+       "blocking": false
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V07_h_environment_count",
+      "status": "pass",
+      "severity": "soft",
+      "message": "3 non-exchangeable 1H signals vs 3 distinct H environments (allowed up to +2)",
+      "evidence": {
+       "observed": 3,
+       "environments": 3,
+       "diastereotopic_allowance": 0
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V08_structure_demands_peaks",
+      "status": "pass",
+      "severity": "soft",
+      "message": "required evidence present for 3 matched group(s)",
+      "evidence": {
+       "aromatic_ring": {
+        "1H": {
+         "peak_ids": [
+          1,
+          2,
+          3
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+         ]
+        }
+       },
+       "nitro": {},
+       "aryl_halide": {
+        "1H": {
+         "peak_ids": [
+          1,
+          2,
+          3
+         ]
+        }
+       }
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Process NMR Associates, Table 2 - 13C NMR; Organic Chemistry (OpenStax) \u00a713.11"
+     },
+     {
+      "rule_id": "V09_peaks_explained_by_structure",
+      "status": "pass",
+      "severity": "soft",
+      "message": "every analyte 1H peak falls in a range for an environment present",
+      "evidence": {
+       "unexplained_peak_ids": [],
+       "tainted_evidence_peak_ids": [],
+       "catch_all_peak_ids": []
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Skoog et al., Principles of Instrumental Analysis, 7th ed., ch. 19 (Fig. 19-17 converted tau\u2192delta; Fig. 19-29 visual); NMRShiftDB2 experimental spectra; distributions computed 2026-10-09 by bench/nmrshiftdb2_shift_distributions.py (n and percentiles in its output file)"
+     },
+     {
+      "rule_id": "V10_claimed_groups_consistent",
+      "status": "pass",
+      "severity": "soft",
+      "message": "3 claim(s) consistent with the structure and cited peaks",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V11_distinct_connectivity",
+      "status": "pass",
+      "severity": "info",
+      "message": "distinct connectivity",
+      "evidence": {},
+      "source": null
+     }
+    ],
+    "verifier_score": 1.0,
+    "final_confidence": 0.9775,
+    "claims_checked": true,
+    "status": "accepted"
+   },
+   {
+    "candidate": {
+     "rank": 2,
+     "smiles": "O=N(=O)c1ccc(Cl)cc1N(=O)=O",
+     "name": "4-chloro-1,2-dinitrobenzene",
+     "rationale": "Same formula and unsymmetrical, so it also gives six carbons. However, the ArH between Cl and NO2 would not reach 8.76, and the C-NO2 shifts are expected to be lower (~141-143 ppm). It is therefore a weaker fit to peaks 1 and 4.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 1,
+       "environment": "H3, ortho to NO2"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 1,
+       "environment": "H6, ortho to NO2"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 1,
+       "environment": "H5, ortho to Cl"
+      }
+     ],
+     "confidence": 0.1
+    },
+    "canonical_smiles": "O=[N+]([O-])c1ccc(Cl)cc1[N+](=O)[O-]",
+    "inchikey": "QVQSOXMXXFZAKU-UHFFFAOYSA-N",
+    "formula": "C6H3ClN2O4",
+    "exact_mass": 201.9781,
+    "degree_of_unsaturation": 6,
+    "rules": [
+     {
+      "rule_id": "V01_smiles_valid",
+      "status": "pass",
+      "severity": "hard",
+      "message": "parsed and sanitized; neutral",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V02_formula_match",
+      "status": "pass",
+      "severity": "hard",
+      "message": "C6H3ClN2O4 == C6H3ClN2O4",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V03_dou_consistency",
+      "status": "pass",
+      "severity": "hard",
+      "message": "structure DoU 6 == formula DoU 6",
+      "evidence": {
+       "structural": 6,
+       "expected": 6.0,
+       "basis": "formula"
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V04_exact_mass",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "no observed exact mass supplied",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V05_proton_accounting",
+      "status": "pass",
+      "severity": "hard",
+      "message": "integrals sum to 3; candidate has 3 H",
+      "evidence": {
+       "candidate_H": 3,
+       "exchangeable_H": 0,
+       "integral_sum": 3.0,
+       "tolerance": 0.5
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V06_c13_environment_count",
+      "status": "pass",
+      "severity": "soft",
+      "message": "6 observed 13C signals vs 6 distinct carbons (allowed 4..7)",
+      "evidence": {
+       "observed": 6,
+       "unique_carbons": 6,
+       "too_many": false,
+       "blocking": false
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V07_h_environment_count",
+      "status": "pass",
+      "severity": "soft",
+      "message": "3 non-exchangeable 1H signals vs 3 distinct H environments (allowed up to +2)",
+      "evidence": {
+       "observed": 3,
+       "environments": 3,
+       "diastereotopic_allowance": 0
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V08_structure_demands_peaks",
+      "status": "pass",
+      "severity": "soft",
+      "message": "required evidence present for 3 matched group(s)",
+      "evidence": {
+       "aromatic_ring": {
+        "1H": {
+         "peak_ids": [
+          1,
+          2,
+          3
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+         ]
+        }
+       },
+       "nitro": {},
+       "aryl_halide": {
+        "1H": {
+         "peak_ids": [
+          1,
+          2,
+          3
+         ]
+        }
+       }
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Process NMR Associates, Table 2 - 13C NMR; Organic Chemistry (OpenStax) \u00a713.11"
+     },
+     {
+      "rule_id": "V09_peaks_explained_by_structure",
+      "status": "pass",
+      "severity": "soft",
+      "message": "every analyte 1H peak falls in a range for an environment present",
+      "evidence": {
+       "unexplained_peak_ids": [],
+       "tainted_evidence_peak_ids": [],
+       "catch_all_peak_ids": []
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Skoog et al., Principles of Instrumental Analysis, 7th ed., ch. 19 (Fig. 19-17 converted tau\u2192delta; Fig. 19-29 visual); NMRShiftDB2 experimental spectra; distributions computed 2026-10-09 by bench/nmrshiftdb2_shift_distributions.py (n and percentiles in its output file)"
+     },
+     {
+      "rule_id": "V10_claimed_groups_consistent",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "the model's claims describe candidate 1, not this one",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V11_distinct_connectivity",
+      "status": "pass",
+      "severity": "info",
+      "message": "distinct connectivity",
+      "evidence": {},
+      "source": null
+     }
+    ],
+    "verifier_score": 1.0,
+    "final_confidence": 0.865,
+    "claims_checked": false,
+    "status": "accepted"
+   },
+   {
+    "candidate": {
+     "rank": 3,
+     "smiles": "O=N(=O)c1cccc(Cl)c1N(=O)=O",
+     "name": "1-chloro-2,3-dinitrobenzene",
+     "rationale": "An unsymmetrical isomer with three contiguous ArH, giving six carbons. No proton is flanked by two NO2 groups, so the 8.76 ppm signal (1) is hard to explain.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 1,
+       "environment": "H4, ortho to NO2"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 1,
+       "environment": "H5"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 1,
+       "environment": "H6, ortho to Cl"
+      }
+     ],
+     "confidence": 0.05
+    },
+    "canonical_smiles": "O=[N+]([O-])c1cccc(Cl)c1[N+](=O)[O-]",
+    "inchikey": "KYDXWCHDUCDNGR-UHFFFAOYSA-N",
+    "formula": "C6H3ClN2O4",
+    "exact_mass": 201.9781,
+    "degree_of_unsaturation": 6,
+    "rules": [
+     {
+      "rule_id": "V01_smiles_valid",
+      "status": "pass",
+      "severity": "hard",
+      "message": "parsed and sanitized; neutral",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V02_formula_match",
+      "status": "pass",
+      "severity": "hard",
+      "message": "C6H3ClN2O4 == C6H3ClN2O4",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V03_dou_consistency",
+      "status": "pass",
+      "severity": "hard",
+      "message": "structure DoU 6 == formula DoU 6",
+      "evidence": {
+       "structural": 6,
+       "expected": 6.0,
+       "basis": "formula"
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V04_exact_mass",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "no observed exact mass supplied",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V05_proton_accounting",
+      "status": "pass",
+      "severity": "hard",
+      "message": "integrals sum to 3; candidate has 3 H",
+      "evidence": {
+       "candidate_H": 3,
+       "exchangeable_H": 0,
+       "integral_sum": 3.0,
+       "tolerance": 0.5
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V06_c13_environment_count",
+      "status": "pass",
+      "severity": "soft",
+      "message": "6 observed 13C signals vs 6 distinct carbons (allowed 4..7)",
+      "evidence": {
+       "observed": 6,
+       "unique_carbons": 6,
+       "too_many": false,
+       "blocking": false
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V07_h_environment_count",
+      "status": "pass",
+      "severity": "soft",
+      "message": "3 non-exchangeable 1H signals vs 3 distinct H environments (allowed up to +2)",
+      "evidence": {
+       "observed": 3,
+       "environments": 3,
+       "diastereotopic_allowance": 0
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V08_structure_demands_peaks",
+      "status": "pass",
+      "severity": "soft",
+      "message": "required evidence present for 3 matched group(s)",
+      "evidence": {
+       "aromatic_ring": {
+        "1H": {
+         "peak_ids": [
+          1,
+          2,
+          3
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+         ]
+        }
+       },
+       "nitro": {},
+       "aryl_halide": {
+        "1H": {
+         "peak_ids": [
+          1,
+          2,
+          3
+         ]
+        }
+       }
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Process NMR Associates, Table 2 - 13C NMR; Organic Chemistry (OpenStax) \u00a713.11"
+     },
+     {
+      "rule_id": "V09_peaks_explained_by_structure",
+      "status": "pass",
+      "severity": "soft",
+      "message": "every analyte 1H peak falls in a range for an environment present",
+      "evidence": {
+       "unexplained_peak_ids": [],
+       "tainted_evidence_peak_ids": [],
+       "catch_all_peak_ids": []
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Skoog et al., Principles of Instrumental Analysis, 7th ed., ch. 19 (Fig. 19-17 converted tau\u2192delta; Fig. 19-29 visual); NMRShiftDB2 experimental spectra; distributions computed 2026-10-09 by bench/nmrshiftdb2_shift_distributions.py (n and percentiles in its output file)"
+     },
+     {
+      "rule_id": "V10_claimed_groups_consistent",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "the model's claims describe candidate 1, not this one",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V11_distinct_connectivity",
+      "status": "pass",
+      "severity": "info",
+      "message": "distinct connectivity",
+      "evidence": {},
+      "source": null
+     }
+    ],
+    "verifier_score": 1.0,
+    "final_confidence": 0.8575,
+    "claims_checked": false,
+    "status": "accepted"
+   }
+  ],
+  "memory_cases": []
+ },
+ "cost_usd": 0.045739,
+ "llm_calls": 1,
+ "timing_ms": {
+  "prompt": 0,
+  "llm": 19099,
+  "verify": 25,
+  "total": 19133
+ },
+ "warnings": []
+}

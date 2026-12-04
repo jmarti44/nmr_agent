@@ -1,0 +1,1015 @@
+{
+ "id": "20208052",
+ "stratum": "11-20",
+ "position": 109,
+ "truth": "CC(C(=O)O)c1ccc(Cl)cc1",
+ "truth_inchikey": "YOZILQVNIWNPFP-UHFFFAOYSA-N",
+ "solvent": null,
+ "formula": "C9H9ClO2",
+ "h_integrals_given": false,
+ "request_sha256": "6dcadba75ca105614dfc2599b7561aba466112c68470f8a8fcbb6aa323546042",
+ "collected_on": "2026-11-16",
+ "outcome_config": {
+  "model_id": "claude-opus-5-5",
+  "prompt_version": "2026.11.1+shifts.2026.11.1",
+  "settings_hash": "2bb0d0ca67ec316062df7dc89a03d65e1b83ea75a0f86352c0a7a64abae0178d"
+ },
+ "status": "solved",
+ "candidates": [
+  {
+   "smiles": "CC(C(=O)O)c1ccc(Cl)cc1",
+   "model_rank": 1,
+   "status": "accepted",
+   "score": 0.6,
+   "confidence": 0.6375
+  },
+  {
+   "smiles": "CC(C(=O)O)c1cccc(Cl)c1",
+   "model_rank": 2,
+   "status": "accepted",
+   "score": 0.6,
+   "confidence": 0.522
+  },
+  {
+   "smiles": "CC(C(=O)O)c1ccccc1Cl",
+   "model_rank": 3,
+   "status": "accepted",
+   "score": 0.6,
+   "confidence": 0.516
+  }
+ ],
+ "trace": {
+  "table": {
+   "peaks": [
+    {
+     "id": 1,
+     "nucleus": "1H",
+     "shift_ppm": 10.9,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 2,
+     "nucleus": "1H",
+     "shift_ppm": 7.27,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 3,
+     "nucleus": "1H",
+     "shift_ppm": 3.71,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 4,
+     "nucleus": "1H",
+     "shift_ppm": 1.49,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 5,
+     "nucleus": "13C",
+     "shift_ppm": 180.8,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 6,
+     "nucleus": "13C",
+     "shift_ppm": 138.1,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 7,
+     "nucleus": "13C",
+     "shift_ppm": 133.3,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 8,
+     "nucleus": "13C",
+     "shift_ppm": 129.0,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 9,
+     "nucleus": "13C",
+     "shift_ppm": 128.8,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 10,
+     "nucleus": "13C",
+     "shift_ppm": 44.8,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 11,
+     "nucleus": "13C",
+     "shift_ppm": 18.0,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    }
+   ],
+   "nucleus_frequencies_mhz": {},
+   "solvent": null,
+   "referencing": "as_supplied",
+   "noise_sigma": {},
+   "integral_normalization": "none",
+   "processing_log": [
+    "integrals not normalised: not every analyte 1H peak has one"
+   ]
+  },
+  "context": {
+   "molecular_formula": "C9H9ClO2",
+   "observed_exact_mass": null,
+   "solvent": null,
+   "spectrometer_mhz": null,
+   "starting_material_smiles": null,
+   "d2o_exchange_performed": false,
+   "notes": null
+  },
+  "first": {
+   "formula_inferred": "C9H9ClO2",
+   "degree_of_unsaturation": 5,
+   "functional_groups": [
+    {
+     "group": "carboxylic_acid",
+     "present": true,
+     "confidence": 0.93,
+     "evidence": {
+      "peak_ids": [
+       1,
+       5
+      ],
+      "note": "Broad-region 1H at 10.90 and 13C at 180.8 fit a COOH group."
+     }
+    },
+    {
+     "group": "aromatic_ring",
+     "present": true,
+     "confidence": 0.95,
+     "evidence": {
+      "peak_ids": [
+       2,
+       6,
+       7,
+       8,
+       9
+      ],
+      "note": "ArH at 7.27 and four aromatic 13C (138.1, 133.3, 129.0, 128.8) indicate a para-disubstituted benzene."
+     }
+    },
+    {
+     "group": "aryl_halide",
+     "present": true,
+     "confidence": 0.85,
+     "evidence": {
+      "peak_ids": [
+       7
+      ],
+      "note": "Quaternary aromatic carbon at 133.3 is typical of C-Cl in a chlorobenzene."
+     }
+    },
+    {
+     "group": "methyl",
+     "present": true,
+     "confidence": 0.92,
+     "evidence": {
+      "peak_ids": [
+       4,
+       11
+      ],
+      "note": "1H at 1.49 and 13C at 18.0 fit a CH3 on a benzylic methine."
+     }
+    }
+   ],
+   "candidates": [
+    {
+     "rank": 1,
+     "smiles": "CC(C(=O)O)c1ccc(Cl)cc1",
+     "name": "2-(4-chlorophenyl)propanoic acid",
+     "rationale": "Seven 13C signals match para symmetry: COOH 180.8 (5), ipso 138.1 (6), C-Cl 133.3 (7), two ArCH pairs 129.0/128.8 (8,9), benzylic CH alpha to COOH 44.8 (10), CH3 18.0 (11). 1H: COOH 10.90 (1), 4 ArH at 7.27 (2), CH at 3.71 (3), CH3 at 1.49 (4). DoU 5 = ring (4) + C=O (1).",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 1,
+       "environment": "COOH"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 4,
+       "environment": "ArH (AA'BB')"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 1,
+       "environment": "ArCH(CH3)COOH"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 3,
+       "environment": "CH3 on benzylic CH"
+      },
+      {
+       "peak_id": 5,
+       "proton_count": 0,
+       "environment": "COOH"
+      },
+      {
+       "peak_id": 6,
+       "proton_count": 0,
+       "environment": "ipso C"
+      },
+      {
+       "peak_id": 7,
+       "proton_count": 0,
+       "environment": "C-Cl"
+      },
+      {
+       "peak_id": 8,
+       "proton_count": 0,
+       "environment": "ArCH"
+      },
+      {
+       "peak_id": 9,
+       "proton_count": 0,
+       "environment": "ArCH"
+      },
+      {
+       "peak_id": 10,
+       "proton_count": 0,
+       "environment": "benzylic CH"
+      },
+      {
+       "peak_id": 11,
+       "proton_count": 0,
+       "environment": "CH3"
+      }
+     ],
+     "confidence": 0.85
+    },
+    {
+     "rank": 2,
+     "smiles": "CC(C(=O)O)c1cccc(Cl)c1",
+     "name": "2-(3-chlorophenyl)propanoic acid",
+     "rationale": "Same connectivity type, but a meta isomer should give six aromatic 13C signals; only four are observed (6-9), so less consistent.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 1,
+       "environment": "COOH"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 4,
+       "environment": "ArH"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 1,
+       "environment": "benzylic CH"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 3,
+       "environment": "CH3"
+      }
+     ],
+     "confidence": 0.08
+    },
+    {
+     "rank": 3,
+     "smiles": "CC(C(=O)O)c1ccccc1Cl",
+     "name": "2-(2-chlorophenyl)propanoic acid",
+     "rationale": "Ortho isomer would show six aromatic carbons and a more deshielded methine (~4.2 ppm); data (3, 6-9) fit para better.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 1,
+       "environment": "COOH"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 4,
+       "environment": "ArH"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 1,
+       "environment": "benzylic CH"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 3,
+       "environment": "CH3"
+      }
+     ],
+     "confidence": 0.04
+    }
+   ],
+   "unexplained_peak_ids": [],
+   "reasoning_summary": "DoU 5 = benzene + C=O. 13C 180.8 (5) with 1H 10.90 (1) indicates a carboxylic acid. Aliphatic CH 44.8 (10)/3.71 (3) and CH3 18.0 (11)/1.49 (4) form a CH(CH3) unit alpha to COOH and benzylic. Only four aromatic carbons (138.1, 133.3, 129.0, 128.8) indicate para-substitution, with 133.3 the C-Cl. All 9 H accounted: 1+4+1+3. Best fit: 2-(4-chlorophenyl)propanoic acid; meta/ortho isomers are less consistent with the carbon count."
+  },
+  "repaired": null,
+  "verified_untrimmed": [
+   {
+    "candidate": {
+     "rank": 1,
+     "smiles": "CC(C(=O)O)c1ccc(Cl)cc1",
+     "name": "2-(4-chlorophenyl)propanoic acid",
+     "rationale": "Seven 13C signals match para symmetry: COOH 180.8 (5), ipso 138.1 (6), C-Cl 133.3 (7), two ArCH pairs 129.0/128.8 (8,9), benzylic CH alpha to COOH 44.8 (10), CH3 18.0 (11). 1H: COOH 10.90 (1), 4 ArH at 7.27 (2), CH at 3.71 (3), CH3 at 1.49 (4). DoU 5 = ring (4) + C=O (1).",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 1,
+       "environment": "COOH"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 4,
+       "environment": "ArH (AA'BB')"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 1,
+       "environment": "ArCH(CH3)COOH"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 3,
+       "environment": "CH3 on benzylic CH"
+      },
+      {
+       "peak_id": 5,
+       "proton_count": 0,
+       "environment": "COOH"
+      },
+      {
+       "peak_id": 6,
+       "proton_count": 0,
+       "environment": "ipso C"
+      },
+      {
+       "peak_id": 7,
+       "proton_count": 0,
+       "environment": "C-Cl"
+      },
+      {
+       "peak_id": 8,
+       "proton_count": 0,
+       "environment": "ArCH"
+      },
+      {
+       "peak_id": 9,
+       "proton_count": 0,
+       "environment": "ArCH"
+      },
+      {
+       "peak_id": 10,
+       "proton_count": 0,
+       "environment": "benzylic CH"
+      },
+      {
+       "peak_id": 11,
+       "proton_count": 0,
+       "environment": "CH3"
+      }
+     ],
+     "confidence": 0.85
+    },
+    "canonical_smiles": "CC(C(=O)O)c1ccc(Cl)cc1",
+    "inchikey": "YOZILQVNIWNPFP-UHFFFAOYSA-N",
+    "formula": "C9H9ClO2",
+    "exact_mass": 184.0291,
+    "degree_of_unsaturation": 5,
+    "rules": [
+     {
+      "rule_id": "V01_smiles_valid",
+      "status": "pass",
+      "severity": "hard",
+      "message": "parsed and sanitized; neutral",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V02_formula_match",
+      "status": "pass",
+      "severity": "hard",
+      "message": "C9H9ClO2 == C9H9ClO2",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V03_dou_consistency",
+      "status": "pass",
+      "severity": "hard",
+      "message": "structure DoU 5 == formula DoU 5",
+      "evidence": {
+       "structural": 5,
+       "expected": 5.0,
+       "basis": "formula"
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V04_exact_mass",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "no observed exact mass supplied",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V05_proton_accounting",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "not every analyte 1H peak carries an integral",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V06_c13_environment_count",
+      "status": "pass",
+      "severity": "soft",
+      "message": "7 observed 13C signals vs 7 distinct carbons (allowed 5..8)",
+      "evidence": {
+       "observed": 7,
+       "unique_carbons": 7,
+       "too_many": false,
+       "blocking": false
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V07_h_environment_count",
+      "status": "pass",
+      "severity": "soft",
+      "message": "4 non-exchangeable 1H signals vs 4 distinct H environments (allowed up to +2)",
+      "evidence": {
+       "observed": 4,
+       "environments": 4,
+       "diastereotopic_allowance": 0
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V08_structure_demands_peaks",
+      "status": "pass",
+      "severity": "soft",
+      "message": "required evidence present for 4 matched group(s)",
+      "evidence": {
+       "carboxylic_acid": {
+        "1H": {
+         "peak_ids": [
+          1
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          5
+         ]
+        }
+       },
+       "aromatic_ring": {
+        "1H": {
+         "peak_ids": [
+          2
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          6,
+          7,
+          8,
+          9
+         ]
+        }
+       },
+       "aryl_halide": {
+        "1H": {
+         "peak_ids": [
+          2
+         ]
+        }
+       },
+       "methyl": {
+        "1H": {
+         "peak_ids": [
+          3
+         ]
+        }
+       }
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Process NMR Associates, Table 2 - 13C NMR; Organic Chemistry (OpenStax) \u00a713.11"
+     },
+     {
+      "rule_id": "V09_peaks_explained_by_structure",
+      "status": "fail",
+      "severity": "soft",
+      "message": "1H peaks not explained by the structure: [4]",
+      "evidence": {
+       "unexplained_peak_ids": [
+        4
+       ],
+       "tainted_evidence_peak_ids": [],
+       "catch_all_peak_ids": []
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Skoog et al., Principles of Instrumental Analysis, 7th ed., ch. 19 (Fig. 19-17 converted tau\u2192delta; Fig. 19-29 visual); NMRShiftDB2 experimental spectra; distributions computed 2026-10-09 by bench/nmrshiftdb2_shift_distributions.py (n and percentiles in its output file)"
+     },
+     {
+      "rule_id": "V10_claimed_groups_consistent",
+      "status": "fail",
+      "severity": "soft",
+      "message": "aryl_halide: cited peaks [7] not in a required shift range; methyl: cited peaks [4, 11] not in a required shift range",
+      "evidence": {
+       "problems": [
+        "aryl_halide: cited peaks [7] not in a required shift range",
+        "methyl: cited peaks [4, 11] not in a required shift range"
+       ]
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; Process NMR Associates, Table 2 - 13C NMR"
+     },
+     {
+      "rule_id": "V11_distinct_connectivity",
+      "status": "pass",
+      "severity": "info",
+      "message": "distinct connectivity",
+      "evidence": {},
+      "source": null
+     }
+    ],
+    "verifier_score": 0.6,
+    "final_confidence": 0.6375,
+    "claims_checked": true,
+    "status": "accepted"
+   },
+   {
+    "candidate": {
+     "rank": 2,
+     "smiles": "CC(C(=O)O)c1cccc(Cl)c1",
+     "name": "2-(3-chlorophenyl)propanoic acid",
+     "rationale": "Same connectivity type, but a meta isomer should give six aromatic 13C signals; only four are observed (6-9), so less consistent.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 1,
+       "environment": "COOH"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 4,
+       "environment": "ArH"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 1,
+       "environment": "benzylic CH"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 3,
+       "environment": "CH3"
+      }
+     ],
+     "confidence": 0.08
+    },
+    "canonical_smiles": "CC(C(=O)O)c1cccc(Cl)c1",
+    "inchikey": "YRUBJDXEYFCYCX-UHFFFAOYSA-N",
+    "formula": "C9H9ClO2",
+    "exact_mass": 184.0291,
+    "degree_of_unsaturation": 5,
+    "rules": [
+     {
+      "rule_id": "V01_smiles_valid",
+      "status": "pass",
+      "severity": "hard",
+      "message": "parsed and sanitized; neutral",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V02_formula_match",
+      "status": "pass",
+      "severity": "hard",
+      "message": "C9H9ClO2 == C9H9ClO2",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V03_dou_consistency",
+      "status": "pass",
+      "severity": "hard",
+      "message": "structure DoU 5 == formula DoU 5",
+      "evidence": {
+       "structural": 5,
+       "expected": 5.0,
+       "basis": "formula"
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V04_exact_mass",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "no observed exact mass supplied",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V05_proton_accounting",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "not every analyte 1H peak carries an integral",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V06_c13_environment_count",
+      "status": "pass",
+      "severity": "soft",
+      "message": "7 observed 13C signals vs 9 distinct carbons (allowed 7..10)",
+      "evidence": {
+       "observed": 7,
+       "unique_carbons": 9,
+       "too_many": false,
+       "blocking": false
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V07_h_environment_count",
+      "status": "pass",
+      "severity": "soft",
+      "message": "4 non-exchangeable 1H signals vs 6 distinct H environments (allowed up to +2)",
+      "evidence": {
+       "observed": 4,
+       "environments": 6,
+       "diastereotopic_allowance": 0
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V08_structure_demands_peaks",
+      "status": "pass",
+      "severity": "soft",
+      "message": "required evidence present for 4 matched group(s)",
+      "evidence": {
+       "carboxylic_acid": {
+        "1H": {
+         "peak_ids": [
+          1
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          5
+         ]
+        }
+       },
+       "aromatic_ring": {
+        "1H": {
+         "peak_ids": [
+          2
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          6,
+          7,
+          8,
+          9
+         ]
+        }
+       },
+       "aryl_halide": {
+        "1H": {
+         "peak_ids": [
+          2
+         ]
+        }
+       },
+       "methyl": {
+        "1H": {
+         "peak_ids": [
+          3
+         ]
+        }
+       }
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Process NMR Associates, Table 2 - 13C NMR; Organic Chemistry (OpenStax) \u00a713.11"
+     },
+     {
+      "rule_id": "V09_peaks_explained_by_structure",
+      "status": "fail",
+      "severity": "soft",
+      "message": "1H peaks not explained by the structure: [4]",
+      "evidence": {
+       "unexplained_peak_ids": [
+        4
+       ],
+       "tainted_evidence_peak_ids": [],
+       "catch_all_peak_ids": []
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Skoog et al., Principles of Instrumental Analysis, 7th ed., ch. 19 (Fig. 19-17 converted tau\u2192delta; Fig. 19-29 visual); NMRShiftDB2 experimental spectra; distributions computed 2026-10-09 by bench/nmrshiftdb2_shift_distributions.py (n and percentiles in its output file)"
+     },
+     {
+      "rule_id": "V10_claimed_groups_consistent",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "the model's claims describe candidate 1, not this one",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V11_distinct_connectivity",
+      "status": "pass",
+      "severity": "info",
+      "message": "distinct connectivity",
+      "evidence": {},
+      "source": null
+     }
+    ],
+    "verifier_score": 0.6,
+    "final_confidence": 0.522,
+    "claims_checked": false,
+    "status": "accepted"
+   },
+   {
+    "candidate": {
+     "rank": 3,
+     "smiles": "CC(C(=O)O)c1ccccc1Cl",
+     "name": "2-(2-chlorophenyl)propanoic acid",
+     "rationale": "Ortho isomer would show six aromatic carbons and a more deshielded methine (~4.2 ppm); data (3, 6-9) fit para better.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 1,
+       "environment": "COOH"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 4,
+       "environment": "ArH"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 1,
+       "environment": "benzylic CH"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 3,
+       "environment": "CH3"
+      }
+     ],
+     "confidence": 0.04
+    },
+    "canonical_smiles": "CC(C(=O)O)c1ccccc1Cl",
+    "inchikey": "DNBIDYXUQOSGDT-UHFFFAOYSA-N",
+    "formula": "C9H9ClO2",
+    "exact_mass": 184.0291,
+    "degree_of_unsaturation": 5,
+    "rules": [
+     {
+      "rule_id": "V01_smiles_valid",
+      "status": "pass",
+      "severity": "hard",
+      "message": "parsed and sanitized; neutral",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V02_formula_match",
+      "status": "pass",
+      "severity": "hard",
+      "message": "C9H9ClO2 == C9H9ClO2",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V03_dou_consistency",
+      "status": "pass",
+      "severity": "hard",
+      "message": "structure DoU 5 == formula DoU 5",
+      "evidence": {
+       "structural": 5,
+       "expected": 5.0,
+       "basis": "formula"
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V04_exact_mass",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "no observed exact mass supplied",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V05_proton_accounting",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "not every analyte 1H peak carries an integral",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V06_c13_environment_count",
+      "status": "pass",
+      "severity": "soft",
+      "message": "7 observed 13C signals vs 9 distinct carbons (allowed 7..10)",
+      "evidence": {
+       "observed": 7,
+       "unique_carbons": 9,
+       "too_many": false,
+       "blocking": false
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V07_h_environment_count",
+      "status": "pass",
+      "severity": "soft",
+      "message": "4 non-exchangeable 1H signals vs 6 distinct H environments (allowed up to +2)",
+      "evidence": {
+       "observed": 4,
+       "environments": 6,
+       "diastereotopic_allowance": 0
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V08_structure_demands_peaks",
+      "status": "pass",
+      "severity": "soft",
+      "message": "required evidence present for 4 matched group(s)",
+      "evidence": {
+       "carboxylic_acid": {
+        "1H": {
+         "peak_ids": [
+          1
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          5
+         ]
+        }
+       },
+       "aromatic_ring": {
+        "1H": {
+         "peak_ids": [
+          2
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          6,
+          7,
+          8,
+          9
+         ]
+        }
+       },
+       "aryl_halide": {
+        "1H": {
+         "peak_ids": [
+          2
+         ]
+        }
+       },
+       "methyl": {
+        "1H": {
+         "peak_ids": [
+          3
+         ]
+        }
+       }
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Process NMR Associates, Table 2 - 13C NMR; Organic Chemistry (OpenStax) \u00a713.11"
+     },
+     {
+      "rule_id": "V09_peaks_explained_by_structure",
+      "status": "fail",
+      "severity": "soft",
+      "message": "1H peaks not explained by the structure: [4]",
+      "evidence": {
+       "unexplained_peak_ids": [
+        4
+       ],
+       "tainted_evidence_peak_ids": [],
+       "catch_all_peak_ids": []
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Skoog et al., Principles of Instrumental Analysis, 7th ed., ch. 19 (Fig. 19-17 converted tau\u2192delta; Fig. 19-29 visual); NMRShiftDB2 experimental spectra; distributions computed 2026-10-09 by bench/nmrshiftdb2_shift_distributions.py (n and percentiles in its output file)"
+     },
+     {
+      "rule_id": "V10_claimed_groups_consistent",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "the model's claims describe candidate 1, not this one",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V11_distinct_connectivity",
+      "status": "pass",
+      "severity": "info",
+      "message": "distinct connectivity",
+      "evidence": {},
+      "source": null
+     }
+    ],
+    "verifier_score": 0.6,
+    "final_confidence": 0.516,
+    "claims_checked": false,
+    "status": "accepted"
+   }
+  ],
+  "memory_cases": []
+ },
+ "cost_usd": 0.043207,
+ "llm_calls": 1,
+ "timing_ms": {
+  "prompt": 0,
+  "llm": 16332,
+  "verify": 26,
+  "total": 16366
+ },
+ "warnings": []
+}

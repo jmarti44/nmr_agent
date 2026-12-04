@@ -1,0 +1,723 @@
+{
+ "id": "20208411",
+ "stratum": ">20",
+ "position": 166,
+ "truth": "CCCCOC(OCCCC)(OCCCC)OCCCC",
+ "truth_inchikey": "GFBZPRXNUFHLKG-UHFFFAOYSA-N",
+ "solvent": null,
+ "formula": "C17H36O4",
+ "h_integrals_given": false,
+ "request_sha256": "f3c6ee0ca0db6e1e1b3f4d129f2a49fdcacdf52c3cb34912adcf7586a01130be",
+ "collected_on": "2026-11-16",
+ "outcome_config": {
+  "model_id": "claude-opus-5-5",
+  "prompt_version": "2026.11.1+shifts.2026.11.1",
+  "settings_hash": "2bb0d0ca67ec316062df7dc89a03d65e1b83ea75a0f86352c0a7a64abae0178d"
+ },
+ "status": "solved",
+ "candidates": [
+  {
+   "smiles": "CCCCOC(OCCCC)(OCCCC)OCCCC",
+   "model_rank": 1,
+   "status": "accepted",
+   "score": 1.0,
+   "confidence": 0.985
+  },
+  {
+   "smiles": "CC(C)COC(OCC(C)C)(OCC(C)C)OCC(C)C",
+   "model_rank": 2,
+   "status": "accepted",
+   "score": 1.0,
+   "confidence": 0.856
+  }
+ ],
+ "trace": {
+  "table": {
+   "peaks": [
+    {
+     "id": 1,
+     "nucleus": "1H",
+     "shift_ppm": 3.5,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 2,
+     "nucleus": "1H",
+     "shift_ppm": 1.57,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 3,
+     "nucleus": "1H",
+     "shift_ppm": 1.4,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 4,
+     "nucleus": "1H",
+     "shift_ppm": 0.92,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 5,
+     "nucleus": "13C",
+     "shift_ppm": 119.7,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 6,
+     "nucleus": "13C",
+     "shift_ppm": 62.5,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 7,
+     "nucleus": "13C",
+     "shift_ppm": 31.5,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 8,
+     "nucleus": "13C",
+     "shift_ppm": 19.5,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 9,
+     "nucleus": "13C",
+     "shift_ppm": 13.9,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    }
+   ],
+   "nucleus_frequencies_mhz": {},
+   "solvent": null,
+   "referencing": "as_supplied",
+   "noise_sigma": {},
+   "integral_normalization": "none",
+   "processing_log": [
+    "integrals not normalised: not every analyte 1H peak has one"
+   ]
+  },
+  "context": {
+   "molecular_formula": "C17H36O4",
+   "observed_exact_mass": null,
+   "solvent": null,
+   "spectrometer_mhz": null,
+   "starting_material_smiles": null,
+   "d2o_exchange_performed": false,
+   "notes": null
+  },
+  "first": {
+   "formula_inferred": "C17H36O4",
+   "degree_of_unsaturation": 0,
+   "functional_groups": [
+    {
+     "group": "ether",
+     "present": true,
+     "confidence": 0.9,
+     "evidence": {
+      "peak_ids": [
+       1,
+       5,
+       6
+      ],
+      "note": "OCH2 at 3.50 ppm and 62.5 ppm, with the C(O)4 orthocarbonate carbon at 119.7 ppm."
+     }
+    },
+    {
+     "group": "methyl",
+     "present": true,
+     "confidence": 0.9,
+     "evidence": {
+      "peak_ids": [
+       4,
+       9
+      ],
+      "note": "Terminal CH3 of the butyl chains at 0.92 ppm and 13.9 ppm."
+     }
+    },
+    {
+     "group": "alcohol",
+     "present": false,
+     "confidence": 0.8,
+     "evidence": {
+      "peak_ids": [
+       1,
+       2,
+       3,
+       4
+      ],
+      "note": "The integrals can account for all 36 H without any OH, and DoU 0 with four O fits an orthocarbonate."
+     }
+    },
+    {
+     "group": "carboxylic_acid",
+     "present": false,
+     "confidence": 0.9,
+     "evidence": {
+      "peak_ids": [
+       5
+      ],
+      "note": "DoU 0 rules out C=O; the 119.7 ppm signal is an sp3 C bonded to four O atoms."
+     }
+    }
+   ],
+   "candidates": [
+    {
+     "rank": 1,
+     "smiles": "CCCCOC(OCCCC)(OCCCC)OCCCC",
+     "name": "tetrabutyl orthocarbonate",
+     "rationale": "DoU 0 with O4 and a quaternary carbon at 119.7 (5) is diagnostic for an orthocarbonate C(OR)4. Four equivalent n-butoxy groups give exactly four 1H signals (1-4) and four alkyl 13C signals (6-9) at shifts typical of n-butyl: 62.5, 31.5, 19.5, 13.9. The formula C(OC4H9)4 equals C17H36O4.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 8,
+       "environment": "OCH2 (x4)"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 8,
+       "environment": "OCH2CH2 (x4)"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 8,
+       "environment": "CH2CH3 (x4)"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 12,
+       "environment": "CH3 (x4)"
+      },
+      {
+       "peak_id": 5,
+       "proton_count": 0,
+       "environment": "C(O)4 orthocarbonate"
+      },
+      {
+       "peak_id": 6,
+       "proton_count": 0,
+       "environment": "OCH2"
+      },
+      {
+       "peak_id": 7,
+       "proton_count": 0,
+       "environment": "OCH2CH2"
+      },
+      {
+       "peak_id": 8,
+       "proton_count": 0,
+       "environment": "CH2CH3"
+      },
+      {
+       "peak_id": 9,
+       "proton_count": 0,
+       "environment": "CH3"
+      }
+     ],
+     "confidence": 0.9
+    },
+    {
+     "rank": 2,
+     "smiles": "CC(C)COC(OCC(C)C)(OCC(C)C)OCC(C)C",
+     "name": "tetraisobutyl orthocarbonate",
+     "rationale": "Same orthocarbonate core (5, 119.7) and same formula. It fits poorly: isobutyl would give OCH2 near 70 ppm, a CH near 28 ppm and only 3 alkyl carbons, and its 1H pattern (doublet CH3 at 6H per chain) does not match peaks 2 and 3.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 8,
+       "environment": "OCH2"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 4,
+       "environment": "CH"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 24,
+       "environment": "CH3"
+      },
+      {
+       "peak_id": 5,
+       "proton_count": 0,
+       "environment": "C(O)4"
+      },
+      {
+       "peak_id": 6,
+       "proton_count": 0,
+       "environment": "OCH2"
+      },
+      {
+       "peak_id": 7,
+       "proton_count": 0,
+       "environment": "CH"
+      },
+      {
+       "peak_id": 8,
+       "proton_count": 0,
+       "environment": "CH3"
+      }
+     ],
+     "confidence": 0.04
+    }
+   ],
+   "unexplained_peak_ids": [],
+   "reasoning_summary": "C17H36O4 has DoU 0, so there is no C=O and no ring. The 13C signal at 119.7 (5) is therefore an sp3 carbon bearing four oxygens, i.e. an orthocarbonate C(OR)4. The remaining 16 C and 36 H divide into four C4H9 groups. The four 13C signals at 62.5, 31.5, 19.5 and 13.9 (6-9) are textbook n-butoxy carbons. The four 1H signals fit the same chains: OCH2 at 3.50, CH2 at 1.57, CH2 at 1.40 and CH3 at 0.92, integrating 8/8/8/12 = 36 H. The structure is tetrabutyl orthocarbonate."
+  },
+  "repaired": null,
+  "verified_untrimmed": [
+   {
+    "candidate": {
+     "rank": 1,
+     "smiles": "CCCCOC(OCCCC)(OCCCC)OCCCC",
+     "name": "tetrabutyl orthocarbonate",
+     "rationale": "DoU 0 with O4 and a quaternary carbon at 119.7 (5) is diagnostic for an orthocarbonate C(OR)4. Four equivalent n-butoxy groups give exactly four 1H signals (1-4) and four alkyl 13C signals (6-9) at shifts typical of n-butyl: 62.5, 31.5, 19.5, 13.9. The formula C(OC4H9)4 equals C17H36O4.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 8,
+       "environment": "OCH2 (x4)"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 8,
+       "environment": "OCH2CH2 (x4)"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 8,
+       "environment": "CH2CH3 (x4)"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 12,
+       "environment": "CH3 (x4)"
+      },
+      {
+       "peak_id": 5,
+       "proton_count": 0,
+       "environment": "C(O)4 orthocarbonate"
+      },
+      {
+       "peak_id": 6,
+       "proton_count": 0,
+       "environment": "OCH2"
+      },
+      {
+       "peak_id": 7,
+       "proton_count": 0,
+       "environment": "OCH2CH2"
+      },
+      {
+       "peak_id": 8,
+       "proton_count": 0,
+       "environment": "CH2CH3"
+      },
+      {
+       "peak_id": 9,
+       "proton_count": 0,
+       "environment": "CH3"
+      }
+     ],
+     "confidence": 0.9
+    },
+    "canonical_smiles": "CCCCOC(OCCCC)(OCCCC)OCCCC",
+    "inchikey": "GFBZPRXNUFHLKG-UHFFFAOYSA-N",
+    "formula": "C17H36O4",
+    "exact_mass": 304.2614,
+    "degree_of_unsaturation": 0,
+    "rules": [
+     {
+      "rule_id": "V01_smiles_valid",
+      "status": "pass",
+      "severity": "hard",
+      "message": "parsed and sanitized; neutral",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V02_formula_match",
+      "status": "pass",
+      "severity": "hard",
+      "message": "C17H36O4 == C17H36O4",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V03_dou_consistency",
+      "status": "pass",
+      "severity": "hard",
+      "message": "structure DoU 0 == formula DoU 0",
+      "evidence": {
+       "structural": 0,
+       "expected": 0.0,
+       "basis": "formula"
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V04_exact_mass",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "no observed exact mass supplied",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V05_proton_accounting",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "not every analyte 1H peak carries an integral",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V06_c13_environment_count",
+      "status": "pass",
+      "severity": "soft",
+      "message": "5 observed 13C signals vs 5 distinct carbons (allowed 3..6)",
+      "evidence": {
+       "observed": 5,
+       "unique_carbons": 5,
+       "too_many": false,
+       "blocking": false
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V07_h_environment_count",
+      "status": "pass",
+      "severity": "soft",
+      "message": "4 non-exchangeable 1H signals vs 4 distinct H environments (allowed up to +2)",
+      "evidence": {
+       "observed": 4,
+       "environments": 4,
+       "diastereotopic_allowance": 0
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V08_structure_demands_peaks",
+      "status": "pass",
+      "severity": "soft",
+      "message": "required evidence present for 2 matched group(s)",
+      "evidence": {
+       "ether": {
+        "1H": {
+         "peak_ids": [
+          1
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          6
+         ]
+        }
+       },
+       "methyl": {
+        "1H": {
+         "peak_ids": [
+          1,
+          2,
+          4
+         ]
+        }
+       }
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Process NMR Associates, Table 2 - 13C NMR; Organic Chemistry (OpenStax) \u00a713.11"
+     },
+     {
+      "rule_id": "V09_peaks_explained_by_structure",
+      "status": "pass",
+      "severity": "soft",
+      "message": "every analyte 1H peak falls in a range for an environment present",
+      "evidence": {
+       "unexplained_peak_ids": [],
+       "tainted_evidence_peak_ids": [],
+       "catch_all_peak_ids": []
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Skoog et al., Principles of Instrumental Analysis, 7th ed., ch. 19 (Fig. 19-17 converted tau\u2192delta; Fig. 19-29 visual); NMRShiftDB2 experimental spectra; distributions computed 2026-10-09 by bench/nmrshiftdb2_shift_distributions.py (n and percentiles in its output file)"
+     },
+     {
+      "rule_id": "V10_claimed_groups_consistent",
+      "status": "pass",
+      "severity": "soft",
+      "message": "4 claim(s) consistent with the structure and cited peaks",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V11_distinct_connectivity",
+      "status": "pass",
+      "severity": "info",
+      "message": "distinct connectivity",
+      "evidence": {},
+      "source": null
+     }
+    ],
+    "verifier_score": 1.0,
+    "final_confidence": 0.985,
+    "claims_checked": true,
+    "status": "accepted"
+   },
+   {
+    "candidate": {
+     "rank": 2,
+     "smiles": "CC(C)COC(OCC(C)C)(OCC(C)C)OCC(C)C",
+     "name": "tetraisobutyl orthocarbonate",
+     "rationale": "Same orthocarbonate core (5, 119.7) and same formula. It fits poorly: isobutyl would give OCH2 near 70 ppm, a CH near 28 ppm and only 3 alkyl carbons, and its 1H pattern (doublet CH3 at 6H per chain) does not match peaks 2 and 3.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 8,
+       "environment": "OCH2"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 4,
+       "environment": "CH"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 24,
+       "environment": "CH3"
+      },
+      {
+       "peak_id": 5,
+       "proton_count": 0,
+       "environment": "C(O)4"
+      },
+      {
+       "peak_id": 6,
+       "proton_count": 0,
+       "environment": "OCH2"
+      },
+      {
+       "peak_id": 7,
+       "proton_count": 0,
+       "environment": "CH"
+      },
+      {
+       "peak_id": 8,
+       "proton_count": 0,
+       "environment": "CH3"
+      }
+     ],
+     "confidence": 0.04
+    },
+    "canonical_smiles": "CC(C)COC(OCC(C)C)(OCC(C)C)OCC(C)C",
+    "inchikey": "XSDSNLSNPCRISH-UHFFFAOYSA-N",
+    "formula": "C17H36O4",
+    "exact_mass": 304.2614,
+    "degree_of_unsaturation": 0,
+    "rules": [
+     {
+      "rule_id": "V01_smiles_valid",
+      "status": "pass",
+      "severity": "hard",
+      "message": "parsed and sanitized; neutral",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V02_formula_match",
+      "status": "pass",
+      "severity": "hard",
+      "message": "C17H36O4 == C17H36O4",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V03_dou_consistency",
+      "status": "pass",
+      "severity": "hard",
+      "message": "structure DoU 0 == formula DoU 0",
+      "evidence": {
+       "structural": 0,
+       "expected": 0.0,
+       "basis": "formula"
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V04_exact_mass",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "no observed exact mass supplied",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V05_proton_accounting",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "not every analyte 1H peak carries an integral",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V06_c13_environment_count",
+      "status": "pass",
+      "severity": "soft",
+      "message": "5 observed 13C signals vs 4 distinct carbons (allowed 2..5)",
+      "evidence": {
+       "observed": 5,
+       "unique_carbons": 4,
+       "too_many": false,
+       "blocking": false
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V07_h_environment_count",
+      "status": "pass",
+      "severity": "soft",
+      "message": "4 non-exchangeable 1H signals vs 3 distinct H environments (allowed up to +2)",
+      "evidence": {
+       "observed": 4,
+       "environments": 3,
+       "diastereotopic_allowance": 0
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V08_structure_demands_peaks",
+      "status": "pass",
+      "severity": "soft",
+      "message": "required evidence present for 2 matched group(s)",
+      "evidence": {
+       "ether": {
+        "1H": {
+         "peak_ids": [
+          1
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          6
+         ]
+        }
+       },
+       "methyl": {
+        "1H": {
+         "peak_ids": [
+          1,
+          2,
+          4
+         ]
+        }
+       }
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Process NMR Associates, Table 2 - 13C NMR; Organic Chemistry (OpenStax) \u00a713.11"
+     },
+     {
+      "rule_id": "V09_peaks_explained_by_structure",
+      "status": "pass",
+      "severity": "soft",
+      "message": "every analyte 1H peak falls in a range for an environment present",
+      "evidence": {
+       "unexplained_peak_ids": [],
+       "tainted_evidence_peak_ids": [],
+       "catch_all_peak_ids": []
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Skoog et al., Principles of Instrumental Analysis, 7th ed., ch. 19 (Fig. 19-17 converted tau\u2192delta; Fig. 19-29 visual); NMRShiftDB2 experimental spectra; distributions computed 2026-10-09 by bench/nmrshiftdb2_shift_distributions.py (n and percentiles in its output file)"
+     },
+     {
+      "rule_id": "V10_claimed_groups_consistent",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "the model's claims describe candidate 1, not this one",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V11_distinct_connectivity",
+      "status": "pass",
+      "severity": "info",
+      "message": "distinct connectivity",
+      "evidence": {},
+      "source": null
+     }
+    ],
+    "verifier_score": 1.0,
+    "final_confidence": 0.856,
+    "claims_checked": false,
+    "status": "accepted"
+   }
+  ],
+  "memory_cases": []
+ },
+ "cost_usd": 0.042663,
+ "llm_calls": 1,
+ "timing_ms": {
+  "prompt": 0,
+  "llm": 18457,
+  "verify": 22,
+  "total": 18486
+ },
+ "warnings": []
+}

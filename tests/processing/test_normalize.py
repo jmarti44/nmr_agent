@@ -447,3 +447,51 @@ def test_without_a_formula_the_tms_tag_is_kept_but_says_it_is_an_assumption():
 def test_tag_reference_false_keeps_a_zero_ppm_line_as_analyte():
     t = normalize_peaklist(TBS, ctx(solvent=Solvent.CDCL3), tag_reference=False)
     assert not [x for x in t.peaks if x.role == PeakRole.REFERENCE]
+
+
+# ---- the one rule for "could this tagged peak be analyte?", shared with verifier rule V05 ------------------
+
+
+def test_restorable_tagged_peaks_applies_the_integral_role_and_solvent_rules():
+    from src.verify.solvent_tables import restorable_tagged_peaks
+
+    peaks = [
+        p(1, H, 7.27, integral=2, role=PeakRole.SOLVENT),
+        p(2, H, 1.56, integral=2, role=PeakRole.WATER),
+        p(3, H, 0.0, integral=1, role=PeakRole.REFERENCE),
+        p(4, H, 7.27, integral=0.4, role=PeakRole.SOLVENT),  # residual-sized
+        p(5, H, 5.0, integral=None, role=PeakRole.SOLVENT),  # no integral
+        p(6, C, 77.0, role=PeakRole.SOLVENT),  # not 1H
+        p(7, H, 3.0, integral=3, role=PeakRole.IMPURITY_SUSPECT),
+        p(8, H, 2.0, integral=3, role=PeakRole.ANALYTE),
+    ]
+    assert restorable_tagged_peaks(peaks, Solvent.CDCL3) == [0, 1, 2]
+    assert restorable_tagged_peaks(peaks, None) == [0, 1, 2]
+    for exchanging in (Solvent.D2O, Solvent.CD3OD):
+        assert restorable_tagged_peaks(peaks, exchanging) == [0, 2]
+
+
+def test_restorable_tagged_peaks_stops_at_four():
+    from src.verify.solvent_tables import restorable_tagged_peaks
+
+    peaks = [p(i, H, 7.0 + i / 100, integral=1, role=PeakRole.SOLVENT) for i in range(1, 8)]
+    assert restorable_tagged_peaks(peaks, Solvent.CDCL3) == [0, 1, 2, 3]
+
+
+def test_a_tagged_peak_the_normalizer_leaves_tagged_is_named_by_v05_for_the_true_structure():
+    """31 H of analyte integrals fit the normalizer's wide window for C20H34O, so the 3 H peak at the solvent
+    position stays tagged; V05 (window [32, 35] for one OH) must not reject the true structure over it."""
+    from src.schemas import Candidate, RuleStatus
+    from src.verify.verifier import verify_candidate
+
+    smiles = "CC(C)[C@@H]1CC[C@@]2(O)[C@@H]3[C@@H]4[C@@H](CC[C@@H]4C)[C@]3(C)CC[C@@]12C"
+    counts = [10, 10, 6, 5]
+    peaks = [p(i, H, 2.5 - 0.3 * i, integral=n) for i, n in enumerate(counts, 1)] + [
+        p(5, H, 7.27, integral=3)
+    ]
+    context = ctx(solvent="CDCl3", molecular_formula="C20H34O")
+    t = normalize_peaklist(peaks, context)
+    assert integrals(t) == counts and {x.shift_ppm: x.role for x in t.peaks}[7.27] == PeakRole.SOLVENT
+    cand = Candidate(rank=1, smiles=smiles, rationale="t", assignments=[], confidence=0.5)
+    v05 = next(r for r in verify_candidate(t, cand, context).rules if r.rule_id.startswith("V05"))
+    assert v05.status == RuleStatus.WARN and "7.27 ppm tagged solvent" in v05.message

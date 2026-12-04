@@ -1,0 +1,1836 @@
+{
+ "id": "20209144",
+ "stratum": ">20",
+ "position": 236,
+ "truth": "CC(C)Oc1cccc(NC(=O)c2ccccc2C(F)(F)F)c1",
+ "truth_inchikey": "PTCGDEVVHUXTMP-UHFFFAOYSA-N",
+ "solvent": null,
+ "formula": "C17H16F3NO2",
+ "h_integrals_given": false,
+ "request_sha256": "9f2280f12e5b0fa1135fd52b020b3082d90a3104abb3ad61473fd76a199ad4cd",
+ "collected_on": "2026-11-16",
+ "outcome_config": {
+  "model_id": "claude-opus-5-5",
+  "prompt_version": "2026.11.1+shifts.2026.11.1",
+  "settings_hash": "2bb0d0ca67ec316062df7dc89a03d65e1b83ea75a0f86352c0a7a64abae0178d"
+ },
+ "status": "solved",
+ "candidates": [
+  {
+   "smiles": "CC(C)Oc1cccc(NC(=O)c2ccccc2C(F)(F)F)c1",
+   "model_rank": 1,
+   "status": "flagged",
+   "score": 0.6,
+   "confidence": 0.6375
+  },
+  {
+   "smiles": "CC(C)Oc1cccc(NC(=O)c2cccc(C(F)(F)F)c2)c1",
+   "model_rank": 2,
+   "status": "flagged",
+   "score": 0.6,
+   "confidence": 0.522
+  },
+  {
+   "smiles": "CC(C)Oc1ccccc1NC(=O)c1ccccc1C(F)(F)F",
+   "model_rank": 6,
+   "status": "flagged",
+   "score": 0.6,
+   "confidence": 0.516
+  }
+ ],
+ "trace": {
+  "table": {
+   "peaks": [
+    {
+     "id": 1,
+     "nucleus": "1H",
+     "shift_ppm": 7.72,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 2,
+     "nucleus": "1H",
+     "shift_ppm": 7.59,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 3,
+     "nucleus": "1H",
+     "shift_ppm": 7.56,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 4,
+     "nucleus": "1H",
+     "shift_ppm": 7.31,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 5,
+     "nucleus": "1H",
+     "shift_ppm": 7.22,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 6,
+     "nucleus": "1H",
+     "shift_ppm": 7.02,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 7,
+     "nucleus": "1H",
+     "shift_ppm": 6.7,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 8,
+     "nucleus": "1H",
+     "shift_ppm": 4.56,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 9,
+     "nucleus": "1H",
+     "shift_ppm": 1.33,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 10,
+     "nucleus": "13C",
+     "shift_ppm": 165.4,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 11,
+     "nucleus": "13C",
+     "shift_ppm": 158.4,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 12,
+     "nucleus": "13C",
+     "shift_ppm": 138.5,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 13,
+     "nucleus": "13C",
+     "shift_ppm": 135.6,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 14,
+     "nucleus": "13C",
+     "shift_ppm": 132.0,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 15,
+     "nucleus": "13C",
+     "shift_ppm": 130.0,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 16,
+     "nucleus": "13C",
+     "shift_ppm": 129.6,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 17,
+     "nucleus": "13C",
+     "shift_ppm": 128.4,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 18,
+     "nucleus": "13C",
+     "shift_ppm": 127.1,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 19,
+     "nucleus": "13C",
+     "shift_ppm": 126.3,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 20,
+     "nucleus": "13C",
+     "shift_ppm": 123.4,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 21,
+     "nucleus": "13C",
+     "shift_ppm": 112.4,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 22,
+     "nucleus": "13C",
+     "shift_ppm": 112.0,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 23,
+     "nucleus": "13C",
+     "shift_ppm": 107.8,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 24,
+     "nucleus": "13C",
+     "shift_ppm": 70.0,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 25,
+     "nucleus": "13C",
+     "shift_ppm": 22.0,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    }
+   ],
+   "nucleus_frequencies_mhz": {},
+   "solvent": null,
+   "referencing": "as_supplied",
+   "noise_sigma": {},
+   "integral_normalization": "none",
+   "processing_log": [
+    "integrals not normalised: not every analyte 1H peak has one"
+   ]
+  },
+  "context": {
+   "molecular_formula": "C17H16F3NO2",
+   "observed_exact_mass": null,
+   "solvent": null,
+   "spectrometer_mhz": null,
+   "starting_material_smiles": null,
+   "d2o_exchange_performed": false,
+   "notes": null
+  },
+  "first": {
+   "formula_inferred": "C17H16F3NO2",
+   "degree_of_unsaturation": 9,
+   "functional_groups": [
+    {
+     "group": "amide",
+     "present": true,
+     "confidence": 0.9,
+     "evidence": {
+      "peak_ids": [
+       10
+      ],
+      "note": "165.4 ppm is a secondary benzanilide C=O."
+     }
+    },
+    {
+     "group": "ether",
+     "present": true,
+     "confidence": 0.9,
+     "evidence": {
+      "peak_ids": [
+       8,
+       24,
+       11
+      ],
+      "note": "OCH at 4.56/70.0 ppm and aryl C-O at 158.4 ppm indicate an aryl isopropyl ether."
+     }
+    },
+    {
+     "group": "methyl",
+     "present": true,
+     "confidence": 0.9,
+     "evidence": {
+      "peak_ids": [
+       9,
+       25
+      ],
+      "note": "Isopropyl CH3 groups appear at 1.33/22.0 ppm."
+     }
+    },
+    {
+     "group": "aromatic_ring",
+     "present": true,
+     "confidence": 0.95,
+     "evidence": {
+      "peak_ids": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       12,
+       13,
+       14,
+       15,
+       16,
+       17,
+       18,
+       19,
+       21,
+       22,
+       23
+      ],
+      "note": "Eight ArH and twelve sp2 carbons indicate two disubstituted benzenes."
+     }
+    },
+    {
+     "group": "alkyl_halide",
+     "present": true,
+     "confidence": 0.8,
+     "evidence": {
+      "peak_ids": [
+       20,
+       18
+      ],
+      "note": "CF3 carbon near 123.4 ppm and the ipso C-CF3 at 127.1 ppm."
+     }
+    }
+   ],
+   "candidates": [
+    {
+     "rank": 1,
+     "smiles": "CC(C)Oc1cccc(NC(=O)c2ccccc2C(F)(F)F)c1",
+     "name": "flutolanil (N-(3-isopropoxyphenyl)-2-(trifluoromethyl)benzamide)",
+     "rationale": "Isopropoxy group: 8 (OCH), 9 (6H), 24, 25. Amide C=O: 10. Aryl C-O: 11; anilide C-N: 12. Shielded CH carbons 21, 22 and 23, with 1H at 6.70 and 7.02, fit a meta-alkoxy anilide. The ortho-CF3 benzoyl ring accounts for 1 (H3), 2, 3, 13, 14, 16, 17, 18, 19 and 20 (CF3). There are 16 unique carbons, matching the 16 observed. DoU is 9.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 1,
+       "environment": "ArH ortho to CF3"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 2,
+       "environment": "benzoyl ring H4/H5"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 1,
+       "environment": "benzoyl H6 ortho to C=O"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 1,
+       "environment": "anilide H2 (between N and O)"
+      },
+      {
+       "peak_id": 5,
+       "proton_count": 1,
+       "environment": "anilide H5 (meta to both)"
+      },
+      {
+       "peak_id": 6,
+       "proton_count": 1,
+       "environment": "anilide H6 ortho to NH"
+      },
+      {
+       "peak_id": 7,
+       "proton_count": 1,
+       "environment": "anilide H4 ortho to OiPr"
+      },
+      {
+       "peak_id": 8,
+       "proton_count": 1,
+       "environment": "OCH(CH3)2"
+      },
+      {
+       "peak_id": 9,
+       "proton_count": 6,
+       "environment": "OCH(CH3)2"
+      }
+     ],
+     "confidence": 0.85
+    },
+    {
+     "rank": 2,
+     "smiles": "CC(C)Oc1cccc(NC(=O)c2cccc(C(F)(F)F)c2)c1",
+     "name": "N-(3-isopropoxyphenyl)-3-(trifluoromethyl)benzamide",
+     "rationale": "This isomer has the same isopropoxy anilide fragment (8, 9, 11, 21-25) with the CF3 group meta on the benzoyl ring. It fits the formula and carbon count, but a meta-CF3 benzamide C=O would typically appear around 164.5 ppm, with a different aromatic pattern from 1-3.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 2,
+       "environment": "benzoyl H2/H6"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 1,
+       "environment": "benzoyl H4"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 1,
+       "environment": "benzoyl H5"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 1,
+       "environment": "anilide H2"
+      },
+      {
+       "peak_id": 5,
+       "proton_count": 1,
+       "environment": "anilide H5"
+      },
+      {
+       "peak_id": 6,
+       "proton_count": 1,
+       "environment": "anilide H6"
+      },
+      {
+       "peak_id": 7,
+       "proton_count": 1,
+       "environment": "anilide H4"
+      },
+      {
+       "peak_id": 8,
+       "proton_count": 1,
+       "environment": "OCH"
+      },
+      {
+       "peak_id": 9,
+       "proton_count": 6,
+       "environment": "CH3 x2"
+      }
+     ],
+     "confidence": 0.08
+    },
+    {
+     "rank": 3,
+     "smiles": "CC(C)Oc1ccc(NC(=O)c2ccccc2C(F)(F)F)cc1",
+     "name": "N-(4-isopropoxyphenyl)-2-(trifluoromethyl)benzamide",
+     "rationale": "This para isomer fits the formula. However, its symmetric anilide ring would give fewer carbon signals (14) and only two anilide 1H signals, which conflicts with the three shielded CH carbons 21, 22 and 23.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 1,
+       "environment": "ArH ortho to CF3"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 2,
+       "environment": "benzoyl H4/H5"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 1,
+       "environment": "benzoyl H6"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 2,
+       "environment": "anilide H ortho to N"
+      },
+      {
+       "peak_id": 7,
+       "proton_count": 2,
+       "environment": "anilide H ortho to O"
+      },
+      {
+       "peak_id": 8,
+       "proton_count": 1,
+       "environment": "OCH"
+      },
+      {
+       "peak_id": 9,
+       "proton_count": 6,
+       "environment": "CH3 x2"
+      }
+     ],
+     "confidence": 0.03
+    }
+   ],
+   "unexplained_peak_ids": [],
+   "reasoning_summary": "The DoU of 9 accounts for two benzene rings plus one C=O. Isopropyl ether: 4.56 (8) and 1.33 (9), with carbons at 70.0 (24) and 22.0 (25). The amide C=O is at 165.4 (10) and the aryl C-O at 158.4 (11). CF3 accounts for the three F atoms: carbon near 123.4 (20) and C-CF3 at 127.1 (18). The seven aromatic 1H signals cover 8 ArH, and the NH is likely overlapped or unlisted. Three shielded CH carbons (112.4, 112.0, 107.8) indicate a 1,3-disubstituted alkoxy anilide. The 16 observed carbon signals match the 16 unique carbons of flutolanil exactly, and the data fit the known fungicide flutolanil."
+  },
+  "repaired": {
+   "formula_inferred": "C17H16F3NO2",
+   "degree_of_unsaturation": 9,
+   "functional_groups": [
+    {
+     "group": "amide",
+     "present": true,
+     "confidence": 0.9,
+     "evidence": {
+      "peak_ids": [
+       10
+      ],
+      "note": "165.4 ppm is a secondary benzanilide C=O."
+     }
+    },
+    {
+     "group": "ether",
+     "present": true,
+     "confidence": 0.85,
+     "evidence": {
+      "peak_ids": [
+       8,
+       24,
+       11
+      ],
+      "note": "Aryl OCH at 4.56 ppm (just above the 4.5 range edge), with carbons at 70.0 and 158.4."
+     }
+    },
+    {
+     "group": "methyl",
+     "present": true,
+     "confidence": 0.9,
+     "evidence": {
+      "peak_ids": [
+       9,
+       25
+      ],
+      "note": "Isopropyl CH3 groups at 1.33/22.0 ppm."
+     }
+    },
+    {
+     "group": "aromatic_ring",
+     "present": true,
+     "confidence": 0.95,
+     "evidence": {
+      "peak_ids": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7
+      ],
+      "note": "Seven aromatic 1H signals indicate two disubstituted benzenes."
+     }
+    },
+    {
+     "group": "alkyl_halide",
+     "present": true,
+     "confidence": 0.8,
+     "evidence": {
+      "peak_ids": [
+       20,
+       18
+      ],
+      "note": "CF3 carbon near 123.4 ppm and ipso C-CF3 at 127.1 ppm."
+     }
+    }
+   ],
+   "candidates": [
+    {
+     "rank": 1,
+     "smiles": "CC(C)Oc1cccc(NC(=O)c2ccccc2C(F)(F)F)c1",
+     "name": "flutolanil",
+     "rationale": "Isopropoxy group: 8, 9, 24, 25. Amide C=O: 10. Aryl C-O: 11; anilide C-N: 12. Shielded CH carbons 21, 22 and 23 fit a meta-alkoxy anilide. The ortho-CF3 benzoyl ring accounts for 13-20. There are 16 unique carbons, matching the 16 observed. The aryl isopropyl OCH at 4.56 ppm is typical, about 0.06 ppm above the checker's 4.5 range limit.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 1,
+       "environment": "ArH ortho to CF3"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 2,
+       "environment": "benzoyl H4/H5"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 1,
+       "environment": "benzoyl H6"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 1,
+       "environment": "anilide H2"
+      },
+      {
+       "peak_id": 5,
+       "proton_count": 1,
+       "environment": "anilide H5"
+      },
+      {
+       "peak_id": 6,
+       "proton_count": 1,
+       "environment": "anilide H6"
+      },
+      {
+       "peak_id": 7,
+       "proton_count": 1,
+       "environment": "anilide H4"
+      },
+      {
+       "peak_id": 8,
+       "proton_count": 1,
+       "environment": "OCH(CH3)2"
+      },
+      {
+       "peak_id": 9,
+       "proton_count": 6,
+       "environment": "OCH(CH3)2"
+      }
+     ],
+     "confidence": 0.85
+    },
+    {
+     "rank": 2,
+     "smiles": "CC(C)Oc1cccc(NC(=O)c2cccc(C(F)(F)F)c2)c1",
+     "name": "N-(3-isopropoxyphenyl)-3-(trifluoromethyl)benzamide",
+     "rationale": "This meta-CF3 isomer keeps the same isopropoxy anilide fragment (8, 9, 11, 21-25) and also has 16 unique carbons, but the benzoyl-ring pattern in 1-3 fits it less well.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 2,
+       "environment": "benzoyl H2/H6"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 1,
+       "environment": "benzoyl H4"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 1,
+       "environment": "benzoyl H5"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 1,
+       "environment": "anilide H2"
+      },
+      {
+       "peak_id": 5,
+       "proton_count": 1,
+       "environment": "anilide H5"
+      },
+      {
+       "peak_id": 6,
+       "proton_count": 1,
+       "environment": "anilide H6"
+      },
+      {
+       "peak_id": 7,
+       "proton_count": 1,
+       "environment": "anilide H4"
+      },
+      {
+       "peak_id": 8,
+       "proton_count": 1,
+       "environment": "OCH"
+      },
+      {
+       "peak_id": 9,
+       "proton_count": 6,
+       "environment": "CH3 x2"
+      }
+     ],
+     "confidence": 0.08
+    },
+    {
+     "rank": 3,
+     "smiles": "CC(C)Oc1ccccc1NC(=O)c1ccccc1C(F)(F)F",
+     "name": "N-(2-isopropoxyphenyl)-2-(trifluoromethyl)benzamide",
+     "rationale": "This ortho-alkoxy anilide isomer has 16 unique carbons, which fits signals 10-25. However, an ortho anilide H6 would usually appear near 8.4 ppm, and no such peak is present.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 1,
+       "environment": "ArH ortho to CF3"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 2,
+       "environment": "benzoyl H4/H5"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 1,
+       "environment": "benzoyl H6"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 1,
+       "environment": "anilide H6"
+      },
+      {
+       "peak_id": 5,
+       "proton_count": 1,
+       "environment": "anilide H4"
+      },
+      {
+       "peak_id": 6,
+       "proton_count": 1,
+       "environment": "anilide H5"
+      },
+      {
+       "peak_id": 7,
+       "proton_count": 1,
+       "environment": "anilide H3"
+      },
+      {
+       "peak_id": 8,
+       "proton_count": 1,
+       "environment": "OCH"
+      },
+      {
+       "peak_id": 9,
+       "proton_count": 6,
+       "environment": "CH3 x2"
+      }
+     ],
+     "confidence": 0.04
+    }
+   ],
+   "unexplained_peak_ids": [],
+   "reasoning_summary": "The DoU of 9 accounts for two benzene rings plus the amide C=O (10). The isopropyl aryl ether OCH is at 4.56 (8), CH3 at 1.33 (9), and the carbons at 70.0 and 22.0 (24, 25). The aryl ether OCH sits slightly above the 4.5 ppm range limit, as is typical for ArOCH(CH3)2. CF3 accounts for the F atoms (20, 18). Three shielded aromatic CH carbons (21-23) indicate a meta-alkoxy anilide. The 16 observed carbon signals match flutolanil exactly; the para isomer was dropped because it has too few carbon environments."
+  },
+  "verified_untrimmed": [
+   {
+    "candidate": {
+     "rank": 1,
+     "smiles": "CC(C)Oc1cccc(NC(=O)c2ccccc2C(F)(F)F)c1",
+     "name": "flutolanil (N-(3-isopropoxyphenyl)-2-(trifluoromethyl)benzamide)",
+     "rationale": "Isopropoxy group: 8 (OCH), 9 (6H), 24, 25. Amide C=O: 10. Aryl C-O: 11; anilide C-N: 12. Shielded CH carbons 21, 22 and 23, with 1H at 6.70 and 7.02, fit a meta-alkoxy anilide. The ortho-CF3 benzoyl ring accounts for 1 (H3), 2, 3, 13, 14, 16, 17, 18, 19 and 20 (CF3). There are 16 unique carbons, matching the 16 observed. DoU is 9.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 1,
+       "environment": "ArH ortho to CF3"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 2,
+       "environment": "benzoyl ring H4/H5"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 1,
+       "environment": "benzoyl H6 ortho to C=O"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 1,
+       "environment": "anilide H2 (between N and O)"
+      },
+      {
+       "peak_id": 5,
+       "proton_count": 1,
+       "environment": "anilide H5 (meta to both)"
+      },
+      {
+       "peak_id": 6,
+       "proton_count": 1,
+       "environment": "anilide H6 ortho to NH"
+      },
+      {
+       "peak_id": 7,
+       "proton_count": 1,
+       "environment": "anilide H4 ortho to OiPr"
+      },
+      {
+       "peak_id": 8,
+       "proton_count": 1,
+       "environment": "OCH(CH3)2"
+      },
+      {
+       "peak_id": 9,
+       "proton_count": 6,
+       "environment": "OCH(CH3)2"
+      }
+     ],
+     "confidence": 0.85
+    },
+    "canonical_smiles": "CC(C)Oc1cccc(NC(=O)c2ccccc2C(F)(F)F)c1",
+    "inchikey": "PTCGDEVVHUXTMP-UHFFFAOYSA-N",
+    "formula": "C17H16F3NO2",
+    "exact_mass": 323.1133,
+    "degree_of_unsaturation": 9,
+    "rules": [
+     {
+      "rule_id": "V01_smiles_valid",
+      "status": "pass",
+      "severity": "hard",
+      "message": "parsed and sanitized; neutral",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V02_formula_match",
+      "status": "pass",
+      "severity": "hard",
+      "message": "C17H16F3NO2 == C17H16F3NO2",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V03_dou_consistency",
+      "status": "pass",
+      "severity": "hard",
+      "message": "structure DoU 9 == formula DoU 9",
+      "evidence": {
+       "structural": 9,
+       "expected": 9.0,
+       "basis": "formula"
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V04_exact_mass",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "no observed exact mass supplied",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V05_proton_accounting",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "not every analyte 1H peak carries an integral",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V06_c13_environment_count",
+      "status": "pass",
+      "severity": "soft",
+      "message": "16 observed 13C signals vs 16 distinct carbons (allowed 14..17)",
+      "evidence": {
+       "observed": 16,
+       "unique_carbons": 16,
+       "too_many": false,
+       "blocking": false
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V07_h_environment_count",
+      "status": "pass",
+      "severity": "soft",
+      "message": "9 non-exchangeable 1H signals vs 10 distinct H environments (allowed up to +2)",
+      "evidence": {
+       "observed": 9,
+       "environments": 10,
+       "diastereotopic_allowance": 0
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V08_structure_demands_peaks",
+      "status": "fail",
+      "severity": "soft",
+      "message": "ether: no 1H peak in h_alpha_oxygen/h_aryl_ether",
+      "evidence": {
+       "amide": {
+        "1H": {
+         "peak_ids": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          10
+         ]
+        }
+       },
+       "ether": {
+        "1H": {
+         "missing": [
+          "h_alpha_oxygen",
+          "h_aryl_ether"
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          24
+         ]
+        }
+       },
+       "aromatic_ring": {
+        "1H": {
+         "peak_ids": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23
+         ]
+        }
+       },
+       "alkyl_halide": {},
+       "methyl": {
+        "1H": {
+         "peak_ids": [
+          9
+         ]
+        }
+       }
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Process NMR Associates, Table 2 - 13C NMR; Organic Chemistry (OpenStax) \u00a713.11"
+     },
+     {
+      "rule_id": "V09_peaks_explained_by_structure",
+      "status": "pass",
+      "severity": "soft",
+      "message": "every analyte 1H peak falls in a range for an environment present",
+      "evidence": {
+       "unexplained_peak_ids": [],
+       "tainted_evidence_peak_ids": [],
+       "catch_all_peak_ids": []
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Skoog et al., Principles of Instrumental Analysis, 7th ed., ch. 19 (Fig. 19-17 converted tau\u2192delta; Fig. 19-29 visual); NMRShiftDB2 experimental spectra; distributions computed 2026-10-09 by bench/nmrshiftdb2_shift_distributions.py (n and percentiles in its output file)"
+     },
+     {
+      "rule_id": "V10_claimed_groups_consistent",
+      "status": "pass",
+      "severity": "soft",
+      "message": "5 claim(s) consistent with the structure and cited peaks",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V11_distinct_connectivity",
+      "status": "pass",
+      "severity": "info",
+      "message": "merged duplicate connectivity from rank(s) [4]",
+      "evidence": {},
+      "source": null
+     }
+    ],
+    "verifier_score": 0.6,
+    "final_confidence": 0.6375,
+    "claims_checked": true,
+    "status": "flagged"
+   },
+   {
+    "candidate": {
+     "rank": 2,
+     "smiles": "CC(C)Oc1cccc(NC(=O)c2cccc(C(F)(F)F)c2)c1",
+     "name": "N-(3-isopropoxyphenyl)-3-(trifluoromethyl)benzamide",
+     "rationale": "This isomer has the same isopropoxy anilide fragment (8, 9, 11, 21-25) with the CF3 group meta on the benzoyl ring. It fits the formula and carbon count, but a meta-CF3 benzamide C=O would typically appear around 164.5 ppm, with a different aromatic pattern from 1-3.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 2,
+       "environment": "benzoyl H2/H6"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 1,
+       "environment": "benzoyl H4"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 1,
+       "environment": "benzoyl H5"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 1,
+       "environment": "anilide H2"
+      },
+      {
+       "peak_id": 5,
+       "proton_count": 1,
+       "environment": "anilide H5"
+      },
+      {
+       "peak_id": 6,
+       "proton_count": 1,
+       "environment": "anilide H6"
+      },
+      {
+       "peak_id": 7,
+       "proton_count": 1,
+       "environment": "anilide H4"
+      },
+      {
+       "peak_id": 8,
+       "proton_count": 1,
+       "environment": "OCH"
+      },
+      {
+       "peak_id": 9,
+       "proton_count": 6,
+       "environment": "CH3 x2"
+      }
+     ],
+     "confidence": 0.08
+    },
+    "canonical_smiles": "CC(C)Oc1cccc(NC(=O)c2cccc(C(F)(F)F)c2)c1",
+    "inchikey": "QYJXWYRLDXMCGD-UHFFFAOYSA-N",
+    "formula": "C17H16F3NO2",
+    "exact_mass": 323.1133,
+    "degree_of_unsaturation": 9,
+    "rules": [
+     {
+      "rule_id": "V01_smiles_valid",
+      "status": "pass",
+      "severity": "hard",
+      "message": "parsed and sanitized; neutral",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V02_formula_match",
+      "status": "pass",
+      "severity": "hard",
+      "message": "C17H16F3NO2 == C17H16F3NO2",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V03_dou_consistency",
+      "status": "pass",
+      "severity": "hard",
+      "message": "structure DoU 9 == formula DoU 9",
+      "evidence": {
+       "structural": 9,
+       "expected": 9.0,
+       "basis": "formula"
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V04_exact_mass",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "no observed exact mass supplied",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V05_proton_accounting",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "not every analyte 1H peak carries an integral",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V06_c13_environment_count",
+      "status": "pass",
+      "severity": "soft",
+      "message": "16 observed 13C signals vs 16 distinct carbons (allowed 14..17)",
+      "evidence": {
+       "observed": 16,
+       "unique_carbons": 16,
+       "too_many": false,
+       "blocking": false
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V07_h_environment_count",
+      "status": "pass",
+      "severity": "soft",
+      "message": "9 non-exchangeable 1H signals vs 10 distinct H environments (allowed up to +2)",
+      "evidence": {
+       "observed": 9,
+       "environments": 10,
+       "diastereotopic_allowance": 0
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V08_structure_demands_peaks",
+      "status": "fail",
+      "severity": "soft",
+      "message": "ether: no 1H peak in h_alpha_oxygen/h_aryl_ether",
+      "evidence": {
+       "amide": {
+        "1H": {
+         "peak_ids": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          10
+         ]
+        }
+       },
+       "ether": {
+        "1H": {
+         "missing": [
+          "h_alpha_oxygen",
+          "h_aryl_ether"
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          24
+         ]
+        }
+       },
+       "aromatic_ring": {
+        "1H": {
+         "peak_ids": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23
+         ]
+        }
+       },
+       "alkyl_halide": {},
+       "methyl": {
+        "1H": {
+         "peak_ids": [
+          9
+         ]
+        }
+       }
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Process NMR Associates, Table 2 - 13C NMR; Organic Chemistry (OpenStax) \u00a713.11"
+     },
+     {
+      "rule_id": "V09_peaks_explained_by_structure",
+      "status": "pass",
+      "severity": "soft",
+      "message": "every analyte 1H peak falls in a range for an environment present",
+      "evidence": {
+       "unexplained_peak_ids": [],
+       "tainted_evidence_peak_ids": [],
+       "catch_all_peak_ids": []
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Skoog et al., Principles of Instrumental Analysis, 7th ed., ch. 19 (Fig. 19-17 converted tau\u2192delta; Fig. 19-29 visual); NMRShiftDB2 experimental spectra; distributions computed 2026-10-09 by bench/nmrshiftdb2_shift_distributions.py (n and percentiles in its output file)"
+     },
+     {
+      "rule_id": "V10_claimed_groups_consistent",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "the model's claims describe candidate 4, not this one",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V11_distinct_connectivity",
+      "status": "pass",
+      "severity": "info",
+      "message": "merged duplicate connectivity from rank(s) [5]",
+      "evidence": {},
+      "source": null
+     }
+    ],
+    "verifier_score": 0.6,
+    "final_confidence": 0.522,
+    "claims_checked": false,
+    "status": "flagged"
+   },
+   {
+    "candidate": {
+     "rank": 6,
+     "smiles": "CC(C)Oc1ccccc1NC(=O)c1ccccc1C(F)(F)F",
+     "name": "N-(2-isopropoxyphenyl)-2-(trifluoromethyl)benzamide",
+     "rationale": "This ortho-alkoxy anilide isomer has 16 unique carbons, which fits signals 10-25. However, an ortho anilide H6 would usually appear near 8.4 ppm, and no such peak is present.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 1,
+       "environment": "ArH ortho to CF3"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 2,
+       "environment": "benzoyl H4/H5"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 1,
+       "environment": "benzoyl H6"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 1,
+       "environment": "anilide H6"
+      },
+      {
+       "peak_id": 5,
+       "proton_count": 1,
+       "environment": "anilide H4"
+      },
+      {
+       "peak_id": 6,
+       "proton_count": 1,
+       "environment": "anilide H5"
+      },
+      {
+       "peak_id": 7,
+       "proton_count": 1,
+       "environment": "anilide H3"
+      },
+      {
+       "peak_id": 8,
+       "proton_count": 1,
+       "environment": "OCH"
+      },
+      {
+       "peak_id": 9,
+       "proton_count": 6,
+       "environment": "CH3 x2"
+      }
+     ],
+     "confidence": 0.04
+    },
+    "canonical_smiles": "CC(C)Oc1ccccc1NC(=O)c1ccccc1C(F)(F)F",
+    "inchikey": "HLFZSBHRPWMVGI-UHFFFAOYSA-N",
+    "formula": "C17H16F3NO2",
+    "exact_mass": 323.1133,
+    "degree_of_unsaturation": 9,
+    "rules": [
+     {
+      "rule_id": "V01_smiles_valid",
+      "status": "pass",
+      "severity": "hard",
+      "message": "parsed and sanitized; neutral",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V02_formula_match",
+      "status": "pass",
+      "severity": "hard",
+      "message": "C17H16F3NO2 == C17H16F3NO2",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V03_dou_consistency",
+      "status": "pass",
+      "severity": "hard",
+      "message": "structure DoU 9 == formula DoU 9",
+      "evidence": {
+       "structural": 9,
+       "expected": 9.0,
+       "basis": "formula"
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V04_exact_mass",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "no observed exact mass supplied",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V05_proton_accounting",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "not every analyte 1H peak carries an integral",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V06_c13_environment_count",
+      "status": "pass",
+      "severity": "soft",
+      "message": "16 observed 13C signals vs 16 distinct carbons (allowed 14..17)",
+      "evidence": {
+       "observed": 16,
+       "unique_carbons": 16,
+       "too_many": false,
+       "blocking": false
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V07_h_environment_count",
+      "status": "pass",
+      "severity": "soft",
+      "message": "9 non-exchangeable 1H signals vs 10 distinct H environments (allowed up to +2)",
+      "evidence": {
+       "observed": 9,
+       "environments": 10,
+       "diastereotopic_allowance": 0
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V08_structure_demands_peaks",
+      "status": "fail",
+      "severity": "soft",
+      "message": "ether: no 1H peak in h_alpha_oxygen/h_aryl_ether",
+      "evidence": {
+       "amide": {
+        "1H": {
+         "peak_ids": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          10
+         ]
+        }
+       },
+       "ether": {
+        "1H": {
+         "missing": [
+          "h_alpha_oxygen",
+          "h_aryl_ether"
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          24
+         ]
+        }
+       },
+       "aromatic_ring": {
+        "1H": {
+         "peak_ids": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23
+         ]
+        }
+       },
+       "alkyl_halide": {},
+       "methyl": {
+        "1H": {
+         "peak_ids": [
+          9
+         ]
+        }
+       }
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Process NMR Associates, Table 2 - 13C NMR; Organic Chemistry (OpenStax) \u00a713.11"
+     },
+     {
+      "rule_id": "V09_peaks_explained_by_structure",
+      "status": "pass",
+      "severity": "soft",
+      "message": "every analyte 1H peak falls in a range for an environment present",
+      "evidence": {
+       "unexplained_peak_ids": [],
+       "tainted_evidence_peak_ids": [],
+       "catch_all_peak_ids": []
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Skoog et al., Principles of Instrumental Analysis, 7th ed., ch. 19 (Fig. 19-17 converted tau\u2192delta; Fig. 19-29 visual); NMRShiftDB2 experimental spectra; distributions computed 2026-10-09 by bench/nmrshiftdb2_shift_distributions.py (n and percentiles in its output file)"
+     },
+     {
+      "rule_id": "V10_claimed_groups_consistent",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "the model's claims describe candidate 4, not this one",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V11_distinct_connectivity",
+      "status": "pass",
+      "severity": "info",
+      "message": "distinct connectivity",
+      "evidence": {},
+      "source": null
+     }
+    ],
+    "verifier_score": 0.6,
+    "final_confidence": 0.516,
+    "claims_checked": false,
+    "status": "flagged"
+   },
+   {
+    "candidate": {
+     "rank": 3,
+     "smiles": "CC(C)Oc1ccc(NC(=O)c2ccccc2C(F)(F)F)cc1",
+     "name": "N-(4-isopropoxyphenyl)-2-(trifluoromethyl)benzamide",
+     "rationale": "This para isomer fits the formula. However, its symmetric anilide ring would give fewer carbon signals (14) and only two anilide 1H signals, which conflicts with the three shielded CH carbons 21, 22 and 23.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 1,
+       "environment": "ArH ortho to CF3"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 2,
+       "environment": "benzoyl H4/H5"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 1,
+       "environment": "benzoyl H6"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 2,
+       "environment": "anilide H ortho to N"
+      },
+      {
+       "peak_id": 7,
+       "proton_count": 2,
+       "environment": "anilide H ortho to O"
+      },
+      {
+       "peak_id": 8,
+       "proton_count": 1,
+       "environment": "OCH"
+      },
+      {
+       "peak_id": 9,
+       "proton_count": 6,
+       "environment": "CH3 x2"
+      }
+     ],
+     "confidence": 0.03
+    },
+    "canonical_smiles": "CC(C)Oc1ccc(NC(=O)c2ccccc2C(F)(F)F)cc1",
+    "inchikey": "SZYNQNCKZOMGCF-UHFFFAOYSA-N",
+    "formula": "C17H16F3NO2",
+    "exact_mass": 323.1133,
+    "degree_of_unsaturation": 9,
+    "rules": [
+     {
+      "rule_id": "V01_smiles_valid",
+      "status": "pass",
+      "severity": "hard",
+      "message": "parsed and sanitized; neutral",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V02_formula_match",
+      "status": "pass",
+      "severity": "hard",
+      "message": "C17H16F3NO2 == C17H16F3NO2",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V03_dou_consistency",
+      "status": "pass",
+      "severity": "hard",
+      "message": "structure DoU 9 == formula DoU 9",
+      "evidence": {
+       "structural": 9,
+       "expected": 9.0,
+       "basis": "formula"
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V04_exact_mass",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "no observed exact mass supplied",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V05_proton_accounting",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "not every analyte 1H peak carries an integral",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V06_c13_environment_count",
+      "status": "fail",
+      "severity": "soft",
+      "message": "16 observed 13C signals vs 14 distinct carbons (allowed 12..15)",
+      "evidence": {
+       "observed": 16,
+       "unique_carbons": 14,
+       "too_many": true,
+       "blocking": true
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V07_h_environment_count",
+      "status": "pass",
+      "severity": "soft",
+      "message": "9 non-exchangeable 1H signals vs 8 distinct H environments (allowed up to +2)",
+      "evidence": {
+       "observed": 9,
+       "environments": 8,
+       "diastereotopic_allowance": 0
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V08_structure_demands_peaks",
+      "status": "fail",
+      "severity": "soft",
+      "message": "ether: no 1H peak in h_alpha_oxygen/h_aryl_ether",
+      "evidence": {
+       "amide": {
+        "1H": {
+         "peak_ids": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          10
+         ]
+        }
+       },
+       "ether": {
+        "1H": {
+         "missing": [
+          "h_alpha_oxygen",
+          "h_aryl_ether"
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          24
+         ]
+        }
+       },
+       "aromatic_ring": {
+        "1H": {
+         "peak_ids": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23
+         ]
+        }
+       },
+       "alkyl_halide": {},
+       "methyl": {
+        "1H": {
+         "peak_ids": [
+          9
+         ]
+        }
+       }
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Process NMR Associates, Table 2 - 13C NMR; Organic Chemistry (OpenStax) \u00a713.11"
+     },
+     {
+      "rule_id": "V09_peaks_explained_by_structure",
+      "status": "pass",
+      "severity": "soft",
+      "message": "every analyte 1H peak falls in a range for an environment present",
+      "evidence": {
+       "unexplained_peak_ids": [],
+       "tainted_evidence_peak_ids": [],
+       "catch_all_peak_ids": []
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Skoog et al., Principles of Instrumental Analysis, 7th ed., ch. 19 (Fig. 19-17 converted tau\u2192delta; Fig. 19-29 visual); NMRShiftDB2 experimental spectra; distributions computed 2026-10-09 by bench/nmrshiftdb2_shift_distributions.py (n and percentiles in its output file)"
+     },
+     {
+      "rule_id": "V10_claimed_groups_consistent",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "the model's claims describe candidate 4, not this one",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V11_distinct_connectivity",
+      "status": "pass",
+      "severity": "info",
+      "message": "distinct connectivity",
+      "evidence": {},
+      "source": null
+     }
+    ],
+    "verifier_score": 0.36,
+    "final_confidence": 0.3105,
+    "claims_checked": false,
+    "status": "flagged"
+   }
+  ],
+  "memory_cases": []
+ },
+ "cost_usd": 0.129422,
+ "llm_calls": 2,
+ "timing_ms": {
+  "prompt": 0,
+  "llm": 44954,
+  "verify": 81,
+  "total": 45047
+ },
+ "warnings": [
+  "no candidate was accepted; one repair round was used"
+ ]
+}

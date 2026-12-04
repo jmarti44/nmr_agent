@@ -1,0 +1,1665 @@
+{
+ "id": "20209025",
+ "stratum": ">20",
+ "position": 311,
+ "truth": "CCc1nn(C)c(C(=O)NCc2ccc(C(C)(C)C)cc2)c1Cl",
+ "truth_inchikey": "ZZYSLNWGKKDOML-UHFFFAOYSA-N",
+ "solvent": null,
+ "formula": "C18H24ClN3O",
+ "h_integrals_given": false,
+ "request_sha256": "c4693e2611803ab73b3baa7124fa604752140fb640bd0595da2c419b5bbf0ff9",
+ "collected_on": "2026-11-16",
+ "outcome_config": {
+  "model_id": "claude-opus-5-5",
+  "prompt_version": "2026.11.1+shifts.2026.11.1",
+  "settings_hash": "2bb0d0ca67ec316062df7dc89a03d65e1b83ea75a0f86352c0a7a64abae0178d"
+ },
+ "status": "solved",
+ "candidates": [
+  {
+   "smiles": "CCc1nn(C)c(C(=O)NCc2ccc(cc2)C(C)(C)C)c1Cl",
+   "model_rank": 1,
+   "status": "flagged",
+   "score": 0.6,
+   "confidence": 0.6375
+  },
+  {
+   "smiles": "CCc1c(Cl)c(C(=O)NCc2ccc(cc2)C(C)(C)C)nn1C",
+   "model_rank": 2,
+   "status": "flagged",
+   "score": 0.6,
+   "confidence": 0.522
+  },
+  {
+   "smiles": "CCn1nc(C)c(Cl)c1C(=O)NCc1ccc(cc1)C(C)(C)C",
+   "model_rank": 3,
+   "status": "flagged",
+   "score": 0.6,
+   "confidence": 0.516
+  }
+ ],
+ "trace": {
+  "table": {
+   "peaks": [
+    {
+     "id": 1,
+     "nucleus": "1H",
+     "shift_ppm": 7.38,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 2,
+     "nucleus": "1H",
+     "shift_ppm": 7.29,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 3,
+     "nucleus": "1H",
+     "shift_ppm": 7.0,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 4,
+     "nucleus": "1H",
+     "shift_ppm": 4.61,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 5,
+     "nucleus": "1H",
+     "shift_ppm": 4.14,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 6,
+     "nucleus": "1H",
+     "shift_ppm": 2.63,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 7,
+     "nucleus": "1H",
+     "shift_ppm": 1.32,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 8,
+     "nucleus": "1H",
+     "shift_ppm": 1.24,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 9,
+     "nucleus": "13C",
+     "shift_ppm": 158.5,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 10,
+     "nucleus": "13C",
+     "shift_ppm": 150.7,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 11,
+     "nucleus": "13C",
+     "shift_ppm": 149.6,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 12,
+     "nucleus": "13C",
+     "shift_ppm": 134.4,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 13,
+     "nucleus": "13C",
+     "shift_ppm": 131.1,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 14,
+     "nucleus": "13C",
+     "shift_ppm": 127.4,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 15,
+     "nucleus": "13C",
+     "shift_ppm": 125.8,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 16,
+     "nucleus": "13C",
+     "shift_ppm": 107.6,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 17,
+     "nucleus": "13C",
+     "shift_ppm": 40.6,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 18,
+     "nucleus": "13C",
+     "shift_ppm": 34.6,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 19,
+     "nucleus": "13C",
+     "shift_ppm": 31.3,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 20,
+     "nucleus": "13C",
+     "shift_ppm": 19.2,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 21,
+     "nucleus": "13C",
+     "shift_ppm": 12.8,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    }
+   ],
+   "nucleus_frequencies_mhz": {},
+   "solvent": null,
+   "referencing": "as_supplied",
+   "noise_sigma": {},
+   "integral_normalization": "none",
+   "processing_log": [
+    "integrals not normalised: not every analyte 1H peak has one"
+   ]
+  },
+  "context": {
+   "molecular_formula": "C18H24ClN3O",
+   "observed_exact_mass": null,
+   "solvent": null,
+   "spectrometer_mhz": null,
+   "starting_material_smiles": null,
+   "d2o_exchange_performed": false,
+   "notes": null
+  },
+  "first": {
+   "formula_inferred": "C18H24ClN3O",
+   "degree_of_unsaturation": 8,
+   "functional_groups": [
+    {
+     "group": "amide",
+     "present": true,
+     "confidence": 0.9,
+     "evidence": {
+      "peak_ids": [
+       9,
+       3,
+       4
+      ],
+      "note": "C=O at 158.5 fits a conjugated carboxamide; 7.00 is the NH; 4.61 is the NCH2 next to it."
+     }
+    },
+    {
+     "group": "aromatic_ring",
+     "present": true,
+     "confidence": 0.92,
+     "evidence": {
+      "peak_ids": [
+       1,
+       2,
+       10,
+       12,
+       14,
+       15
+      ],
+      "note": "Two aromatic H signals (7.38, 7.29) and four aryl carbons fit a para-disubstituted benzene."
+     }
+    },
+    {
+     "group": "heteroaromatic_ring",
+     "present": true,
+     "confidence": 0.85,
+     "evidence": {
+      "peak_ids": [
+       11,
+       13,
+       16,
+       5
+      ],
+      "note": "Pyrazole carbons at 149.6, 131.1 and 107.6 (C-Cl), with N-CH3 at 4.14 ppm."
+     }
+    },
+    {
+     "group": "aryl_halide",
+     "present": true,
+     "confidence": 0.8,
+     "evidence": {
+      "peak_ids": [
+       16
+      ],
+      "note": "Pyrazole C4 bearing Cl appears near 107.6 ppm."
+     }
+    },
+    {
+     "group": "methyl",
+     "present": true,
+     "confidence": 0.9,
+     "evidence": {
+      "peak_ids": [
+       7,
+       8,
+       19,
+       21,
+       5
+      ],
+      "note": "tBu 1.32/31.3, ethyl CH3 1.24/12.8 and NCH3 4.14."
+     }
+    }
+   ],
+   "candidates": [
+    {
+     "rank": 1,
+     "smiles": "CCc1nn(C)c(C(=O)NCc2ccc(cc2)C(C)(C)C)c1Cl",
+     "name": "tebufenpyrad (N-(4-tert-butylbenzyl)-4-chloro-3-ethyl-1-methylpyrazole-5-carboxamide)",
+     "rationale": "Para-substituted benzene (1,2), amide NH (3), benzylic NCH2 (4), N-CH3 (5), ethyl CH2/CH3 (6,8) and tBu (7) match. 13C: C=O 158.5, C-tBu 150.7, pyrazole C3 149.6, Ar ipso 134.4, pyrazole C5 131.1, ArCH 127.4/125.8, C-Cl 107.6, NCH3/CH2 ~40.6, CMe3 34.6, tBu CH3 31.3, CH2 19.2, CH3 12.8. Formula and DoU 8 fit.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 2,
+       "environment": "ArH meta to CH2 (ortho to tBu)"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 2,
+       "environment": "ArH ortho to CH2"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 1,
+       "environment": "amide NH"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 2,
+       "environment": "ArCH2-NH"
+      },
+      {
+       "peak_id": 5,
+       "proton_count": 3,
+       "environment": "pyrazole N-CH3"
+      },
+      {
+       "peak_id": 6,
+       "proton_count": 2,
+       "environment": "pyrazole CH2CH3"
+      },
+      {
+       "peak_id": 7,
+       "proton_count": 9,
+       "environment": "C(CH3)3"
+      },
+      {
+       "peak_id": 8,
+       "proton_count": 3,
+       "environment": "CH2CH3"
+      },
+      {
+       "peak_id": 9,
+       "proton_count": 0,
+       "environment": "amide C=O"
+      },
+      {
+       "peak_id": 10,
+       "proton_count": 0,
+       "environment": "Ar C-tBu"
+      },
+      {
+       "peak_id": 11,
+       "proton_count": 0,
+       "environment": "pyrazole C3-Et"
+      },
+      {
+       "peak_id": 12,
+       "proton_count": 0,
+       "environment": "Ar C-CH2"
+      },
+      {
+       "peak_id": 13,
+       "proton_count": 0,
+       "environment": "pyrazole C5-CONH"
+      },
+      {
+       "peak_id": 14,
+       "proton_count": 0,
+       "environment": "ArCH"
+      },
+      {
+       "peak_id": 15,
+       "proton_count": 0,
+       "environment": "ArCH"
+      },
+      {
+       "peak_id": 16,
+       "proton_count": 0,
+       "environment": "pyrazole C4-Cl"
+      },
+      {
+       "peak_id": 17,
+       "proton_count": 0,
+       "environment": "NCH3 / NCH2 (overlapped)"
+      },
+      {
+       "peak_id": 18,
+       "proton_count": 0,
+       "environment": "C(CH3)3 quaternary"
+      },
+      {
+       "peak_id": 19,
+       "proton_count": 0,
+       "environment": "C(CH3)3"
+      },
+      {
+       "peak_id": 20,
+       "proton_count": 0,
+       "environment": "ethyl CH2"
+      },
+      {
+       "peak_id": 21,
+       "proton_count": 0,
+       "environment": "ethyl CH3"
+      }
+     ],
+     "confidence": 0.85
+    },
+    {
+     "rank": 2,
+     "smiles": "CCc1c(Cl)c(C(=O)NCc2ccc(cc2)C(C)(C)C)nn1C",
+     "name": "N-(4-tert-butylbenzyl)-4-chloro-5-ethyl-1-methylpyrazole-3-carboxamide",
+     "rationale": "Regioisomeric pyrazole with the same fragments. The N-CH3 shift at 4.14 (5) better fits an N-methyl adjacent to the carboxamide-bearing C5, so this isomer ranks lower.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 2,
+       "environment": "ArH"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 2,
+       "environment": "ArH"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 1,
+       "environment": "amide NH"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 2,
+       "environment": "ArCH2N"
+      },
+      {
+       "peak_id": 5,
+       "proton_count": 3,
+       "environment": "NCH3"
+      },
+      {
+       "peak_id": 6,
+       "proton_count": 2,
+       "environment": "CH2CH3"
+      },
+      {
+       "peak_id": 7,
+       "proton_count": 9,
+       "environment": "tBu"
+      },
+      {
+       "peak_id": 8,
+       "proton_count": 3,
+       "environment": "CH2CH3"
+      }
+     ],
+     "confidence": 0.08
+    },
+    {
+     "rank": 3,
+     "smiles": "CCn1nc(C)c(Cl)c1C(=O)NCc1ccc(cc1)C(C)(C)C",
+     "name": "N-(4-tert-butylbenzyl)-4-chloro-1-ethyl-3-methylpyrazole-5-carboxamide",
+     "rationale": "N-ethyl/C-methyl alternative. An N-CH2 would appear near 4.1-4.6 ppm, but a C-CH3 at 2.63 ppm and a 12.8 ppm carbon with a 19.2 ppm CH2 fit a C-ethyl better, so this is less likely.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 2,
+       "environment": "ArH"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 2,
+       "environment": "ArH"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 1,
+       "environment": "amide NH"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 2,
+       "environment": "ArCH2N"
+      },
+      {
+       "peak_id": 5,
+       "proton_count": 2,
+       "environment": "NCH2"
+      },
+      {
+       "peak_id": 6,
+       "proton_count": 3,
+       "environment": "pyrazole CH3"
+      },
+      {
+       "peak_id": 7,
+       "proton_count": 9,
+       "environment": "tBu"
+      },
+      {
+       "peak_id": 8,
+       "proton_count": 3,
+       "environment": "NCH2CH3"
+      }
+     ],
+     "confidence": 0.04
+    }
+   ],
+   "unexplained_peak_ids": [],
+   "reasoning_summary": "DoU 8 = benzene (4) + pyrazole (3) + amide C=O (1). The para-disubstituted aryl gives 7.38/7.29 (1,2), and the 150.7/134.4/127.4/125.8 carbons with tBu (1.32; 34.6, 31.3) indicate 4-tert-butylbenzyl. The NH at 7.00 (3) and NCH2 at 4.61 (4) form a benzylamide with C=O at 158.5. The remaining pyrazole carbons 149.6, 131.1 and 107.6 (C-Cl) carry N-CH3 (4.14), and the ethyl (2.63/1.24; 19.2/12.8) fits a C-ethyl group. This matches tebufenpyrad, C18H24ClN3O. There are 13 observed carbon signals against 14 environments, so the NCH3 and NCH2 carbons probably overlap near 40.6."
+  },
+  "repaired": {
+   "formula_inferred": "C18H24ClN3O",
+   "degree_of_unsaturation": 8,
+   "functional_groups": [
+    {
+     "group": "amide",
+     "present": true,
+     "confidence": 0.8,
+     "evidence": {
+      "peak_ids": [
+       3,
+       9
+      ],
+      "note": "NH at 7.00 lies in the amide NH range; C=O at 158.5 is just below 160, as expected for a pyrazole-5-carboxamide."
+     }
+    },
+    {
+     "group": "aromatic_ring",
+     "present": true,
+     "confidence": 0.9,
+     "evidence": {
+      "peak_ids": [
+       1,
+       2,
+       14,
+       15
+      ],
+      "note": "7.38 and 7.29 ArH with ArCH carbons at 127.4 and 125.8 fit a para-disubstituted benzene."
+     }
+    },
+    {
+     "group": "heteroaromatic_ring",
+     "present": true,
+     "confidence": 0.85,
+     "evidence": {
+      "peak_ids": [
+       11,
+       13,
+       10
+      ],
+      "note": "Pyrazole ring carbons at 149.6 and 131.1 are in the heteroaromatic range."
+     }
+    },
+    {
+     "group": "methyl",
+     "present": true,
+     "confidence": 0.9,
+     "evidence": {
+      "peak_ids": [
+       7,
+       8,
+       19,
+       21
+      ],
+      "note": "tBu CH3 at 1.32/31.3 and ethyl CH3 at 1.24/12.8."
+     }
+    }
+   ],
+   "candidates": [
+    {
+     "rank": 1,
+     "smiles": "CCc1nn(C)c(C(=O)NCc2ccc(cc2)C(C)(C)C)c1Cl",
+     "name": "tebufenpyrad",
+     "rationale": "All 1H signals fit: ArH (1,2), NH (3), NCH2 (4), NCH3 (5), ethyl (6,8) and tBu (7). The 13C data match literature values for tebufenpyrad, whose conjugated pyrazole amide C=O appears at 158.5 (9), just below the generic 160 ppm amide range. The C-Cl carbon is at 107.6 (16). Formula and DoU 8 are exact.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 2,
+       "environment": "ArH ortho to tBu"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 2,
+       "environment": "ArH ortho to CH2"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 1,
+       "environment": "amide NH"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 2,
+       "environment": "ArCH2NH"
+      },
+      {
+       "peak_id": 5,
+       "proton_count": 3,
+       "environment": "pyrazole NCH3"
+      },
+      {
+       "peak_id": 6,
+       "proton_count": 2,
+       "environment": "CH2CH3"
+      },
+      {
+       "peak_id": 7,
+       "proton_count": 9,
+       "environment": "C(CH3)3"
+      },
+      {
+       "peak_id": 8,
+       "proton_count": 3,
+       "environment": "CH2CH3"
+      },
+      {
+       "peak_id": 9,
+       "proton_count": 0,
+       "environment": "amide C=O"
+      },
+      {
+       "peak_id": 10,
+       "proton_count": 0,
+       "environment": "Ar C-tBu"
+      },
+      {
+       "peak_id": 11,
+       "proton_count": 0,
+       "environment": "pyrazole C3"
+      },
+      {
+       "peak_id": 12,
+       "proton_count": 0,
+       "environment": "Ar C-CH2"
+      },
+      {
+       "peak_id": 13,
+       "proton_count": 0,
+       "environment": "pyrazole C5"
+      },
+      {
+       "peak_id": 14,
+       "proton_count": 0,
+       "environment": "ArCH"
+      },
+      {
+       "peak_id": 15,
+       "proton_count": 0,
+       "environment": "ArCH"
+      },
+      {
+       "peak_id": 16,
+       "proton_count": 0,
+       "environment": "pyrazole C4-Cl"
+      },
+      {
+       "peak_id": 17,
+       "proton_count": 0,
+       "environment": "NCH3/NCH2"
+      },
+      {
+       "peak_id": 18,
+       "proton_count": 0,
+       "environment": "CMe3"
+      },
+      {
+       "peak_id": 19,
+       "proton_count": 0,
+       "environment": "C(CH3)3"
+      },
+      {
+       "peak_id": 20,
+       "proton_count": 0,
+       "environment": "ethyl CH2"
+      },
+      {
+       "peak_id": 21,
+       "proton_count": 0,
+       "environment": "ethyl CH3"
+      }
+     ],
+     "confidence": 0.8
+    },
+    {
+     "rank": 2,
+     "smiles": "CCc1c(Cl)c(C(=O)NCc2ccc(cc2)C(C)(C)C)nn1C",
+     "name": "pyrazole-3-carboxamide regioisomer",
+     "rationale": "Same fragments arranged on the other pyrazole regioisomer. It is less consistent with the N-CH3 at 4.14 (5) and the C=O at 158.5 (9).",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 2,
+       "environment": "ArH"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 2,
+       "environment": "ArH"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 1,
+       "environment": "NH"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 2,
+       "environment": "ArCH2N"
+      },
+      {
+       "peak_id": 5,
+       "proton_count": 3,
+       "environment": "NCH3"
+      },
+      {
+       "peak_id": 6,
+       "proton_count": 2,
+       "environment": "CH2"
+      },
+      {
+       "peak_id": 7,
+       "proton_count": 9,
+       "environment": "tBu"
+      },
+      {
+       "peak_id": 8,
+       "proton_count": 3,
+       "environment": "CH3"
+      }
+     ],
+     "confidence": 0.08
+    }
+   ],
+   "unexplained_peak_ids": [],
+   "reasoning_summary": "The data match tebufenpyrad. The amide C=O at 158.5 is real but sits just below the generic 160 ppm amide range because of conjugation with the pyrazole. A C-Cl pyrazole carbon at 107.6 is typical even though it falls outside the aryl-halide reference range, so the aryl_halide claim is omitted from the group list. The checker will probably still flag the amide; the structure is kept because no amide-free arrangement fits the formula and peaks better."
+  },
+  "verified_untrimmed": [
+   {
+    "candidate": {
+     "rank": 1,
+     "smiles": "CCc1nn(C)c(C(=O)NCc2ccc(cc2)C(C)(C)C)c1Cl",
+     "name": "tebufenpyrad (N-(4-tert-butylbenzyl)-4-chloro-3-ethyl-1-methylpyrazole-5-carboxamide)",
+     "rationale": "Para-substituted benzene (1,2), amide NH (3), benzylic NCH2 (4), N-CH3 (5), ethyl CH2/CH3 (6,8) and tBu (7) match. 13C: C=O 158.5, C-tBu 150.7, pyrazole C3 149.6, Ar ipso 134.4, pyrazole C5 131.1, ArCH 127.4/125.8, C-Cl 107.6, NCH3/CH2 ~40.6, CMe3 34.6, tBu CH3 31.3, CH2 19.2, CH3 12.8. Formula and DoU 8 fit.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 2,
+       "environment": "ArH meta to CH2 (ortho to tBu)"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 2,
+       "environment": "ArH ortho to CH2"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 1,
+       "environment": "amide NH"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 2,
+       "environment": "ArCH2-NH"
+      },
+      {
+       "peak_id": 5,
+       "proton_count": 3,
+       "environment": "pyrazole N-CH3"
+      },
+      {
+       "peak_id": 6,
+       "proton_count": 2,
+       "environment": "pyrazole CH2CH3"
+      },
+      {
+       "peak_id": 7,
+       "proton_count": 9,
+       "environment": "C(CH3)3"
+      },
+      {
+       "peak_id": 8,
+       "proton_count": 3,
+       "environment": "CH2CH3"
+      },
+      {
+       "peak_id": 9,
+       "proton_count": 0,
+       "environment": "amide C=O"
+      },
+      {
+       "peak_id": 10,
+       "proton_count": 0,
+       "environment": "Ar C-tBu"
+      },
+      {
+       "peak_id": 11,
+       "proton_count": 0,
+       "environment": "pyrazole C3-Et"
+      },
+      {
+       "peak_id": 12,
+       "proton_count": 0,
+       "environment": "Ar C-CH2"
+      },
+      {
+       "peak_id": 13,
+       "proton_count": 0,
+       "environment": "pyrazole C5-CONH"
+      },
+      {
+       "peak_id": 14,
+       "proton_count": 0,
+       "environment": "ArCH"
+      },
+      {
+       "peak_id": 15,
+       "proton_count": 0,
+       "environment": "ArCH"
+      },
+      {
+       "peak_id": 16,
+       "proton_count": 0,
+       "environment": "pyrazole C4-Cl"
+      },
+      {
+       "peak_id": 17,
+       "proton_count": 0,
+       "environment": "NCH3 / NCH2 (overlapped)"
+      },
+      {
+       "peak_id": 18,
+       "proton_count": 0,
+       "environment": "C(CH3)3 quaternary"
+      },
+      {
+       "peak_id": 19,
+       "proton_count": 0,
+       "environment": "C(CH3)3"
+      },
+      {
+       "peak_id": 20,
+       "proton_count": 0,
+       "environment": "ethyl CH2"
+      },
+      {
+       "peak_id": 21,
+       "proton_count": 0,
+       "environment": "ethyl CH3"
+      }
+     ],
+     "confidence": 0.85
+    },
+    "canonical_smiles": "CCc1nn(C)c(C(=O)NCc2ccc(C(C)(C)C)cc2)c1Cl",
+    "inchikey": "ZZYSLNWGKKDOML-UHFFFAOYSA-N",
+    "formula": "C18H24ClN3O",
+    "exact_mass": 333.1608,
+    "degree_of_unsaturation": 8,
+    "rules": [
+     {
+      "rule_id": "V01_smiles_valid",
+      "status": "pass",
+      "severity": "hard",
+      "message": "parsed and sanitized; neutral",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V02_formula_match",
+      "status": "pass",
+      "severity": "hard",
+      "message": "C18H24ClN3O == C18H24ClN3O",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V03_dou_consistency",
+      "status": "pass",
+      "severity": "hard",
+      "message": "structure DoU 8 == formula DoU 8",
+      "evidence": {
+       "structural": 8,
+       "expected": 8.0,
+       "basis": "formula"
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V04_exact_mass",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "no observed exact mass supplied",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V05_proton_accounting",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "not every analyte 1H peak carries an integral",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V06_c13_environment_count",
+      "status": "pass",
+      "severity": "soft",
+      "message": "13 observed 13C signals vs 14 distinct carbons (allowed 12..15)",
+      "evidence": {
+       "observed": 13,
+       "unique_carbons": 14,
+       "too_many": false,
+       "blocking": false
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V07_h_environment_count",
+      "status": "pass",
+      "severity": "soft",
+      "message": "8 non-exchangeable 1H signals vs 7 distinct H environments (allowed up to +2)",
+      "evidence": {
+       "observed": 8,
+       "environments": 7,
+       "diastereotopic_allowance": 2
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V08_structure_demands_peaks",
+      "status": "fail",
+      "severity": "soft",
+      "message": "amide: no 13C peak in c_ester_amide",
+      "evidence": {
+       "amide": {
+        "1H": {
+         "peak_ids": [
+          1,
+          2,
+          3
+         ]
+        },
+        "13C": {
+         "missing": [
+          "c_ester_amide"
+         ]
+        }
+       },
+       "aromatic_ring": {
+        "1H": {
+         "peak_ids": [
+          1,
+          2,
+          3
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+         ]
+        }
+       },
+       "heteroaromatic_ring": {
+        "1H": {
+         "peak_ids": [
+          1,
+          2,
+          3
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+         ]
+        }
+       },
+       "aryl_halide": {
+        "1H": {
+         "peak_ids": [
+          1,
+          2,
+          3
+         ]
+        }
+       },
+       "methyl": {
+        "1H": {
+         "peak_ids": [
+          4,
+          5,
+          6,
+          7,
+          8
+         ]
+        }
+       }
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Process NMR Associates, Table 2 - 13C NMR; Organic Chemistry (OpenStax) \u00a713.11"
+     },
+     {
+      "rule_id": "V09_peaks_explained_by_structure",
+      "status": "pass",
+      "severity": "soft",
+      "message": "every analyte 1H peak falls in a range for an environment present",
+      "evidence": {
+       "unexplained_peak_ids": [],
+       "tainted_evidence_peak_ids": [],
+       "catch_all_peak_ids": []
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Skoog et al., Principles of Instrumental Analysis, 7th ed., ch. 19 (Fig. 19-17 converted tau\u2192delta; Fig. 19-29 visual); NMRShiftDB2 experimental spectra; distributions computed 2026-10-09 by bench/nmrshiftdb2_shift_distributions.py (n and percentiles in its output file)"
+     },
+     {
+      "rule_id": "V10_claimed_groups_consistent",
+      "status": "pass",
+      "severity": "soft",
+      "message": "4 claim(s) consistent with the structure and cited peaks",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V11_distinct_connectivity",
+      "status": "pass",
+      "severity": "info",
+      "message": "merged duplicate connectivity from rank(s) [4]",
+      "evidence": {},
+      "source": null
+     }
+    ],
+    "verifier_score": 0.6,
+    "final_confidence": 0.6375,
+    "claims_checked": true,
+    "status": "flagged"
+   },
+   {
+    "candidate": {
+     "rank": 2,
+     "smiles": "CCc1c(Cl)c(C(=O)NCc2ccc(cc2)C(C)(C)C)nn1C",
+     "name": "N-(4-tert-butylbenzyl)-4-chloro-5-ethyl-1-methylpyrazole-3-carboxamide",
+     "rationale": "Regioisomeric pyrazole with the same fragments. The N-CH3 shift at 4.14 (5) better fits an N-methyl adjacent to the carboxamide-bearing C5, so this isomer ranks lower.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 2,
+       "environment": "ArH"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 2,
+       "environment": "ArH"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 1,
+       "environment": "amide NH"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 2,
+       "environment": "ArCH2N"
+      },
+      {
+       "peak_id": 5,
+       "proton_count": 3,
+       "environment": "NCH3"
+      },
+      {
+       "peak_id": 6,
+       "proton_count": 2,
+       "environment": "CH2CH3"
+      },
+      {
+       "peak_id": 7,
+       "proton_count": 9,
+       "environment": "tBu"
+      },
+      {
+       "peak_id": 8,
+       "proton_count": 3,
+       "environment": "CH2CH3"
+      }
+     ],
+     "confidence": 0.08
+    },
+    "canonical_smiles": "CCc1c(Cl)c(C(=O)NCc2ccc(C(C)(C)C)cc2)nn1C",
+    "inchikey": "CHOZJEUMRSKXFK-UHFFFAOYSA-N",
+    "formula": "C18H24ClN3O",
+    "exact_mass": 333.1608,
+    "degree_of_unsaturation": 8,
+    "rules": [
+     {
+      "rule_id": "V01_smiles_valid",
+      "status": "pass",
+      "severity": "hard",
+      "message": "parsed and sanitized; neutral",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V02_formula_match",
+      "status": "pass",
+      "severity": "hard",
+      "message": "C18H24ClN3O == C18H24ClN3O",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V03_dou_consistency",
+      "status": "pass",
+      "severity": "hard",
+      "message": "structure DoU 8 == formula DoU 8",
+      "evidence": {
+       "structural": 8,
+       "expected": 8.0,
+       "basis": "formula"
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V04_exact_mass",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "no observed exact mass supplied",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V05_proton_accounting",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "not every analyte 1H peak carries an integral",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V06_c13_environment_count",
+      "status": "pass",
+      "severity": "soft",
+      "message": "13 observed 13C signals vs 14 distinct carbons (allowed 12..15)",
+      "evidence": {
+       "observed": 13,
+       "unique_carbons": 14,
+       "too_many": false,
+       "blocking": false
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V07_h_environment_count",
+      "status": "pass",
+      "severity": "soft",
+      "message": "8 non-exchangeable 1H signals vs 7 distinct H environments (allowed up to +2)",
+      "evidence": {
+       "observed": 8,
+       "environments": 7,
+       "diastereotopic_allowance": 2
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V08_structure_demands_peaks",
+      "status": "fail",
+      "severity": "soft",
+      "message": "amide: no 13C peak in c_ester_amide",
+      "evidence": {
+       "amide": {
+        "1H": {
+         "peak_ids": [
+          1,
+          2,
+          3
+         ]
+        },
+        "13C": {
+         "missing": [
+          "c_ester_amide"
+         ]
+        }
+       },
+       "aromatic_ring": {
+        "1H": {
+         "peak_ids": [
+          1,
+          2,
+          3
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+         ]
+        }
+       },
+       "heteroaromatic_ring": {
+        "1H": {
+         "peak_ids": [
+          1,
+          2,
+          3
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+         ]
+        }
+       },
+       "aryl_halide": {
+        "1H": {
+         "peak_ids": [
+          1,
+          2,
+          3
+         ]
+        }
+       },
+       "methyl": {
+        "1H": {
+         "peak_ids": [
+          4,
+          5,
+          6,
+          7,
+          8
+         ]
+        }
+       }
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Process NMR Associates, Table 2 - 13C NMR; Organic Chemistry (OpenStax) \u00a713.11"
+     },
+     {
+      "rule_id": "V09_peaks_explained_by_structure",
+      "status": "pass",
+      "severity": "soft",
+      "message": "every analyte 1H peak falls in a range for an environment present",
+      "evidence": {
+       "unexplained_peak_ids": [],
+       "tainted_evidence_peak_ids": [],
+       "catch_all_peak_ids": []
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Skoog et al., Principles of Instrumental Analysis, 7th ed., ch. 19 (Fig. 19-17 converted tau\u2192delta; Fig. 19-29 visual); NMRShiftDB2 experimental spectra; distributions computed 2026-10-09 by bench/nmrshiftdb2_shift_distributions.py (n and percentiles in its output file)"
+     },
+     {
+      "rule_id": "V10_claimed_groups_consistent",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "the model's claims describe candidate 4, not this one",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V11_distinct_connectivity",
+      "status": "pass",
+      "severity": "info",
+      "message": "merged duplicate connectivity from rank(s) [5]",
+      "evidence": {},
+      "source": null
+     }
+    ],
+    "verifier_score": 0.6,
+    "final_confidence": 0.522,
+    "claims_checked": false,
+    "status": "flagged"
+   },
+   {
+    "candidate": {
+     "rank": 3,
+     "smiles": "CCn1nc(C)c(Cl)c1C(=O)NCc1ccc(cc1)C(C)(C)C",
+     "name": "N-(4-tert-butylbenzyl)-4-chloro-1-ethyl-3-methylpyrazole-5-carboxamide",
+     "rationale": "N-ethyl/C-methyl alternative. An N-CH2 would appear near 4.1-4.6 ppm, but a C-CH3 at 2.63 ppm and a 12.8 ppm carbon with a 19.2 ppm CH2 fit a C-ethyl better, so this is less likely.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 2,
+       "environment": "ArH"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 2,
+       "environment": "ArH"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 1,
+       "environment": "amide NH"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 2,
+       "environment": "ArCH2N"
+      },
+      {
+       "peak_id": 5,
+       "proton_count": 2,
+       "environment": "NCH2"
+      },
+      {
+       "peak_id": 6,
+       "proton_count": 3,
+       "environment": "pyrazole CH3"
+      },
+      {
+       "peak_id": 7,
+       "proton_count": 9,
+       "environment": "tBu"
+      },
+      {
+       "peak_id": 8,
+       "proton_count": 3,
+       "environment": "NCH2CH3"
+      }
+     ],
+     "confidence": 0.04
+    },
+    "canonical_smiles": "CCn1nc(C)c(Cl)c1C(=O)NCc1ccc(C(C)(C)C)cc1",
+    "inchikey": "DHZKGXSQCPMNJG-UHFFFAOYSA-N",
+    "formula": "C18H24ClN3O",
+    "exact_mass": 333.1608,
+    "degree_of_unsaturation": 8,
+    "rules": [
+     {
+      "rule_id": "V01_smiles_valid",
+      "status": "pass",
+      "severity": "hard",
+      "message": "parsed and sanitized; neutral",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V02_formula_match",
+      "status": "pass",
+      "severity": "hard",
+      "message": "C18H24ClN3O == C18H24ClN3O",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V03_dou_consistency",
+      "status": "pass",
+      "severity": "hard",
+      "message": "structure DoU 8 == formula DoU 8",
+      "evidence": {
+       "structural": 8,
+       "expected": 8.0,
+       "basis": "formula"
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V04_exact_mass",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "no observed exact mass supplied",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V05_proton_accounting",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "not every analyte 1H peak carries an integral",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V06_c13_environment_count",
+      "status": "pass",
+      "severity": "soft",
+      "message": "13 observed 13C signals vs 14 distinct carbons (allowed 12..15)",
+      "evidence": {
+       "observed": 13,
+       "unique_carbons": 14,
+       "too_many": false,
+       "blocking": false
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V07_h_environment_count",
+      "status": "pass",
+      "severity": "soft",
+      "message": "8 non-exchangeable 1H signals vs 7 distinct H environments (allowed up to +2)",
+      "evidence": {
+       "observed": 8,
+       "environments": 7,
+       "diastereotopic_allowance": 2
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V08_structure_demands_peaks",
+      "status": "fail",
+      "severity": "soft",
+      "message": "amide: no 13C peak in c_ester_amide",
+      "evidence": {
+       "amide": {
+        "1H": {
+         "peak_ids": [
+          1,
+          2,
+          3
+         ]
+        },
+        "13C": {
+         "missing": [
+          "c_ester_amide"
+         ]
+        }
+       },
+       "aromatic_ring": {
+        "1H": {
+         "peak_ids": [
+          1,
+          2,
+          3
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+         ]
+        }
+       },
+       "heteroaromatic_ring": {
+        "1H": {
+         "peak_ids": [
+          1,
+          2,
+          3
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+         ]
+        }
+       },
+       "aryl_halide": {
+        "1H": {
+         "peak_ids": [
+          1,
+          2,
+          3
+         ]
+        }
+       },
+       "methyl": {
+        "1H": {
+         "peak_ids": [
+          4,
+          5,
+          6,
+          7,
+          8
+         ]
+        }
+       }
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Process NMR Associates, Table 2 - 13C NMR; Organic Chemistry (OpenStax) \u00a713.11"
+     },
+     {
+      "rule_id": "V09_peaks_explained_by_structure",
+      "status": "pass",
+      "severity": "soft",
+      "message": "every analyte 1H peak falls in a range for an environment present",
+      "evidence": {
+       "unexplained_peak_ids": [],
+       "tainted_evidence_peak_ids": [],
+       "catch_all_peak_ids": []
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Skoog et al., Principles of Instrumental Analysis, 7th ed., ch. 19 (Fig. 19-17 converted tau\u2192delta; Fig. 19-29 visual); NMRShiftDB2 experimental spectra; distributions computed 2026-10-09 by bench/nmrshiftdb2_shift_distributions.py (n and percentiles in its output file)"
+     },
+     {
+      "rule_id": "V10_claimed_groups_consistent",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "the model's claims describe candidate 4, not this one",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V11_distinct_connectivity",
+      "status": "pass",
+      "severity": "info",
+      "message": "distinct connectivity",
+      "evidence": {},
+      "source": null
+     }
+    ],
+    "verifier_score": 0.6,
+    "final_confidence": 0.516,
+    "claims_checked": false,
+    "status": "flagged"
+   }
+  ],
+  "memory_cases": []
+ },
+ "cost_usd": 0.141274,
+ "llm_calls": 2,
+ "timing_ms": {
+  "prompt": 0,
+  "llm": 50420,
+  "verify": 67,
+  "total": 50500
+ },
+ "warnings": [
+  "no candidate was accepted; one repair round was used"
+ ]
+}

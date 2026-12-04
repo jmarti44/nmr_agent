@@ -1,0 +1,1289 @@
+{
+ "id": "40097862",
+ "stratum": ">20",
+ "position": 293,
+ "truth": "CCOC(=O)C1=CC2C(=O)N(c3ccccc3)C(=O)C2C1",
+ "truth_inchikey": "NCMZLOYHLXNVLY-UHFFFAOYSA-N",
+ "solvent": "CDCl3",
+ "formula": "C16H15NO4",
+ "h_integrals_given": true,
+ "request_sha256": "e2499987d73b6e9c7f8ec8d8093c3b2a281b7a9ff5c8d836f9a03226c6cdc9e5",
+ "collected_on": "2026-11-16",
+ "outcome_config": {
+  "model_id": "claude-opus-5-5",
+  "prompt_version": "2026.11.1+shifts.2026.11.1",
+  "settings_hash": "2bb0d0ca67ec316062df7dc89a03d65e1b83ea75a0f86352c0a7a64abae0178d"
+ },
+ "status": "missed",
+ "candidates": [
+  {
+   "smiles": "CCOC(=O)C1=CC2C(C1c1ccccc1)C(=O)NC2=O",
+   "model_rank": 3,
+   "status": "accepted",
+   "score": 0.85,
+   "confidence": 0.7675
+  },
+  {
+   "smiles": "CCOC(=O)C1=CC2C(C1)C(=O)N(c1ccccc1)C2=O",
+   "model_rank": 1,
+   "status": "rejected",
+   "score": 0.0,
+   "confidence": 0.105
+  },
+  {
+   "smiles": "CCOC(=O)C1=CCC2C1C(=O)N(c1ccccc1)C2=O",
+   "model_rank": 2,
+   "status": "rejected",
+   "score": 0.0,
+   "confidence": 0.03
+  }
+ ],
+ "trace": {
+  "table": {
+   "peaks": [
+    {
+     "id": 1,
+     "nucleus": "1H",
+     "shift_ppm": 7.39,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": 3.0,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 2,
+     "nucleus": "1H",
+     "shift_ppm": 7.23,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": 2.0,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "solvent",
+     "exchangeable_hint": false,
+     "label": "CDCl3 residual"
+    },
+    {
+     "id": 3,
+     "nucleus": "1H",
+     "shift_ppm": 6.76,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": 1.0,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 4,
+     "nucleus": "1H",
+     "shift_ppm": 4.22,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": 2.0,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 5,
+     "nucleus": "1H",
+     "shift_ppm": 4.16,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": 1.0,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 6,
+     "nucleus": "1H",
+     "shift_ppm": 3.65,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": 1.0,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 7,
+     "nucleus": "1H",
+     "shift_ppm": 3.16,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": 2.0,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 8,
+     "nucleus": "1H",
+     "shift_ppm": 1.29,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": 3.0,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 9,
+     "nucleus": "13C",
+     "shift_ppm": 178.2,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 10,
+     "nucleus": "13C",
+     "shift_ppm": 174.8,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 11,
+     "nucleus": "13C",
+     "shift_ppm": 163.5,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 12,
+     "nucleus": "13C",
+     "shift_ppm": 139.0,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 13,
+     "nucleus": "13C",
+     "shift_ppm": 136.4,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 14,
+     "nucleus": "13C",
+     "shift_ppm": 131.6,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 15,
+     "nucleus": "13C",
+     "shift_ppm": 129.2,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 16,
+     "nucleus": "13C",
+     "shift_ppm": 128.8,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 17,
+     "nucleus": "13C",
+     "shift_ppm": 126.4,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 18,
+     "nucleus": "13C",
+     "shift_ppm": 61.0,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 19,
+     "nucleus": "13C",
+     "shift_ppm": 53.7,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 20,
+     "nucleus": "13C",
+     "shift_ppm": 42.7,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 21,
+     "nucleus": "13C",
+     "shift_ppm": 35.0,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 22,
+     "nucleus": "13C",
+     "shift_ppm": 14.1,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    }
+   ],
+   "nucleus_frequencies_mhz": {},
+   "solvent": "CDCl3",
+   "referencing": "as_supplied",
+   "noise_sigma": {},
+   "integral_normalization": "formula_H",
+   "processing_log": [
+    "1H 7.23 ppm tagged solvent: CDCl3 residual",
+    "integrals sum to 13 and look like proton counts, consistent with H = 15: kept",
+    "1H 7.23 ppm is tagged solvent but would be 2.00 H; left tagged (it may overlap an analyte signal)"
+   ]
+  },
+  "context": {
+   "molecular_formula": "C16H15NO4",
+   "observed_exact_mass": null,
+   "solvent": "CDCl3",
+   "spectrometer_mhz": null,
+   "starting_material_smiles": null,
+   "d2o_exchange_performed": false,
+   "notes": null
+  },
+  "first": {
+   "formula_inferred": "C16H15NO4",
+   "degree_of_unsaturation": 10,
+   "functional_groups": [
+    {
+     "group": "ester",
+     "present": true,
+     "confidence": 0.9,
+     "evidence": {
+      "peak_ids": [
+       4,
+       8,
+       11,
+       18,
+       22
+      ],
+      "note": "OCH2 4.22/61.0 and CH3 1.29/14.1 with a conjugated ester C=O at 163.5 indicate an ethyl ester."
+     }
+    },
+    {
+     "group": "amide",
+     "present": true,
+     "confidence": 0.85,
+     "evidence": {
+      "peak_ids": [
+       9,
+       10
+      ],
+      "note": "Two C=O at 178.2 and 174.8 fit a cyclic imide (succinimide type)."
+     }
+    },
+    {
+     "group": "aromatic_ring",
+     "present": true,
+     "confidence": 0.9,
+     "evidence": {
+      "peak_ids": [
+       1,
+       14,
+       15,
+       16,
+       17
+      ],
+      "note": "Signals 131.6, 129.2, 128.8 and 126.4 match an N-phenyl imide; ArH at 7.39 plus 2H likely under 7.23."
+     }
+    },
+    {
+     "group": "alkene",
+     "present": true,
+     "confidence": 0.85,
+     "evidence": {
+      "peak_ids": [
+       3,
+       12,
+       13
+      ],
+      "note": "Vinyl H at 6.76 with sp2 carbons at 139.0 and 136.4 fits a cyclopentene acrylate."
+     }
+    },
+    {
+     "group": "methyl",
+     "present": true,
+     "confidence": 0.9,
+     "evidence": {
+      "peak_ids": [
+       8,
+       22
+      ],
+      "note": "CH3 of the ethyl ester at 1.29 and 14.1."
+     }
+    },
+    {
+     "group": "ether",
+     "present": false,
+     "confidence": 0.6,
+     "evidence": {
+      "peak_ids": [
+       18
+      ],
+      "note": "The only O-CH2 (61.0) belongs to the ester."
+     }
+    }
+   ],
+   "candidates": [
+    {
+     "rank": 1,
+     "smiles": "CCOC(=O)C1=CC2C(C1)C(=O)N(c1ccccc1)C2=O",
+     "name": "ethyl 1,3-dioxo-2-phenyl-1,2,3,3a,4,6a-hexahydrocyclopenta[c]pyrrole-5-carboxylate",
+     "rationale": "Ethyl ester (4,8,18,22,11) is conjugated with a ring alkene (3,12,13). Two imide C=O (9,10) and an N-phenyl group (1,14-17) are present. A cyclopentene fused to the succinimide supplies the extra ring needed for DoU 10. The CH at 4.16 (53.7) is allylic and alpha to C=O, the CH at 3.65 (42.7) is alpha to C=O, and the allylic CH2 is at 3.16 (35.0). This matches the Lu [3+2] annulation product of an allenoate with N-phenylmaleimide.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 3,
+       "environment": "N-Ph meta/para H"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 2,
+       "environment": "N-Ph ortho H hidden under CDCl3"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 1,
+       "environment": "ring vinyl CH beta to ester"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 2,
+       "environment": "OCH2CH3"
+      },
+      {
+       "peak_id": 5,
+       "proton_count": 1,
+       "environment": "allylic CH alpha to imide C=O (6a)"
+      },
+      {
+       "peak_id": 6,
+       "proton_count": 1,
+       "environment": "CH alpha to imide C=O (3a)"
+      },
+      {
+       "peak_id": 7,
+       "proton_count": 2,
+       "environment": "allylic ring CH2"
+      },
+      {
+       "peak_id": 8,
+       "proton_count": 3,
+       "environment": "OCH2CH3"
+      },
+      {
+       "peak_id": 9,
+       "proton_count": 0,
+       "environment": "imide C=O"
+      },
+      {
+       "peak_id": 10,
+       "proton_count": 0,
+       "environment": "imide C=O"
+      },
+      {
+       "peak_id": 11,
+       "proton_count": 0,
+       "environment": "conjugated ester C=O"
+      },
+      {
+       "peak_id": 12,
+       "proton_count": 0,
+       "environment": "alkene CH"
+      },
+      {
+       "peak_id": 13,
+       "proton_count": 0,
+       "environment": "alkene C-CO2Et"
+      },
+      {
+       "peak_id": 14,
+       "proton_count": 0,
+       "environment": "Ph ipso C-N"
+      },
+      {
+       "peak_id": 15,
+       "proton_count": 0,
+       "environment": "Ph CH meta"
+      },
+      {
+       "peak_id": 16,
+       "proton_count": 0,
+       "environment": "Ph CH para"
+      },
+      {
+       "peak_id": 17,
+       "proton_count": 0,
+       "environment": "Ph CH ortho"
+      },
+      {
+       "peak_id": 18,
+       "proton_count": 0,
+       "environment": "OCH2"
+      },
+      {
+       "peak_id": 19,
+       "proton_count": 0,
+       "environment": "CH 6a"
+      },
+      {
+       "peak_id": 20,
+       "proton_count": 0,
+       "environment": "CH 3a"
+      },
+      {
+       "peak_id": 21,
+       "proton_count": 0,
+       "environment": "CH2 ring"
+      },
+      {
+       "peak_id": 22,
+       "proton_count": 0,
+       "environment": "CH3"
+      }
+     ],
+     "confidence": 0.7
+    },
+    {
+     "rank": 2,
+     "smiles": "CCOC(=O)C1=CCC2C1C(=O)N(c1ccccc1)C2=O",
+     "name": "ethyl 1,3-dioxo-2-phenyl-1,2,3,3a,4,6b-hexahydrocyclopenta[c]pyrrole-6-carboxylate regioisomer",
+     "rationale": "Same fragments (ester 4,8,11,18,22; imide 9,10; N-Ph 1,14-17; alkene 3,12,13), but the ester-bearing alkene carbon is attached to the ring-fusion CH. The vinyl H then couples to the CH2 (7). This is less consistent with the shifts and with the expected annulation regiochemistry.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 3,
+       "environment": "N-Ph H"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 1,
+       "environment": "vinyl CH"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 2,
+       "environment": "OCH2"
+      },
+      {
+       "peak_id": 5,
+       "proton_count": 1,
+       "environment": "allylic CH alpha to C=O"
+      },
+      {
+       "peak_id": 6,
+       "proton_count": 1,
+       "environment": "CH alpha to C=O"
+      },
+      {
+       "peak_id": 7,
+       "proton_count": 2,
+       "environment": "allylic CH2"
+      },
+      {
+       "peak_id": 8,
+       "proton_count": 3,
+       "environment": "CH3"
+      }
+     ],
+     "confidence": 0.2
+    }
+   ],
+   "unexplained_peak_ids": [],
+   "reasoning_summary": "C16H15NO4 has DoU 10. The ethyl ester is shown by 4.22 (2H) and 1.29 (3H), with carbons at 61.0, 14.1 and an ester C=O at 163.5 that is conjugated (alkene carbons 139.0 and 136.4, vinyl H at 6.76). Two C=O at 178.2 and 174.8 indicate a succinimide. Aromatic carbons at 131.6, 129.2, 128.8 and 126.4 show an N-phenyl group; 3H appear at 7.39 and the remaining 2H are presumably hidden under the CDCl3 peak at 7.23. The remaining CH (53.7), CH (42.7) and CH2 (35.0) plus one more ring needed for DoU 10 give a cyclopentene fused to the imide. The 1H integrals total 15 H, matching the formula. The [3+2] allenoate/maleimide-type product is ranked first."
+  },
+  "repaired": {
+   "formula_inferred": "C16H15NO4",
+   "degree_of_unsaturation": 10,
+   "functional_groups": [
+    {
+     "group": "ester",
+     "present": true,
+     "confidence": 0.85,
+     "evidence": {
+      "peak_ids": [
+       4,
+       8,
+       11,
+       18,
+       22
+      ],
+      "note": "OCH2 at 4.22/61.0, CH3 at 1.29/14.1 and C=O at 163.5 indicate an ethyl ester."
+     }
+    },
+    {
+     "group": "amide",
+     "present": true,
+     "confidence": 0.8,
+     "evidence": {
+      "peak_ids": [
+       9,
+       10
+      ],
+      "note": "Imide C=O carbons at 178.2 and 174.8."
+     }
+    },
+    {
+     "group": "aromatic_ring",
+     "present": true,
+     "confidence": 0.85,
+     "evidence": {
+      "peak_ids": [
+       1,
+       14,
+       15,
+       16,
+       17
+      ],
+      "note": "Phenyl group: ArH at 7.39 and four aromatic carbon signals."
+     }
+    },
+    {
+     "group": "alkene",
+     "present": true,
+     "confidence": 0.8,
+     "evidence": {
+      "peak_ids": [
+       3,
+       12,
+       13
+      ],
+      "note": "Vinyl H at 6.76 with sp2 carbons at 139.0 and 136.4."
+     }
+    },
+    {
+     "group": "methyl",
+     "present": true,
+     "confidence": 0.9,
+     "evidence": {
+      "peak_ids": [
+       8,
+       22
+      ],
+      "note": "Ethyl CH3 at 1.29 and 14.1."
+     }
+    }
+   ],
+   "candidates": [
+    {
+     "rank": 1,
+     "smiles": "CCOC(=O)C1=CC2C(C1c1ccccc1)C(=O)NC2=O",
+     "name": "ethyl 4-phenyl-1,3-dioxo-hexahydrocyclopenta[c]pyrrole-5-carboxylate (NH imide)",
+     "rationale": "Contains an ethyl acrylate-type ester (4,8,11,18,22,3,12,13), an NH succinimide (9,10) and a C-phenyl group (1,14-17). The imide NH is exchangeable and not listed, so 13 listed H fits. The benzylic, allylic CH is at 4.16 (53.7); the ring-fusion CH protons are at 3.65 and 3.16 (42.7, 35.0). The 3.16 integral of 2H only partly fits this assignment.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 3,
+       "environment": "Ph H"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 1,
+       "environment": "vinyl CH"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 2,
+       "environment": "OCH2"
+      },
+      {
+       "peak_id": 5,
+       "proton_count": 1,
+       "environment": "CHPh allylic"
+      },
+      {
+       "peak_id": 6,
+       "proton_count": 1,
+       "environment": "ring-fusion CH alpha C=O"
+      },
+      {
+       "peak_id": 7,
+       "proton_count": 2,
+       "environment": "ring-fusion CH alpha C=O"
+      },
+      {
+       "peak_id": 8,
+       "proton_count": 3,
+       "environment": "CH3"
+      }
+     ],
+     "confidence": 0.3
+    }
+   ],
+   "unexplained_peak_ids": [],
+   "reasoning_summary": "Revised to satisfy proton accounting. The fragments are an ethyl ester, a conjugated ring alkene, two imide C=O and a phenyl group, giving DoU 10. One exchangeable imide NH that is not listed allows the integral sum of 13 to fit. The phenyl was moved onto ring carbon C4 so that the formula C16H15NO4 still holds. The previous N-phenyl isomer remains chemically plausible if 2 ArH are hidden under CDCl3 at 7.23. The current structure only partly fits the data, because the 2H integral at 3.16 is assigned to a single ring-fusion CH."
+  },
+  "verified_untrimmed": [
+   {
+    "candidate": {
+     "rank": 3,
+     "smiles": "CCOC(=O)C1=CC2C(C1c1ccccc1)C(=O)NC2=O",
+     "name": "ethyl 4-phenyl-1,3-dioxo-hexahydrocyclopenta[c]pyrrole-5-carboxylate (NH imide)",
+     "rationale": "Contains an ethyl acrylate-type ester (4,8,11,18,22,3,12,13), an NH succinimide (9,10) and a C-phenyl group (1,14-17). The imide NH is exchangeable and not listed, so 13 listed H fits. The benzylic, allylic CH is at 4.16 (53.7); the ring-fusion CH protons are at 3.65 and 3.16 (42.7, 35.0). The 3.16 integral of 2H only partly fits this assignment.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 3,
+       "environment": "Ph H"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 1,
+       "environment": "vinyl CH"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 2,
+       "environment": "OCH2"
+      },
+      {
+       "peak_id": 5,
+       "proton_count": 1,
+       "environment": "CHPh allylic"
+      },
+      {
+       "peak_id": 6,
+       "proton_count": 1,
+       "environment": "ring-fusion CH alpha C=O"
+      },
+      {
+       "peak_id": 7,
+       "proton_count": 2,
+       "environment": "ring-fusion CH alpha C=O"
+      },
+      {
+       "peak_id": 8,
+       "proton_count": 3,
+       "environment": "CH3"
+      }
+     ],
+     "confidence": 0.3
+    },
+    "canonical_smiles": "CCOC(=O)C1=CC2C(=O)NC(=O)C2C1c1ccccc1",
+    "inchikey": "VVYFJUPDIGFSCE-UHFFFAOYSA-N",
+    "formula": "C16H15NO4",
+    "exact_mass": 285.1001,
+    "degree_of_unsaturation": 10,
+    "rules": [
+     {
+      "rule_id": "V01_smiles_valid",
+      "status": "pass",
+      "severity": "hard",
+      "message": "parsed and sanitized; neutral",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V02_formula_match",
+      "status": "pass",
+      "severity": "hard",
+      "message": "C16H15NO4 == C16H15NO4",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V03_dou_consistency",
+      "status": "pass",
+      "severity": "hard",
+      "message": "structure DoU 10 == formula DoU 10",
+      "evidence": {
+       "structural": 10,
+       "expected": 10.0,
+       "basis": "formula"
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V04_exact_mass",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "no observed exact mass supplied",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V05_proton_accounting",
+      "status": "warn",
+      "severity": "hard",
+      "message": "integrals agree but model assignments account for 13 H of 15",
+      "evidence": {
+       "candidate_H": 15,
+       "exchangeable_H": 1,
+       "integral_sum": 13.0,
+       "tolerance": 1.0,
+       "assigned": 13
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V06_c13_environment_count",
+      "status": "pass",
+      "severity": "soft",
+      "message": "14 observed 13C signals vs 14 distinct carbons (allowed 12..15)",
+      "evidence": {
+       "observed": 14,
+       "unique_carbons": 14,
+       "too_many": false,
+       "blocking": false
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V07_h_environment_count",
+      "status": "pass",
+      "severity": "soft",
+      "message": "7 non-exchangeable 1H signals vs 9 distinct H environments (allowed up to +2)",
+      "evidence": {
+       "observed": 7,
+       "environments": 9,
+       "diastereotopic_allowance": 1
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V08_structure_demands_peaks",
+      "status": "pass",
+      "severity": "soft",
+      "message": "required evidence present for 5 matched group(s)",
+      "evidence": {
+       "ester": {
+        "1H": {
+         "peak_ids": [
+          4,
+          5,
+          6,
+          7
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          9,
+          10,
+          11
+         ]
+        }
+       },
+       "amide": {
+        "1H": {
+         "peak_ids": [
+          1,
+          3
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          9,
+          10,
+          11
+         ]
+        }
+       },
+       "aromatic_ring": {
+        "1H": {
+         "peak_ids": [
+          1,
+          3
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          12,
+          13,
+          14,
+          15,
+          16,
+          17
+         ]
+        }
+       },
+       "alkene": {
+        "1H": {
+         "peak_ids": [
+          1,
+          3
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          12,
+          13,
+          14,
+          15,
+          16,
+          17
+         ]
+        }
+       },
+       "methyl": {
+        "1H": {
+         "peak_ids": [
+          4,
+          5,
+          6,
+          7,
+          8
+         ]
+        }
+       }
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Process NMR Associates, Table 2 - 13C NMR; Organic Chemistry (OpenStax) \u00a713.11"
+     },
+     {
+      "rule_id": "V09_peaks_explained_by_structure",
+      "status": "pass",
+      "severity": "soft",
+      "message": "every analyte 1H peak falls in a range for an environment present",
+      "evidence": {
+       "unexplained_peak_ids": [],
+       "tainted_evidence_peak_ids": [],
+       "catch_all_peak_ids": []
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Skoog et al., Principles of Instrumental Analysis, 7th ed., ch. 19 (Fig. 19-17 converted tau\u2192delta; Fig. 19-29 visual); NMRShiftDB2 experimental spectra; distributions computed 2026-10-09 by bench/nmrshiftdb2_shift_distributions.py (n and percentiles in its output file)"
+     },
+     {
+      "rule_id": "V10_claimed_groups_consistent",
+      "status": "pass",
+      "severity": "soft",
+      "message": "5 claim(s) consistent with the structure and cited peaks",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V11_distinct_connectivity",
+      "status": "pass",
+      "severity": "info",
+      "message": "distinct connectivity",
+      "evidence": {},
+      "source": null
+     }
+    ],
+    "verifier_score": 0.85,
+    "final_confidence": 0.7675,
+    "claims_checked": true,
+    "status": "accepted"
+   },
+   {
+    "candidate": {
+     "rank": 1,
+     "smiles": "CCOC(=O)C1=CC2C(C1)C(=O)N(c1ccccc1)C2=O",
+     "name": "ethyl 1,3-dioxo-2-phenyl-1,2,3,3a,4,6a-hexahydrocyclopenta[c]pyrrole-5-carboxylate",
+     "rationale": "Ethyl ester (4,8,18,22,11) is conjugated with a ring alkene (3,12,13). Two imide C=O (9,10) and an N-phenyl group (1,14-17) are present. A cyclopentene fused to the succinimide supplies the extra ring needed for DoU 10. The CH at 4.16 (53.7) is allylic and alpha to C=O, the CH at 3.65 (42.7) is alpha to C=O, and the allylic CH2 is at 3.16 (35.0). This matches the Lu [3+2] annulation product of an allenoate with N-phenylmaleimide.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 3,
+       "environment": "N-Ph meta/para H"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 2,
+       "environment": "N-Ph ortho H hidden under CDCl3"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 1,
+       "environment": "ring vinyl CH beta to ester"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 2,
+       "environment": "OCH2CH3"
+      },
+      {
+       "peak_id": 5,
+       "proton_count": 1,
+       "environment": "allylic CH alpha to imide C=O (6a)"
+      },
+      {
+       "peak_id": 6,
+       "proton_count": 1,
+       "environment": "CH alpha to imide C=O (3a)"
+      },
+      {
+       "peak_id": 7,
+       "proton_count": 2,
+       "environment": "allylic ring CH2"
+      },
+      {
+       "peak_id": 8,
+       "proton_count": 3,
+       "environment": "OCH2CH3"
+      },
+      {
+       "peak_id": 9,
+       "proton_count": 0,
+       "environment": "imide C=O"
+      },
+      {
+       "peak_id": 10,
+       "proton_count": 0,
+       "environment": "imide C=O"
+      },
+      {
+       "peak_id": 11,
+       "proton_count": 0,
+       "environment": "conjugated ester C=O"
+      },
+      {
+       "peak_id": 12,
+       "proton_count": 0,
+       "environment": "alkene CH"
+      },
+      {
+       "peak_id": 13,
+       "proton_count": 0,
+       "environment": "alkene C-CO2Et"
+      },
+      {
+       "peak_id": 14,
+       "proton_count": 0,
+       "environment": "Ph ipso C-N"
+      },
+      {
+       "peak_id": 15,
+       "proton_count": 0,
+       "environment": "Ph CH meta"
+      },
+      {
+       "peak_id": 16,
+       "proton_count": 0,
+       "environment": "Ph CH para"
+      },
+      {
+       "peak_id": 17,
+       "proton_count": 0,
+       "environment": "Ph CH ortho"
+      },
+      {
+       "peak_id": 18,
+       "proton_count": 0,
+       "environment": "OCH2"
+      },
+      {
+       "peak_id": 19,
+       "proton_count": 0,
+       "environment": "CH 6a"
+      },
+      {
+       "peak_id": 20,
+       "proton_count": 0,
+       "environment": "CH 3a"
+      },
+      {
+       "peak_id": 21,
+       "proton_count": 0,
+       "environment": "CH2 ring"
+      },
+      {
+       "peak_id": 22,
+       "proton_count": 0,
+       "environment": "CH3"
+      }
+     ],
+     "confidence": 0.7
+    },
+    "canonical_smiles": "CCOC(=O)C1=CC2C(=O)N(c3ccccc3)C(=O)C2C1",
+    "inchikey": "NCMZLOYHLXNVLY-UHFFFAOYSA-N",
+    "formula": "C16H15NO4",
+    "exact_mass": 285.1001,
+    "degree_of_unsaturation": 10,
+    "rules": [
+     {
+      "rule_id": "V01_smiles_valid",
+      "status": "pass",
+      "severity": "hard",
+      "message": "parsed and sanitized; neutral",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V02_formula_match",
+      "status": "pass",
+      "severity": "hard",
+      "message": "C16H15NO4 == C16H15NO4",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V03_dou_consistency",
+      "status": "pass",
+      "severity": "hard",
+      "message": "structure DoU 10 == formula DoU 10",
+      "evidence": {
+       "structural": 10,
+       "expected": 10.0,
+       "basis": "formula"
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V04_exact_mass",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "no observed exact mass supplied",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V05_proton_accounting",
+      "status": "fail",
+      "severity": "hard",
+      "message": "integrals sum to 13; candidate has 15 H (0 exchangeable), allowed [14, 16]",
+      "evidence": {
+       "candidate_H": 15,
+       "exchangeable_H": 0,
+       "integral_sum": 13.0,
+       "tolerance": 1.0
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V11_distinct_connectivity",
+      "status": "pass",
+      "severity": "info",
+      "message": "distinct connectivity",
+      "evidence": {},
+      "source": null
+     }
+    ],
+    "verifier_score": 0.0,
+    "final_confidence": 0.105,
+    "claims_checked": false,
+    "status": "rejected"
+   },
+   {
+    "candidate": {
+     "rank": 2,
+     "smiles": "CCOC(=O)C1=CCC2C1C(=O)N(c1ccccc1)C2=O",
+     "name": "ethyl 1,3-dioxo-2-phenyl-1,2,3,3a,4,6b-hexahydrocyclopenta[c]pyrrole-6-carboxylate regioisomer",
+     "rationale": "Same fragments (ester 4,8,11,18,22; imide 9,10; N-Ph 1,14-17; alkene 3,12,13), but the ester-bearing alkene carbon is attached to the ring-fusion CH. The vinyl H then couples to the CH2 (7). This is less consistent with the shifts and with the expected annulation regiochemistry.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 3,
+       "environment": "N-Ph H"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 1,
+       "environment": "vinyl CH"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 2,
+       "environment": "OCH2"
+      },
+      {
+       "peak_id": 5,
+       "proton_count": 1,
+       "environment": "allylic CH alpha to C=O"
+      },
+      {
+       "peak_id": 6,
+       "proton_count": 1,
+       "environment": "CH alpha to C=O"
+      },
+      {
+       "peak_id": 7,
+       "proton_count": 2,
+       "environment": "allylic CH2"
+      },
+      {
+       "peak_id": 8,
+       "proton_count": 3,
+       "environment": "CH3"
+      }
+     ],
+     "confidence": 0.2
+    },
+    "canonical_smiles": "CCOC(=O)C1=CCC2C(=O)N(c3ccccc3)C(=O)C12",
+    "inchikey": "QQAOQKPCLJCZLC-UHFFFAOYSA-N",
+    "formula": "C16H15NO4",
+    "exact_mass": 285.1001,
+    "degree_of_unsaturation": 10,
+    "rules": [
+     {
+      "rule_id": "V01_smiles_valid",
+      "status": "pass",
+      "severity": "hard",
+      "message": "parsed and sanitized; neutral",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V02_formula_match",
+      "status": "pass",
+      "severity": "hard",
+      "message": "C16H15NO4 == C16H15NO4",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V03_dou_consistency",
+      "status": "pass",
+      "severity": "hard",
+      "message": "structure DoU 10 == formula DoU 10",
+      "evidence": {
+       "structural": 10,
+       "expected": 10.0,
+       "basis": "formula"
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V04_exact_mass",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "no observed exact mass supplied",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V05_proton_accounting",
+      "status": "fail",
+      "severity": "hard",
+      "message": "integrals sum to 13; candidate has 15 H (0 exchangeable), allowed [14, 16]",
+      "evidence": {
+       "candidate_H": 15,
+       "exchangeable_H": 0,
+       "integral_sum": 13.0,
+       "tolerance": 1.0
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V11_distinct_connectivity",
+      "status": "pass",
+      "severity": "info",
+      "message": "distinct connectivity",
+      "evidence": {},
+      "source": null
+     }
+    ],
+    "verifier_score": 0.0,
+    "final_confidence": 0.03,
+    "claims_checked": false,
+    "status": "rejected"
+   }
+  ],
+  "memory_cases": []
+ },
+ "cost_usd": 0.176694,
+ "llm_calls": 2,
+ "timing_ms": {
+  "prompt": 0,
+  "llm": 71621,
+  "verify": 26,
+  "total": 71666
+ },
+ "warnings": [
+  "no candidate was accepted; one repair round was used"
+ ]
+}

@@ -1,0 +1,1306 @@
+{
+ "id": "10016311",
+ "stratum": ">20",
+ "position": 146,
+ "truth": "O=C(/C=C/C=C/c1ccc2c(c1)OCO2)N1CCCCC1",
+ "truth_inchikey": "MXXWOMGUGJBKIW-YPCIICBESA-N",
+ "solvent": "CDCl3",
+ "formula": "C17H19NO3",
+ "h_integrals_given": true,
+ "request_sha256": "22db67886b9b33ff7fff551cc33d508af7c8d472ab847b5484963644c3e530c1",
+ "collected_on": "2026-11-16",
+ "outcome_config": {
+  "model_id": "claude-opus-5-5",
+  "prompt_version": "2026.11.1+shifts.2026.11.1",
+  "settings_hash": "2bb0d0ca67ec316062df7dc89a03d65e1b83ea75a0f86352c0a7a64abae0178d"
+ },
+ "status": "solved",
+ "candidates": [
+  {
+   "smiles": "O=C(C=CC=Cc1ccc2OCOc2c1)N1CCCCC1",
+   "model_rank": 1,
+   "status": "rejected",
+   "score": 0.0,
+   "confidence": 0.1275
+  },
+  {
+   "smiles": "O=C(C=CC=Cc1cccc2OCOc2c1)N1CCCCC1",
+   "model_rank": 2,
+   "status": "rejected",
+   "score": 0.0,
+   "confidence": 0.012
+  },
+  {
+   "smiles": "O=C(C=CC=Cc1cccc2OCOc12)N1CCCCC1",
+   "model_rank": 4,
+   "status": "rejected",
+   "score": 0.0,
+   "confidence": 0.012
+  }
+ ],
+ "trace": {
+  "table": {
+   "peaks": [
+    {
+     "id": 1,
+     "nucleus": "1H",
+     "shift_ppm": 7.4,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": 1.0,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 2,
+     "nucleus": "1H",
+     "shift_ppm": 6.98,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": 1.0,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 3,
+     "nucleus": "1H",
+     "shift_ppm": 6.89,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": 1.0,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 4,
+     "nucleus": "1H",
+     "shift_ppm": 6.78,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": 1.0,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 5,
+     "nucleus": "1H",
+     "shift_ppm": 6.75,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": 1.0,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 6,
+     "nucleus": "1H",
+     "shift_ppm": 6.74,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": 1.0,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 7,
+     "nucleus": "1H",
+     "shift_ppm": 6.43,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": 1.0,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 8,
+     "nucleus": "1H",
+     "shift_ppm": 5.97,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": 2.0,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 9,
+     "nucleus": "1H",
+     "shift_ppm": 3.62,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": 2.0,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 10,
+     "nucleus": "1H",
+     "shift_ppm": 3.54,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": 2.0,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 11,
+     "nucleus": "1H",
+     "shift_ppm": 1.66,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": 2.0,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 12,
+     "nucleus": "1H",
+     "shift_ppm": 1.6,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": 2.0,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "water",
+     "exchangeable_hint": false,
+     "label": "CDCl3 water/HOD"
+    },
+    {
+     "id": 13,
+     "nucleus": "1H",
+     "shift_ppm": 1.58,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": 2.0,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "water",
+     "exchangeable_hint": false,
+     "label": "CDCl3 water/HOD"
+    },
+    {
+     "id": 14,
+     "nucleus": "13C",
+     "shift_ppm": 165.1,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 15,
+     "nucleus": "13C",
+     "shift_ppm": 148.2,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 16,
+     "nucleus": "13C",
+     "shift_ppm": 148.1,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 17,
+     "nucleus": "13C",
+     "shift_ppm": 142.6,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 18,
+     "nucleus": "13C",
+     "shift_ppm": 137.9,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 19,
+     "nucleus": "13C",
+     "shift_ppm": 130.8,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 20,
+     "nucleus": "13C",
+     "shift_ppm": 125.2,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 21,
+     "nucleus": "13C",
+     "shift_ppm": 122.5,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 22,
+     "nucleus": "13C",
+     "shift_ppm": 120.1,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 23,
+     "nucleus": "13C",
+     "shift_ppm": 108.4,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 24,
+     "nucleus": "13C",
+     "shift_ppm": 105.8,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 25,
+     "nucleus": "13C",
+     "shift_ppm": 100.8,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 26,
+     "nucleus": "13C",
+     "shift_ppm": 46.6,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 27,
+     "nucleus": "13C",
+     "shift_ppm": 43.4,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 28,
+     "nucleus": "13C",
+     "shift_ppm": 27.0,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 29,
+     "nucleus": "13C",
+     "shift_ppm": 25.6,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 30,
+     "nucleus": "13C",
+     "shift_ppm": 24.8,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    }
+   ],
+   "nucleus_frequencies_mhz": {},
+   "solvent": "CDCl3",
+   "referencing": "as_supplied",
+   "noise_sigma": {},
+   "integral_normalization": "formula_H",
+   "processing_log": [
+    "1H 1.6 ppm tagged water: CDCl3 water/HOD",
+    "1H 1.58 ppm tagged water: CDCl3 water/HOD",
+    "integrals sum to 15 and look like proton counts, consistent with H = 19: kept",
+    "1H 1.6 ppm is tagged water but would be 2.00 H; left tagged (it may overlap an analyte signal)",
+    "1H 1.58 ppm is tagged water but would be 2.00 H; left tagged (it may overlap an analyte signal)"
+   ]
+  },
+  "context": {
+   "molecular_formula": "C17H19NO3",
+   "observed_exact_mass": null,
+   "solvent": "CDCl3",
+   "spectrometer_mhz": null,
+   "starting_material_smiles": null,
+   "d2o_exchange_performed": false,
+   "notes": null
+  },
+  "first": {
+   "formula_inferred": "C17H19NO3",
+   "degree_of_unsaturation": 9,
+   "functional_groups": [
+    {
+     "group": "amide",
+     "present": true,
+     "confidence": 0.9,
+     "evidence": {
+      "peak_ids": [
+       14,
+       9,
+       10,
+       26,
+       27
+      ],
+      "note": "The 165.1 C=O and two inequivalent NCH2 groups (3.62/3.54; 46.6/43.4) indicate a tertiary piperidine amide."
+     }
+    },
+    {
+     "group": "aromatic_ring",
+     "present": true,
+     "confidence": 0.9,
+     "evidence": {
+      "peak_ids": [
+       2,
+       3,
+       4,
+       23,
+       24,
+       15,
+       16
+      ],
+      "note": "Three ArH and the 148.2/148.1 C-O quaternary carbons point to a 1,2,4-trisubstituted catechol-type ring."
+     }
+    },
+    {
+     "group": "ether",
+     "present": true,
+     "confidence": 0.85,
+     "evidence": {
+      "peak_ids": [
+       8,
+       25,
+       15,
+       16
+      ],
+      "note": "The OCH2O signal at 5.97 (2H) and 100.8 ppm indicates a methylenedioxy ether."
+     }
+    },
+    {
+     "group": "alkene",
+     "present": true,
+     "confidence": 0.85,
+     "evidence": {
+      "peak_ids": [
+       1,
+       5,
+       6,
+       7,
+       17,
+       18,
+       20,
+       22
+      ],
+      "note": "Four vinyl CH signals (7.40, ~6.75, 6.43) belong to a conjugated dienamide."
+     }
+    },
+    {
+     "group": "amine_tertiary",
+     "present": false,
+     "confidence": 0.8,
+     "evidence": {
+      "peak_ids": [
+       14
+      ],
+      "note": "The nitrogen is acylated (amide C=O at 165.1), so it is not a basic amine."
+     }
+    }
+   ],
+   "candidates": [
+    {
+     "rank": 1,
+     "smiles": "O=C(C=CC=Cc1ccc2OCOc2c1)N1CCCCC1",
+     "name": "piperine",
+     "rationale": "The formula C17H19NO3 (DoU 9) matches piperine. The data show a methylenedioxyphenyl group (5.97 2H; 100.8, 148.2, 148.1), a dienamide (7.40 H3, 6.43 H2, ~6.75 H4/H5; C=O 165.1) and piperidine NCH2 (3.62, 3.54; 46.6, 43.4). The remaining CH2 carbons appear at 27.0, 25.6 and 24.8. The 17 carbon signals match the 17 distinct carbons. Piperidine H at 1.66 is listed; the other 4H lie under the water signals 12 and 13.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 1,
+       "environment": "H3 dienamide CH=CH-C=C"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 1,
+       "environment": "ArH (H-4 of benzodioxole)"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 1,
+       "environment": "ArH (H-6 of benzodioxole)"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 1,
+       "environment": "ArH ortho to O (H-7)"
+      },
+      {
+       "peak_id": 5,
+       "proton_count": 1,
+       "environment": "H5 vinyl ArCH="
+      },
+      {
+       "peak_id": 6,
+       "proton_count": 1,
+       "environment": "H4 vinyl"
+      },
+      {
+       "peak_id": 7,
+       "proton_count": 1,
+       "environment": "H2 vinyl alpha to C=O"
+      },
+      {
+       "peak_id": 8,
+       "proton_count": 2,
+       "environment": "OCH2O"
+      },
+      {
+       "peak_id": 9,
+       "proton_count": 2,
+       "environment": "piperidine NCH2"
+      },
+      {
+       "peak_id": 10,
+       "proton_count": 2,
+       "environment": "piperidine NCH2"
+      },
+      {
+       "peak_id": 11,
+       "proton_count": 2,
+       "environment": "piperidine CH2 (C4)"
+      },
+      {
+       "peak_id": 12,
+       "proton_count": 2,
+       "environment": "piperidine CH2 hidden under water"
+      },
+      {
+       "peak_id": 13,
+       "proton_count": 2,
+       "environment": "piperidine CH2 hidden under water"
+      }
+     ],
+     "confidence": 0.85
+    },
+    {
+     "rank": 2,
+     "smiles": "O=C(C=CC=Cc1cccc2OCOc2c1)N1CCCCC1",
+     "name": "(benzo[d][1,3]dioxol-4-yl)pentadienoyl piperidine",
+     "rationale": "This regioisomer has the same dienamide, piperidine and methylenedioxy units (peaks 8, 9, 10, 14, 25), but with 1,2,3-substitution of the aromatic ring. It is less consistent with the classic piperine shifts at 108.4, 105.8 and 122.5.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 1,
+       "environment": "H3 vinyl"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 1,
+       "environment": "ArH"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 1,
+       "environment": "ArH"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 1,
+       "environment": "ArH"
+      },
+      {
+       "peak_id": 5,
+       "proton_count": 1,
+       "environment": "vinyl"
+      },
+      {
+       "peak_id": 6,
+       "proton_count": 1,
+       "environment": "vinyl"
+      },
+      {
+       "peak_id": 7,
+       "proton_count": 1,
+       "environment": "H2 vinyl"
+      },
+      {
+       "peak_id": 8,
+       "proton_count": 2,
+       "environment": "OCH2O"
+      },
+      {
+       "peak_id": 9,
+       "proton_count": 2,
+       "environment": "NCH2"
+      },
+      {
+       "peak_id": 10,
+       "proton_count": 2,
+       "environment": "NCH2"
+      },
+      {
+       "peak_id": 11,
+       "proton_count": 2,
+       "environment": "CH2"
+      },
+      {
+       "peak_id": 12,
+       "proton_count": 2,
+       "environment": "CH2 under water"
+      },
+      {
+       "peak_id": 13,
+       "proton_count": 2,
+       "environment": "CH2 under water"
+      }
+     ],
+     "confidence": 0.08
+    }
+   ],
+   "unexplained_peak_ids": [],
+   "reasoning_summary": "C17H19NO3 with DoU 9, an amide C=O at 165.1, OCH2O at 5.97/100.8, two inequivalent NCH2 groups at 3.62/3.54 (46.6/43.4) and three alkyl CH2 carbons (27.0, 25.6, 24.8) fit the 1-piperidinyl amide of a 5-(1,3-benzodioxol-5-yl)penta-2,4-dienoic acid, i.e. piperine. The listed integrals sum to 15H. The remaining 4 piperidine CH2 protons (about 1.58-1.60) are hidden under the water/HOD peaks 12 and 13, consistent with the three upfield CH2 carbons. All 17 carbon signals are matched. E,E geometry is likely (piperine) but stereo is omitted because it is not certain from the data."
+  },
+  "repaired": {
+   "formula_inferred": "C17H19NO3",
+   "degree_of_unsaturation": 9,
+   "functional_groups": [
+    {
+     "group": "amide",
+     "present": true,
+     "confidence": 0.9,
+     "evidence": {
+      "peak_ids": [
+       14,
+       9,
+       10,
+       26,
+       27
+      ],
+      "note": "The 165.1 ppm C=O and two inequivalent NCH2 groups (3.62/3.54 ppm; 46.6/43.4 ppm) indicate a tertiary amide."
+     }
+    },
+    {
+     "group": "aromatic_ring",
+     "present": true,
+     "confidence": 0.9,
+     "evidence": {
+      "peak_ids": [
+       2,
+       3,
+       4,
+       15,
+       16,
+       23,
+       24
+      ],
+      "note": "Three aromatic H and quaternary aromatic C-O carbons at 148.2/148.1 ppm."
+     }
+    },
+    {
+     "group": "ether",
+     "present": true,
+     "confidence": 0.85,
+     "evidence": {
+      "peak_ids": [
+       8,
+       25
+      ],
+      "note": "The OCH2O methylenedioxy group appears at 5.97 ppm (1H) and 100.8 ppm (13C)."
+     }
+    },
+    {
+     "group": "alkene",
+     "present": true,
+     "confidence": 0.85,
+     "evidence": {
+      "peak_ids": [
+       1,
+       5,
+       6,
+       7,
+       17,
+       20
+      ],
+      "note": "Four vinyl CH signals indicate a conjugated dienamide."
+     }
+    }
+   ],
+   "candidates": [
+    {
+     "rank": 1,
+     "smiles": "O=C(C=CC=Cc1ccc2OCOc2c1)N1CCCCC1",
+     "name": "piperine",
+     "rationale": "The shifts match piperine: OCH2O (8, 25), dienamide (1, 7, 5, 6; C=O at 14) and piperidine NCH2 (9, 10, 26, 27) plus CH2 (11, 28-30). All 17 carbon signals are matched. Peak 11 accounts for only 2H at 1.66; the remaining 4 piperidine CH2 H are likely hidden under the water peaks 12 and 13.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 1,
+       "environment": "H3 vinyl"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 1,
+       "environment": "ArH"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 1,
+       "environment": "ArH"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 1,
+       "environment": "ArH"
+      },
+      {
+       "peak_id": 5,
+       "proton_count": 1,
+       "environment": "H5 vinyl"
+      },
+      {
+       "peak_id": 6,
+       "proton_count": 1,
+       "environment": "H4 vinyl"
+      },
+      {
+       "peak_id": 7,
+       "proton_count": 1,
+       "environment": "H2 vinyl"
+      },
+      {
+       "peak_id": 8,
+       "proton_count": 2,
+       "environment": "OCH2O"
+      },
+      {
+       "peak_id": 9,
+       "proton_count": 2,
+       "environment": "NCH2"
+      },
+      {
+       "peak_id": 10,
+       "proton_count": 2,
+       "environment": "NCH2"
+      },
+      {
+       "peak_id": 11,
+       "proton_count": 2,
+       "environment": "piperidine CH2"
+      },
+      {
+       "peak_id": 12,
+       "proton_count": 2,
+       "environment": "piperidine CH2 under water"
+      },
+      {
+       "peak_id": 13,
+       "proton_count": 2,
+       "environment": "piperidine CH2 under water"
+      }
+     ],
+     "confidence": 0.8
+    },
+    {
+     "rank": 2,
+     "smiles": "O=C(C=CC=Cc1cccc2OCOc12)N1CCCCC1",
+     "name": "5-(1,3-benzodioxol-4-yl)penta-2,4-dienoyl piperidine",
+     "rationale": "This regioisomer contains the same dienamide, piperidine and OCH2O units (peaks 8, 9, 10, 14, 25). It is less consistent with the aromatic carbon shifts at 108.4, 105.8 and 122.5 ppm.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 1,
+       "environment": "H3 vinyl"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 1,
+       "environment": "ArH"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 1,
+       "environment": "ArH"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 1,
+       "environment": "ArH"
+      },
+      {
+       "peak_id": 5,
+       "proton_count": 1,
+       "environment": "vinyl"
+      },
+      {
+       "peak_id": 6,
+       "proton_count": 1,
+       "environment": "vinyl"
+      },
+      {
+       "peak_id": 7,
+       "proton_count": 1,
+       "environment": "H2 vinyl"
+      },
+      {
+       "peak_id": 8,
+       "proton_count": 2,
+       "environment": "OCH2O"
+      },
+      {
+       "peak_id": 9,
+       "proton_count": 2,
+       "environment": "NCH2"
+      },
+      {
+       "peak_id": 10,
+       "proton_count": 2,
+       "environment": "NCH2"
+      },
+      {
+       "peak_id": 11,
+       "proton_count": 2,
+       "environment": "CH2"
+      },
+      {
+       "peak_id": 12,
+       "proton_count": 2,
+       "environment": "CH2 under water"
+      },
+      {
+       "peak_id": 13,
+       "proton_count": 2,
+       "environment": "CH2 under water"
+      }
+     ],
+     "confidence": 0.08
+    }
+   ],
+   "unexplained_peak_ids": [],
+   "reasoning_summary": "The data match piperine (C17H19NO3, DoU 9): an amide C=O at 165.1 ppm, OCH2O at 5.97/100.8 ppm, two NCH2 groups and three piperidine CH2 carbons, with all 17 carbon signals matched. No C17H19NO3 structure with 4 exchangeable H fits these shifts. The listed integrals sum to 15H, short of the 19H piperine needs, so piperine would still fail the proton-count check. I attribute the 4H shortfall to piperidine CH2 protons (about 1.58-1.60 ppm) hidden under the water peaks 12 and 13; the three upfield CH2 carbons support this. The SMILES of candidate 2 was invalid because it had a malformed ring closure; it is now corrected."
+  },
+  "verified_untrimmed": [
+   {
+    "candidate": {
+     "rank": 1,
+     "smiles": "O=C(C=CC=Cc1ccc2OCOc2c1)N1CCCCC1",
+     "name": "piperine",
+     "rationale": "The formula C17H19NO3 (DoU 9) matches piperine. The data show a methylenedioxyphenyl group (5.97 2H; 100.8, 148.2, 148.1), a dienamide (7.40 H3, 6.43 H2, ~6.75 H4/H5; C=O 165.1) and piperidine NCH2 (3.62, 3.54; 46.6, 43.4). The remaining CH2 carbons appear at 27.0, 25.6 and 24.8. The 17 carbon signals match the 17 distinct carbons. Piperidine H at 1.66 is listed; the other 4H lie under the water signals 12 and 13.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 1,
+       "environment": "H3 dienamide CH=CH-C=C"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 1,
+       "environment": "ArH (H-4 of benzodioxole)"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 1,
+       "environment": "ArH (H-6 of benzodioxole)"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 1,
+       "environment": "ArH ortho to O (H-7)"
+      },
+      {
+       "peak_id": 5,
+       "proton_count": 1,
+       "environment": "H5 vinyl ArCH="
+      },
+      {
+       "peak_id": 6,
+       "proton_count": 1,
+       "environment": "H4 vinyl"
+      },
+      {
+       "peak_id": 7,
+       "proton_count": 1,
+       "environment": "H2 vinyl alpha to C=O"
+      },
+      {
+       "peak_id": 8,
+       "proton_count": 2,
+       "environment": "OCH2O"
+      },
+      {
+       "peak_id": 9,
+       "proton_count": 2,
+       "environment": "piperidine NCH2"
+      },
+      {
+       "peak_id": 10,
+       "proton_count": 2,
+       "environment": "piperidine NCH2"
+      },
+      {
+       "peak_id": 11,
+       "proton_count": 2,
+       "environment": "piperidine CH2 (C4)"
+      },
+      {
+       "peak_id": 12,
+       "proton_count": 2,
+       "environment": "piperidine CH2 hidden under water"
+      },
+      {
+       "peak_id": 13,
+       "proton_count": 2,
+       "environment": "piperidine CH2 hidden under water"
+      }
+     ],
+     "confidence": 0.85
+    },
+    "canonical_smiles": "O=C(C=CC=Cc1ccc2c(c1)OCO2)N1CCCCC1",
+    "inchikey": "MXXWOMGUGJBKIW-UHFFFAOYSA-N",
+    "formula": "C17H19NO3",
+    "exact_mass": 285.1365,
+    "degree_of_unsaturation": 9,
+    "rules": [
+     {
+      "rule_id": "V01_smiles_valid",
+      "status": "pass",
+      "severity": "hard",
+      "message": "parsed and sanitized; neutral",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V02_formula_match",
+      "status": "pass",
+      "severity": "hard",
+      "message": "C17H19NO3 == C17H19NO3",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V03_dou_consistency",
+      "status": "pass",
+      "severity": "hard",
+      "message": "structure DoU 9 == formula DoU 9",
+      "evidence": {
+       "structural": 9,
+       "expected": 9.0,
+       "basis": "formula"
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V04_exact_mass",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "no observed exact mass supplied",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V05_proton_accounting",
+      "status": "fail",
+      "severity": "hard",
+      "message": "integrals sum to 15; candidate has 19 H (0 exchangeable), allowed [18, 20]",
+      "evidence": {
+       "candidate_H": 19,
+       "exchangeable_H": 0,
+       "integral_sum": 15.0,
+       "tolerance": 1.0
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V11_distinct_connectivity",
+      "status": "pass",
+      "severity": "info",
+      "message": "merged duplicate connectivity from rank(s) [3]",
+      "evidence": {},
+      "source": null
+     }
+    ],
+    "verifier_score": 0.0,
+    "final_confidence": 0.1275,
+    "claims_checked": true,
+    "status": "rejected"
+   },
+   {
+    "candidate": {
+     "rank": 2,
+     "smiles": "O=C(C=CC=Cc1cccc2OCOc2c1)N1CCCCC1",
+     "name": "(benzo[d][1,3]dioxol-4-yl)pentadienoyl piperidine",
+     "rationale": "This regioisomer has the same dienamide, piperidine and methylenedioxy units (peaks 8, 9, 10, 14, 25), but with 1,2,3-substitution of the aromatic ring. It is less consistent with the classic piperine shifts at 108.4, 105.8 and 122.5.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 1,
+       "environment": "H3 vinyl"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 1,
+       "environment": "ArH"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 1,
+       "environment": "ArH"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 1,
+       "environment": "ArH"
+      },
+      {
+       "peak_id": 5,
+       "proton_count": 1,
+       "environment": "vinyl"
+      },
+      {
+       "peak_id": 6,
+       "proton_count": 1,
+       "environment": "vinyl"
+      },
+      {
+       "peak_id": 7,
+       "proton_count": 1,
+       "environment": "H2 vinyl"
+      },
+      {
+       "peak_id": 8,
+       "proton_count": 2,
+       "environment": "OCH2O"
+      },
+      {
+       "peak_id": 9,
+       "proton_count": 2,
+       "environment": "NCH2"
+      },
+      {
+       "peak_id": 10,
+       "proton_count": 2,
+       "environment": "NCH2"
+      },
+      {
+       "peak_id": 11,
+       "proton_count": 2,
+       "environment": "CH2"
+      },
+      {
+       "peak_id": 12,
+       "proton_count": 2,
+       "environment": "CH2 under water"
+      },
+      {
+       "peak_id": 13,
+       "proton_count": 2,
+       "environment": "CH2 under water"
+      }
+     ],
+     "confidence": 0.08
+    },
+    "canonical_smiles": null,
+    "inchikey": null,
+    "formula": null,
+    "exact_mass": null,
+    "degree_of_unsaturation": null,
+    "rules": [
+     {
+      "rule_id": "V01_smiles_valid",
+      "status": "fail",
+      "severity": "hard",
+      "message": "RDKit could not parse or sanitize the SMILES",
+      "evidence": {},
+      "source": null
+     }
+    ],
+    "verifier_score": 0.0,
+    "final_confidence": 0.012,
+    "claims_checked": false,
+    "status": "rejected"
+   },
+   {
+    "candidate": {
+     "rank": 4,
+     "smiles": "O=C(C=CC=Cc1cccc2OCOc12)N1CCCCC1",
+     "name": "5-(1,3-benzodioxol-4-yl)penta-2,4-dienoyl piperidine",
+     "rationale": "This regioisomer contains the same dienamide, piperidine and OCH2O units (peaks 8, 9, 10, 14, 25). It is less consistent with the aromatic carbon shifts at 108.4, 105.8 and 122.5 ppm.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 1,
+       "environment": "H3 vinyl"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 1,
+       "environment": "ArH"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 1,
+       "environment": "ArH"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 1,
+       "environment": "ArH"
+      },
+      {
+       "peak_id": 5,
+       "proton_count": 1,
+       "environment": "vinyl"
+      },
+      {
+       "peak_id": 6,
+       "proton_count": 1,
+       "environment": "vinyl"
+      },
+      {
+       "peak_id": 7,
+       "proton_count": 1,
+       "environment": "H2 vinyl"
+      },
+      {
+       "peak_id": 8,
+       "proton_count": 2,
+       "environment": "OCH2O"
+      },
+      {
+       "peak_id": 9,
+       "proton_count": 2,
+       "environment": "NCH2"
+      },
+      {
+       "peak_id": 10,
+       "proton_count": 2,
+       "environment": "NCH2"
+      },
+      {
+       "peak_id": 11,
+       "proton_count": 2,
+       "environment": "CH2"
+      },
+      {
+       "peak_id": 12,
+       "proton_count": 2,
+       "environment": "CH2 under water"
+      },
+      {
+       "peak_id": 13,
+       "proton_count": 2,
+       "environment": "CH2 under water"
+      }
+     ],
+     "confidence": 0.08
+    },
+    "canonical_smiles": "O=C(C=CC=Cc1cccc2c1OCO2)N1CCCCC1",
+    "inchikey": "BRXOPXIMHNCPCS-UHFFFAOYSA-N",
+    "formula": "C17H19NO3",
+    "exact_mass": 285.1365,
+    "degree_of_unsaturation": 9,
+    "rules": [
+     {
+      "rule_id": "V01_smiles_valid",
+      "status": "pass",
+      "severity": "hard",
+      "message": "parsed and sanitized; neutral",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V02_formula_match",
+      "status": "pass",
+      "severity": "hard",
+      "message": "C17H19NO3 == C17H19NO3",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V03_dou_consistency",
+      "status": "pass",
+      "severity": "hard",
+      "message": "structure DoU 9 == formula DoU 9",
+      "evidence": {
+       "structural": 9,
+       "expected": 9.0,
+       "basis": "formula"
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V04_exact_mass",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "no observed exact mass supplied",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V05_proton_accounting",
+      "status": "fail",
+      "severity": "hard",
+      "message": "integrals sum to 15; candidate has 19 H (0 exchangeable), allowed [18, 20]",
+      "evidence": {
+       "candidate_H": 19,
+       "exchangeable_H": 0,
+       "integral_sum": 15.0,
+       "tolerance": 1.0
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V11_distinct_connectivity",
+      "status": "pass",
+      "severity": "info",
+      "message": "distinct connectivity",
+      "evidence": {},
+      "source": null
+     }
+    ],
+    "verifier_score": 0.0,
+    "final_confidence": 0.012,
+    "claims_checked": false,
+    "status": "rejected"
+   }
+  ],
+  "memory_cases": []
+ },
+ "cost_usd": 0.126262,
+ "llm_calls": 2,
+ "timing_ms": {
+  "prompt": 0,
+  "llm": 47419,
+  "verify": 14,
+  "total": 47442
+ },
+ "warnings": [
+  "no candidate was accepted; one repair round was used"
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "id": "20099228",
+ "stratum": ">20",
+ "position": 223,
+ "truth": "C=CCc1cc2c(cc1O[C@@]13C[C@H](CC=C)C(=O)C=C1OCO3)OCO2",
+ "truth_inchikey": "TXLALJSADHIRMA-XOBRGWDASA-N",
+ "solvent": "CDCl3",
+ "formula": "C20H20O6",
+ "h_integrals_given": true,
+ "request_sha256": "0a05de857fe7838949575e2923b1b5c32d24b66619c46d0196b217be604a3ba7",
+ "collected_on": "2026-11-16",
+ "outcome_config": {
+  "model_id": "claude-opus-5-5",
+  "prompt_version": "2026.11.1+shifts.2026.11.1",
+  "settings_hash": "2bb0d0ca67ec316062df7dc89a03d65e1b83ea75a0f86352c0a7a64abae0178d"
+ },
+ "status": "no_answer",
+ "error": "LLMUnavailable: timeout: the model call timed out",
+ "error_reason": "timeout",
+ "candidates": [],
+ "trace": {},
+ "cost_usd": 0,
+ "llm_calls": 0,
+ "timing_ms": {},
+ "warnings": []
+}

@@ -1,0 +1,957 @@
+{
+ "id": "10021699",
+ "stratum": ">20",
+ "position": 151,
+ "truth": "c1ccc(-c2nnsc2CCc2snnc2-c2ccccc2)cc1",
+ "truth_inchikey": "XZTLFBSPOJVKIV-UHFFFAOYSA-N",
+ "solvent": null,
+ "formula": "C18H14N4S2",
+ "h_integrals_given": true,
+ "request_sha256": "c2523f2004f8e205eae3ef59b248ce45eee48127b3177e5eaa033f47bc8568ee",
+ "collected_on": "2026-11-16",
+ "outcome_config": {
+  "model_id": "claude-opus-5-5",
+  "prompt_version": "2026.11.1+shifts.2026.11.1",
+  "settings_hash": "2bb0d0ca67ec316062df7dc89a03d65e1b83ea75a0f86352c0a7a64abae0178d"
+ },
+ "status": "solved",
+ "candidates": [
+  {
+   "smiles": "c1ccc(cc1)-c1nnsc1CCc1snnc1-c1ccccc1",
+   "model_rank": 1,
+   "status": "accepted",
+   "score": 0.6,
+   "confidence": 0.5925
+  },
+  {
+   "smiles": "c1ccc(cc1)-c1nnc(CCc2nnc(s2)-c2ccccc2)s1",
+   "model_rank": 2,
+   "status": "accepted",
+   "score": 0.6,
+   "confidence": 0.5475
+  },
+  {
+   "smiles": "c1ccc(cc1)-c1snnc1CCc1nnsc1-c1ccccc1",
+   "model_rank": 3,
+   "status": "accepted",
+   "score": 0.6,
+   "confidence": 0.528
+  }
+ ],
+ "trace": {
+  "table": {
+   "peaks": [
+    {
+     "id": 1,
+     "nucleus": "1H",
+     "shift_ppm": 7.52,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": 4.0,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 2,
+     "nucleus": "1H",
+     "shift_ppm": 7.48,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": 6.0,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 3,
+     "nucleus": "1H",
+     "shift_ppm": 3.49,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": 4.0,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 4,
+     "nucleus": "13C",
+     "shift_ppm": 159.2,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 5,
+     "nucleus": "13C",
+     "shift_ppm": 150.7,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 6,
+     "nucleus": "13C",
+     "shift_ppm": 130.5,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 7,
+     "nucleus": "13C",
+     "shift_ppm": 128.9,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 8,
+     "nucleus": "13C",
+     "shift_ppm": 128.8,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 9,
+     "nucleus": "13C",
+     "shift_ppm": 128.6,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 10,
+     "nucleus": "13C",
+     "shift_ppm": 26.3,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    }
+   ],
+   "nucleus_frequencies_mhz": {},
+   "solvent": null,
+   "referencing": "as_supplied",
+   "noise_sigma": {},
+   "integral_normalization": "formula_H",
+   "processing_log": [
+    "integrals sum to 14 and look like proton counts, consistent with H = 14: kept"
+   ]
+  },
+  "context": {
+   "molecular_formula": "C18H14N4S2",
+   "observed_exact_mass": null,
+   "solvent": null,
+   "spectrometer_mhz": null,
+   "starting_material_smiles": null,
+   "d2o_exchange_performed": false,
+   "notes": null
+  },
+  "first": {
+   "formula_inferred": "C18H14N4S2",
+   "degree_of_unsaturation": 14,
+   "functional_groups": [
+    {
+     "group": "aromatic_ring",
+     "present": true,
+     "confidence": 0.9,
+     "evidence": {
+      "peak_ids": [
+       1,
+       2,
+       6,
+       7,
+       8,
+       9
+      ],
+      "note": "10 ArH at 7.52/7.48 and four phenyl carbons at 128.6-130.5 indicate two monosubstituted phenyls."
+     }
+    },
+    {
+     "group": "heteroaromatic_ring",
+     "present": true,
+     "confidence": 0.75,
+     "evidence": {
+      "peak_ids": [
+       4,
+       5
+      ],
+      "note": "Quaternary C at 159.2 and 150.7 fit C4/C5 of a 4-aryl-5-alkyl-1,2,3-thiadiazole."
+     }
+    },
+    {
+     "group": "thioether",
+     "present": false,
+     "confidence": 0.6,
+     "evidence": {
+      "peak_ids": [
+       3,
+       10
+      ],
+      "note": "CH2 at 3.49/26.3 is a ring-attached ArCH2CH2Ar bridge, not S-CH2; S sits in the heteroaromatic ring."
+     }
+    }
+   ],
+   "candidates": [
+    {
+     "rank": 1,
+     "smiles": "c1ccc(cc1)-c1nnsc1CCc1snnc1-c1ccccc1",
+     "name": "1,2-bis(4-phenyl-1,2,3-thiadiazol-5-yl)ethane",
+     "rationale": "C2-symmetric: two Ph (peaks 1,2; 10H) and a CH2CH2 bridge (peak 3, 4H singlet-like; C 26.3). Heteroring C at 159.2 (C4-Ph) and 150.7 (C5-alkyl) match 1,2,3-thiadiazole rather than 1,3,4-thiadiazole (~165-170). 7 carbon environments = 7 observed signals.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 4,
+       "environment": "Ph ortho H (2x2H)"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 6,
+       "environment": "Ph meta+para H (2x3H)"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 4,
+       "environment": "thiadiazole-CH2CH2-thiadiazole"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 0,
+       "environment": "thiadiazole C4 (C-Ph)"
+      },
+      {
+       "peak_id": 5,
+       "proton_count": 0,
+       "environment": "thiadiazole C5 (C-CH2)"
+      },
+      {
+       "peak_id": 6,
+       "proton_count": 0,
+       "environment": "Ph ipso / para C"
+      },
+      {
+       "peak_id": 7,
+       "proton_count": 0,
+       "environment": "Ph CH"
+      },
+      {
+       "peak_id": 8,
+       "proton_count": 0,
+       "environment": "Ph CH"
+      },
+      {
+       "peak_id": 9,
+       "proton_count": 0,
+       "environment": "Ph CH"
+      },
+      {
+       "peak_id": 10,
+       "proton_count": 0,
+       "environment": "CH2 bridge"
+      }
+     ],
+     "confidence": 0.55
+    },
+    {
+     "rank": 2,
+     "smiles": "c1ccc(cc1)-c1nnc(CCc2nnc(s2)-c2ccccc2)s1",
+     "name": "1,2-bis(5-phenyl-1,3,4-thiadiazol-2-yl)ethane",
+     "rationale": "Same symmetric composition and 7 carbon environments; fits peaks 1-3 and 10, but 1,3,4-thiadiazole ring carbons usually appear ~165-170 ppm, higher than 159.2/150.7 (peaks 4,5).",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 4,
+       "environment": "Ph ortho H"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 6,
+       "environment": "Ph meta+para H"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 4,
+       "environment": "CH2CH2 bridge"
+      }
+     ],
+     "confidence": 0.25
+    },
+    {
+     "rank": 3,
+     "smiles": "c1ccc(cc1)-c1snnc1CCc1nnsc1-c1ccccc1",
+     "name": "1,2-bis(5-phenyl-1,2,3-thiadiazol-4-yl)ethane",
+     "rationale": "Regioisomeric 1,2,3-thiadiazole with alkyl on C4 and Ph on C5; consistent with peak counts (1,2,3) and 7 carbon signals, less typical shift pattern.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 4,
+       "environment": "Ph ortho H"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 6,
+       "environment": "Ph meta+para H"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 4,
+       "environment": "CH2CH2 bridge"
+      }
+     ],
+     "confidence": 0.12
+    }
+   ],
+   "unexplained_peak_ids": [],
+   "reasoning_summary": "C18H14N4S2, DoU 14. 1H: 10 ArH (peaks 1,2 = 4H+6H, monosubstituted phenyls) and 4H at 3.49 (peak 3) with a single sp3 carbon 26.3 \u2192 symmetric CH2CH2 bridge. Only 7 13C signals means a C2-symmetric dimer: each half C9H7N2S = Ph + C2N2S heteroring + CH2. Two Ph (8 DoU) + two azole rings (6 DoU) = 14. Ring carbons at 159.2/150.7 fit a 4-phenyl-5-alkyl-1,2,3-thiadiazole better than a 1,3,4-thiadiazole (expected ~165-170), so the 1,2,3-thiadiazole dimer is ranked first."
+  },
+  "repaired": null,
+  "verified_untrimmed": [
+   {
+    "candidate": {
+     "rank": 1,
+     "smiles": "c1ccc(cc1)-c1nnsc1CCc1snnc1-c1ccccc1",
+     "name": "1,2-bis(4-phenyl-1,2,3-thiadiazol-5-yl)ethane",
+     "rationale": "C2-symmetric: two Ph (peaks 1,2; 10H) and a CH2CH2 bridge (peak 3, 4H singlet-like; C 26.3). Heteroring C at 159.2 (C4-Ph) and 150.7 (C5-alkyl) match 1,2,3-thiadiazole rather than 1,3,4-thiadiazole (~165-170). 7 carbon environments = 7 observed signals.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 4,
+       "environment": "Ph ortho H (2x2H)"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 6,
+       "environment": "Ph meta+para H (2x3H)"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 4,
+       "environment": "thiadiazole-CH2CH2-thiadiazole"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 0,
+       "environment": "thiadiazole C4 (C-Ph)"
+      },
+      {
+       "peak_id": 5,
+       "proton_count": 0,
+       "environment": "thiadiazole C5 (C-CH2)"
+      },
+      {
+       "peak_id": 6,
+       "proton_count": 0,
+       "environment": "Ph ipso / para C"
+      },
+      {
+       "peak_id": 7,
+       "proton_count": 0,
+       "environment": "Ph CH"
+      },
+      {
+       "peak_id": 8,
+       "proton_count": 0,
+       "environment": "Ph CH"
+      },
+      {
+       "peak_id": 9,
+       "proton_count": 0,
+       "environment": "Ph CH"
+      },
+      {
+       "peak_id": 10,
+       "proton_count": 0,
+       "environment": "CH2 bridge"
+      }
+     ],
+     "confidence": 0.55
+    },
+    "canonical_smiles": "c1ccc(-c2nnsc2CCc2snnc2-c2ccccc2)cc1",
+    "inchikey": "XZTLFBSPOJVKIV-UHFFFAOYSA-N",
+    "formula": "C18H14N4S2",
+    "exact_mass": 350.066,
+    "degree_of_unsaturation": 14,
+    "rules": [
+     {
+      "rule_id": "V01_smiles_valid",
+      "status": "pass",
+      "severity": "hard",
+      "message": "parsed and sanitized; neutral",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V02_formula_match",
+      "status": "pass",
+      "severity": "hard",
+      "message": "C18H14N4S2 == C18H14N4S2",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V03_dou_consistency",
+      "status": "pass",
+      "severity": "hard",
+      "message": "structure DoU 14 == formula DoU 14",
+      "evidence": {
+       "structural": 14,
+       "expected": 14.0,
+       "basis": "formula"
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V04_exact_mass",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "no observed exact mass supplied",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V05_proton_accounting",
+      "status": "pass",
+      "severity": "hard",
+      "message": "integrals sum to 14; candidate has 14 H",
+      "evidence": {
+       "candidate_H": 14,
+       "exchangeable_H": 0,
+       "integral_sum": 14.0,
+       "tolerance": 1.0
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V06_c13_environment_count",
+      "status": "pass",
+      "severity": "soft",
+      "message": "7 observed 13C signals vs 7 distinct carbons (allowed 5..8)",
+      "evidence": {
+       "observed": 7,
+       "unique_carbons": 7,
+       "too_many": false,
+       "blocking": false
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V07_h_environment_count",
+      "status": "pass",
+      "severity": "soft",
+      "message": "3 non-exchangeable 1H signals vs 4 distinct H environments (allowed up to +2)",
+      "evidence": {
+       "observed": 3,
+       "environments": 4,
+       "diastereotopic_allowance": 1
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V08_structure_demands_peaks",
+      "status": "pass",
+      "severity": "soft",
+      "message": "required evidence present for 2 matched group(s)",
+      "evidence": {
+       "aromatic_ring": {
+        "1H": {
+         "peak_ids": [
+          1,
+          2
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+         ]
+        }
+       },
+       "heteroaromatic_ring": {
+        "1H": {
+         "peak_ids": [
+          1,
+          2
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+         ]
+        }
+       }
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Process NMR Associates, Table 2 - 13C NMR; Organic Chemistry (OpenStax) \u00a713.11"
+     },
+     {
+      "rule_id": "V09_peaks_explained_by_structure",
+      "status": "fail",
+      "severity": "soft",
+      "message": "1H peaks not explained by the structure: [3]",
+      "evidence": {
+       "unexplained_peak_ids": [
+        3
+       ],
+       "tainted_evidence_peak_ids": [],
+       "catch_all_peak_ids": []
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Skoog et al., Principles of Instrumental Analysis, 7th ed., ch. 19 (Fig. 19-17 converted tau\u2192delta; Fig. 19-29 visual); NMRShiftDB2 experimental spectra; distributions computed 2026-10-09 by bench/nmrshiftdb2_shift_distributions.py (n and percentiles in its output file)"
+     },
+     {
+      "rule_id": "V10_claimed_groups_consistent",
+      "status": "pass",
+      "severity": "soft",
+      "message": "3 claim(s) consistent with the structure and cited peaks",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V11_distinct_connectivity",
+      "status": "pass",
+      "severity": "info",
+      "message": "distinct connectivity",
+      "evidence": {},
+      "source": null
+     }
+    ],
+    "verifier_score": 0.6,
+    "final_confidence": 0.5925,
+    "claims_checked": true,
+    "status": "accepted"
+   },
+   {
+    "candidate": {
+     "rank": 2,
+     "smiles": "c1ccc(cc1)-c1nnc(CCc2nnc(s2)-c2ccccc2)s1",
+     "name": "1,2-bis(5-phenyl-1,3,4-thiadiazol-2-yl)ethane",
+     "rationale": "Same symmetric composition and 7 carbon environments; fits peaks 1-3 and 10, but 1,3,4-thiadiazole ring carbons usually appear ~165-170 ppm, higher than 159.2/150.7 (peaks 4,5).",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 4,
+       "environment": "Ph ortho H"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 6,
+       "environment": "Ph meta+para H"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 4,
+       "environment": "CH2CH2 bridge"
+      }
+     ],
+     "confidence": 0.25
+    },
+    "canonical_smiles": "c1ccc(-c2nnc(CCc3nnc(-c4ccccc4)s3)s2)cc1",
+    "inchikey": "AZSHMTBLGIPTRM-UHFFFAOYSA-N",
+    "formula": "C18H14N4S2",
+    "exact_mass": 350.066,
+    "degree_of_unsaturation": 14,
+    "rules": [
+     {
+      "rule_id": "V01_smiles_valid",
+      "status": "pass",
+      "severity": "hard",
+      "message": "parsed and sanitized; neutral",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V02_formula_match",
+      "status": "pass",
+      "severity": "hard",
+      "message": "C18H14N4S2 == C18H14N4S2",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V03_dou_consistency",
+      "status": "pass",
+      "severity": "hard",
+      "message": "structure DoU 14 == formula DoU 14",
+      "evidence": {
+       "structural": 14,
+       "expected": 14.0,
+       "basis": "formula"
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V04_exact_mass",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "no observed exact mass supplied",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V05_proton_accounting",
+      "status": "pass",
+      "severity": "hard",
+      "message": "integrals sum to 14; candidate has 14 H",
+      "evidence": {
+       "candidate_H": 14,
+       "exchangeable_H": 0,
+       "integral_sum": 14.0,
+       "tolerance": 1.0
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V06_c13_environment_count",
+      "status": "pass",
+      "severity": "soft",
+      "message": "7 observed 13C signals vs 7 distinct carbons (allowed 5..8)",
+      "evidence": {
+       "observed": 7,
+       "unique_carbons": 7,
+       "too_many": false,
+       "blocking": false
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V07_h_environment_count",
+      "status": "pass",
+      "severity": "soft",
+      "message": "3 non-exchangeable 1H signals vs 4 distinct H environments (allowed up to +2)",
+      "evidence": {
+       "observed": 3,
+       "environments": 4,
+       "diastereotopic_allowance": 1
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V08_structure_demands_peaks",
+      "status": "pass",
+      "severity": "soft",
+      "message": "required evidence present for 2 matched group(s)",
+      "evidence": {
+       "aromatic_ring": {
+        "1H": {
+         "peak_ids": [
+          1,
+          2
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+         ]
+        }
+       },
+       "heteroaromatic_ring": {
+        "1H": {
+         "peak_ids": [
+          1,
+          2
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+         ]
+        }
+       }
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Process NMR Associates, Table 2 - 13C NMR; Organic Chemistry (OpenStax) \u00a713.11"
+     },
+     {
+      "rule_id": "V09_peaks_explained_by_structure",
+      "status": "fail",
+      "severity": "soft",
+      "message": "1H peaks not explained by the structure: [3]",
+      "evidence": {
+       "unexplained_peak_ids": [
+        3
+       ],
+       "tainted_evidence_peak_ids": [],
+       "catch_all_peak_ids": []
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Skoog et al., Principles of Instrumental Analysis, 7th ed., ch. 19 (Fig. 19-17 converted tau\u2192delta; Fig. 19-29 visual); NMRShiftDB2 experimental spectra; distributions computed 2026-10-09 by bench/nmrshiftdb2_shift_distributions.py (n and percentiles in its output file)"
+     },
+     {
+      "rule_id": "V10_claimed_groups_consistent",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "the model's claims describe candidate 1, not this one",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V11_distinct_connectivity",
+      "status": "pass",
+      "severity": "info",
+      "message": "distinct connectivity",
+      "evidence": {},
+      "source": null
+     }
+    ],
+    "verifier_score": 0.6,
+    "final_confidence": 0.5475,
+    "claims_checked": false,
+    "status": "accepted"
+   },
+   {
+    "candidate": {
+     "rank": 3,
+     "smiles": "c1ccc(cc1)-c1snnc1CCc1nnsc1-c1ccccc1",
+     "name": "1,2-bis(5-phenyl-1,2,3-thiadiazol-4-yl)ethane",
+     "rationale": "Regioisomeric 1,2,3-thiadiazole with alkyl on C4 and Ph on C5; consistent with peak counts (1,2,3) and 7 carbon signals, less typical shift pattern.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 4,
+       "environment": "Ph ortho H"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 6,
+       "environment": "Ph meta+para H"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 4,
+       "environment": "CH2CH2 bridge"
+      }
+     ],
+     "confidence": 0.12
+    },
+    "canonical_smiles": "c1ccc(-c2snnc2CCc2nnsc2-c2ccccc2)cc1",
+    "inchikey": "IWBVKEMEAPJFQY-UHFFFAOYSA-N",
+    "formula": "C18H14N4S2",
+    "exact_mass": 350.066,
+    "degree_of_unsaturation": 14,
+    "rules": [
+     {
+      "rule_id": "V01_smiles_valid",
+      "status": "pass",
+      "severity": "hard",
+      "message": "parsed and sanitized; neutral",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V02_formula_match",
+      "status": "pass",
+      "severity": "hard",
+      "message": "C18H14N4S2 == C18H14N4S2",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V03_dou_consistency",
+      "status": "pass",
+      "severity": "hard",
+      "message": "structure DoU 14 == formula DoU 14",
+      "evidence": {
+       "structural": 14,
+       "expected": 14.0,
+       "basis": "formula"
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V04_exact_mass",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "no observed exact mass supplied",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V05_proton_accounting",
+      "status": "pass",
+      "severity": "hard",
+      "message": "integrals sum to 14; candidate has 14 H",
+      "evidence": {
+       "candidate_H": 14,
+       "exchangeable_H": 0,
+       "integral_sum": 14.0,
+       "tolerance": 1.0
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V06_c13_environment_count",
+      "status": "pass",
+      "severity": "soft",
+      "message": "7 observed 13C signals vs 7 distinct carbons (allowed 5..8)",
+      "evidence": {
+       "observed": 7,
+       "unique_carbons": 7,
+       "too_many": false,
+       "blocking": false
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V07_h_environment_count",
+      "status": "pass",
+      "severity": "soft",
+      "message": "3 non-exchangeable 1H signals vs 4 distinct H environments (allowed up to +2)",
+      "evidence": {
+       "observed": 3,
+       "environments": 4,
+       "diastereotopic_allowance": 1
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V08_structure_demands_peaks",
+      "status": "pass",
+      "severity": "soft",
+      "message": "required evidence present for 2 matched group(s)",
+      "evidence": {
+       "aromatic_ring": {
+        "1H": {
+         "peak_ids": [
+          1,
+          2
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+         ]
+        }
+       },
+       "heteroaromatic_ring": {
+        "1H": {
+         "peak_ids": [
+          1,
+          2
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+         ]
+        }
+       }
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Process NMR Associates, Table 2 - 13C NMR; Organic Chemistry (OpenStax) \u00a713.11"
+     },
+     {
+      "rule_id": "V09_peaks_explained_by_structure",
+      "status": "fail",
+      "severity": "soft",
+      "message": "1H peaks not explained by the structure: [3]",
+      "evidence": {
+       "unexplained_peak_ids": [
+        3
+       ],
+       "tainted_evidence_peak_ids": [],
+       "catch_all_peak_ids": []
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Skoog et al., Principles of Instrumental Analysis, 7th ed., ch. 19 (Fig. 19-17 converted tau\u2192delta; Fig. 19-29 visual); NMRShiftDB2 experimental spectra; distributions computed 2026-10-09 by bench/nmrshiftdb2_shift_distributions.py (n and percentiles in its output file)"
+     },
+     {
+      "rule_id": "V10_claimed_groups_consistent",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "the model's claims describe candidate 1, not this one",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V11_distinct_connectivity",
+      "status": "pass",
+      "severity": "info",
+      "message": "distinct connectivity",
+      "evidence": {},
+      "source": null
+     }
+    ],
+    "verifier_score": 0.6,
+    "final_confidence": 0.528,
+    "claims_checked": false,
+    "status": "accepted"
+   }
+  ],
+  "memory_cases": []
+ },
+ "cost_usd": 0.071207,
+ "llm_calls": 1,
+ "timing_ms": {
+  "prompt": 0,
+  "llm": 31224,
+  "verify": 36,
+  "total": 31269
+ },
+ "warnings": []
+}

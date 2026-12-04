@@ -1,0 +1,1133 @@
+{
+ "id": "10022059",
+ "stratum": ">20",
+ "position": 128,
+ "truth": "COc1cc(/C=C/C(=O)c2cc(C(C)=O)cc(C(C)=O)c2)cc(OC)c1OC",
+ "truth_inchikey": "GXPIENSTQNJCSB-VOTSOKGWSA-N",
+ "solvent": null,
+ "formula": "C22H22O6",
+ "h_integrals_given": true,
+ "request_sha256": "d1b3bb82d5c74707593e1ac16a2a021f26d91ea50610a4d1e2f671f5cc179cd9",
+ "collected_on": "2026-11-16",
+ "outcome_config": {
+  "model_id": "claude-opus-5-5",
+  "prompt_version": "2026.11.1+shifts.2026.11.1",
+  "settings_hash": "2bb0d0ca67ec316062df7dc89a03d65e1b83ea75a0f86352c0a7a64abae0178d"
+ },
+ "status": "solved",
+ "candidates": [
+  {
+   "smiles": "CC(=O)c1cc(cc(c1)C(C)=O)C(=O)C=Cc1cc(OC)c(OC)c(OC)c1",
+   "model_rank": 1,
+   "status": "accepted",
+   "score": 1.0,
+   "confidence": 0.9775
+  },
+  {
+   "smiles": "CC(=O)c1cc(cc(c1)C(C)=O)C=CC(=O)c1cc(OC)c(OC)c(OC)c1",
+   "model_rank": 2,
+   "status": "accepted",
+   "score": 1.0,
+   "confidence": 0.868
+  }
+ ],
+ "trace": {
+  "table": {
+   "peaks": [
+    {
+     "id": 1,
+     "nucleus": "1H",
+     "shift_ppm": 8.73,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": 2.0,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 2,
+     "nucleus": "1H",
+     "shift_ppm": 8.68,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": 1.0,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 3,
+     "nucleus": "1H",
+     "shift_ppm": 7.79,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": 1.0,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 4,
+     "nucleus": "1H",
+     "shift_ppm": 7.44,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": 1.0,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 5,
+     "nucleus": "1H",
+     "shift_ppm": 6.87,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": 2.0,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 6,
+     "nucleus": "1H",
+     "shift_ppm": 3.92,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": 6.0,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 7,
+     "nucleus": "1H",
+     "shift_ppm": 3.89,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": 3.0,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 8,
+     "nucleus": "1H",
+     "shift_ppm": 2.71,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": 6.0,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 9,
+     "nucleus": "13C",
+     "shift_ppm": 196.8,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 10,
+     "nucleus": "13C",
+     "shift_ppm": 188.6,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 11,
+     "nucleus": "13C",
+     "shift_ppm": 153.5,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 12,
+     "nucleus": "13C",
+     "shift_ppm": 146.8,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 13,
+     "nucleus": "13C",
+     "shift_ppm": 141.0,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 14,
+     "nucleus": "13C",
+     "shift_ppm": 139.2,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 15,
+     "nucleus": "13C",
+     "shift_ppm": 137.8,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 16,
+     "nucleus": "13C",
+     "shift_ppm": 131.8,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 17,
+     "nucleus": "13C",
+     "shift_ppm": 131.4,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 18,
+     "nucleus": "13C",
+     "shift_ppm": 129.8,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 19,
+     "nucleus": "13C",
+     "shift_ppm": 119.9,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 20,
+     "nucleus": "13C",
+     "shift_ppm": 106.1,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 21,
+     "nucleus": "13C",
+     "shift_ppm": 61.0,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 22,
+     "nucleus": "13C",
+     "shift_ppm": 56.3,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 23,
+     "nucleus": "13C",
+     "shift_ppm": 26.9,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    }
+   ],
+   "nucleus_frequencies_mhz": {},
+   "solvent": null,
+   "referencing": "as_supplied",
+   "noise_sigma": {},
+   "integral_normalization": "formula_H",
+   "processing_log": [
+    "integrals sum to 22 and look like proton counts, consistent with H = 22: kept"
+   ]
+  },
+  "context": {
+   "molecular_formula": "C22H22O6",
+   "observed_exact_mass": null,
+   "solvent": null,
+   "spectrometer_mhz": null,
+   "starting_material_smiles": null,
+   "d2o_exchange_performed": false,
+   "notes": null
+  },
+  "first": {
+   "formula_inferred": "C22H22O6",
+   "degree_of_unsaturation": 12,
+   "functional_groups": [
+    {
+     "group": "ketone",
+     "present": true,
+     "confidence": 0.95,
+     "evidence": {
+      "peak_ids": [
+       9,
+       10,
+       8,
+       23
+      ],
+      "note": "196.8 is the aryl methyl ketone C=O (CH3 at 2.71/26.9); 188.6 is the conjugated chalcone C=O."
+     }
+    },
+    {
+     "group": "acetyl",
+     "present": true,
+     "confidence": 0.93,
+     "evidence": {
+      "peak_ids": [
+       8,
+       23,
+       9
+      ],
+      "note": "A 6H singlet at 2.71 with 13C 26.9 and 196.8 indicates two equivalent ArC(O)CH3 groups."
+     }
+    },
+    {
+     "group": "methoxy",
+     "present": true,
+     "confidence": 0.95,
+     "evidence": {
+      "peak_ids": [
+       6,
+       7,
+       21,
+       22
+      ],
+      "note": "OCH3 signals of 6H and 3H; 56.3 is the 3,5-OMe carbon and 61.0 the hindered 4-OMe carbon."
+     }
+    },
+    {
+     "group": "ether",
+     "present": true,
+     "confidence": 0.9,
+     "evidence": {
+      "peak_ids": [
+       6,
+       7,
+       11,
+       13
+      ],
+      "note": "Aryl methyl ethers: C-O aromatic carbons at 153.5 and 141.0."
+     }
+    },
+    {
+     "group": "aromatic_ring",
+     "present": true,
+     "confidence": 0.95,
+     "evidence": {
+      "peak_ids": [
+       1,
+       2,
+       5,
+       11,
+       13,
+       20
+      ],
+      "note": "A 1,3,5-trisubstituted ring (8.73 2H, 8.68 1H) plus a 3,4,5-trimethoxyphenyl ring (6.87 2H, 106.1)."
+     }
+    },
+    {
+     "group": "alkene",
+     "present": true,
+     "confidence": 0.88,
+     "evidence": {
+      "peak_ids": [
+       3,
+       4,
+       12,
+       19
+      ],
+      "note": "Enone CH=CH: 1H at 7.79/7.44 and 13C at 146.8 (beta) and 119.9 (alpha)."
+     }
+    },
+    {
+     "group": "methyl",
+     "present": true,
+     "confidence": 0.95,
+     "evidence": {
+      "peak_ids": [
+       6,
+       7,
+       8
+      ],
+      "note": "Methyl groups from the methoxy and acetyl substituents."
+     }
+    }
+   ],
+   "candidates": [
+    {
+     "rank": 1,
+     "smiles": "CC(=O)c1cc(cc(c1)C(C)=O)C(=O)C=Cc1cc(OC)c(OC)c(OC)c1",
+     "name": "1-(3,5-diacetylphenyl)-3-(3,4,5-trimethoxyphenyl)prop-2-en-1-one",
+     "rationale": "Two equivalent acetyls (8, 23, 9) and deshielded ArH at 8.73 (2H) and 8.68 (1H) fit a 3,5-diacetylbenzoyl unit. The 3,4,5-trimethoxyphenyl ring gives 6.87 (2H), 106.1, 153.5, 141.0, 61.0 and 56.3. The enone gives 7.79/7.44 and 188.6, 146.8, 119.9. ArH at 6.87 places the trimethoxy ring on the styryl side, not on the carbonyl.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 2,
+       "environment": "ArH H2/H6 of diacetylbenzoyl ring"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 1,
+       "environment": "ArH H4 between the acetyls"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 1,
+       "environment": "beta vinyl H (ArCH=)"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 1,
+       "environment": "alpha vinyl H (=CH-C=O)"
+      },
+      {
+       "peak_id": 5,
+       "proton_count": 2,
+       "environment": "ArH of trimethoxyphenyl"
+      },
+      {
+       "peak_id": 6,
+       "proton_count": 6,
+       "environment": "3,5-OCH3"
+      },
+      {
+       "peak_id": 7,
+       "proton_count": 3,
+       "environment": "4-OCH3"
+      },
+      {
+       "peak_id": 8,
+       "proton_count": 6,
+       "environment": "2x COCH3"
+      }
+     ],
+     "confidence": 0.85
+    },
+    {
+     "rank": 2,
+     "smiles": "CC(=O)c1cc(cc(c1)C(C)=O)C=CC(=O)c1cc(OC)c(OC)c(OC)c1",
+     "name": "3-(3,5-diacetylphenyl)-1-(3,4,5-trimethoxyphenyl)prop-2-en-1-one",
+     "rationale": "Reversed chalcone with the same fragments. It is less consistent because the trimethoxybenzoyl ArH would be expected near 7.2-7.3 rather than 6.87 (5).",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 2,
+       "environment": "ArH H2/H6 diacetylphenyl"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 1,
+       "environment": "ArH H4"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 1,
+       "environment": "beta vinyl H"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 1,
+       "environment": "alpha vinyl H"
+      },
+      {
+       "peak_id": 5,
+       "proton_count": 2,
+       "environment": "ArH trimethoxybenzoyl"
+      },
+      {
+       "peak_id": 6,
+       "proton_count": 6,
+       "environment": "3,5-OCH3"
+      },
+      {
+       "peak_id": 7,
+       "proton_count": 3,
+       "environment": "4-OCH3"
+      },
+      {
+       "peak_id": 8,
+       "proton_count": 6,
+       "environment": "2x COCH3"
+      }
+     ],
+     "confidence": 0.12
+    }
+   ],
+   "unexplained_peak_ids": [],
+   "reasoning_summary": "C22H22O6 has DoU 12, which is accounted for by two aromatic rings (8), three C=O and one C=C. Fragments: a 3,4,5-trimethoxyphenyl ring (6 + 7 for 9H; 153.5, 141.0, 106.1, 61.0, 56.3); two equivalent acetyls (8: 6H; 26.9, 196.8); a 1,3,5-trisubstituted ring with deshielded H (1, 2); and an enone CH=CH-C=O (3, 4; 188.6, 146.8, 119.9). The trimethoxyphenyl ArH at 6.87 and its CH carbon at 106.1 match a cinnamyl-type ring. The very deshielded H at 8.7 matches a 3,5-diacetylbenzoyl ring. Together these give the chalcone 1-(3,5-diacetylphenyl)-3-(3,4,5-trimethoxyphenyl)propenone. The C=C is likely trans, but stereochemistry is omitted because no J values were supplied."
+  },
+  "repaired": null,
+  "verified_untrimmed": [
+   {
+    "candidate": {
+     "rank": 1,
+     "smiles": "CC(=O)c1cc(cc(c1)C(C)=O)C(=O)C=Cc1cc(OC)c(OC)c(OC)c1",
+     "name": "1-(3,5-diacetylphenyl)-3-(3,4,5-trimethoxyphenyl)prop-2-en-1-one",
+     "rationale": "Two equivalent acetyls (8, 23, 9) and deshielded ArH at 8.73 (2H) and 8.68 (1H) fit a 3,5-diacetylbenzoyl unit. The 3,4,5-trimethoxyphenyl ring gives 6.87 (2H), 106.1, 153.5, 141.0, 61.0 and 56.3. The enone gives 7.79/7.44 and 188.6, 146.8, 119.9. ArH at 6.87 places the trimethoxy ring on the styryl side, not on the carbonyl.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 2,
+       "environment": "ArH H2/H6 of diacetylbenzoyl ring"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 1,
+       "environment": "ArH H4 between the acetyls"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 1,
+       "environment": "beta vinyl H (ArCH=)"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 1,
+       "environment": "alpha vinyl H (=CH-C=O)"
+      },
+      {
+       "peak_id": 5,
+       "proton_count": 2,
+       "environment": "ArH of trimethoxyphenyl"
+      },
+      {
+       "peak_id": 6,
+       "proton_count": 6,
+       "environment": "3,5-OCH3"
+      },
+      {
+       "peak_id": 7,
+       "proton_count": 3,
+       "environment": "4-OCH3"
+      },
+      {
+       "peak_id": 8,
+       "proton_count": 6,
+       "environment": "2x COCH3"
+      }
+     ],
+     "confidence": 0.85
+    },
+    "canonical_smiles": "COc1cc(C=CC(=O)c2cc(C(C)=O)cc(C(C)=O)c2)cc(OC)c1OC",
+    "inchikey": "GXPIENSTQNJCSB-UHFFFAOYSA-N",
+    "formula": "C22H22O6",
+    "exact_mass": 382.1416,
+    "degree_of_unsaturation": 12,
+    "rules": [
+     {
+      "rule_id": "V01_smiles_valid",
+      "status": "pass",
+      "severity": "hard",
+      "message": "parsed and sanitized; neutral",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V02_formula_match",
+      "status": "pass",
+      "severity": "hard",
+      "message": "C22H22O6 == C22H22O6",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V03_dou_consistency",
+      "status": "pass",
+      "severity": "hard",
+      "message": "structure DoU 12 == formula DoU 12",
+      "evidence": {
+       "structural": 12,
+       "expected": 12.0,
+       "basis": "formula"
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V04_exact_mass",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "no observed exact mass supplied",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V05_proton_accounting",
+      "status": "pass",
+      "severity": "hard",
+      "message": "integrals sum to 22; candidate has 22 H",
+      "evidence": {
+       "candidate_H": 22,
+       "exchangeable_H": 0,
+       "integral_sum": 22.0,
+       "tolerance": 1.0
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V06_c13_environment_count",
+      "status": "pass",
+      "severity": "soft",
+      "message": "15 observed 13C signals vs 15 distinct carbons (allowed 13..16)",
+      "evidence": {
+       "observed": 15,
+       "unique_carbons": 15,
+       "too_many": false,
+       "blocking": false
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V07_h_environment_count",
+      "status": "pass",
+      "severity": "soft",
+      "message": "8 non-exchangeable 1H signals vs 8 distinct H environments (allowed up to +2)",
+      "evidence": {
+       "observed": 8,
+       "environments": 8,
+       "diastereotopic_allowance": 0
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V08_structure_demands_peaks",
+      "status": "pass",
+      "severity": "soft",
+      "message": "required evidence present for 7 matched group(s)",
+      "evidence": {
+       "ketone": {
+        "13C": {
+         "peak_ids": [
+          9,
+          10
+         ]
+        }
+       },
+       "ether": {
+        "1H": {
+         "peak_ids": [
+          6,
+          7
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          21,
+          22
+         ]
+        }
+       },
+       "methoxy": {
+        "1H": {
+         "peak_ids": [
+          6,
+          7
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          21,
+          22
+         ]
+        }
+       },
+       "aromatic_ring": {
+        "1H": {
+         "peak_ids": [
+          1,
+          2,
+          3,
+          4,
+          5
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+         ]
+        }
+       },
+       "alkene": {
+        "1H": {
+         "peak_ids": [
+          3,
+          4,
+          5
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+         ]
+        }
+       },
+       "methyl": {
+        "1H": {
+         "peak_ids": [
+          6,
+          7,
+          8
+         ]
+        }
+       },
+       "acetyl": {
+        "1H": {
+         "peak_ids": [
+          8
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          9,
+          10
+         ]
+        }
+       }
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Process NMR Associates, Table 2 - 13C NMR; Organic Chemistry (OpenStax) \u00a713.11"
+     },
+     {
+      "rule_id": "V09_peaks_explained_by_structure",
+      "status": "pass",
+      "severity": "soft",
+      "message": "every analyte 1H peak falls in a range for an environment present",
+      "evidence": {
+       "unexplained_peak_ids": [],
+       "tainted_evidence_peak_ids": [],
+       "catch_all_peak_ids": []
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Skoog et al., Principles of Instrumental Analysis, 7th ed., ch. 19 (Fig. 19-17 converted tau\u2192delta; Fig. 19-29 visual); NMRShiftDB2 experimental spectra; distributions computed 2026-10-09 by bench/nmrshiftdb2_shift_distributions.py (n and percentiles in its output file)"
+     },
+     {
+      "rule_id": "V10_claimed_groups_consistent",
+      "status": "pass",
+      "severity": "soft",
+      "message": "7 claim(s) consistent with the structure and cited peaks",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V11_distinct_connectivity",
+      "status": "pass",
+      "severity": "info",
+      "message": "distinct connectivity",
+      "evidence": {},
+      "source": null
+     }
+    ],
+    "verifier_score": 1.0,
+    "final_confidence": 0.9775,
+    "claims_checked": true,
+    "status": "accepted"
+   },
+   {
+    "candidate": {
+     "rank": 2,
+     "smiles": "CC(=O)c1cc(cc(c1)C(C)=O)C=CC(=O)c1cc(OC)c(OC)c(OC)c1",
+     "name": "3-(3,5-diacetylphenyl)-1-(3,4,5-trimethoxyphenyl)prop-2-en-1-one",
+     "rationale": "Reversed chalcone with the same fragments. It is less consistent because the trimethoxybenzoyl ArH would be expected near 7.2-7.3 rather than 6.87 (5).",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 2,
+       "environment": "ArH H2/H6 diacetylphenyl"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 1,
+       "environment": "ArH H4"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 1,
+       "environment": "beta vinyl H"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 1,
+       "environment": "alpha vinyl H"
+      },
+      {
+       "peak_id": 5,
+       "proton_count": 2,
+       "environment": "ArH trimethoxybenzoyl"
+      },
+      {
+       "peak_id": 6,
+       "proton_count": 6,
+       "environment": "3,5-OCH3"
+      },
+      {
+       "peak_id": 7,
+       "proton_count": 3,
+       "environment": "4-OCH3"
+      },
+      {
+       "peak_id": 8,
+       "proton_count": 6,
+       "environment": "2x COCH3"
+      }
+     ],
+     "confidence": 0.12
+    },
+    "canonical_smiles": "COc1cc(C(=O)C=Cc2cc(C(C)=O)cc(C(C)=O)c2)cc(OC)c1OC",
+    "inchikey": "HRDXISDJJJHODM-UHFFFAOYSA-N",
+    "formula": "C22H22O6",
+    "exact_mass": 382.1416,
+    "degree_of_unsaturation": 12,
+    "rules": [
+     {
+      "rule_id": "V01_smiles_valid",
+      "status": "pass",
+      "severity": "hard",
+      "message": "parsed and sanitized; neutral",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V02_formula_match",
+      "status": "pass",
+      "severity": "hard",
+      "message": "C22H22O6 == C22H22O6",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V03_dou_consistency",
+      "status": "pass",
+      "severity": "hard",
+      "message": "structure DoU 12 == formula DoU 12",
+      "evidence": {
+       "structural": 12,
+       "expected": 12.0,
+       "basis": "formula"
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V04_exact_mass",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "no observed exact mass supplied",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V05_proton_accounting",
+      "status": "pass",
+      "severity": "hard",
+      "message": "integrals sum to 22; candidate has 22 H",
+      "evidence": {
+       "candidate_H": 22,
+       "exchangeable_H": 0,
+       "integral_sum": 22.0,
+       "tolerance": 1.0
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V06_c13_environment_count",
+      "status": "pass",
+      "severity": "soft",
+      "message": "15 observed 13C signals vs 15 distinct carbons (allowed 13..16)",
+      "evidence": {
+       "observed": 15,
+       "unique_carbons": 15,
+       "too_many": false,
+       "blocking": false
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V07_h_environment_count",
+      "status": "pass",
+      "severity": "soft",
+      "message": "8 non-exchangeable 1H signals vs 8 distinct H environments (allowed up to +2)",
+      "evidence": {
+       "observed": 8,
+       "environments": 8,
+       "diastereotopic_allowance": 0
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V08_structure_demands_peaks",
+      "status": "pass",
+      "severity": "soft",
+      "message": "required evidence present for 7 matched group(s)",
+      "evidence": {
+       "ketone": {
+        "13C": {
+         "peak_ids": [
+          9,
+          10
+         ]
+        }
+       },
+       "ether": {
+        "1H": {
+         "peak_ids": [
+          6,
+          7
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          21,
+          22
+         ]
+        }
+       },
+       "methoxy": {
+        "1H": {
+         "peak_ids": [
+          6,
+          7
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          21,
+          22
+         ]
+        }
+       },
+       "aromatic_ring": {
+        "1H": {
+         "peak_ids": [
+          1,
+          2,
+          3,
+          4,
+          5
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+         ]
+        }
+       },
+       "alkene": {
+        "1H": {
+         "peak_ids": [
+          3,
+          4,
+          5
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+         ]
+        }
+       },
+       "methyl": {
+        "1H": {
+         "peak_ids": [
+          6,
+          7,
+          8
+         ]
+        }
+       },
+       "acetyl": {
+        "1H": {
+         "peak_ids": [
+          8
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          9,
+          10
+         ]
+        }
+       }
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Process NMR Associates, Table 2 - 13C NMR; Organic Chemistry (OpenStax) \u00a713.11"
+     },
+     {
+      "rule_id": "V09_peaks_explained_by_structure",
+      "status": "pass",
+      "severity": "soft",
+      "message": "every analyte 1H peak falls in a range for an environment present",
+      "evidence": {
+       "unexplained_peak_ids": [],
+       "tainted_evidence_peak_ids": [],
+       "catch_all_peak_ids": []
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Skoog et al., Principles of Instrumental Analysis, 7th ed., ch. 19 (Fig. 19-17 converted tau\u2192delta; Fig. 19-29 visual); NMRShiftDB2 experimental spectra; distributions computed 2026-10-09 by bench/nmrshiftdb2_shift_distributions.py (n and percentiles in its output file)"
+     },
+     {
+      "rule_id": "V10_claimed_groups_consistent",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "the model's claims describe candidate 1, not this one",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V11_distinct_connectivity",
+      "status": "pass",
+      "severity": "info",
+      "message": "distinct connectivity",
+      "evidence": {},
+      "source": null
+     }
+    ],
+    "verifier_score": 1.0,
+    "final_confidence": 0.868,
+    "claims_checked": false,
+    "status": "accepted"
+   }
+  ],
+  "memory_cases": []
+ },
+ "cost_usd": 0.063423,
+ "llm_calls": 1,
+ "timing_ms": {
+  "prompt": 0,
+  "llm": 26263,
+  "verify": 20,
+  "total": 26291
+ },
+ "warnings": []
+}

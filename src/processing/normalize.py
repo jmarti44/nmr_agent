@@ -19,7 +19,7 @@ from src.schemas import (
     Solvent,
     degree_of_unsaturation,
 )
-from src.verify.solvent_tables import tag_peaks
+from src.verify.solvent_tables import RESIDUAL_MAX_PROTONS, count_like, restorable_tagged_peaks, tag_peaks
 
 # Xi(13C) / Xi(1H) = 25.145020 % (IUPAC), the usual ratio between the 13C and 1H observe frequencies.
 C13_TO_H1_RATIO = 0.25145020
@@ -27,10 +27,6 @@ C13_TO_H1_RATIO = 0.25145020
 BROAD_EXCHANGEABLE_MIN_PPM = 9.5
 _EXCHANGING_SOLVENTS = (Solvent.D2O, Solvent.CD3OD)
 _MAX_LOGGED_ID_CHANGES = 10
-# A residual-solvent or water signal is a small fraction of a proton on the analyte's scale, so only a tagged
-# peak at least this large can be a hidden analyte signal and is considered for restoration or logged.
-RESIDUAL_MAX_PROTONS = 0.5
-_MAX_RESTORE_CANDIDATES = 4  # subsets are tried exhaustively, so keep the search small
 
 
 def _formula_h(context: SampleContext) -> int | None:
@@ -61,11 +57,6 @@ def _mark_broad_downfield_as_exchangeable(peaks: list[Peak], log: list[str]) -> 
     return out
 
 
-def _count_like(values: list[float], tol: float = 0.15) -> bool:
-    """True if every value is within tol of a whole or half number, i.e. it looks like a proton count."""
-    return all(abs(v - round(v * 2) / 2) <= tol for v in values)
-
-
 def _formula_window(context: SampleContext) -> tuple[float, float] | None:
     """Range the analyte 1H integral sum may take for the formula: H minus the O/N/S atoms that could carry an
     unlisted exchangeable proton, up to H plus a tolerance."""
@@ -81,7 +72,7 @@ def _formula_window(context: SampleContext) -> tuple[float, float] | None:
 def _fits_formula(values: list[float], context: SampleContext) -> bool:
     """Do these integrals look like counts that add up to the formula's H (allowing unlisted OH/NH)?"""
     window = _formula_window(context)
-    return window is not None and _count_like(values) and window[0] <= sum(values) <= window[1]
+    return window is not None and count_like(values) and window[0] <= sum(values) <= window[1]
 
 
 def _scale(peaks: list[Peak], factor: float, rounding: float | None = None) -> list[Peak]:
@@ -126,7 +117,7 @@ def normalize_integrals(
         lo, hi = _formula_window(context)  # type: ignore[misc]
         values = [p.integral for p in analyte]  # type: ignore[misc]
         in_window = lo <= total <= hi
-        if in_window and _count_like(values):
+        if in_window and count_like(values):
             log.append(
                 f"integrals sum to {total:g} and look like proton counts, consistent with H = {h}: kept"
             )
@@ -174,17 +165,7 @@ def _restore_by_formula_fit(peaks: list[Peak], context: SampleContext, log: list
     base = [p.integral for p in analyte]  # type: ignore[misc]
     if _fits_formula(base, context):
         return peaks
-    never_water = context.solvent in _EXCHANGING_SOLVENTS
-    candidates = [
-        i
-        for i, p in enumerate(peaks)
-        if p.nucleus == Nucleus.H1
-        and p.integral is not None
-        and p.integral >= RESIDUAL_MAX_PROTONS
-        and (
-            p.role in (PeakRole.SOLVENT, PeakRole.REFERENCE) or (p.role == PeakRole.WATER and not never_water)
-        )
-    ][:_MAX_RESTORE_CANDIDATES]
+    candidates = restorable_tagged_peaks(peaks, context.solvent)
     h = _formula_h(context) or 0
     for size in range(1, len(candidates) + 1):
         fitting = [

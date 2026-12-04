@@ -1,0 +1,1359 @@
+{
+ "id": "20198939",
+ "stratum": ">20",
+ "position": 158,
+ "truth": "CSc1ccc(/C=C/C(=O)c2cccc(N(C)C)c2)cc1",
+ "truth_inchikey": "JHGMKDADVXWHBA-FMIVXFBMSA-N",
+ "solvent": null,
+ "formula": "C18H19NOS",
+ "h_integrals_given": false,
+ "request_sha256": "3147569ecf3bca6670d14df2cf45d05533eca06e371c47744fe694ed226b4b0d",
+ "collected_on": "2026-11-16",
+ "outcome_config": {
+  "model_id": "claude-opus-5-5",
+  "prompt_version": "2026.11.1+shifts.2026.11.1",
+  "settings_hash": "2bb0d0ca67ec316062df7dc89a03d65e1b83ea75a0f86352c0a7a64abae0178d"
+ },
+ "status": "missed",
+ "candidates": [
+  {
+   "smiles": "CSc1ccc(cc1)C(=O)C=Cc1ccc(cc1)N(C)C",
+   "model_rank": 1,
+   "status": "accepted",
+   "score": 1.0,
+   "confidence": 0.9325
+  },
+  {
+   "smiles": "CSc1ccc(cc1)C=CC(=O)c1ccc(cc1)N(C)C",
+   "model_rank": 2,
+   "status": "accepted",
+   "score": 1.0,
+   "confidence": 0.895
+  },
+  {
+   "smiles": "CSc1ccc(cc1)C(=O)C=Cc1cccc(c1)N(C)C",
+   "model_rank": 3,
+   "status": "accepted",
+   "score": 1.0,
+   "confidence": 0.865
+  }
+ ],
+ "trace": {
+  "table": {
+   "peaks": [
+    {
+     "id": 1,
+     "nucleus": "1H",
+     "shift_ppm": 7.75,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 2,
+     "nucleus": "1H",
+     "shift_ppm": 7.54,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 3,
+     "nucleus": "1H",
+     "shift_ppm": 7.47,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 4,
+     "nucleus": "1H",
+     "shift_ppm": 7.33,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 5,
+     "nucleus": "1H",
+     "shift_ppm": 7.24,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 6,
+     "nucleus": "1H",
+     "shift_ppm": 6.93,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 7,
+     "nucleus": "1H",
+     "shift_ppm": 3.0,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 8,
+     "nucleus": "1H",
+     "shift_ppm": 2.5,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 9,
+     "nucleus": "13C",
+     "shift_ppm": 191.2,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 10,
+     "nucleus": "13C",
+     "shift_ppm": 150.7,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 11,
+     "nucleus": "13C",
+     "shift_ppm": 143.7,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 12,
+     "nucleus": "13C",
+     "shift_ppm": 142.1,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 13,
+     "nucleus": "13C",
+     "shift_ppm": 139.1,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 14,
+     "nucleus": "13C",
+     "shift_ppm": 131.6,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 15,
+     "nucleus": "13C",
+     "shift_ppm": 129.1,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 16,
+     "nucleus": "13C",
+     "shift_ppm": 128.7,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 17,
+     "nucleus": "13C",
+     "shift_ppm": 126.0,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 18,
+     "nucleus": "13C",
+     "shift_ppm": 121.7,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 19,
+     "nucleus": "13C",
+     "shift_ppm": 116.7,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 20,
+     "nucleus": "13C",
+     "shift_ppm": 111.7,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 21,
+     "nucleus": "13C",
+     "shift_ppm": 40.5,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 22,
+     "nucleus": "13C",
+     "shift_ppm": 15.2,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    }
+   ],
+   "nucleus_frequencies_mhz": {},
+   "solvent": null,
+   "referencing": "as_supplied",
+   "noise_sigma": {},
+   "integral_normalization": "none",
+   "processing_log": [
+    "integrals not normalised: not every analyte 1H peak has one"
+   ]
+  },
+  "context": {
+   "molecular_formula": "C18H19NOS",
+   "observed_exact_mass": null,
+   "solvent": null,
+   "spectrometer_mhz": null,
+   "starting_material_smiles": null,
+   "d2o_exchange_performed": false,
+   "notes": null
+  },
+  "first": {
+   "formula_inferred": "C18H19NOS",
+   "degree_of_unsaturation": 10,
+   "functional_groups": [
+    {
+     "group": "ketone",
+     "present": true,
+     "confidence": 0.9,
+     "evidence": {
+      "peak_ids": [
+       9
+      ],
+      "note": "191.2 ppm is a conjugated aryl enone C=O."
+     }
+    },
+    {
+     "group": "alkene",
+     "present": true,
+     "confidence": 0.85,
+     "evidence": {
+      "peak_ids": [
+       2,
+       4,
+       12,
+       20
+      ],
+      "note": "Enone CH=CH: vinyl 1H at 7.54/7.33; 13C beta about 142, alpha 116.7."
+     }
+    },
+    {
+     "group": "amine_tertiary",
+     "present": true,
+     "confidence": 0.85,
+     "evidence": {
+      "peak_ids": [
+       7,
+       21,
+       10
+      ],
+      "note": "N(CH3)2: 1H 3.00, 13C 40.5; aryl C-N at 150.7."
+     }
+    },
+    {
+     "group": "thioether",
+     "present": true,
+     "confidence": 0.85,
+     "evidence": {
+      "peak_ids": [
+       8,
+       22,
+       11
+      ],
+      "note": "S-CH3: 1H 2.50, 13C 15.2; aryl C-S near 143.7."
+     }
+    },
+    {
+     "group": "aromatic_ring",
+     "present": true,
+     "confidence": 0.9,
+     "evidence": {
+      "peak_ids": [
+       1,
+       3,
+       5,
+       6,
+       14,
+       15,
+       16,
+       18,
+       19
+      ],
+      "note": "Two para-disubstituted benzene rings give AA'BB' signals at 7.75-6.93."
+     }
+    },
+    {
+     "group": "methyl",
+     "present": true,
+     "confidence": 0.9,
+     "evidence": {
+      "peak_ids": [
+       7,
+       8,
+       21,
+       22
+      ],
+      "note": "NMe2 and SMe methyl groups."
+     }
+    }
+   ],
+   "candidates": [
+    {
+     "rank": 1,
+     "smiles": "CSc1ccc(cc1)C(=O)C=Cc1ccc(cc1)N(C)C",
+     "name": "3-[4-(dimethylamino)phenyl]-1-[4-(methylsulfanyl)phenyl]prop-2-en-1-one",
+     "rationale": "DoU 10 = 2 rings + C=C + C=O (chalcone). 191.2 is the enone C=O. NMe2 gives 3.00/40.5 and SMe gives 2.50/15.2. 13C 116.7 (Calpha) and 111.7 (CH ortho to NMe2) fit a 4-NMe2-cinnamoyl unit. C-N is at 150.7 and C-S at 143.7. The six low-field 1H signals fit two AA'BB' systems plus two vinyl H.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 2,
+       "environment": "ArH ortho to C=O"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 1,
+       "environment": "vinyl H-beta"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 2,
+       "environment": "ArH meta to NMe2"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 1,
+       "environment": "vinyl H-alpha"
+      },
+      {
+       "peak_id": 5,
+       "proton_count": 2,
+       "environment": "ArH ortho to SMe"
+      },
+      {
+       "peak_id": 6,
+       "proton_count": 2,
+       "environment": "ArH ortho to NMe2"
+      },
+      {
+       "peak_id": 7,
+       "proton_count": 6,
+       "environment": "N(CH3)2"
+      },
+      {
+       "peak_id": 8,
+       "proton_count": 3,
+       "environment": "SCH3"
+      }
+     ],
+     "confidence": 0.55
+    },
+    {
+     "rank": 2,
+     "smiles": "CSc1ccc(cc1)C=CC(=O)c1ccc(cc1)N(C)C",
+     "name": "1-[4-(dimethylamino)phenyl]-3-[4-(methylsulfanyl)phenyl]prop-2-en-1-one",
+     "rationale": "This is the reverse chalcone, with the same functional groups and formula. The NMe2-benzoyl ring would put C-N near 153 and C=O near 188. The 121.7 signal could be Calpha. It fits the 13C data less well than rank 1.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 2,
+       "environment": "ArH ortho to C=O"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 1,
+       "environment": "vinyl H-beta"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 2,
+       "environment": "ArH meta to SMe"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 1,
+       "environment": "vinyl H-alpha"
+      },
+      {
+       "peak_id": 5,
+       "proton_count": 2,
+       "environment": "ArH ortho to SMe"
+      },
+      {
+       "peak_id": 6,
+       "proton_count": 2,
+       "environment": "ArH ortho to NMe2"
+      },
+      {
+       "peak_id": 7,
+       "proton_count": 6,
+       "environment": "N(CH3)2"
+      },
+      {
+       "peak_id": 8,
+       "proton_count": 3,
+       "environment": "SCH3"
+      }
+     ],
+     "confidence": 0.3
+    },
+    {
+     "rank": 3,
+     "smiles": "CSc1ccc(cc1)C(=O)C=Cc1cccc(c1)N(C)C",
+     "name": "3-[3-(dimethylamino)phenyl]-1-[4-(methylsulfanyl)phenyl]prop-2-en-1-one",
+     "rationale": "A meta-NMe2 isomer would give more distinct aromatic carbons, matching the 14 observed 13C signals. However, it should show more distinct aromatic 1H signals than are observed.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 2,
+       "environment": "ArH ortho to C=O"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 1,
+       "environment": "vinyl H-beta"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 1,
+       "environment": "vinyl H-alpha"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 2,
+       "environment": "ArH ortho to SMe"
+      },
+      {
+       "peak_id": 5,
+       "proton_count": 1,
+       "environment": "ArH-5 of NMe2 ring"
+      },
+      {
+       "peak_id": 6,
+       "proton_count": 3,
+       "environment": "ArH of NMe2 ring"
+      },
+      {
+       "peak_id": 7,
+       "proton_count": 6,
+       "environment": "N(CH3)2"
+      },
+      {
+       "peak_id": 8,
+       "proton_count": 3,
+       "environment": "SCH3"
+      }
+     ],
+     "confidence": 0.1
+    }
+   ],
+   "unexplained_peak_ids": [
+    13
+   ],
+   "reasoning_summary": "The formula C18H19NOS has DoU 10. The C=O at 191.2 plus two aryl rings and a C=C gives a chalcone. NMe2 is shown by 3.00 ppm (1H) and 40.5 (13C); SMe by 2.50 (1H) and 15.2 (13C). Six aromatic/vinyl 1H signals fit two para-disubstituted rings plus an enone CH=CH. 13C 111.7 (CH ortho to NMe2) and 116.7 (enone Calpha) favour NMe2 on the cinnamoyl ring, with SMe on the benzoyl ring (C-S about 143.7). The rank-1 structure has 13 carbon environments against 14 observed, so one quaternary signal (139.1, peak 13) is not cleanly assigned. No integrals were given, so proton counts are assigned to total 19."
+  },
+  "repaired": null,
+  "verified_untrimmed": [
+   {
+    "candidate": {
+     "rank": 1,
+     "smiles": "CSc1ccc(cc1)C(=O)C=Cc1ccc(cc1)N(C)C",
+     "name": "3-[4-(dimethylamino)phenyl]-1-[4-(methylsulfanyl)phenyl]prop-2-en-1-one",
+     "rationale": "DoU 10 = 2 rings + C=C + C=O (chalcone). 191.2 is the enone C=O. NMe2 gives 3.00/40.5 and SMe gives 2.50/15.2. 13C 116.7 (Calpha) and 111.7 (CH ortho to NMe2) fit a 4-NMe2-cinnamoyl unit. C-N is at 150.7 and C-S at 143.7. The six low-field 1H signals fit two AA'BB' systems plus two vinyl H.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 2,
+       "environment": "ArH ortho to C=O"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 1,
+       "environment": "vinyl H-beta"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 2,
+       "environment": "ArH meta to NMe2"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 1,
+       "environment": "vinyl H-alpha"
+      },
+      {
+       "peak_id": 5,
+       "proton_count": 2,
+       "environment": "ArH ortho to SMe"
+      },
+      {
+       "peak_id": 6,
+       "proton_count": 2,
+       "environment": "ArH ortho to NMe2"
+      },
+      {
+       "peak_id": 7,
+       "proton_count": 6,
+       "environment": "N(CH3)2"
+      },
+      {
+       "peak_id": 8,
+       "proton_count": 3,
+       "environment": "SCH3"
+      }
+     ],
+     "confidence": 0.55
+    },
+    "canonical_smiles": "CSc1ccc(C(=O)C=Cc2ccc(N(C)C)cc2)cc1",
+    "inchikey": "MYJKYTWPNMQNMM-UHFFFAOYSA-N",
+    "formula": "C18H19NOS",
+    "exact_mass": 297.1187,
+    "degree_of_unsaturation": 10,
+    "rules": [
+     {
+      "rule_id": "V01_smiles_valid",
+      "status": "pass",
+      "severity": "hard",
+      "message": "parsed and sanitized; neutral",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V02_formula_match",
+      "status": "pass",
+      "severity": "hard",
+      "message": "C18H19NOS == C18H19NOS",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V03_dou_consistency",
+      "status": "pass",
+      "severity": "hard",
+      "message": "structure DoU 10 == formula DoU 10",
+      "evidence": {
+       "structural": 10,
+       "expected": 10.0,
+       "basis": "formula"
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V04_exact_mass",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "no observed exact mass supplied",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V05_proton_accounting",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "not every analyte 1H peak carries an integral",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V06_c13_environment_count",
+      "status": "pass",
+      "severity": "soft",
+      "message": "14 observed 13C signals vs 13 distinct carbons (allowed 11..14)",
+      "evidence": {
+       "observed": 14,
+       "unique_carbons": 13,
+       "too_many": false,
+       "blocking": false
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V07_h_environment_count",
+      "status": "pass",
+      "severity": "soft",
+      "message": "8 non-exchangeable 1H signals vs 8 distinct H environments (allowed up to +2)",
+      "evidence": {
+       "observed": 8,
+       "environments": 8,
+       "diastereotopic_allowance": 0
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V08_structure_demands_peaks",
+      "status": "pass",
+      "severity": "soft",
+      "message": "required evidence present for 6 matched group(s)",
+      "evidence": {
+       "ketone": {
+        "13C": {
+         "peak_ids": [
+          9
+         ]
+        }
+       },
+       "amine_tertiary": {
+        "1H": {
+         "peak_ids": [
+          7,
+          8
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          21
+         ]
+        }
+       },
+       "aromatic_ring": {
+        "1H": {
+         "peak_ids": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+         ]
+        }
+       },
+       "alkene": {
+        "1H": {
+         "peak_ids": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+         ]
+        }
+       },
+       "methyl": {
+        "1H": {
+         "peak_ids": [
+          7,
+          8
+         ]
+        }
+       },
+       "thioether": {}
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Process NMR Associates, Table 2 - 13C NMR; Organic Chemistry (OpenStax) \u00a713.11"
+     },
+     {
+      "rule_id": "V09_peaks_explained_by_structure",
+      "status": "pass",
+      "severity": "soft",
+      "message": "every analyte 1H peak falls in a range for an environment present",
+      "evidence": {
+       "unexplained_peak_ids": [],
+       "tainted_evidence_peak_ids": [],
+       "catch_all_peak_ids": []
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Skoog et al., Principles of Instrumental Analysis, 7th ed., ch. 19 (Fig. 19-17 converted tau\u2192delta; Fig. 19-29 visual); NMRShiftDB2 experimental spectra; distributions computed 2026-10-09 by bench/nmrshiftdb2_shift_distributions.py (n and percentiles in its output file)"
+     },
+     {
+      "rule_id": "V10_claimed_groups_consistent",
+      "status": "pass",
+      "severity": "soft",
+      "message": "6 claim(s) consistent with the structure and cited peaks",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V11_distinct_connectivity",
+      "status": "pass",
+      "severity": "info",
+      "message": "distinct connectivity",
+      "evidence": {},
+      "source": null
+     }
+    ],
+    "verifier_score": 1.0,
+    "final_confidence": 0.9325,
+    "claims_checked": true,
+    "status": "accepted"
+   },
+   {
+    "candidate": {
+     "rank": 2,
+     "smiles": "CSc1ccc(cc1)C=CC(=O)c1ccc(cc1)N(C)C",
+     "name": "1-[4-(dimethylamino)phenyl]-3-[4-(methylsulfanyl)phenyl]prop-2-en-1-one",
+     "rationale": "This is the reverse chalcone, with the same functional groups and formula. The NMe2-benzoyl ring would put C-N near 153 and C=O near 188. The 121.7 signal could be Calpha. It fits the 13C data less well than rank 1.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 2,
+       "environment": "ArH ortho to C=O"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 1,
+       "environment": "vinyl H-beta"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 2,
+       "environment": "ArH meta to SMe"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 1,
+       "environment": "vinyl H-alpha"
+      },
+      {
+       "peak_id": 5,
+       "proton_count": 2,
+       "environment": "ArH ortho to SMe"
+      },
+      {
+       "peak_id": 6,
+       "proton_count": 2,
+       "environment": "ArH ortho to NMe2"
+      },
+      {
+       "peak_id": 7,
+       "proton_count": 6,
+       "environment": "N(CH3)2"
+      },
+      {
+       "peak_id": 8,
+       "proton_count": 3,
+       "environment": "SCH3"
+      }
+     ],
+     "confidence": 0.3
+    },
+    "canonical_smiles": "CSc1ccc(C=CC(=O)c2ccc(N(C)C)cc2)cc1",
+    "inchikey": "OBXFUYLCKQZRDJ-UHFFFAOYSA-N",
+    "formula": "C18H19NOS",
+    "exact_mass": 297.1187,
+    "degree_of_unsaturation": 10,
+    "rules": [
+     {
+      "rule_id": "V01_smiles_valid",
+      "status": "pass",
+      "severity": "hard",
+      "message": "parsed and sanitized; neutral",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V02_formula_match",
+      "status": "pass",
+      "severity": "hard",
+      "message": "C18H19NOS == C18H19NOS",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V03_dou_consistency",
+      "status": "pass",
+      "severity": "hard",
+      "message": "structure DoU 10 == formula DoU 10",
+      "evidence": {
+       "structural": 10,
+       "expected": 10.0,
+       "basis": "formula"
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V04_exact_mass",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "no observed exact mass supplied",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V05_proton_accounting",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "not every analyte 1H peak carries an integral",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V06_c13_environment_count",
+      "status": "pass",
+      "severity": "soft",
+      "message": "14 observed 13C signals vs 13 distinct carbons (allowed 11..14)",
+      "evidence": {
+       "observed": 14,
+       "unique_carbons": 13,
+       "too_many": false,
+       "blocking": false
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V07_h_environment_count",
+      "status": "pass",
+      "severity": "soft",
+      "message": "8 non-exchangeable 1H signals vs 8 distinct H environments (allowed up to +2)",
+      "evidence": {
+       "observed": 8,
+       "environments": 8,
+       "diastereotopic_allowance": 0
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V08_structure_demands_peaks",
+      "status": "pass",
+      "severity": "soft",
+      "message": "required evidence present for 6 matched group(s)",
+      "evidence": {
+       "ketone": {
+        "13C": {
+         "peak_ids": [
+          9
+         ]
+        }
+       },
+       "amine_tertiary": {
+        "1H": {
+         "peak_ids": [
+          7,
+          8
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          21
+         ]
+        }
+       },
+       "aromatic_ring": {
+        "1H": {
+         "peak_ids": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+         ]
+        }
+       },
+       "alkene": {
+        "1H": {
+         "peak_ids": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+         ]
+        }
+       },
+       "methyl": {
+        "1H": {
+         "peak_ids": [
+          7,
+          8
+         ]
+        }
+       },
+       "thioether": {}
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Process NMR Associates, Table 2 - 13C NMR; Organic Chemistry (OpenStax) \u00a713.11"
+     },
+     {
+      "rule_id": "V09_peaks_explained_by_structure",
+      "status": "pass",
+      "severity": "soft",
+      "message": "every analyte 1H peak falls in a range for an environment present",
+      "evidence": {
+       "unexplained_peak_ids": [],
+       "tainted_evidence_peak_ids": [],
+       "catch_all_peak_ids": []
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Skoog et al., Principles of Instrumental Analysis, 7th ed., ch. 19 (Fig. 19-17 converted tau\u2192delta; Fig. 19-29 visual); NMRShiftDB2 experimental spectra; distributions computed 2026-10-09 by bench/nmrshiftdb2_shift_distributions.py (n and percentiles in its output file)"
+     },
+     {
+      "rule_id": "V10_claimed_groups_consistent",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "the model's claims describe candidate 1, not this one",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V11_distinct_connectivity",
+      "status": "pass",
+      "severity": "info",
+      "message": "distinct connectivity",
+      "evidence": {},
+      "source": null
+     }
+    ],
+    "verifier_score": 1.0,
+    "final_confidence": 0.895,
+    "claims_checked": false,
+    "status": "accepted"
+   },
+   {
+    "candidate": {
+     "rank": 3,
+     "smiles": "CSc1ccc(cc1)C(=O)C=Cc1cccc(c1)N(C)C",
+     "name": "3-[3-(dimethylamino)phenyl]-1-[4-(methylsulfanyl)phenyl]prop-2-en-1-one",
+     "rationale": "A meta-NMe2 isomer would give more distinct aromatic carbons, matching the 14 observed 13C signals. However, it should show more distinct aromatic 1H signals than are observed.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 2,
+       "environment": "ArH ortho to C=O"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 1,
+       "environment": "vinyl H-beta"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 1,
+       "environment": "vinyl H-alpha"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 2,
+       "environment": "ArH ortho to SMe"
+      },
+      {
+       "peak_id": 5,
+       "proton_count": 1,
+       "environment": "ArH-5 of NMe2 ring"
+      },
+      {
+       "peak_id": 6,
+       "proton_count": 3,
+       "environment": "ArH of NMe2 ring"
+      },
+      {
+       "peak_id": 7,
+       "proton_count": 6,
+       "environment": "N(CH3)2"
+      },
+      {
+       "peak_id": 8,
+       "proton_count": 3,
+       "environment": "SCH3"
+      }
+     ],
+     "confidence": 0.1
+    },
+    "canonical_smiles": "CSc1ccc(C(=O)C=Cc2cccc(N(C)C)c2)cc1",
+    "inchikey": "OQPBXWIKKQMPQJ-UHFFFAOYSA-N",
+    "formula": "C18H19NOS",
+    "exact_mass": 297.1187,
+    "degree_of_unsaturation": 10,
+    "rules": [
+     {
+      "rule_id": "V01_smiles_valid",
+      "status": "pass",
+      "severity": "hard",
+      "message": "parsed and sanitized; neutral",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V02_formula_match",
+      "status": "pass",
+      "severity": "hard",
+      "message": "C18H19NOS == C18H19NOS",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V03_dou_consistency",
+      "status": "pass",
+      "severity": "hard",
+      "message": "structure DoU 10 == formula DoU 10",
+      "evidence": {
+       "structural": 10,
+       "expected": 10.0,
+       "basis": "formula"
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V04_exact_mass",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "no observed exact mass supplied",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V05_proton_accounting",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "not every analyte 1H peak carries an integral",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V06_c13_environment_count",
+      "status": "pass",
+      "severity": "soft",
+      "message": "14 observed 13C signals vs 15 distinct carbons (allowed 13..16)",
+      "evidence": {
+       "observed": 14,
+       "unique_carbons": 15,
+       "too_many": false,
+       "blocking": false
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V07_h_environment_count",
+      "status": "pass",
+      "severity": "soft",
+      "message": "8 non-exchangeable 1H signals vs 10 distinct H environments (allowed up to +2)",
+      "evidence": {
+       "observed": 8,
+       "environments": 10,
+       "diastereotopic_allowance": 0
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V08_structure_demands_peaks",
+      "status": "pass",
+      "severity": "soft",
+      "message": "required evidence present for 6 matched group(s)",
+      "evidence": {
+       "ketone": {
+        "13C": {
+         "peak_ids": [
+          9
+         ]
+        }
+       },
+       "amine_tertiary": {
+        "1H": {
+         "peak_ids": [
+          7,
+          8
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          21
+         ]
+        }
+       },
+       "aromatic_ring": {
+        "1H": {
+         "peak_ids": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+         ]
+        }
+       },
+       "alkene": {
+        "1H": {
+         "peak_ids": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+         ]
+        }
+       },
+       "methyl": {
+        "1H": {
+         "peak_ids": [
+          7,
+          8
+         ]
+        }
+       },
+       "thioether": {}
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Process NMR Associates, Table 2 - 13C NMR; Organic Chemistry (OpenStax) \u00a713.11"
+     },
+     {
+      "rule_id": "V09_peaks_explained_by_structure",
+      "status": "pass",
+      "severity": "soft",
+      "message": "every analyte 1H peak falls in a range for an environment present",
+      "evidence": {
+       "unexplained_peak_ids": [],
+       "tainted_evidence_peak_ids": [],
+       "catch_all_peak_ids": []
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Skoog et al., Principles of Instrumental Analysis, 7th ed., ch. 19 (Fig. 19-17 converted tau\u2192delta; Fig. 19-29 visual); NMRShiftDB2 experimental spectra; distributions computed 2026-10-09 by bench/nmrshiftdb2_shift_distributions.py (n and percentiles in its output file)"
+     },
+     {
+      "rule_id": "V10_claimed_groups_consistent",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "the model's claims describe candidate 1, not this one",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V11_distinct_connectivity",
+      "status": "pass",
+      "severity": "info",
+      "message": "distinct connectivity",
+      "evidence": {},
+      "source": null
+     }
+    ],
+    "verifier_score": 1.0,
+    "final_confidence": 0.865,
+    "claims_checked": false,
+    "status": "accepted"
+   }
+  ],
+  "memory_cases": []
+ },
+ "cost_usd": 0.124115,
+ "llm_calls": 1,
+ "timing_ms": {
+  "prompt": 0,
+  "llm": 56171,
+  "verify": 27,
+  "total": 56208
+ },
+ "warnings": []
+}

@@ -1,0 +1,1224 @@
+{
+ "id": "20143940",
+ "stratum": ">20",
+ "position": 113,
+ "truth": "O=[N+]([O-])c1ccc(Sc2nc3ccccc3s2)c([N+](=O)[O-])c1",
+ "truth_inchikey": "RCPUUVXIUIWMEE-UHFFFAOYSA-N",
+ "solvent": null,
+ "formula": "C13H7N3O4S2",
+ "h_integrals_given": true,
+ "request_sha256": "8eb220c38eed556eb500517c3a32c5cc572d00543c9031869bdb8aadcfde8848",
+ "collected_on": "2026-11-16",
+ "outcome_config": {
+  "model_id": "claude-opus-5-5",
+  "prompt_version": "2026.11.1+shifts.2026.11.1",
+  "settings_hash": "2bb0d0ca67ec316062df7dc89a03d65e1b83ea75a0f86352c0a7a64abae0178d"
+ },
+ "status": "solved",
+ "candidates": [
+  {
+   "smiles": "[O-][N+](=O)c1ccc(Sc2nc3ccccc3s2)c([N+](=O)[O-])c1",
+   "model_rank": 1,
+   "status": "accepted",
+   "score": 1.0,
+   "confidence": 0.9625
+  },
+  {
+   "smiles": "[O-][N+](=O)c1ccc(N2C(=S)Sc3ccccc32)c([N+](=O)[O-])c1",
+   "model_rank": 2,
+   "status": "accepted",
+   "score": 1.0,
+   "confidence": 0.865
+  },
+  {
+   "smiles": "[O-][N+](=O)c1ccc(Sc2nc3ccccc3s2)cc1[N+](=O)[O-]",
+   "model_rank": 3,
+   "status": "accepted",
+   "score": 1.0,
+   "confidence": 0.865
+  }
+ ],
+ "trace": {
+  "table": {
+   "peaks": [
+    {
+     "id": 1,
+     "nucleus": "1H",
+     "shift_ppm": 8.94,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": 1.0,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 2,
+     "nucleus": "1H",
+     "shift_ppm": 8.42,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": 1.0,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 3,
+     "nucleus": "1H",
+     "shift_ppm": 8.22,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": 1.0,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 4,
+     "nucleus": "1H",
+     "shift_ppm": 8.15,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": 1.0,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 5,
+     "nucleus": "1H",
+     "shift_ppm": 7.65,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": 1.0,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 6,
+     "nucleus": "1H",
+     "shift_ppm": 7.63,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": 1.0,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 7,
+     "nucleus": "1H",
+     "shift_ppm": 7.6,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": 1.0,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 8,
+     "nucleus": "13C",
+     "shift_ppm": 157.9,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 9,
+     "nucleus": "13C",
+     "shift_ppm": 153.1,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 10,
+     "nucleus": "13C",
+     "shift_ppm": 145.6,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 11,
+     "nucleus": "13C",
+     "shift_ppm": 144.9,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 12,
+     "nucleus": "13C",
+     "shift_ppm": 140.6,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 13,
+     "nucleus": "13C",
+     "shift_ppm": 137.5,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 14,
+     "nucleus": "13C",
+     "shift_ppm": 130.7,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 15,
+     "nucleus": "13C",
+     "shift_ppm": 128.3,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 16,
+     "nucleus": "13C",
+     "shift_ppm": 127.1,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 17,
+     "nucleus": "13C",
+     "shift_ppm": 126.7,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 18,
+     "nucleus": "13C",
+     "shift_ppm": 123.4,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 19,
+     "nucleus": "13C",
+     "shift_ppm": 122.6,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 20,
+     "nucleus": "13C",
+     "shift_ppm": 121.1,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    }
+   ],
+   "nucleus_frequencies_mhz": {},
+   "solvent": null,
+   "referencing": "as_supplied",
+   "noise_sigma": {},
+   "integral_normalization": "formula_H",
+   "processing_log": [
+    "integrals sum to 7 and look like proton counts, consistent with H = 7: kept"
+   ]
+  },
+  "context": {
+   "molecular_formula": "C13H7N3O4S2",
+   "observed_exact_mass": null,
+   "solvent": null,
+   "spectrometer_mhz": null,
+   "starting_material_smiles": null,
+   "d2o_exchange_performed": false,
+   "notes": null
+  },
+  "first": {
+   "formula_inferred": "C13H7N3O4S2",
+   "degree_of_unsaturation": 12,
+   "functional_groups": [
+    {
+     "group": "nitro",
+     "present": true,
+     "confidence": 0.85,
+     "evidence": {
+      "peak_ids": [
+       1,
+       2,
+       10,
+       11
+      ],
+      "note": "Very deshielded ArH at 8.94/8.42 and quaternary C 145.6/144.9 match a 2,4-dinitroaryl ring; the formula's N2O4 fits two NO2 groups."
+     }
+    },
+    {
+     "group": "aromatic_ring",
+     "present": true,
+     "confidence": 0.9,
+     "evidence": {
+      "peak_ids": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7
+      ],
+      "note": "All seven protons are aromatic (7.60-8.94), and there are thirteen sp2 carbon signals."
+     }
+    },
+    {
+     "group": "heteroaromatic_ring",
+     "present": true,
+     "confidence": 0.8,
+     "evidence": {
+      "peak_ids": [
+       8,
+       9,
+       13
+      ],
+      "note": "157.9 fits benzothiazole C2 (N=C-S), and 153.1/137.5 fit the C3a/C7a ring-fusion carbons."
+     }
+    },
+    {
+     "group": "thioether",
+     "present": true,
+     "confidence": 0.75,
+     "evidence": {
+      "peak_ids": [
+       8,
+       12
+      ],
+      "note": "An S-bridged diaryl sulfide fits a benzothiazole C2 at 157.9 and an ipso C-S at 140.6."
+     }
+    }
+   ],
+   "candidates": [
+    {
+     "rank": 1,
+     "smiles": "[O-][N+](=O)c1ccc(Sc2nc3ccccc3s2)c([N+](=O)[O-])c1",
+     "name": "2-[(2,4-dinitrophenyl)sulfanyl]-1,3-benzothiazole",
+     "rationale": "The formula C13H7N3O4S2 (DoU 12) splits into a benzothiazole (4H, peaks 3,4,6,7) plus a 2,4-dinitrophenyl ring (3H: H3 8.94, H5 8.42, H6 ~7.65), joined through an S bridge. C2 appears at 157.9, the ring-fusion carbons at 153.1 and 137.5, and the C-NO2 carbons at 145.6 and 144.9. All 13 carbons are distinct, matching the 13 observed signals.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 1,
+       "environment": "ArH3 between the two NO2 groups"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 1,
+       "environment": "ArH5 ortho to 4-NO2"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 1,
+       "environment": "benzothiazole H4"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 1,
+       "environment": "benzothiazole H7"
+      },
+      {
+       "peak_id": 5,
+       "proton_count": 1,
+       "environment": "dinitrophenyl H6 ortho to S"
+      },
+      {
+       "peak_id": 6,
+       "proton_count": 1,
+       "environment": "benzothiazole H5"
+      },
+      {
+       "peak_id": 7,
+       "proton_count": 1,
+       "environment": "benzothiazole H6"
+      }
+     ],
+     "confidence": 0.75
+    },
+    {
+     "rank": 2,
+     "smiles": "[O-][N+](=O)c1ccc(N2C(=S)Sc3ccccc32)c([N+](=O)[O-])c1",
+     "name": "3-(2,4-dinitrophenyl)-1,3-benzothiazole-2(3H)-thione",
+     "rationale": "This N-arylated thione tautomer has the same formula and also gives 7 ArH. However, a C=S carbon would be expected near 190 ppm, and no such signal is observed (the highest is 157.9). This argues against it.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 1,
+       "environment": "ArH3 between NO2 groups"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 1,
+       "environment": "ArH5"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 1,
+       "environment": "ArH6 of dinitrophenyl"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 1,
+       "environment": "benzothiazole H"
+      },
+      {
+       "peak_id": 5,
+       "proton_count": 1,
+       "environment": "benzothiazole H"
+      },
+      {
+       "peak_id": 6,
+       "proton_count": 1,
+       "environment": "benzothiazole H"
+      },
+      {
+       "peak_id": 7,
+       "proton_count": 1,
+       "environment": "benzothiazole H"
+      }
+     ],
+     "confidence": 0.1
+    },
+    {
+     "rank": 3,
+     "smiles": "[O-][N+](=O)c1ccc(Sc2nc3ccccc3s2)cc1[N+](=O)[O-]",
+     "name": "2-[(3,4-dinitrophenyl)sulfanyl]-1,3-benzothiazole",
+     "rationale": "This regioisomeric dinitrophenyl sulfide has the same formula and 13 distinct carbons. It is less consistent with the very deshielded 8.94 proton, which is typical of the H3 flanked by two NO2 groups in a 2,4-dinitro pattern.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 1,
+       "environment": "ArH2 ortho to NO2"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 1,
+       "environment": "ArH5"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 1,
+       "environment": "benzothiazole H4"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 1,
+       "environment": "benzothiazole H7"
+      },
+      {
+       "peak_id": 5,
+       "proton_count": 1,
+       "environment": "ArH6"
+      },
+      {
+       "peak_id": 6,
+       "proton_count": 1,
+       "environment": "benzothiazole H5"
+      },
+      {
+       "peak_id": 7,
+       "proton_count": 1,
+       "environment": "benzothiazole H6"
+      }
+     ],
+     "confidence": 0.1
+    }
+   ],
+   "unexplained_peak_ids": [],
+   "reasoning_summary": "DoU 12 with 7 aromatic H and 13 sp2 carbons points to two aromatic units. N3O4S2 fits a benzothiazole (N, S) plus two NO2 groups plus a bridging S. The 157.9 signal is characteristic of a 2-thio-substituted benzothiazole C2, and 153.1/137.5 are its ring-fusion carbons. The strongly deshielded protons at 8.94 and 8.42 are the H3 and H5 of a 2,4-dinitrophenyl group, and its H6 sits near 7.6. Together these give 2-(2,4-dinitrophenylthio)benzothiazole. Thirteen distinct carbons match the 13 observed signals. The thione N-aryl isomer is disfavoured because no C=S signal near 190 ppm is observed."
+  },
+  "repaired": null,
+  "verified_untrimmed": [
+   {
+    "candidate": {
+     "rank": 1,
+     "smiles": "[O-][N+](=O)c1ccc(Sc2nc3ccccc3s2)c([N+](=O)[O-])c1",
+     "name": "2-[(2,4-dinitrophenyl)sulfanyl]-1,3-benzothiazole",
+     "rationale": "The formula C13H7N3O4S2 (DoU 12) splits into a benzothiazole (4H, peaks 3,4,6,7) plus a 2,4-dinitrophenyl ring (3H: H3 8.94, H5 8.42, H6 ~7.65), joined through an S bridge. C2 appears at 157.9, the ring-fusion carbons at 153.1 and 137.5, and the C-NO2 carbons at 145.6 and 144.9. All 13 carbons are distinct, matching the 13 observed signals.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 1,
+       "environment": "ArH3 between the two NO2 groups"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 1,
+       "environment": "ArH5 ortho to 4-NO2"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 1,
+       "environment": "benzothiazole H4"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 1,
+       "environment": "benzothiazole H7"
+      },
+      {
+       "peak_id": 5,
+       "proton_count": 1,
+       "environment": "dinitrophenyl H6 ortho to S"
+      },
+      {
+       "peak_id": 6,
+       "proton_count": 1,
+       "environment": "benzothiazole H5"
+      },
+      {
+       "peak_id": 7,
+       "proton_count": 1,
+       "environment": "benzothiazole H6"
+      }
+     ],
+     "confidence": 0.75
+    },
+    "canonical_smiles": "O=[N+]([O-])c1ccc(Sc2nc3ccccc3s2)c([N+](=O)[O-])c1",
+    "inchikey": "RCPUUVXIUIWMEE-UHFFFAOYSA-N",
+    "formula": "C13H7N3O4S2",
+    "exact_mass": 332.9878,
+    "degree_of_unsaturation": 12,
+    "rules": [
+     {
+      "rule_id": "V01_smiles_valid",
+      "status": "pass",
+      "severity": "hard",
+      "message": "parsed and sanitized; neutral",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V02_formula_match",
+      "status": "pass",
+      "severity": "hard",
+      "message": "C13H7N3O4S2 == C13H7N3O4S2",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V03_dou_consistency",
+      "status": "pass",
+      "severity": "hard",
+      "message": "structure DoU 12 == formula DoU 12",
+      "evidence": {
+       "structural": 12,
+       "expected": 12.0,
+       "basis": "formula"
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V04_exact_mass",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "no observed exact mass supplied",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V05_proton_accounting",
+      "status": "pass",
+      "severity": "hard",
+      "message": "integrals sum to 7; candidate has 7 H",
+      "evidence": {
+       "candidate_H": 7,
+       "exchangeable_H": 0,
+       "integral_sum": 7.0,
+       "tolerance": 0.7000000000000001
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V06_c13_environment_count",
+      "status": "pass",
+      "severity": "soft",
+      "message": "13 observed 13C signals vs 13 distinct carbons (allowed 11..14)",
+      "evidence": {
+       "observed": 13,
+       "unique_carbons": 13,
+       "too_many": false,
+       "blocking": false
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V07_h_environment_count",
+      "status": "pass",
+      "severity": "soft",
+      "message": "7 non-exchangeable 1H signals vs 7 distinct H environments (allowed up to +2)",
+      "evidence": {
+       "observed": 7,
+       "environments": 7,
+       "diastereotopic_allowance": 0
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V08_structure_demands_peaks",
+      "status": "pass",
+      "severity": "soft",
+      "message": "required evidence present for 4 matched group(s)",
+      "evidence": {
+       "aromatic_ring": {
+        "1H": {
+         "peak_ids": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+         ]
+        }
+       },
+       "heteroaromatic_ring": {
+        "1H": {
+         "peak_ids": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+         ]
+        }
+       },
+       "nitro": {},
+       "thioether": {}
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Process NMR Associates, Table 2 - 13C NMR; Organic Chemistry (OpenStax) \u00a713.11"
+     },
+     {
+      "rule_id": "V09_peaks_explained_by_structure",
+      "status": "pass",
+      "severity": "soft",
+      "message": "every analyte 1H peak falls in a range for an environment present",
+      "evidence": {
+       "unexplained_peak_ids": [],
+       "tainted_evidence_peak_ids": [],
+       "catch_all_peak_ids": []
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Skoog et al., Principles of Instrumental Analysis, 7th ed., ch. 19 (Fig. 19-17 converted tau\u2192delta; Fig. 19-29 visual); NMRShiftDB2 experimental spectra; distributions computed 2026-10-09 by bench/nmrshiftdb2_shift_distributions.py (n and percentiles in its output file)"
+     },
+     {
+      "rule_id": "V10_claimed_groups_consistent",
+      "status": "pass",
+      "severity": "soft",
+      "message": "4 claim(s) consistent with the structure and cited peaks",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V11_distinct_connectivity",
+      "status": "pass",
+      "severity": "info",
+      "message": "distinct connectivity",
+      "evidence": {},
+      "source": null
+     }
+    ],
+    "verifier_score": 1.0,
+    "final_confidence": 0.9625,
+    "claims_checked": true,
+    "status": "accepted"
+   },
+   {
+    "candidate": {
+     "rank": 2,
+     "smiles": "[O-][N+](=O)c1ccc(N2C(=S)Sc3ccccc32)c([N+](=O)[O-])c1",
+     "name": "3-(2,4-dinitrophenyl)-1,3-benzothiazole-2(3H)-thione",
+     "rationale": "This N-arylated thione tautomer has the same formula and also gives 7 ArH. However, a C=S carbon would be expected near 190 ppm, and no such signal is observed (the highest is 157.9). This argues against it.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 1,
+       "environment": "ArH3 between NO2 groups"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 1,
+       "environment": "ArH5"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 1,
+       "environment": "ArH6 of dinitrophenyl"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 1,
+       "environment": "benzothiazole H"
+      },
+      {
+       "peak_id": 5,
+       "proton_count": 1,
+       "environment": "benzothiazole H"
+      },
+      {
+       "peak_id": 6,
+       "proton_count": 1,
+       "environment": "benzothiazole H"
+      },
+      {
+       "peak_id": 7,
+       "proton_count": 1,
+       "environment": "benzothiazole H"
+      }
+     ],
+     "confidence": 0.1
+    },
+    "canonical_smiles": "O=[N+]([O-])c1ccc(-n2c(=S)sc3ccccc32)c([N+](=O)[O-])c1",
+    "inchikey": "WSLIALHWQIAQQS-UHFFFAOYSA-N",
+    "formula": "C13H7N3O4S2",
+    "exact_mass": 332.9878,
+    "degree_of_unsaturation": 12,
+    "rules": [
+     {
+      "rule_id": "V01_smiles_valid",
+      "status": "pass",
+      "severity": "hard",
+      "message": "parsed and sanitized; neutral",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V02_formula_match",
+      "status": "pass",
+      "severity": "hard",
+      "message": "C13H7N3O4S2 == C13H7N3O4S2",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V03_dou_consistency",
+      "status": "pass",
+      "severity": "hard",
+      "message": "structure DoU 12 == formula DoU 12",
+      "evidence": {
+       "structural": 12,
+       "expected": 12.0,
+       "basis": "formula"
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V04_exact_mass",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "no observed exact mass supplied",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V05_proton_accounting",
+      "status": "pass",
+      "severity": "hard",
+      "message": "integrals sum to 7; candidate has 7 H",
+      "evidence": {
+       "candidate_H": 7,
+       "exchangeable_H": 0,
+       "integral_sum": 7.0,
+       "tolerance": 0.7000000000000001
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V06_c13_environment_count",
+      "status": "pass",
+      "severity": "soft",
+      "message": "13 observed 13C signals vs 13 distinct carbons (allowed 11..14)",
+      "evidence": {
+       "observed": 13,
+       "unique_carbons": 13,
+       "too_many": false,
+       "blocking": false
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V07_h_environment_count",
+      "status": "pass",
+      "severity": "soft",
+      "message": "7 non-exchangeable 1H signals vs 7 distinct H environments (allowed up to +2)",
+      "evidence": {
+       "observed": 7,
+       "environments": 7,
+       "diastereotopic_allowance": 0
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V08_structure_demands_peaks",
+      "status": "pass",
+      "severity": "soft",
+      "message": "required evidence present for 3 matched group(s)",
+      "evidence": {
+       "aromatic_ring": {
+        "1H": {
+         "peak_ids": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+         ]
+        }
+       },
+       "heteroaromatic_ring": {
+        "1H": {
+         "peak_ids": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+         ]
+        }
+       },
+       "nitro": {}
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Process NMR Associates, Table 2 - 13C NMR; Organic Chemistry (OpenStax) \u00a713.11"
+     },
+     {
+      "rule_id": "V09_peaks_explained_by_structure",
+      "status": "pass",
+      "severity": "soft",
+      "message": "every analyte 1H peak falls in a range for an environment present",
+      "evidence": {
+       "unexplained_peak_ids": [],
+       "tainted_evidence_peak_ids": [],
+       "catch_all_peak_ids": []
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Skoog et al., Principles of Instrumental Analysis, 7th ed., ch. 19 (Fig. 19-17 converted tau\u2192delta; Fig. 19-29 visual); NMRShiftDB2 experimental spectra; distributions computed 2026-10-09 by bench/nmrshiftdb2_shift_distributions.py (n and percentiles in its output file)"
+     },
+     {
+      "rule_id": "V10_claimed_groups_consistent",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "the model's claims describe candidate 1, not this one",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V11_distinct_connectivity",
+      "status": "pass",
+      "severity": "info",
+      "message": "distinct connectivity",
+      "evidence": {},
+      "source": null
+     }
+    ],
+    "verifier_score": 1.0,
+    "final_confidence": 0.865,
+    "claims_checked": false,
+    "status": "accepted"
+   },
+   {
+    "candidate": {
+     "rank": 3,
+     "smiles": "[O-][N+](=O)c1ccc(Sc2nc3ccccc3s2)cc1[N+](=O)[O-]",
+     "name": "2-[(3,4-dinitrophenyl)sulfanyl]-1,3-benzothiazole",
+     "rationale": "This regioisomeric dinitrophenyl sulfide has the same formula and 13 distinct carbons. It is less consistent with the very deshielded 8.94 proton, which is typical of the H3 flanked by two NO2 groups in a 2,4-dinitro pattern.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 1,
+       "environment": "ArH2 ortho to NO2"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 1,
+       "environment": "ArH5"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 1,
+       "environment": "benzothiazole H4"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 1,
+       "environment": "benzothiazole H7"
+      },
+      {
+       "peak_id": 5,
+       "proton_count": 1,
+       "environment": "ArH6"
+      },
+      {
+       "peak_id": 6,
+       "proton_count": 1,
+       "environment": "benzothiazole H5"
+      },
+      {
+       "peak_id": 7,
+       "proton_count": 1,
+       "environment": "benzothiazole H6"
+      }
+     ],
+     "confidence": 0.1
+    },
+    "canonical_smiles": "O=[N+]([O-])c1ccc(Sc2nc3ccccc3s2)cc1[N+](=O)[O-]",
+    "inchikey": "LOVYOJDTZOHTRI-UHFFFAOYSA-N",
+    "formula": "C13H7N3O4S2",
+    "exact_mass": 332.9878,
+    "degree_of_unsaturation": 12,
+    "rules": [
+     {
+      "rule_id": "V01_smiles_valid",
+      "status": "pass",
+      "severity": "hard",
+      "message": "parsed and sanitized; neutral",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V02_formula_match",
+      "status": "pass",
+      "severity": "hard",
+      "message": "C13H7N3O4S2 == C13H7N3O4S2",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V03_dou_consistency",
+      "status": "pass",
+      "severity": "hard",
+      "message": "structure DoU 12 == formula DoU 12",
+      "evidence": {
+       "structural": 12,
+       "expected": 12.0,
+       "basis": "formula"
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V04_exact_mass",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "no observed exact mass supplied",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V05_proton_accounting",
+      "status": "pass",
+      "severity": "hard",
+      "message": "integrals sum to 7; candidate has 7 H",
+      "evidence": {
+       "candidate_H": 7,
+       "exchangeable_H": 0,
+       "integral_sum": 7.0,
+       "tolerance": 0.7000000000000001
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V06_c13_environment_count",
+      "status": "pass",
+      "severity": "soft",
+      "message": "13 observed 13C signals vs 13 distinct carbons (allowed 11..14)",
+      "evidence": {
+       "observed": 13,
+       "unique_carbons": 13,
+       "too_many": false,
+       "blocking": false
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V07_h_environment_count",
+      "status": "pass",
+      "severity": "soft",
+      "message": "7 non-exchangeable 1H signals vs 7 distinct H environments (allowed up to +2)",
+      "evidence": {
+       "observed": 7,
+       "environments": 7,
+       "diastereotopic_allowance": 0
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V08_structure_demands_peaks",
+      "status": "pass",
+      "severity": "soft",
+      "message": "required evidence present for 4 matched group(s)",
+      "evidence": {
+       "aromatic_ring": {
+        "1H": {
+         "peak_ids": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+         ]
+        }
+       },
+       "heteroaromatic_ring": {
+        "1H": {
+         "peak_ids": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+         ]
+        }
+       },
+       "nitro": {},
+       "thioether": {}
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Process NMR Associates, Table 2 - 13C NMR; Organic Chemistry (OpenStax) \u00a713.11"
+     },
+     {
+      "rule_id": "V09_peaks_explained_by_structure",
+      "status": "pass",
+      "severity": "soft",
+      "message": "every analyte 1H peak falls in a range for an environment present",
+      "evidence": {
+       "unexplained_peak_ids": [],
+       "tainted_evidence_peak_ids": [],
+       "catch_all_peak_ids": []
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Skoog et al., Principles of Instrumental Analysis, 7th ed., ch. 19 (Fig. 19-17 converted tau\u2192delta; Fig. 19-29 visual); NMRShiftDB2 experimental spectra; distributions computed 2026-10-09 by bench/nmrshiftdb2_shift_distributions.py (n and percentiles in its output file)"
+     },
+     {
+      "rule_id": "V10_claimed_groups_consistent",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "the model's claims describe candidate 1, not this one",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V11_distinct_connectivity",
+      "status": "pass",
+      "severity": "info",
+      "message": "distinct connectivity",
+      "evidence": {},
+      "source": null
+     }
+    ],
+    "verifier_score": 1.0,
+    "final_confidence": 0.865,
+    "claims_checked": false,
+    "status": "accepted"
+   }
+  ],
+  "memory_cases": []
+ },
+ "cost_usd": 0.063571,
+ "llm_calls": 1,
+ "timing_ms": {
+  "prompt": 0,
+  "llm": 27328,
+  "verify": 26,
+  "total": 27362
+ },
+ "warnings": []
+}

@@ -1,0 +1,1450 @@
+{
+ "id": "80041911",
+ "stratum": ">20",
+ "position": 281,
+ "truth": "CC(=O)C1CCC2C3CCC4=CC(=O)CCC4(C)C3C(O)CC12C",
+ "truth_inchikey": "BFZHCUBIASXHPK-UHFFFAOYSA-N",
+ "solvent": "CDCl3",
+ "formula": "C21H30O3",
+ "h_integrals_given": true,
+ "request_sha256": "48e86774ee61effc8678ad5abda7ec473b95d1163c1e21739a3f9f48add0b71b",
+ "collected_on": "2026-11-16",
+ "outcome_config": {
+  "model_id": "claude-opus-5-5",
+  "prompt_version": "2026.11.1+shifts.2026.11.1",
+  "settings_hash": "2bb0d0ca67ec316062df7dc89a03d65e1b83ea75a0f86352c0a7a64abae0178d"
+ },
+ "status": "solved",
+ "candidates": [
+  {
+   "smiles": "CC(=O)C1CCC2C3CCC4=CC(=O)CCC4(C)C3C(O)CC12C",
+   "model_rank": 1,
+   "status": "rejected",
+   "score": 0.0,
+   "confidence": 0.1125
+  },
+  {
+   "smiles": "CC(=O)C1CCC2C3CC(O)C4=CC(=O)CCC4(C)C3CCC12C",
+   "model_rank": 2,
+   "status": "rejected",
+   "score": 0.0,
+   "confidence": 0.015
+  },
+  {
+   "smiles": "CC(=O)C1CCC2C3C(O)CC4=CC(=O)CCC4(C)C3CCC12C",
+   "model_rank": 3,
+   "status": "rejected",
+   "score": 0.0,
+   "confidence": 0.012
+  }
+ ],
+ "trace": {
+  "table": {
+   "peaks": [
+    {
+     "id": 1,
+     "nucleus": "1H",
+     "shift_ppm": 5.74,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": 1.0,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 2,
+     "nucleus": "1H",
+     "shift_ppm": 4.04,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": 1.0,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 3,
+     "nucleus": "1H",
+     "shift_ppm": 2.68,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": 1.0,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 4,
+     "nucleus": "1H",
+     "shift_ppm": 2.57,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": 1.0,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 5,
+     "nucleus": "1H",
+     "shift_ppm": 2.37,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": 2.9,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 6,
+     "nucleus": "1H",
+     "shift_ppm": 2.19,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": 2.9,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 7,
+     "nucleus": "1H",
+     "shift_ppm": 2.14,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": 3.0,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 8,
+     "nucleus": "1H",
+     "shift_ppm": 2.02,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": 1.0,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 9,
+     "nucleus": "1H",
+     "shift_ppm": 1.85,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": 1.0,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 10,
+     "nucleus": "1H",
+     "shift_ppm": 1.73,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": 2.9,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 11,
+     "nucleus": "1H",
+     "shift_ppm": 1.53,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": 2.9,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "water",
+     "exchangeable_hint": false,
+     "label": "CDCl3 water/HOD"
+    },
+    {
+     "id": 12,
+     "nucleus": "1H",
+     "shift_ppm": 1.32,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": 3.0,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 13,
+     "nucleus": "1H",
+     "shift_ppm": 1.26,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": 1.4,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 14,
+     "nucleus": "1H",
+     "shift_ppm": 1.14,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": 2.0,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 15,
+     "nucleus": "1H",
+     "shift_ppm": 0.7,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": 3.0,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 16,
+     "nucleus": "13C",
+     "shift_ppm": 208.9,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 17,
+     "nucleus": "13C",
+     "shift_ppm": 200.3,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 18,
+     "nucleus": "13C",
+     "shift_ppm": 171.0,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 19,
+     "nucleus": "13C",
+     "shift_ppm": 124.5,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 20,
+     "nucleus": "13C",
+     "shift_ppm": 68.8,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 21,
+     "nucleus": "13C",
+     "shift_ppm": 63.1,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 22,
+     "nucleus": "13C",
+     "shift_ppm": 58.9,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 23,
+     "nucleus": "13C",
+     "shift_ppm": 55.3,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 24,
+     "nucleus": "13C",
+     "shift_ppm": 50.4,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 25,
+     "nucleus": "13C",
+     "shift_ppm": 44.1,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 26,
+     "nucleus": "13C",
+     "shift_ppm": 39.9,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 27,
+     "nucleus": "13C",
+     "shift_ppm": 37.5,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 28,
+     "nucleus": "13C",
+     "shift_ppm": 34.9,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 29,
+     "nucleus": "13C",
+     "shift_ppm": 34.2,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 30,
+     "nucleus": "13C",
+     "shift_ppm": 33.6,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 31,
+     "nucleus": "13C",
+     "shift_ppm": 31.5,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 32,
+     "nucleus": "13C",
+     "shift_ppm": 31.4,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 33,
+     "nucleus": "13C",
+     "shift_ppm": 24.2,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 34,
+     "nucleus": "13C",
+     "shift_ppm": 22.9,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 35,
+     "nucleus": "13C",
+     "shift_ppm": 18.3,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 36,
+     "nucleus": "13C",
+     "shift_ppm": 14.5,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    }
+   ],
+   "nucleus_frequencies_mhz": {},
+   "solvent": "CDCl3",
+   "referencing": "as_supplied",
+   "noise_sigma": {},
+   "integral_normalization": "formula_H",
+   "processing_log": [
+    "1H 1.53 ppm tagged water: CDCl3 water/HOD",
+    "integrals sum to 27.1 and look like proton counts, consistent with H = 30: kept",
+    "1H 1.53 ppm is tagged water but would be 2.90 H; left tagged (it may overlap an analyte signal)"
+   ]
+  },
+  "context": {
+   "molecular_formula": "C21H30O3",
+   "observed_exact_mass": null,
+   "solvent": "CDCl3",
+   "spectrometer_mhz": null,
+   "starting_material_smiles": null,
+   "d2o_exchange_performed": false,
+   "notes": null
+  },
+  "first": {
+   "formula_inferred": "C21H30O3",
+   "degree_of_unsaturation": 7,
+   "functional_groups": [
+    {
+     "group": "ketone",
+     "present": true,
+     "confidence": 0.95,
+     "evidence": {
+      "peak_ids": [
+       16,
+       17,
+       7
+      ],
+      "note": "208.9 is a methyl ketone (C20) with acetyl CH3 at 2.14; 200.3 is a conjugated enone C3."
+     }
+    },
+    {
+     "group": "acetyl",
+     "present": true,
+     "confidence": 0.9,
+     "evidence": {
+      "peak_ids": [
+       7,
+       16
+      ],
+      "note": "3H singlet-like signal at 2.14 with C=O at 208.9 indicates a 17-acetyl side chain."
+     }
+    },
+    {
+     "group": "alkene",
+     "present": true,
+     "confidence": 0.9,
+     "evidence": {
+      "peak_ids": [
+       1,
+       18,
+       19
+      ],
+      "note": "Vinyl H 5.74 and C 171.0/124.5 fit the \u03944-3-one C5=C4."
+     }
+    },
+    {
+     "group": "alcohol",
+     "present": true,
+     "confidence": 0.85,
+     "evidence": {
+      "peak_ids": [
+       2,
+       20
+      ],
+      "note": "CH-O at 4.04 ppm and 68.8 ppm indicates a secondary alcohol (11\u03b1-OH)."
+     }
+    },
+    {
+     "group": "methyl",
+     "present": true,
+     "confidence": 0.95,
+     "evidence": {
+      "peak_ids": [
+       7,
+       12,
+       15
+      ],
+      "note": "Three 3H methyls: acetyl 2.14, C19 at 1.32 and C18 at 0.70."
+     }
+    }
+   ],
+   "candidates": [
+    {
+     "rank": 1,
+     "smiles": "CC(=O)C1CCC2C3CCC4=CC(=O)CCC4(C)C3C(O)CC12C",
+     "name": "11\u03b1-hydroxyprogesterone",
+     "rationale": "Pregn-4-ene-3,20-dione skeleton: 200.3/171.0/124.5 and H 5.74 (16-19, 1) for the enone; 208.9 with CH3 2.14 (16, 7) for the acetyl; H17 at 2.57 (4); CH-OH at 4.04/68.8 (2, 20). The downfield C19 methyl at 1.32 (12) and the 1\u03b2-H at 2.68 (3) are typical of 11\u03b1-OH. C18 is at 0.70 (15). 21 13C signals match 21 carbons.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 1,
+       "environment": "H4 vinyl"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 1,
+       "environment": "H11\u03b2 CH-OH"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 1,
+       "environment": "H1\u03b2"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 1,
+       "environment": "H17 alpha to C20 ketone"
+      },
+      {
+       "peak_id": 5,
+       "proton_count": 3,
+       "environment": "H2, H6 alpha/allylic"
+      },
+      {
+       "peak_id": 6,
+       "proton_count": 3,
+       "environment": "H12\u03b2, H6/H16 ring CH"
+      },
+      {
+       "peak_id": 7,
+       "proton_count": 3,
+       "environment": "C21 acetyl CH3"
+      },
+      {
+       "peak_id": 8,
+       "proton_count": 1,
+       "environment": "ring CH2 H"
+      },
+      {
+       "peak_id": 9,
+       "proton_count": 1,
+       "environment": "ring CH2 H"
+      },
+      {
+       "peak_id": 10,
+       "proton_count": 3,
+       "environment": "ring CH/CH2 H"
+      },
+      {
+       "peak_id": 12,
+       "proton_count": 3,
+       "environment": "C19 CH3"
+      },
+      {
+       "peak_id": 13,
+       "proton_count": 1,
+       "environment": "ring CH"
+      },
+      {
+       "peak_id": 14,
+       "proton_count": 2,
+       "environment": "ring CH/CH2 H"
+      },
+      {
+       "peak_id": 15,
+       "proton_count": 3,
+       "environment": "C18 CH3"
+      }
+     ],
+     "confidence": 0.75
+    },
+    {
+     "rank": 2,
+     "smiles": "CC(=O)C1CCC2C3CC(O)C4=CC(=O)CCC4(C)C3CCC12C",
+     "name": "6-hydroxyprogesterone",
+     "rationale": "Same enone and acetyl (16-19, 1, 7); CH-OH at 68.8/4.04 (20, 2) could be C6. However, 6\u03b2-OH normally gives H6 near 4.3 and C6 near 73, so this fits less well than 11\u03b1-OH.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 1,
+       "environment": "H4"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 1,
+       "environment": "H6 CH-OH"
+      },
+      {
+       "peak_id": 7,
+       "proton_count": 3,
+       "environment": "acetyl CH3"
+      },
+      {
+       "peak_id": 12,
+       "proton_count": 3,
+       "environment": "C19 CH3"
+      },
+      {
+       "peak_id": 15,
+       "proton_count": 3,
+       "environment": "C18 CH3"
+      }
+     ],
+     "confidence": 0.1
+    },
+    {
+     "rank": 3,
+     "smiles": "CC(=O)C1CCC2C3C(O)CC4=CC(=O)CCC4(C)C3CCC12C",
+     "name": "7-hydroxyprogesterone",
+     "rationale": "Enone (17-19, 1) and acetyl (16, 7) are retained; CH-OH (2, 20) is placed at C7. This is less consistent with the deshielded C19 methyl at 1.32 (12), which points to 11\u03b1-OH.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 1,
+       "environment": "H4"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 1,
+       "environment": "H7 CH-OH"
+      },
+      {
+       "peak_id": 7,
+       "proton_count": 3,
+       "environment": "acetyl CH3"
+      },
+      {
+       "peak_id": 12,
+       "proton_count": 3,
+       "environment": "C19 CH3"
+      },
+      {
+       "peak_id": 15,
+       "proton_count": 3,
+       "environment": "C18 CH3"
+      }
+     ],
+     "confidence": 0.08
+    }
+   ],
+   "unexplained_peak_ids": [],
+   "reasoning_summary": "C21H30O3 with DoU 7 fits a pregnane: 4 rings, 2 C=O and 1 C=C. 13C 200.3/171.0/124.5 with H 5.74 identify the \u03944-3-one. 208.9 with CH3 2.14 and H17 2.57 identify the 20-ketone. A secondary carbinol appears at 4.04 ppm (1H) and 68.8 ppm (13C). The two angular methyls are at 1.32 (C19) and 0.70 (C18); the deshielded C19 and the 1\u03b2-H at 2.68 are characteristic of 11\u03b1-hydroxyprogesterone. 63.1 is C17 and 58.9 is C9. The observed integrals sum to about 27 H; the remaining CH protons and the OH are likely hidden under the water peak or broadened."
+  },
+  "repaired": {
+   "formula_inferred": "C21H30O3",
+   "degree_of_unsaturation": 7,
+   "functional_groups": [
+    {
+     "group": "ketone",
+     "present": true,
+     "confidence": 0.95,
+     "evidence": {
+      "peak_ids": [
+       16,
+       17,
+       7
+      ],
+      "note": "208.9 is the C20 methyl ketone (CH3 at 2.14); 200.3 is the conjugated C3 enone."
+     }
+    },
+    {
+     "group": "acetyl",
+     "present": true,
+     "confidence": 0.9,
+     "evidence": {
+      "peak_ids": [
+       7,
+       16
+      ],
+      "note": "3H signal at 2.14 with C=O at 208.9 indicates a 17-acetyl group."
+     }
+    },
+    {
+     "group": "alkene",
+     "present": true,
+     "confidence": 0.9,
+     "evidence": {
+      "peak_ids": [
+       1,
+       18,
+       19
+      ],
+      "note": "Vinyl H 5.74 with C 171.0/124.5 fits the \u03944-3-one."
+     }
+    },
+    {
+     "group": "alcohol",
+     "present": true,
+     "confidence": 0.85,
+     "evidence": {
+      "peak_ids": [
+       2,
+       20
+      ],
+      "note": "CH-OH at 4.04 ppm / 68.8 ppm indicates a secondary alcohol."
+     }
+    },
+    {
+     "group": "methyl",
+     "present": true,
+     "confidence": 0.95,
+     "evidence": {
+      "peak_ids": [
+       7,
+       12,
+       15
+      ],
+      "note": "Three methyl signals: 2.14 (acetyl), 1.32 (C19) and 0.70 (C18)."
+     }
+    }
+   ],
+   "candidates": [
+    {
+     "rank": 1,
+     "smiles": "CC(=O)C1CCC2C3CCC4=CC(=O)CCC4(C)C3C(O)CC12C",
+     "name": "11\u03b1-hydroxyprogesterone",
+     "rationale": "Enone: 200.3/171.0/124.5 with H 5.74 (17-19, 1). Acetyl: 208.9 with CH3 2.14 (16, 7). H17 at 2.57 (4). CH-OH at 4.04/68.8 (2, 20). The C19 methyl at 1.32 (12) and 1\u03b2-H at 2.68 (3) point to 11\u03b1-OH. Listed integrals give about 27 H; I assume roughly 2 ring H sit under the water peak (11), which is an assumption, not observed. 21 carbon signals are observed.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 1,
+       "environment": "H4 vinyl"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 1,
+       "environment": "H11 CH-OH"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 1,
+       "environment": "H1\u03b2"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 1,
+       "environment": "H17"
+      },
+      {
+       "peak_id": 5,
+       "proton_count": 3,
+       "environment": "H2, H6"
+      },
+      {
+       "peak_id": 6,
+       "proton_count": 3,
+       "environment": "ring CH/CH2"
+      },
+      {
+       "peak_id": 7,
+       "proton_count": 3,
+       "environment": "C21 acetyl CH3"
+      },
+      {
+       "peak_id": 8,
+       "proton_count": 1,
+       "environment": "ring H"
+      },
+      {
+       "peak_id": 9,
+       "proton_count": 1,
+       "environment": "ring H"
+      },
+      {
+       "peak_id": 10,
+       "proton_count": 3,
+       "environment": "ring H"
+      },
+      {
+       "peak_id": 11,
+       "proton_count": 2,
+       "environment": "ring CH2 hidden under water"
+      },
+      {
+       "peak_id": 12,
+       "proton_count": 3,
+       "environment": "C19 CH3"
+      },
+      {
+       "peak_id": 13,
+       "proton_count": 1,
+       "environment": "ring CH"
+      },
+      {
+       "peak_id": 14,
+       "proton_count": 2,
+       "environment": "ring H"
+      },
+      {
+       "peak_id": 15,
+       "proton_count": 3,
+       "environment": "C18 CH3"
+      }
+     ],
+     "confidence": 0.7
+    },
+    {
+     "rank": 2,
+     "smiles": "CC(=O)C1CCC2C3CC(O)C4=CC(=O)CCC4(C)C3CCC12C",
+     "name": "6-hydroxyprogesterone",
+     "rationale": "Same enone and acetyl (16-19, 1, 7). CH-OH (2, 20) placed at C6; a 6-OH usually gives H near 4.3 and C near 73, so this fits less well. Same proton-count assumption as candidate 1, with about 2H under the water peak (11).",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 1,
+       "environment": "H4"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 1,
+       "environment": "H6 CH-OH"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 1,
+       "environment": "ring H"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 1,
+       "environment": "H17"
+      },
+      {
+       "peak_id": 5,
+       "proton_count": 3,
+       "environment": "H2"
+      },
+      {
+       "peak_id": 6,
+       "proton_count": 3,
+       "environment": "ring H"
+      },
+      {
+       "peak_id": 7,
+       "proton_count": 3,
+       "environment": "acetyl CH3"
+      },
+      {
+       "peak_id": 8,
+       "proton_count": 1,
+       "environment": "ring H"
+      },
+      {
+       "peak_id": 9,
+       "proton_count": 1,
+       "environment": "ring H"
+      },
+      {
+       "peak_id": 10,
+       "proton_count": 3,
+       "environment": "ring H"
+      },
+      {
+       "peak_id": 11,
+       "proton_count": 2,
+       "environment": "ring CH2 hidden under water"
+      },
+      {
+       "peak_id": 12,
+       "proton_count": 3,
+       "environment": "C19 CH3"
+      },
+      {
+       "peak_id": 13,
+       "proton_count": 1,
+       "environment": "ring H"
+      },
+      {
+       "peak_id": 14,
+       "proton_count": 2,
+       "environment": "ring H"
+      },
+      {
+       "peak_id": 15,
+       "proton_count": 3,
+       "environment": "C18 CH3"
+      }
+     ],
+     "confidence": 0.1
+    },
+    {
+     "rank": 3,
+     "smiles": "CC(=O)C1CCC2C3C(O)CC4=CC(=O)CCC4(C)C3CCC12C",
+     "name": "7-hydroxyprogesterone",
+     "rationale": "Enone (17-19, 1) and acetyl (16, 7) retained, with CH-OH (2, 20) at C7. Less consistent with the deshielded C19 methyl (12). Same water-overlap assumption as above (11).",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 1,
+       "environment": "H4"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 1,
+       "environment": "H7 CH-OH"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 1,
+       "environment": "ring H"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 1,
+       "environment": "H17"
+      },
+      {
+       "peak_id": 5,
+       "proton_count": 3,
+       "environment": "H2, H6"
+      },
+      {
+       "peak_id": 6,
+       "proton_count": 3,
+       "environment": "ring H"
+      },
+      {
+       "peak_id": 7,
+       "proton_count": 3,
+       "environment": "acetyl CH3"
+      },
+      {
+       "peak_id": 8,
+       "proton_count": 1,
+       "environment": "ring H"
+      },
+      {
+       "peak_id": 9,
+       "proton_count": 1,
+       "environment": "ring H"
+      },
+      {
+       "peak_id": 10,
+       "proton_count": 3,
+       "environment": "ring H"
+      },
+      {
+       "peak_id": 11,
+       "proton_count": 2,
+       "environment": "ring CH2 hidden under water"
+      },
+      {
+       "peak_id": 12,
+       "proton_count": 3,
+       "environment": "C19 CH3"
+      },
+      {
+       "peak_id": 13,
+       "proton_count": 1,
+       "environment": "ring H"
+      },
+      {
+       "peak_id": 14,
+       "proton_count": 2,
+       "environment": "ring H"
+      },
+      {
+       "peak_id": 15,
+       "proton_count": 3,
+       "environment": "C18 CH3"
+      }
+     ],
+     "confidence": 0.08
+    }
+   ],
+   "unexplained_peak_ids": [],
+   "reasoning_summary": "The structures are unchanged because the formula, enone (200.3/171.0/124.5, H 5.74), 20-ketone (208.9, CH3 2.14) and carbinol (68.8 ppm, H 4.04) all still fit a hydroxyprogesterone. 11\u03b1-OH is preferred from the C19 methyl at 1.32 and H1\u03b2 at 2.68. The proton-accounting failure is not fixed by the data: listed integrals sum to 27.1 H against 29 non-exchangeable H required. I assume about 2 ring H lie under the water peak at 1.53 and the OH is unobserved. That overlap is inferred, not measured; if the checker counts only listed integrals, these candidates may still fail. All 21 carbon signals are explained."
+  },
+  "verified_untrimmed": [
+   {
+    "candidate": {
+     "rank": 1,
+     "smiles": "CC(=O)C1CCC2C3CCC4=CC(=O)CCC4(C)C3C(O)CC12C",
+     "name": "11\u03b1-hydroxyprogesterone",
+     "rationale": "Pregn-4-ene-3,20-dione skeleton: 200.3/171.0/124.5 and H 5.74 (16-19, 1) for the enone; 208.9 with CH3 2.14 (16, 7) for the acetyl; H17 at 2.57 (4); CH-OH at 4.04/68.8 (2, 20). The downfield C19 methyl at 1.32 (12) and the 1\u03b2-H at 2.68 (3) are typical of 11\u03b1-OH. C18 is at 0.70 (15). 21 13C signals match 21 carbons.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 1,
+       "environment": "H4 vinyl"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 1,
+       "environment": "H11\u03b2 CH-OH"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 1,
+       "environment": "H1\u03b2"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 1,
+       "environment": "H17 alpha to C20 ketone"
+      },
+      {
+       "peak_id": 5,
+       "proton_count": 3,
+       "environment": "H2, H6 alpha/allylic"
+      },
+      {
+       "peak_id": 6,
+       "proton_count": 3,
+       "environment": "H12\u03b2, H6/H16 ring CH"
+      },
+      {
+       "peak_id": 7,
+       "proton_count": 3,
+       "environment": "C21 acetyl CH3"
+      },
+      {
+       "peak_id": 8,
+       "proton_count": 1,
+       "environment": "ring CH2 H"
+      },
+      {
+       "peak_id": 9,
+       "proton_count": 1,
+       "environment": "ring CH2 H"
+      },
+      {
+       "peak_id": 10,
+       "proton_count": 3,
+       "environment": "ring CH/CH2 H"
+      },
+      {
+       "peak_id": 12,
+       "proton_count": 3,
+       "environment": "C19 CH3"
+      },
+      {
+       "peak_id": 13,
+       "proton_count": 1,
+       "environment": "ring CH"
+      },
+      {
+       "peak_id": 14,
+       "proton_count": 2,
+       "environment": "ring CH/CH2 H"
+      },
+      {
+       "peak_id": 15,
+       "proton_count": 3,
+       "environment": "C18 CH3"
+      }
+     ],
+     "confidence": 0.75
+    },
+    "canonical_smiles": "CC(=O)C1CCC2C3CCC4=CC(=O)CCC4(C)C3C(O)CC12C",
+    "inchikey": "BFZHCUBIASXHPK-UHFFFAOYSA-N",
+    "formula": "C21H30O3",
+    "exact_mass": 330.2195,
+    "degree_of_unsaturation": 7,
+    "rules": [
+     {
+      "rule_id": "V01_smiles_valid",
+      "status": "pass",
+      "severity": "hard",
+      "message": "parsed and sanitized; neutral",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V02_formula_match",
+      "status": "pass",
+      "severity": "hard",
+      "message": "C21H30O3 == C21H30O3",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V03_dou_consistency",
+      "status": "pass",
+      "severity": "hard",
+      "message": "structure DoU 7 == formula DoU 7",
+      "evidence": {
+       "structural": 7,
+       "expected": 7.0,
+       "basis": "formula"
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V04_exact_mass",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "no observed exact mass supplied",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V05_proton_accounting",
+      "status": "fail",
+      "severity": "hard",
+      "message": "integrals sum to 27.1; candidate has 30 H (1 exchangeable), allowed [28, 31]",
+      "evidence": {
+       "candidate_H": 30,
+       "exchangeable_H": 1,
+       "integral_sum": 27.1,
+       "tolerance": 1.0
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V11_distinct_connectivity",
+      "status": "pass",
+      "severity": "info",
+      "message": "merged duplicate connectivity from rank(s) [4]",
+      "evidence": {},
+      "source": null
+     }
+    ],
+    "verifier_score": 0.0,
+    "final_confidence": 0.1125,
+    "claims_checked": true,
+    "status": "rejected"
+   },
+   {
+    "candidate": {
+     "rank": 2,
+     "smiles": "CC(=O)C1CCC2C3CC(O)C4=CC(=O)CCC4(C)C3CCC12C",
+     "name": "6-hydroxyprogesterone",
+     "rationale": "Same enone and acetyl (16-19, 1, 7); CH-OH at 68.8/4.04 (20, 2) could be C6. However, 6\u03b2-OH normally gives H6 near 4.3 and C6 near 73, so this fits less well than 11\u03b1-OH.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 1,
+       "environment": "H4"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 1,
+       "environment": "H6 CH-OH"
+      },
+      {
+       "peak_id": 7,
+       "proton_count": 3,
+       "environment": "acetyl CH3"
+      },
+      {
+       "peak_id": 12,
+       "proton_count": 3,
+       "environment": "C19 CH3"
+      },
+      {
+       "peak_id": 15,
+       "proton_count": 3,
+       "environment": "C18 CH3"
+      }
+     ],
+     "confidence": 0.1
+    },
+    "canonical_smiles": "CC(=O)C1CCC2C3CC(O)C4=CC(=O)CCC4(C)C3CCC12C",
+    "inchikey": "PWCLWZOSAFOXFL-UHFFFAOYSA-N",
+    "formula": "C21H30O3",
+    "exact_mass": 330.2195,
+    "degree_of_unsaturation": 7,
+    "rules": [
+     {
+      "rule_id": "V01_smiles_valid",
+      "status": "pass",
+      "severity": "hard",
+      "message": "parsed and sanitized; neutral",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V02_formula_match",
+      "status": "pass",
+      "severity": "hard",
+      "message": "C21H30O3 == C21H30O3",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V03_dou_consistency",
+      "status": "pass",
+      "severity": "hard",
+      "message": "structure DoU 7 == formula DoU 7",
+      "evidence": {
+       "structural": 7,
+       "expected": 7.0,
+       "basis": "formula"
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V04_exact_mass",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "no observed exact mass supplied",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V05_proton_accounting",
+      "status": "fail",
+      "severity": "hard",
+      "message": "integrals sum to 27.1; candidate has 30 H (1 exchangeable), allowed [28, 31]",
+      "evidence": {
+       "candidate_H": 30,
+       "exchangeable_H": 1,
+       "integral_sum": 27.1,
+       "tolerance": 1.0
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V11_distinct_connectivity",
+      "status": "pass",
+      "severity": "info",
+      "message": "merged duplicate connectivity from rank(s) [5]",
+      "evidence": {},
+      "source": null
+     }
+    ],
+    "verifier_score": 0.0,
+    "final_confidence": 0.015,
+    "claims_checked": false,
+    "status": "rejected"
+   },
+   {
+    "candidate": {
+     "rank": 3,
+     "smiles": "CC(=O)C1CCC2C3C(O)CC4=CC(=O)CCC4(C)C3CCC12C",
+     "name": "7-hydroxyprogesterone",
+     "rationale": "Enone (17-19, 1) and acetyl (16, 7) are retained; CH-OH (2, 20) is placed at C7. This is less consistent with the deshielded C19 methyl at 1.32 (12), which points to 11\u03b1-OH.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 1,
+       "environment": "H4"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 1,
+       "environment": "H7 CH-OH"
+      },
+      {
+       "peak_id": 7,
+       "proton_count": 3,
+       "environment": "acetyl CH3"
+      },
+      {
+       "peak_id": 12,
+       "proton_count": 3,
+       "environment": "C19 CH3"
+      },
+      {
+       "peak_id": 15,
+       "proton_count": 3,
+       "environment": "C18 CH3"
+      }
+     ],
+     "confidence": 0.08
+    },
+    "canonical_smiles": "CC(=O)C1CCC2C3C(O)CC4=CC(=O)CCC4(C)C3CCC12C",
+    "inchikey": "QRDYCDIUGUAUBZ-UHFFFAOYSA-N",
+    "formula": "C21H30O3",
+    "exact_mass": 330.2195,
+    "degree_of_unsaturation": 7,
+    "rules": [
+     {
+      "rule_id": "V01_smiles_valid",
+      "status": "pass",
+      "severity": "hard",
+      "message": "parsed and sanitized; neutral",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V02_formula_match",
+      "status": "pass",
+      "severity": "hard",
+      "message": "C21H30O3 == C21H30O3",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V03_dou_consistency",
+      "status": "pass",
+      "severity": "hard",
+      "message": "structure DoU 7 == formula DoU 7",
+      "evidence": {
+       "structural": 7,
+       "expected": 7.0,
+       "basis": "formula"
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V04_exact_mass",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "no observed exact mass supplied",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V05_proton_accounting",
+      "status": "fail",
+      "severity": "hard",
+      "message": "integrals sum to 27.1; candidate has 30 H (1 exchangeable), allowed [28, 31]",
+      "evidence": {
+       "candidate_H": 30,
+       "exchangeable_H": 1,
+       "integral_sum": 27.1,
+       "tolerance": 1.0
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V11_distinct_connectivity",
+      "status": "pass",
+      "severity": "info",
+      "message": "merged duplicate connectivity from rank(s) [6]",
+      "evidence": {},
+      "source": null
+     }
+    ],
+    "verifier_score": 0.0,
+    "final_confidence": 0.012,
+    "claims_checked": false,
+    "status": "rejected"
+   }
+  ],
+  "memory_cases": []
+ },
+ "cost_usd": 0.141194,
+ "llm_calls": 2,
+ "timing_ms": {
+  "prompt": 0,
+  "llm": 50252,
+  "verify": 19,
+  "total": 50280
+ },
+ "warnings": [
+  "no candidate was accepted; one repair round was used"
+ ]
+}

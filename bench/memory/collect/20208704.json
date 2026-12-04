@@ -1,0 +1,920 @@
+{
+ "id": "20208704",
+ "stratum": "11-20",
+ "position": 27,
+ "truth": "NC(=O)c1cc(C(F)(F)F)cc(C(F)(F)F)c1",
+ "truth_inchikey": "YNOPIKHMZIOWHS-UHFFFAOYSA-N",
+ "solvent": null,
+ "formula": "C9H5F6NO",
+ "h_integrals_given": false,
+ "collected_on": "2026-11-15",
+ "outcome_config": {
+  "model_id": "claude-opus-5-5",
+  "prompt_version": "2026.11.1+shifts.2026.11.1",
+  "settings_hash": "2bb0d0ca67ec316062df7dc89a03d65e1b83ea75a0f86352c0a7a64abae0178d"
+ },
+ "status": "solved",
+ "candidates": [
+  {
+   "smiles": "NC(=O)c1cc(C(F)(F)F)cc(C(F)(F)F)c1",
+   "model_rank": 1,
+   "status": "accepted",
+   "score": 1.0,
+   "confidence": 0.9775
+  },
+  {
+   "smiles": "ON=Cc1cc(C(F)(F)F)cc(C(F)(F)F)c1",
+   "model_rank": 3,
+   "status": "accepted",
+   "score": 1.0,
+   "confidence": 0.856
+  },
+  {
+   "smiles": "NC(=O)c1ccc(C(F)(F)F)cc1C(F)(F)F",
+   "model_rank": 2,
+   "status": "accepted",
+   "score": 0.6,
+   "confidence": 0.522
+  }
+ ],
+ "trace": {
+  "table": {
+   "peaks": [
+    {
+     "id": 1,
+     "nucleus": "1H",
+     "shift_ppm": 8.57,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 2,
+     "nucleus": "1H",
+     "shift_ppm": 8.52,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 3,
+     "nucleus": "1H",
+     "shift_ppm": 8.3,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 4,
+     "nucleus": "1H",
+     "shift_ppm": 7.93,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 5,
+     "nucleus": "13C",
+     "shift_ppm": 164.9,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 6,
+     "nucleus": "13C",
+     "shift_ppm": 136.7,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 7,
+     "nucleus": "13C",
+     "shift_ppm": 130.6,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 8,
+     "nucleus": "13C",
+     "shift_ppm": 128.3,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    },
+    {
+     "id": 9,
+     "nucleus": "13C",
+     "shift_ppm": 123.2,
+     "multiplicity": "unknown",
+     "coupling_hz": [],
+     "integral": null,
+     "height": null,
+     "fwhm_hz": null,
+     "role": "analyte",
+     "exchangeable_hint": false,
+     "label": null
+    }
+   ],
+   "nucleus_frequencies_mhz": {},
+   "solvent": null,
+   "referencing": "as_supplied",
+   "noise_sigma": {},
+   "integral_normalization": "none",
+   "processing_log": [
+    "integrals not normalised: not every analyte 1H peak has one"
+   ]
+  },
+  "context": {
+   "molecular_formula": "C9H5F6NO",
+   "observed_exact_mass": null,
+   "solvent": null,
+   "spectrometer_mhz": null,
+   "starting_material_smiles": null,
+   "d2o_exchange_performed": false,
+   "notes": null
+  },
+  "first": {
+   "formula_inferred": "C9H5F6NO",
+   "degree_of_unsaturation": 5,
+   "functional_groups": [
+    {
+     "group": "amide",
+     "present": true,
+     "confidence": 0.9,
+     "evidence": {
+      "peak_ids": [
+       5,
+       2,
+       4
+      ],
+      "note": "C=O at 164.9 plus two separate exchangeable NH2 protons at 8.52 and 7.93 indicate a primary amide."
+     }
+    },
+    {
+     "group": "aromatic_ring",
+     "present": true,
+     "confidence": 0.95,
+     "evidence": {
+      "peak_ids": [
+       1,
+       3,
+       6,
+       7,
+       8
+      ],
+      "note": "ArH at 8.57 and 8.30 with aromatic carbons 136.7, 130.6 and 128.3."
+     }
+    },
+    {
+     "group": "alkyl_halide",
+     "present": true,
+     "confidence": 0.75,
+     "evidence": {
+      "peak_ids": [
+       9,
+       7
+      ],
+      "note": "CF3 carbon at 123.2 (quartet expected), with the ring C-CF3 at 130.6; six F require two CF3 groups."
+     }
+    }
+   ],
+   "candidates": [
+    {
+     "rank": 1,
+     "smiles": "NC(=O)c1cc(C(F)(F)F)cc(C(F)(F)F)c1",
+     "name": "3,5-bis(trifluoromethyl)benzamide",
+     "rationale": "DoU 5 = ring (4) + C=O (1). The symmetric 3,5-substitution gives only two ArH environments: H2/H6 at 8.57 (id 1) and H4 at 8.30 (id 3). The two NH2 protons are inequivalent through restricted C-N rotation (ids 2, 4, typical in DMSO). 13C: C=O 164.9 (5), C1 136.7 (6), C-CF3 130.6 (7), C2/6 128.3 (8), CF3 123.2 (9). The C4 carbon near 125 is not listed, likely overlapped or weak because of its quartet splitting.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 2,
+       "environment": "ArH 2,6 ortho to CONH2"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 1,
+       "environment": "CONH (NH a)"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 1,
+       "environment": "ArH 4 between CF3 groups"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 1,
+       "environment": "CONH (NH b)"
+      },
+      {
+       "peak_id": 5,
+       "proton_count": 0,
+       "environment": "amide C=O"
+      },
+      {
+       "peak_id": 6,
+       "proton_count": 0,
+       "environment": "C1 ipso to CONH2"
+      },
+      {
+       "peak_id": 7,
+       "proton_count": 0,
+       "environment": "C3/C5 C-CF3"
+      },
+      {
+       "peak_id": 8,
+       "proton_count": 0,
+       "environment": "C2/C6 CH"
+      },
+      {
+       "peak_id": 9,
+       "proton_count": 0,
+       "environment": "CF3"
+      }
+     ],
+     "confidence": 0.85
+    },
+    {
+     "rank": 2,
+     "smiles": "NC(=O)c1ccc(C(F)(F)F)cc1C(F)(F)F",
+     "name": "2,4-bis(trifluoromethyl)benzamide",
+     "rationale": "This isomer has the same formula and the same amide evidence (ids 5, 2, 4). However, it has three distinct ArH environments, but only two ring CH signals appear (ids 1, 3). It would also need more 13C signals (9 environments vs 5 observed), so it fits worse than the symmetric 3,5-isomer.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 1,
+       "environment": "ArH 3"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 1,
+       "environment": "NH a"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 2,
+       "environment": "ArH 5,6"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 1,
+       "environment": "NH b"
+      },
+      {
+       "peak_id": 5,
+       "proton_count": 0,
+       "environment": "amide C=O"
+      }
+     ],
+     "confidence": 0.08
+    },
+    {
+     "rank": 3,
+     "smiles": "ON=Cc1cc(C(F)(F)F)cc(C(F)(F)F)c1",
+     "name": "3,5-bis(trifluoromethyl)benzaldehyde oxime",
+     "rationale": "This oxime has the same formula and the same symmetric ring. In it, CH=N would be assigned to 8.30 or 8.52 and the OH would be unlisted. But an oxime C=N carbon is expected near 146-148, not 164.9 (id 5), so it is disfavored.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 2,
+       "environment": "ArH 2,6"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 1,
+       "environment": "CH=N"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 1,
+       "environment": "ArH 4"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 1,
+       "environment": "N-OH"
+      }
+     ],
+     "confidence": 0.04
+    }
+   ],
+   "unexplained_peak_ids": [],
+   "reasoning_summary": "C9H5F6NO has DoU 5. Six F implies two CF3 groups (CF3 carbon 123.2, ring C-CF3 130.6). The remaining CONH2 plus ring accounts for DoU 5 (aromatic ring 4 + C=O 1); the amide C=O is at 164.9. The 1H data show only two aromatic environments, 8.57 (2H) and 8.30 (1H), consistent with symmetric 3,5-disubstitution around C1-CONH2. Two further one-proton signals at 8.52 and 7.93 fit the inequivalent amide NH2 protons. The five 13C signals match the expected six environments of 3,5-bis(trifluoromethyl)benzamide, with C4 likely not resolved. The 2,4-isomer and the aldoxime are less consistent with the symmetry and the 164.9 carbonyl shift."
+  },
+  "repaired": null,
+  "verified_untrimmed": [
+   {
+    "candidate": {
+     "rank": 1,
+     "smiles": "NC(=O)c1cc(C(F)(F)F)cc(C(F)(F)F)c1",
+     "name": "3,5-bis(trifluoromethyl)benzamide",
+     "rationale": "DoU 5 = ring (4) + C=O (1). The symmetric 3,5-substitution gives only two ArH environments: H2/H6 at 8.57 (id 1) and H4 at 8.30 (id 3). The two NH2 protons are inequivalent through restricted C-N rotation (ids 2, 4, typical in DMSO). 13C: C=O 164.9 (5), C1 136.7 (6), C-CF3 130.6 (7), C2/6 128.3 (8), CF3 123.2 (9). The C4 carbon near 125 is not listed, likely overlapped or weak because of its quartet splitting.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 2,
+       "environment": "ArH 2,6 ortho to CONH2"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 1,
+       "environment": "CONH (NH a)"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 1,
+       "environment": "ArH 4 between CF3 groups"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 1,
+       "environment": "CONH (NH b)"
+      },
+      {
+       "peak_id": 5,
+       "proton_count": 0,
+       "environment": "amide C=O"
+      },
+      {
+       "peak_id": 6,
+       "proton_count": 0,
+       "environment": "C1 ipso to CONH2"
+      },
+      {
+       "peak_id": 7,
+       "proton_count": 0,
+       "environment": "C3/C5 C-CF3"
+      },
+      {
+       "peak_id": 8,
+       "proton_count": 0,
+       "environment": "C2/C6 CH"
+      },
+      {
+       "peak_id": 9,
+       "proton_count": 0,
+       "environment": "CF3"
+      }
+     ],
+     "confidence": 0.85
+    },
+    "canonical_smiles": "NC(=O)c1cc(C(F)(F)F)cc(C(F)(F)F)c1",
+    "inchikey": "YNOPIKHMZIOWHS-UHFFFAOYSA-N",
+    "formula": "C9H5F6NO",
+    "exact_mass": 257.0275,
+    "degree_of_unsaturation": 5,
+    "rules": [
+     {
+      "rule_id": "V01_smiles_valid",
+      "status": "pass",
+      "severity": "hard",
+      "message": "parsed and sanitized; neutral",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V02_formula_match",
+      "status": "pass",
+      "severity": "hard",
+      "message": "C9H5F6NO == C9H5F6NO",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V03_dou_consistency",
+      "status": "pass",
+      "severity": "hard",
+      "message": "structure DoU 5 == formula DoU 5",
+      "evidence": {
+       "structural": 5,
+       "expected": 5.0,
+       "basis": "formula"
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V04_exact_mass",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "no observed exact mass supplied",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V05_proton_accounting",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "not every analyte 1H peak carries an integral",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V06_c13_environment_count",
+      "status": "pass",
+      "severity": "soft",
+      "message": "5 observed 13C signals vs 6 distinct carbons (allowed 4..7)",
+      "evidence": {
+       "observed": 5,
+       "unique_carbons": 6,
+       "too_many": false,
+       "blocking": false
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V07_h_environment_count",
+      "status": "pass",
+      "severity": "soft",
+      "message": "4 non-exchangeable 1H signals vs 2 distinct H environments (allowed up to +2)",
+      "evidence": {
+       "observed": 4,
+       "environments": 2,
+       "diastereotopic_allowance": 0
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V08_structure_demands_peaks",
+      "status": "pass",
+      "severity": "soft",
+      "message": "required evidence present for 3 matched group(s)",
+      "evidence": {
+       "amide": {
+        "1H": {
+         "peak_ids": [
+          2,
+          3,
+          4
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          5
+         ]
+        }
+       },
+       "aromatic_ring": {
+        "1H": {
+         "peak_ids": [
+          1,
+          2,
+          3,
+          4
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          6,
+          7,
+          8,
+          9
+         ]
+        }
+       },
+       "alkyl_halide": {}
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Process NMR Associates, Table 2 - 13C NMR; Organic Chemistry (OpenStax) \u00a713.11"
+     },
+     {
+      "rule_id": "V09_peaks_explained_by_structure",
+      "status": "pass",
+      "severity": "soft",
+      "message": "every analyte 1H peak falls in a range for an environment present",
+      "evidence": {
+       "unexplained_peak_ids": [],
+       "tainted_evidence_peak_ids": [],
+       "catch_all_peak_ids": []
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Skoog et al., Principles of Instrumental Analysis, 7th ed., ch. 19 (Fig. 19-17 converted tau\u2192delta; Fig. 19-29 visual); NMRShiftDB2 experimental spectra; distributions computed 2026-10-09 by bench/nmrshiftdb2_shift_distributions.py (n and percentiles in its output file)"
+     },
+     {
+      "rule_id": "V10_claimed_groups_consistent",
+      "status": "pass",
+      "severity": "soft",
+      "message": "3 claim(s) consistent with the structure and cited peaks",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V11_distinct_connectivity",
+      "status": "pass",
+      "severity": "info",
+      "message": "distinct connectivity",
+      "evidence": {},
+      "source": null
+     }
+    ],
+    "verifier_score": 1.0,
+    "final_confidence": 0.9775,
+    "claims_checked": true,
+    "status": "accepted"
+   },
+   {
+    "candidate": {
+     "rank": 3,
+     "smiles": "ON=Cc1cc(C(F)(F)F)cc(C(F)(F)F)c1",
+     "name": "3,5-bis(trifluoromethyl)benzaldehyde oxime",
+     "rationale": "This oxime has the same formula and the same symmetric ring. In it, CH=N would be assigned to 8.30 or 8.52 and the OH would be unlisted. But an oxime C=N carbon is expected near 146-148, not 164.9 (id 5), so it is disfavored.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 2,
+       "environment": "ArH 2,6"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 1,
+       "environment": "CH=N"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 1,
+       "environment": "ArH 4"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 1,
+       "environment": "N-OH"
+      }
+     ],
+     "confidence": 0.04
+    },
+    "canonical_smiles": "ON=Cc1cc(C(F)(F)F)cc(C(F)(F)F)c1",
+    "inchikey": "SHNIRXYDMJCBIS-UHFFFAOYSA-N",
+    "formula": "C9H5F6NO",
+    "exact_mass": 257.0275,
+    "degree_of_unsaturation": 5,
+    "rules": [
+     {
+      "rule_id": "V01_smiles_valid",
+      "status": "pass",
+      "severity": "hard",
+      "message": "parsed and sanitized; neutral",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V02_formula_match",
+      "status": "pass",
+      "severity": "hard",
+      "message": "C9H5F6NO == C9H5F6NO",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V03_dou_consistency",
+      "status": "pass",
+      "severity": "hard",
+      "message": "structure DoU 5 == formula DoU 5",
+      "evidence": {
+       "structural": 5,
+       "expected": 5.0,
+       "basis": "formula"
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V04_exact_mass",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "no observed exact mass supplied",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V05_proton_accounting",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "not every analyte 1H peak carries an integral",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V06_c13_environment_count",
+      "status": "pass",
+      "severity": "soft",
+      "message": "5 observed 13C signals vs 6 distinct carbons (allowed 4..7)",
+      "evidence": {
+       "observed": 5,
+       "unique_carbons": 6,
+       "too_many": false,
+       "blocking": false
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V07_h_environment_count",
+      "status": "pass",
+      "severity": "soft",
+      "message": "4 non-exchangeable 1H signals vs 3 distinct H environments (allowed up to +2)",
+      "evidence": {
+       "observed": 4,
+       "environments": 3,
+       "diastereotopic_allowance": 0
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V08_structure_demands_peaks",
+      "status": "pass",
+      "severity": "soft",
+      "message": "required evidence present for 2 matched group(s)",
+      "evidence": {
+       "aromatic_ring": {
+        "1H": {
+         "peak_ids": [
+          1,
+          2,
+          3,
+          4
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          6,
+          7,
+          8,
+          9
+         ]
+        }
+       },
+       "alkyl_halide": {}
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Process NMR Associates, Table 2 - 13C NMR; Organic Chemistry (OpenStax) \u00a713.11"
+     },
+     {
+      "rule_id": "V09_peaks_explained_by_structure",
+      "status": "pass",
+      "severity": "soft",
+      "message": "every analyte 1H peak falls in a range for an environment present",
+      "evidence": {
+       "unexplained_peak_ids": [],
+       "tainted_evidence_peak_ids": [],
+       "catch_all_peak_ids": []
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Skoog et al., Principles of Instrumental Analysis, 7th ed., ch. 19 (Fig. 19-17 converted tau\u2192delta; Fig. 19-29 visual); NMRShiftDB2 experimental spectra; distributions computed 2026-10-09 by bench/nmrshiftdb2_shift_distributions.py (n and percentiles in its output file)"
+     },
+     {
+      "rule_id": "V10_claimed_groups_consistent",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "the model's claims describe candidate 1, not this one",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V11_distinct_connectivity",
+      "status": "pass",
+      "severity": "info",
+      "message": "distinct connectivity",
+      "evidence": {},
+      "source": null
+     }
+    ],
+    "verifier_score": 1.0,
+    "final_confidence": 0.856,
+    "claims_checked": false,
+    "status": "accepted"
+   },
+   {
+    "candidate": {
+     "rank": 2,
+     "smiles": "NC(=O)c1ccc(C(F)(F)F)cc1C(F)(F)F",
+     "name": "2,4-bis(trifluoromethyl)benzamide",
+     "rationale": "This isomer has the same formula and the same amide evidence (ids 5, 2, 4). However, it has three distinct ArH environments, but only two ring CH signals appear (ids 1, 3). It would also need more 13C signals (9 environments vs 5 observed), so it fits worse than the symmetric 3,5-isomer.",
+     "assignments": [
+      {
+       "peak_id": 1,
+       "proton_count": 1,
+       "environment": "ArH 3"
+      },
+      {
+       "peak_id": 2,
+       "proton_count": 1,
+       "environment": "NH a"
+      },
+      {
+       "peak_id": 3,
+       "proton_count": 2,
+       "environment": "ArH 5,6"
+      },
+      {
+       "peak_id": 4,
+       "proton_count": 1,
+       "environment": "NH b"
+      },
+      {
+       "peak_id": 5,
+       "proton_count": 0,
+       "environment": "amide C=O"
+      }
+     ],
+     "confidence": 0.08
+    },
+    "canonical_smiles": "NC(=O)c1ccc(C(F)(F)F)cc1C(F)(F)F",
+    "inchikey": "UFXIIQGMMJQZPG-UHFFFAOYSA-N",
+    "formula": "C9H5F6NO",
+    "exact_mass": 257.0275,
+    "degree_of_unsaturation": 5,
+    "rules": [
+     {
+      "rule_id": "V01_smiles_valid",
+      "status": "pass",
+      "severity": "hard",
+      "message": "parsed and sanitized; neutral",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V02_formula_match",
+      "status": "pass",
+      "severity": "hard",
+      "message": "C9H5F6NO == C9H5F6NO",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V03_dou_consistency",
+      "status": "pass",
+      "severity": "hard",
+      "message": "structure DoU 5 == formula DoU 5",
+      "evidence": {
+       "structural": 5,
+       "expected": 5.0,
+       "basis": "formula"
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V04_exact_mass",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "no observed exact mass supplied",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V05_proton_accounting",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "not every analyte 1H peak carries an integral",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V06_c13_environment_count",
+      "status": "fail",
+      "severity": "soft",
+      "message": "5 observed 13C signals vs 9 distinct carbons (allowed 7..10)",
+      "evidence": {
+       "observed": 5,
+       "unique_carbons": 9,
+       "too_many": false,
+       "blocking": false
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V07_h_environment_count",
+      "status": "pass",
+      "severity": "soft",
+      "message": "4 non-exchangeable 1H signals vs 3 distinct H environments (allowed up to +2)",
+      "evidence": {
+       "observed": 4,
+       "environments": 3,
+       "diastereotopic_allowance": 0
+      },
+      "source": null
+     },
+     {
+      "rule_id": "V08_structure_demands_peaks",
+      "status": "pass",
+      "severity": "soft",
+      "message": "required evidence present for 3 matched group(s)",
+      "evidence": {
+       "amide": {
+        "1H": {
+         "peak_ids": [
+          2,
+          3,
+          4
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          5
+         ]
+        }
+       },
+       "aromatic_ring": {
+        "1H": {
+         "peak_ids": [
+          1,
+          2,
+          3,
+          4
+         ]
+        },
+        "13C": {
+         "peak_ids": [
+          6,
+          7,
+          8,
+          9
+         ]
+        }
+       },
+       "alkyl_halide": {}
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Process NMR Associates, Table 2 - 13C NMR; Organic Chemistry (OpenStax) \u00a713.11"
+     },
+     {
+      "rule_id": "V09_peaks_explained_by_structure",
+      "status": "pass",
+      "severity": "soft",
+      "message": "every analyte 1H peak falls in a range for an environment present",
+      "evidence": {
+       "unexplained_peak_ids": [],
+       "tainted_evidence_peak_ids": [],
+       "catch_all_peak_ids": []
+      },
+      "source": "Organic Chemistry (OpenStax, McMurry) \u00a713.4, Table 13.3; University of Windsor, J. Green, 1H NMR chemical shifts table (2015); Skoog et al., Principles of Instrumental Analysis, 7th ed., ch. 19 (Fig. 19-17 converted tau\u2192delta; Fig. 19-29 visual); NMRShiftDB2 experimental spectra; distributions computed 2026-10-09 by bench/nmrshiftdb2_shift_distributions.py (n and percentiles in its output file)"
+     },
+     {
+      "rule_id": "V10_claimed_groups_consistent",
+      "status": "skipped",
+      "severity": "soft",
+      "message": "the model's claims describe candidate 1, not this one",
+      "evidence": {},
+      "source": null
+     },
+     {
+      "rule_id": "V11_distinct_connectivity",
+      "status": "pass",
+      "severity": "info",
+      "message": "distinct connectivity",
+      "evidence": {},
+      "source": null
+     }
+    ],
+    "verifier_score": 0.6,
+    "final_confidence": 0.522,
+    "claims_checked": false,
+    "status": "accepted"
+   }
+  ],
+  "memory_cases": []
+ },
+ "cost_usd": 0.051631,
+ "llm_calls": 1,
+ "timing_ms": {
+  "prompt": 0,
+  "llm": 22002,
+  "verify": 33,
+  "total": 22048
+ },
+ "warnings": [],
+ "request_sha256": "519e7bd83c91ab3cdcc232117a7d118772b5398f01a1a74de44337dfd4f886c3"
+}
