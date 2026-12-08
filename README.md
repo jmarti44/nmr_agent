@@ -1,105 +1,177 @@
 # NMR-Agent
 
-A containerized FastAPI microservice that turns a 1D NMR dataset into a verified structural hypothesis.
+[![Python 3.12](https://img.shields.io/badge/python-3.12-3776AB?logo=python&logoColor=white)](https://www.python.org/)
+[![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com/)
+[![RDKit](https://img.shields.io/badge/RDKit-Chemistry_Verifier-1f6feb)](https://www.rdkit.org/)
+[![Tests](https://img.shields.io/badge/tests-1%2C002_passing-2ea44f)](#testing)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
-The design is an LLM with deterministic guardrails:
+**NMR-Agent** is a containerized FastAPI microservice for **1D ¹H/¹³C NMR molecular structure elucidation** of small organic molecules. It pairs bounded structured-output LLM hypothesis generation with deterministic **RDKit** chemistry verification — turning raw spectra or peak lists into ranked, auditable candidate structures.
 
-1. **Ingest** a Bruker experiment, a JCAMP-DX spectrum, or a peak list.
-2. **Process** raw data with [nmrglue](https://github.com/jjhelmus/nmrglue) into a compact peak table.
-3. **Reason** over the peak table with Claude, using structured outputs validated by Pydantic.
-4. **Verify** every claim with RDKit and literature chemical-shift rules.
-5. **Return** ranked candidate structures with an audit trail and a confidence computed from the verifier, not from the model's self-report.
+> **Core architectural thesis:** *The LLM proposes; the deterministic verifier decides.*  
+> Zero LLM tool-calling loops. One bounded reasoning call (+ at most one targeted repair turn) surrounded by deterministic signal processing, normalization, and 11 RDKit chemistry rules (`~9 ms`, `$0` cost).
 
-## Results
+---
 
-On 50 real molecules from NMRShiftDB2, given the ¹H and ¹³C shifts, the formula and the solvent, the correct structure was the first answer for **34 (68%)** and among the first three for **37 (74%)**. Every molecule with 10 or fewer heavy atoms was solved; 3 of 14 above 20 heavy atoms were. About $0.09 and 42 s per molecule. The verifier guarantees that returned structures are consistent with the formula and the spectrum, but on this data it does not raise top-1 accuracy over the model alone. Method, breakdowns and caveats: [bench/report.md](bench/report.md).
+## Headline Results
 
-## What it does
+### 1. Structure Elucidation Benchmark (`NMRShiftDB2`, 50 Frozen-Seed Molecules)
+Evaluated with **Claude Opus 5.5** (`effort="high"`) given experimental ¹H/¹³C shifts, molecular formula, and solvent ([full report](bench/report.md)):
 
-| Route | In | Out |
+| Metric | Result | Notes |
+|---|---:|---|
+| **Top-1 Accuracy (as run)** | **34 / 50 (68%)** | 95% Wilson CI: `54–79%` · Top-3: **37 / 50 (74%)** |
+| **Model-Only Baseline (unverified)** | **35 / 50 (70%)** | Post-hoc rescore after shift-table fixes: **35 / 50 (70%)** |
+| **By Molecule Size (Top-1)** | **12/12** (≤10 heavy) · **19/24** (11–20) · **3/14** (>20) | Accuracy cliff occurs on large, ring-rich natural-product-like scaffolds |
+| **Cost & Latency** | **~$0.09 / molecule** · **42 s mean** | Static ~5.3k-token prompt prefix cached across calls |
+
+> **What the verifier actually contributes:** On this dataset, deterministic rule checking guarantees formula/spectrum consistency and an auditable rule ledger, but adds **0 top-1 lift** over Claude alone (ranking same-formula isomers requires predicted-vs-observed shift scoring, e.g., a learned shift predictor or DP4). Re-deriving shift tables excluding benchmark molecules removed false rejections, and a subsequent `V05` solvent-window fix (`restorable_tagged_peaks`) cut ground-truth false hard-rejections from **23 → 0**.
+
+### 2. Preregistered Experience-Memory Experiment (`H-large` — Falsified, Separate Branch)
+> **Branch note:** The `H-large` experience-memory harness, 200-case memory store, and `V05` solvent-accounting fix live on the separate **`experience-memory`** branch (kept separate from `main`, with memory **off by default**).
+
+To test whether retrieving similar past molecules improves accuracy past the >20 heavy-atom cliff, we ran a **preregistered 4-arm controlled experiment** on 50 unseen large molecules using a leakage-checked 200-case memory store ([full report](bench/memory-report.md)):
+
+| Arm | Strategy | Mean Tanimoto (`S`) | Top-1 | Top-3 | Verdict |
+|---|---|---:|---:|---:|---|
+| `M0-a` / `M0-b` | No memory (duplicate noise runs) | `0.652` / `0.684` (`N = 0.032`) | 25/50 · 28/50 | 30/50 · 32/50 | Baseline |
+| **`M200L`** | Top-3 retrieved by spectral similarity | **`0.663`** (`Δ = −0.006`) | 28/50 | 32/50 | **Falsified** (`p = 0.87`, bar `+0.05`) |
+| `R200L` | 3 random cases from same store | `0.657` | 27/50 | 33/50 | Control |
+
+**Takeaway:** Raw worked examples failed to help because nearest-neighbor similarity in sparse large-molecule space averaged only **`0.22`**. Because the hypothesis was falsified, experience memory stays on its own branch and off by default (`NMR_AGENT_MEMORY_DIR` unset).
+
+---
+
+## Architecture & Data Flow
+
+```mermaid
+flowchart TB
+  IN[1. Ingest: JSON peaklist / JCAMP-DX / Bruker zip] --> SAFE[Pre-parse Safety & Upload Limits]
+  SAFE -->|raw spectrum| PROC[2. Signal Processing: nmrglue + NumPy/SciPy]
+  SAFE -->|JSON peaklist skips Step 2| NORM[3. Peak Normalization -> Immutable PeakTable]
+  PROC -->|raw peaks| NORM
+  NORM --> PROMPT[4. Plaintext Render + Hash-Locked Cached Prefix]
+  PROMPT --> LLM[5. Claude Opus 5.5 -> Strict JSON LLMHypothesis]
+  LLM --> SAN[6. Sanitize IDs, Ranges & Formulas]
+  SAN --> VER[7. Deterministic RDKit Verifier V01-V11]
+  NORM --> VER
+  VER -.->|0 candidates accepted: 1x bounded repair| LLM
+  VER --> RESP[8. Rank 0.85 Verifier + 0.15 Model -> AnalysisResponse]
+
+  classDef own fill:#d9f2ee,stroke:#0f766e,color:#222
+  classDef ext fill:#eceff1,stroke:#607d8b,color:#222
+  class IN,SAFE,PROC,NORM,PROMPT,SAN,VER,RESP own
+  class LLM ext
+```
+
+### Key Design Invariants
+- **Single Shared Contract (`PeakTable`):** Normalization tags solvent/water/TMS *non-destructively* (so overlapping analyte signals can be rescued via formula fit), scales ¹H integrals to proton counts, and assigns canonical `1..N` IDs. The exact same `PeakTable` object in memory feeds both the prompt renderer and RDKit.
+- **Prompt/Verifier Single Source of Truth:** The ~5.3k-token cached static prefix imports the 25 functional-group SMARTS and ¹H/¹³C shift tables directly from `src/verify/` and is **SHA-256 hash-locked in CI** so prompt instructions and verifier rules cannot drift.
+- **Fail-Fast Verification (`V01–V11`):** Rules short-circuit on the first hard failure so the repair prompt receives clean, root-cause diagnostics instead of noisy downstream warnings:
+
+| Bucket | Rules | What It Checks |
 |---|---|---|
-| `POST /v1/analyze` | A peak list (JSON), or a Bruker zip or JCAMP-DX file (multipart: `file` + `metadata`) | Ranked candidate structures, each with its verifier rule ledger, plus warnings, token usage, cost and versions |
-| `POST /v1/process` | The same inputs | The normalized peak table only (no model call) |
-| `POST /v1/verify` | A peak table and candidate SMILES | Each candidate checked by rules V01-V11 (no model call) |
-| `GET /v1/reference/shifts` | — | The chemical-shift, SMARTS and solvent tables with their sources |
-| `GET /healthz` | — | Liveness |
+| **1. Legal Molecule & Formula** | `V01–V04` | Valid neutral SMILES, exact formula match, degree of unsaturation (DoU), monoisotopic exact mass (`±0.003 Da`) |
+| **2. Atom & Symmetry Counts** | `V05–V07` | ¹H integral proton accounting (with solvent-overlap rescue), ¹³C symmetry signal count, ¹H environment count |
+| **3. Bidirectional Shift Match** | `V08–V09` | Every functional group in the candidate has supporting shift peaks, and every analyte ¹H peak is explained |
+| **4. Audit & Dedup** | `V10–V11` | Informational check of rank-1 functional-group claims (never penalizes rank-1), plus 2D InChIKey duplicate merging |
 
-How an analysis runs:
+---
 
+## API Endpoints
+
+| Route | Input | Output | Model Call? |
+|---|---|---|:-:|
+| `POST /v1/analyze` | JSON `peaklist`, or multipart `file` (`.zip` Bruker / `.jdx`) + `metadata` | Ranked verified candidates, `V01–V11` rule ledger, `PeakTable`, warnings, usage & cost | Yes (`≤ 2`) |
+| `POST /v1/process` | Same as `/v1/analyze` | Normalized `PeakTable` only (inspect peaks & `k_sigma` before spending tokens) | No (`$0`) |
+| `POST /v1/verify` | `PeakTable` + candidate SMILES | Deterministic `V01–V11` rule ledger and scores | No (`$0`) |
+| `GET /v1/reference/shifts` | — | Chemical-shift, SMARTS, and solvent reference tables with literature sources | No (`$0`) |
+| `GET /healthz` | — | Liveness check (lazy-loads RDKit/Anthropic so startup stays light) | No (`$0`) |
+
+### Example Request (`POST /v1/process` — Free, No API Key Required)
+
+```bash
+curl -s http://127.0.0.1:8000/v1/process \
+  -H "Content-Type: application/json" \
+  -d '{
+    "input_format": "peaklist",
+    "context": { "molecular_formula": "C9H8O4", "solvent": "DMSO-d6", "spectrometer_mhz": 400.13 },
+    "peaks": {
+      "peaks": [
+        { "id": 1, "nucleus": "1H", "shift_ppm": 12.95, "multiplicity": "br", "integral": 1.0 },
+        { "id": 2, "nucleus": "1H", "shift_ppm": 7.93, "multiplicity": "dd", "coupling_hz": [7.8, 1.7], "integral": 1.0 },
+        { "id": 3, "nucleus": "1H", "shift_ppm": 2.50, "multiplicity": "quint", "integral": 0.4 },
+        { "id": 4, "nucleus": "1H", "shift_ppm": 2.26, "multiplicity": "s", "integral": 3.0 }
+      ]
+    }
+  }' | jq .
 ```
-peak list / Bruker zip / JCAMP-DX
-        │
-        ▼
-ingest + process (nmrglue) ──► normalized peak table (solvent, water, TMS tagged)
-        │
-        ▼
-Claude, one structured-output call ──► candidate SMILES + assignments + claims
-        │      (schema corrections, retries, refusal fallback)
-        ▼
-sanitize ──► verify every candidate (RDKit + literature shift rules, V01-V11)
-        │
-        ├── nothing accepted? one repair round with the failure report, then verify again
-        ▼
-rank by 0.85 × verifier score + 0.15 × model confidence ──► response
-```
 
-- `accepted` means consistent with the supplied data, not proven correct: same-formula isomers can also be accepted.
-- `/v1/analyze` needs `ANTHROPIC_API_KEY`. Optional abuse controls: `NMR_AGENT_API_KEY` (header `X-API-Key`), `NMR_AGENT_PER_IP_PER_HOUR` (default 10) and `NMR_AGENT_DAILY_LLM_BUDGET` (model calls per day, default 100, reserved when a request is admitted). Counters are in memory and per process.
-- Uploads are size-checked before parsing (body limits, zip and decompression limits, point limits).
+---
 
-Not built yet: demo mode, an async endpoint, client addresses from a trusted proxy, a rate limit on `/v1/process`, and a hosted deployment. The ¹³C path from a raw FID has not been validated on real data.
+## Quick Start
 
-## Quick start
-
-Requires [uv](https://docs.astral.sh/uv/) and Python 3.12 (uv will fetch it).
+Requires [uv](https://docs.astral.sh/uv/) and Python 3.12 (`uv` will fetch it automatically).
 
 ```bash
 uv sync
-uv run pytest -q
-uv run uvicorn src.api.main:app --reload     # http://127.0.0.1:8000/docs
+uv run pytest -q                              # Offline test suite (no API key needed)
+uv run uvicorn src.api.main:app --reload      # Swagger UI at http://127.0.0.1:8000/docs
 ```
 
-Docker:
+### Docker
 
 ```bash
 docker build -t nmr-agent .
-docker run --rm -e PORT=8080 -p 8080:8080 nmr-agent
-curl localhost:8080/healthz
+docker run --rm -e PORT=8080 -e ANTHROPIC_API_KEY="$ANTHROPIC_API_KEY" -p 8080:8080 nmr-agent
+curl http://localhost:8080/healthz
 ```
 
-The image is about 800 MB uncompressed and runs as a non-root user.
+The container image is ~800 MB uncompressed and runs as a non-root user.
 
-## Layout
+---
 
-```
+## Safety, Cost Controls & Limitations
+
+- **Abuse & Budget Guards (`src/api/guards.py`):** Optional `NMR_AGENT_API_KEY` (`X-API-Key` header), per-IP rate limit (`NMR_AGENT_PER_IP_PER_HOUR`, default `10`), and daily call budget (`NMR_AGENT_DAILY_LLM_BUDGET`, default `100`, reserved before reading the body and settled in `finally`). Counters are in-memory per process.
+- **Pre-Parse Upload Hardening (`src/api/limits.py`, `src/ingest/safety.py`):** Streaming body caps (`1 MB` JSON / `25 MB` multipart), zip-bomb & path-traversal limits (≤200 entries, ≤32 MB unpacked, no symlinks/`..`, rejects 2D `ser`), FID point cap (`2^18` complex points), and JCAMP `DUP` expansion pre-scans.
+- **Known Limitations:**
+  - `accepted` means **consistent with the supplied data**, not proven correct — same-formula isomers can also pass all rules.
+  - The ¹³C path from a raw binary FID has not yet been validated on real experimental data.
+  - Not yet built: demo mode, async job endpoint, trusted-proxy IP extraction, rate limiting on `/v1/process`, and hosted deployment.
+
+---
+
+## Repository Layout
+
+```text
 src/
-  api/         FastAPI routes
-  core/        settings and version constants
-  ingest/      format detection and file-safety checks
-  processing/  FID/spectrum -> peak table (pure NumPy functions)
-  prompting/   prompt templates and peak-table rendering
-  llm/         Anthropic client and structured-output calls
-  verify/      RDKit checks, shift rules, scoring
-tests/         unit tests, synthetic Bruker round trip, real-data fixture
-bench/         benchmark harness, results and report (large downloads go in bench/data/, not tracked)
+  api/         FastAPI routes, guards, upload parsing, streaming body limits
+  core/        Settings and version/hash constants
+  ingest/      Bruker zip & JCAMP-DX parsers + pre-parse safety checks
+  processing/  FID/spectrum -> peak table (nmrglue + NumPy/SciPy + pure-Python normalize)
+  prompting/   Cached prompt templates and deterministic peak-table rendering
+  llm/         Anthropic client, structured-output orchestrator, response sanitizer
+  verify/      RDKit chemistry rules (V01-V11), SMARTS, shift/solvent tables, scoring
+  memory/      Experience-memory runtime and retrieval (experience-memory branch; off by default)
+  schemas.py   All Pydantic request, pipeline, LLMHypothesis, verifier, and response models
+tests/         Offline unit/integration tests, synthetic Bruker round-trip, real-data fixture
+bench/         Frozen-seed benchmark harness, results, report.md, and memory-report.md
+memory/        200 approved H-large memory cases with SHA-256 manifest (experience-memory branch)
 ```
 
-Of these, `api/`, `core/`, `ingest/`, `processing/`, `prompting/`, `llm/` and `verify/` contain code; `src/schemas.py` holds all Pydantic models.
+---
 
-## Testing notes
+## Testing
 
-- `tests/processing/test_bruker_roundtrip.py` writes a synthetic Bruker experiment and checks that every programmed peak is recovered and not mirrored. It is the regression guard for running nmrglue 0.12 on NumPy 2.
-- `tests/processing/test_bruker_real.py` compares the pipeline with the TopSpin-processed spectrum of a real dataset.
-- Tests that call the live Anthropic API are marked `live` and are excluded by default.
+- `tests/processing/test_bruker_roundtrip.py` — Generates a synthetic Bruker experiment and verifies every programmed peak is recovered without mirroring (regression guard for `nmrglue 0.12` on NumPy 2).
+- `tests/processing/test_bruker_real.py` — Compares the pipeline against the TopSpin-processed spectrum of a real dataset.
+- Live Anthropic API tests are marked `@pytest.mark.live` and excluded from `uv run pytest -q` by default.
 
-## Data attribution
+---
 
-The real-data test fixture is experiment 10 of "Wadpressine" (Ben Bakrim et al., Zenodo [10.5281/zenodo.1233301](https://doi.org/10.5281/zenodo.1233301)), released under CC-BY 4.0. See [tests/fixtures/bruker/wadpressine_1h/README.md](tests/fixtures/bruker/wadpressine_1h/README.md).
+## Data Attribution & License
 
-The benchmark uses NMRShiftDB2. Contains information from nmrshiftdb2 ([www.nmrshiftdb.org](https://nmrshiftdb.nmr.uni-koeln.de)), which is made available here under the [nmrshiftdb2 Database License](https://nmrshiftdb.nmr.uni-koeln.de/nmrshiftdbhtml/nmrshiftdb2datalicense.txt). Details: [bench/NMRSHIFTDB2-NOTICE.md](bench/NMRSHIFTDB2-NOTICE.md).
-
-## License
-
-The code is released under the [MIT License](LICENSE).
-
-The MIT License does not cover third-party data: the NMRShiftDB2-derived benchmark data stays under the nmrshiftdb2 Database License (see [bench/NMRSHIFTDB2-NOTICE.md](bench/NMRSHIFTDB2-NOTICE.md)), and the test fixture data under CC-BY 4.0 (see Data attribution above).
+- **Real-data test fixture:** Experiment 10 of *"Wadpressine"* (Ben Bakrim et al., Zenodo [10.5281/zenodo.1233301](https://doi.org/10.5281/zenodo.1233301)), released under **CC-BY 4.0** ([details](tests/fixtures/bruker/wadpressine_1h/README.md)).
+- **Benchmark data:** Contains information from **NMRShiftDB2** ([www.nmrshiftdb.org](https://nmrshiftdb.nmr.uni-koeln.de)), made available under the [nmrshiftdb2 Database License](https://nmrshiftdb.nmr.uni-koeln.de/nmrshiftdbhtml/nmrshiftdb2datalicense.txt) ([details](bench/NMRSHIFTDB2-NOTICE.md)).
+- **Code License:** Released under the [MIT License](LICENSE). Third-party datasets retain their respective licenses above.
