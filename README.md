@@ -3,7 +3,7 @@
 [![Python 3.12](https://img.shields.io/badge/python-3.12-3776AB?logo=python&logoColor=white)](https://www.python.org/)
 [![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com/)
 [![RDKit](https://img.shields.io/badge/RDKit-Chemistry_Verifier-1f6feb)](https://www.rdkit.org/)
-[![Tests](https://img.shields.io/badge/tests-1%2C002_passing-2ea44f)](#testing)
+[![Tests](https://img.shields.io/badge/tests-581_passing-2ea44f)](#testing)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
 **NMR-Agent** is a containerized FastAPI microservice for **1D ¹H/¹³C NMR molecular structure elucidation** of small organic molecules. It pairs bounded structured-output LLM hypothesis generation with deterministic **RDKit** chemistry verification — turning raw spectra or peak lists into ranked, auditable candidate structures.
@@ -115,7 +115,7 @@ Requires [uv](https://docs.astral.sh/uv/) and Python 3.12 (`uv` will fetch it au
 
 ```bash
 uv sync
-uv run pytest -q                              # Offline test suite (no API key needed)
+uv run pytest -q                              # Unit & integration tests (no API key needed)
 uv run uvicorn src.api.main:app --reload      # Swagger UI at http://127.0.0.1:8000/docs
 ```
 
@@ -155,7 +155,7 @@ src/
   verify/      RDKit chemistry rules (V01-V11), SMARTS, shift/solvent tables, scoring
   memory/      Experience-memory runtime and retrieval (experience-memory branch; off by default)
   schemas.py   All Pydantic request, pipeline, LLMHypothesis, verifier, and response models
-tests/         Offline unit/integration tests, synthetic Bruker round-trip, real-data fixture
+tests/         Unit & integration tests (499 unit + 82 integration), plus 3 live tests
 bench/         Frozen-seed benchmark harness, results, report.md, and memory-report.md
 memory/        200 approved H-large memory cases with SHA-256 manifest (experience-memory branch)
 ```
@@ -164,9 +164,11 @@ memory/        200 approved H-large memory cases with SHA-256 manifest (experien
 
 ## Testing
 
-- `tests/processing/test_bruker_roundtrip.py` — Generates a synthetic Bruker experiment and verifies every programmed peak is recovered without mirroring (regression guard for `nmrglue 0.12` on NumPy 2).
-- `tests/processing/test_bruker_real.py` — Compares the pipeline against the TopSpin-processed spectrum of a real dataset.
-- Live Anthropic API tests are marked `@pytest.mark.live` and excluded from `uv run pytest -q` by default.
+`main` runs **581 automated tests** (**499 unit** + **82 integration**) without an API key, plus **3 live API tests** (`1,002` automated + `3` live on `experience-memory`):
+
+- **Unit tests (`499`):** Pydantic schemas (`test_schemas.py`, `26`), upload safety & JCAMP parsing (`tests/ingest/`, `41`), peak processing & normalization (`test_peaks.py` / `test_pipeline.py` / `test_normalize.py`, `116`), prompt rendering & SHA-256 hash-lock (`tests/prompting/`, `32`), LLM orchestrator/sanitizer/recorded fixtures (`tests/llm/`, `52`), and RDKit rules/tables/ground-truth invariants (`tests/verify/`, `232`).
+- **Integration tests (`82`):** Synthetic Bruker FID round-trip (`test_bruker_roundtrip.py`, `4` — regression guard for `nmrglue 0.12` on NumPy 2), real TopSpin Wadpressine dataset (`test_bruker_real.py`, `3`), full-pipeline orchestration (`test_analysis.py`, `28`), and FastAPI `TestClient` HTTP routes & guards (`test_analyze_api.py` / `test_process_api.py` / `test_verify_api.py` / `test_guards.py` / `test_health.py`, `47`).
+- **Live API tests (`3`):** Marked `@pytest.mark.live` (`tests/llm/test_live.py`) and excluded from `uv run pytest -q` by default.
 
 ---
 
