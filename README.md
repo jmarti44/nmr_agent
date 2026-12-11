@@ -13,24 +13,31 @@
 
 ---
 
-## Headline Results
+## Evaluation
 
-### 1. Structure Elucidation Benchmark (`NMRShiftDB2`, 50 Frozen-Seed Molecules)
-Evaluated with **Claude Opus 5.5** (`effort="high"`) given experimental ¹H/¹³C shifts, molecular formula, and solvent ([full report](bench/report.md)):
+NMR-Agent separates **online runtime verification** (11 deterministic RDKit rules `V01–V11` inside the request path with no answer key) from **offline evaluation** (a `bench/` harness grading outputs against held-out NMRShiftDB2 ground truth across four studies).
 
-| Metric | Result | Notes |
-|---|---:|---|
-| **Top-1 Accuracy (as run)** | **34 / 50 (68%)** | 95% Wilson CI: `54–79%` · Top-3: **37 / 50 (74%)** |
-| **Model-Only Baseline (unverified)** | **35 / 50 (70%)** | Post-hoc rescore after shift-table fixes: **35 / 50 (70%)** |
-| **By Molecule Size (Top-1)** | **12/12** (≤10 heavy) · **19/24** (11–20) · **3/14** (>20) | Accuracy cliff occurs on large, ring-rich natural-product-like scaffolds |
-| **Cost & Latency** | **~$0.09 / molecule** · **42 s mean** | Static ~5.3k-token prompt prefix cached across calls |
+### 1. Ground-Truth Benchmarks (`NMRShiftDB2`, 90 Frozen-Seed Molecules)
+Evaluated with **Claude Opus 5.5** (`effort="high"`) given experimental ¹H/¹³C shifts, molecular formula, and solvent across 3 non-overlapping frozen-seed sets ([full report](bench/report.md)):
 
-> **What the verifier actually contributes:** On this dataset, deterministic rule checking guarantees formula/spectrum consistency and an auditable rule ledger, but adds **0 top-1 lift** over Claude alone (ranking same-formula isomers requires predicted-vs-observed shift scoring, e.g., a learned shift predictor or DP4). Re-deriving shift tables excluding benchmark molecules removed false rejections, and a subsequent `V05` solvent-window fix (`restorable_tagged_peaks`) cut ground-truth false hard-rejections from **23 → 0**.
+| Benchmark Set | Service Top-1 (as run) | Service Top-3 | Model-Only Top-1 (Round 1) | Post-Fix Rescore | Notes |
+|---|---:|---:|---:|---:|---|
+| **Main (50)** | **34 / 50 (68%)** | **37 / 50 (74%)** | 35 / 50 (70%) | 35 / 50 (70%) | 95% Wilson CI: `54–79%` · Post-hoc Morgan Tanimoto: **`0.774`** |
+| **Unreported-Solvent (20)** | 18 / 20 (90%) | 19 / 20 (95%) | 19 / 20 (95%) | 19 / 20 (95%) | Easier sample (no molecule >15 heavy atoms); solvent withheld |
+| **Pilot (20)** | 13 / 20 (65%) | 15 / 20 (75%) | 15 / 20 (75%) | 14 / 20 (70%) | Predates the `≥2` missing-¹³C exclusion filter |
 
-### 2. Preregistered Experience-Memory Experiment (`H-large` — Falsified, Separate Branch)
-> **Branch note:** The `H-large` experience-memory harness, 200-case memory store, and `V05` solvent-accounting fix live on the separate **`experience-memory`** branch (kept separate from `main`, with memory **off by default**).
+- **Accuracy by Molecule Size (Main 50, Top-1):** **`12/12`** (≤10 heavy atoms) · **`19/24`** (11–20) · **`3/14`** (>20). The accuracy cliff occurs on large, ring-rich natural-product-like scaffolds.
+- **Cost & Latency:** **`~$0.09 / molecule`** (`$7.48` across all 90) · **`42 s` mean** on Main 50 (static ~5.3k-token prompt prefix cached across calls).
 
-To test whether retrieving similar past molecules improves accuracy past the >20 heavy-atom cliff, we ran a **preregistered 4-arm controlled experiment** on 50 unseen large molecules using a leakage-checked 200-case memory store ([full report](https://github.com/jmarti44/nmr_agent/blob/experience-memory/bench/memory-report.md)):
+### 2. Verifier Ablation & Error-Driven Calibration
+- **Component Ablation (Full Pipeline vs. Model-Only):** Scoring saved Round-1 outputs without verifier re-ranking or Round-2 repair yields **`35/50` (70%)** Top-1 (`37/50` Top-3) vs. **`34/50`** as run (**`35/50`** post-fix). Of the **`7`** repair rounds triggered on Main 50, **`0`** flipped a miss into a Top-1 hit. Deterministic verification guarantees formula/spectral consistency and an auditable rule ledger, not Top-1 accuracy lift.
+- **Miss Audit (Main 50, 16 misses):** `9` never proposed by the model · `4` timeouts at the 120 s limit (`3` no answer, `1` answered only on rerun) · `3` proposed but not ranked #1. Mean post-hoc Tanimoto across all 16 misses is `0.292`.
+- **Isomer-Tie Bottleneck & Leak-Free Rule Fixes:** Across all Main-50 candidates, **`31` correct and `71` wrong structures** passed all 11 rules — broad textbook shift ranges (`V08`/`V09`) cannot separate constitutional isomers without predicted-vs-observed shift scoring. Re-deriving shift tables excluding all benchmark molecules (validated on **`756`** held-out NMRShiftDB2 records) and fixing a `V05` solvent-window mismatch (`restorable_tagged_peaks`, merged to `main`) cut ground-truth false hard-rejections from **`23 → 0`**.
+
+### 3. Preregistered Controlled Experiment — Episodic Memory (`H-large`, Falsified)
+> **Branch note:** The `H-large` episodic-memory harness and 200-case memory store live on the separate **`experience-memory`** branch (kept separate from `main`, with memory **off by default**).
+
+To test whether retrieving similar past molecules improves accuracy past the >20 heavy-atom cliff, we ran a **preregistered 4-arm controlled experiment** on 50 unseen large molecules using a leakage-checked 200-case episodic memory store ([full report](https://github.com/jmarti44/nmr_agent/blob/experience-memory/bench/memory-report.md)):
 
 | Arm | Strategy | Mean Tanimoto (`S`) | Top-1 | Top-3 | Verdict |
 |---|---|---:|---:|---:|---|
@@ -38,7 +45,7 @@ To test whether retrieving similar past molecules improves accuracy past the >20
 | **`M200L`** | Top-3 retrieved by spectral similarity | **`0.663`** (`Δ = −0.006`) | 28/50 | 32/50 | **Falsified** (`p = 0.87`, bar `+0.05`) |
 | `R200L` | 3 random cases from same store | `0.657` | 27/50 | 33/50 | Control |
 
-**Takeaway:** Raw worked examples failed to help because nearest-neighbor similarity in sparse large-molecule space averaged only **`0.22`**. Because the hypothesis was falsified, experience memory stays on its own branch and off by default (`NMR_AGENT_MEMORY_DIR` unset).
+**Takeaway:** Episodic memory (raw worked examples) failed to beat probabilistic run-to-run noise because nearest-neighbor spectral similarity in sparse large-molecule space averaged only **`0.22`**. Because the hypothesis was falsified, it stays off `main` and disabled by default (`NMR_AGENT_MEMORY_DIR` unset).
 
 ---
 
