@@ -52,3 +52,18 @@ def test_acyclic_exact_filter_and_scaffold_groups():
     assert which["b"] == which["c"]
     assert "a" not in which and "1" not in which and "2" in which
     assert partition(rows, {"1"}, {"c1ccccc1", ""})[0] == parts
+
+
+def test_sd_explicit_hydrogens_and_reordered_duplicate(tmp_path):
+    from bench.gnn.dataset import collect
+
+    mol = Chem.AddHs(Chem.MolFromSmiles("CCO"))
+    original = Chem.RenumberAtoms(mol, [3, 0, 1, 2, 4, 5, 6, 7, 8])
+    records = []
+    for m, shifts in [(original, "18;0;1|58;0;2|"), (Chem.MolFromSmiles("OCC"), "60;0;1|22;0;2|")]:
+        records.append(Chem.MolToMolBlock(m) + f"> <Spectrum 13C 0>\n{shifts}\n\n$$$$\n")
+    p = tmp_path / "pairs.sd"
+    p.write_text("".join(records))
+    rows, audit = collect(p)
+    assert audit["counts"]["labelled_records"] == 2
+    assert list(rows.values()) == [dict(smiles="CCO", solvent="unknown", ppm=[20, 59, None])]

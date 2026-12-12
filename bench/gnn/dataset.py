@@ -7,7 +7,7 @@ from rdkit import Chem
 
 from bench.nmrshiftdb2_census import TAG, indexed, records
 
-ELEMENTS = set("CHNOSFPI") | {"Cl", "Br"}
+ELEMENTS = {"C", "H", "N", "O", "S", "F", "Cl", "Br", "P", "I"}
 SOLVENT_NAMES = {
     "Chloroform-D1 (CDCl3)": "CDCl3",
     "Deuteriumoxide (D2O)": "D2O",
@@ -23,8 +23,9 @@ def experimental(tags):
     predicted = {i for k in ("Program", "NMRProgram") for i, v in indexed(tags.get(k, "")).items() if v}
     solvents = indexed(tags.get("Solvent", ""))
     for k, value in tags.items():
-        if k.startswith("Spectrum 13C ") and k[13:].isdigit():
-            i = int(k[13:])
+        suffix = k.removeprefix("Spectrum 13C ")
+        if suffix != k and suffix.isdigit():
+            i = int(suffix)
             if i not in predicted:
                 yield i, SOLVENT_NAMES.get(solvents.get(i), "unknown"), value
 
@@ -80,6 +81,17 @@ def aggregate(smiles, spectra):
     return {"smiles": smiles, "solvent": next(iter(solvents)) if len(solvents) == 1 else "unknown", "ppm": y}
 
 
+def label_kind(group, shifts):
+    values = [shifts[i] for i in group if i in shifts]
+    if not values:
+        return "none"
+    if len(values) == 1:
+        return "one"
+    if len(values) < len(group):
+        return "partial"
+    return "all_equal" if len(set(values)) == 1 else "all_different_or_mixed"
+
+
 def collect(path):
     counts, symmetry = Counter(), Counter()
     examples, groups, incompatible = {}, {}, set()
@@ -121,18 +133,7 @@ def collect(path):
             for group in classes:
                 if len(group) < 2:
                     continue
-                hits = [i for i in group if i in shifts]
-                kind = (
-                    "none"
-                    if not hits
-                    else "one"
-                    if len(hits) == 1
-                    else "partial"
-                    if len(hits) < len(group)
-                    else "all_equal"
-                    if len({shifts[i] for i in hits}) == 1
-                    else "all_different_or_mixed"
-                )
+                kind = label_kind(group, shifts)
                 symmetry[kind] += 1
                 examples.setdefault(
                     kind,
