@@ -1,8 +1,7 @@
 # Offline ¹³C predictor · training handoff
 
-As of 2026-12-12 the model can learn from atom-level shifts and infer from a verified candidate.
-Only diagnostic weights exist. No full experiment, test accuracy measurement, ranking or API integration
-has occurred. Commands below run from the repository root on Python 3.12.
+The full offline experiment is complete. See the [reranking report](../gnn-rerank-report.md).
+The diagnostic instructions below reproduce the earlier training handoff. The API remains unchanged. Commands below run from the repository root on Python 3.12.
 
 ## Reproduce setup and data
 
@@ -89,10 +88,9 @@ throughput. Early stopping and sustained thermal load can change elapsed time. M
 allocation at the end was 578 MiB. Do not add it to process RSS. Raw diagnostics on the mini
 are `bench/data/gnn/{cpu,mps}.json`.
 
-## After approval only
+## Full training protocol (completed)
 
-For the planned six runs, fix the seeds before starting (suggested 42, 43, 44) and use
-both `l1` and `huber` for each seed. Example of **one** future command:
+The six runs used seeds 42, 43 and 44 for both losses. Example command from the run:
 
 ```bash
 .venv/bin/python -m bench.gnn.train train --device cpu --seed 42 --loss huber --out bench/data/gnn/full/huber-42
@@ -102,5 +100,5 @@ Defaults are 100 epochs maximum, patience 12, AdamW at 0.0005 with cosine decay.
 SmoothL1 beta 1 ppm. Select on validation only. For a later Colab comparison, transfer a pinned
 checkout, the manifest and the train and validation files, install the locked ML extra with uv
 and run the same module with `--device cuda`, `--data` and a persistent `--out`. No test split
-is required by training. Do not start H-large evaluation before the separate error analysis,
-validation-only freeze and carbon-type gate defined in SPEC-v2.
+is required by training. The validation freeze, carbon-type gate and one-shot H-large run are complete. Use the saved
+rankings for analysis.
