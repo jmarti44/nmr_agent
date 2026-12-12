@@ -19,11 +19,20 @@ dependencies = [
     "structlog==26.1.0",
 ]
 
+[project.optional-dependencies]
+ml = [
+    "torch>=2.5",
+    "torch-geometric>=2.6",
+]
+
 [dependency-groups]
 dev = [
     "pytest==9.1.1",
     "pytest-asyncio==1.4.0",
     "ruff==0.16.10",
+]
+notebook = [
+    "ipykernel>=7.4.0",
 ]
 
 [build-system]
