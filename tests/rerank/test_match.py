@@ -33,7 +33,7 @@ def test_assignment_matches_brute_force():
     pred = [(89, "sp3"), (100, "sp2"), (91, "sp2")]
     for obs in ([86, 93], [89, 101, 220], [86, 88, 92, 106]):
 
-        def cost(idx):
+        def cost(idx, obs=obs):
             used = len(set(idx))
             err = 4 * (len(idx) - used) + 100 * (len(obs) - used)
             for (v, k), j in zip(pred, idx, strict=True):
