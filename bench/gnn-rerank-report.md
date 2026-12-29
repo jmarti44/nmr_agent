@@ -19,7 +19,7 @@ molecule contributes once, including all timeouts and generation misses. Correct
 | d · GNN alone | 23/50 (46%) | 31/50 (62%) |
 | c with plain sorted raw shifts | 16/50 (32%) | 28/50 (56%) |
 
-**Paired c versus b.** 13 wins, 1 loss, 12 both correct, 24 both wrong. Net +12/50
+**Paired c versus b.** 13 wins, 1 loss, 11 both correct, 25 both wrong. Net +12/50
 (+24 percentage points). Exact two-sided McNemar p = 0.0018310546875 on 14 discordant
 pairs. Both required conditions hold (net ≥ 5 and p < 0.05). The single loss was record
 20000382. In 36 of 50 pools the top two rules candidates tied on status and verifier score,

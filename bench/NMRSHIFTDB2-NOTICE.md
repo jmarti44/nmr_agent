@@ -2,7 +2,7 @@
 
 Contains information from nmrshiftdb2 ([www.nmrshiftdb.org](https://nmrshiftdb.nmr.uni-koeln.de)), which is made available here under the [nmrshiftdb2 Database License](https://nmrshiftdb.nmr.uni-koeln.de/nmrshiftdbhtml/nmrshiftdb2datalicense.txt).
 
-A verbatim copy of that license is in [NMRSHIFTDB2-DATABASE-LICENSE.txt](NMRSHIFTDB2-DATABASE-LICENSE.txt) (downloaded 2026-11-14). This data is not covered by the repository's MIT License.
+A verbatim copy of that license is in [NMRSHIFTDB2-DATABASE-LICENSE.txt](NMRSHIFTDB2-DATABASE-LICENSE.txt) (downloaded 2026-11-14). The database license applies separately from the repository’s [MITNC-1.1 code license](../LICENSE).
 
 ## What in this repository comes from nmrshiftdb2
 
