@@ -3,13 +3,14 @@
 [![Python 3.12](https://img.shields.io/badge/python-3.12-3776AB?logo=python&logoColor=white)](https://www.python.org/)
 [![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com/)
 [![RDKit](https://img.shields.io/badge/RDKit-Chemistry_Verifier-1f6feb)](https://www.rdkit.org/)
-[![Tests](https://img.shields.io/badge/tests-581_passing-2ea44f)](#testing)
+[![Tests](https://img.shields.io/badge/tests-591_core_passing-2ea44f)](#testing)
 [![License: MITNC-1.1](https://img.shields.io/badge/license-MITNC--1.1-red.svg)](LICENSE)
 
 **NMR-Agent** is a containerized FastAPI microservice for **1D ¹H/¹³C NMR molecular structure elucidation** of small organic molecules. It pairs bounded structured-output LLM hypothesis generation with deterministic **RDKit** chemistry verification — turning raw spectra or peak lists into ranked, auditable candidate structures.
 
-> **Core architectural thesis:** *The LLM proposes; the deterministic verifier decides.*  
-> Zero LLM tool-calling loops. One bounded reasoning call (+ at most one targeted repair turn) surrounded by deterministic signal processing, normalization, and 11 RDKit chemistry rules (`~9 ms`, `$0` cost).
+The service checks proposed structures against 11 chemistry rules, then ranks them using verifier scores and model confidence. If no candidate is accepted and the call budget permits, it requests one repair round.
+
+**[Offline ¹³C shift prediction](#4-offline-isomer-reranking)** uses a PyTorch graph neural network trained from scratch. It achieved **1.885 ppm** mean absolute error on held-out molecular scaffolds. On 50 large molecules, the GNN improved top-1 accuracy over rules alone, while model confidence gave the strongest ranking. The FastAPI service runs without PyTorch.
 
 ---
 
@@ -35,7 +36,7 @@ Evaluated with **Claude Opus 5.5** (`effort="high"`) given experimental ¹H/¹³
 - **Isomer-Tie Bottleneck & Leak-Free Rule Fixes:** Across all Main-50 candidates, **`31` correct and `71` wrong structures** passed all 11 rules — broad textbook shift ranges (`V08`/`V09`) cannot separate constitutional isomers without predicted-vs-observed shift scoring. Re-deriving shift tables excluding all benchmark molecules (validated on **`756`** held-out NMRShiftDB2 records) and fixing a `V05` solvent-window mismatch (`restorable_tagged_peaks`, merged to `main`) cut ground-truth false hard-rejections from **`23 → 0`**.
 
 ### 3. Preregistered Controlled Experiment — Episodic Memory (`H-large`, Falsified)
-> **Branch note:** The `H-large` episodic-memory harness and 200-case memory store live on the separate **`experience-memory`** branch (kept separate from `main`, with memory **off by default**).
+> **Branch note:** The retrieval code and experiment harness live on [`experience-memory`](https://github.com/jmarti44/nmr_agent/tree/experience-memory). This checkout includes the saved traces and memory cases for offline evaluation and training exclusions.
 
 To test whether retrieving similar past molecules improves accuracy past the >20 heavy-atom cliff, we ran a **preregistered 4-arm controlled experiment** on 50 unseen large molecules using a leakage-checked 200-case episodic memory store ([full report](https://github.com/jmarti44/nmr_agent/blob/experience-memory/bench/memory-report.md)):
 
@@ -45,11 +46,30 @@ To test whether retrieving similar past molecules improves accuracy past the >20
 | **`M200L`** | Top-3 retrieved by spectral similarity | **`0.663`** (`Δ = −0.006`) | 28/50 | 32/50 | **Falsified** (`p = 0.87`, bar `+0.05`) |
 | `R200L` | 3 random cases from same store | `0.657` | 27/50 | 33/50 | Control |
 
-**Takeaway:** Episodic memory (raw worked examples) failed to beat probabilistic run-to-run noise because nearest-neighbor spectral similarity in sparse large-molecule space averaged only **`0.22`**. Because the hypothesis was falsified, it stays off `main` and disabled by default (`NMR_AGENT_MEMORY_DIR` unset).
+The change in similarity was smaller than the difference between two no-memory runs. The API does not retrieve past cases.
+
+### 4. Offline isomer reranking
+
+**Can predicted carbon shifts distinguish isomers that pass the same chemistry checks?** We pooled four saved runs per H-large molecule, removed duplicate structures by InChIKey connectivity and replayed the corrected verifier. All methods ranked candidates from the same 50 pools. This measures reranking separately from the single-run service benchmark.
+
+| Ranking method | Top-1 | Top-3 |
+|---|---:|---:|
+| Highest model confidence per structure | **31/50 (62%)** | **33/50 (66%)** |
+| RDKit status, then verifier score | 12/50 (24%) | 26/50 (52%) |
+| RDKit rejection filter, then GNN | 24/50 (48%) | 30/50 (60%) |
+| GNN alone | 23/50 (46%) | 31/50 (62%) |
+
+The filtered GNN gained 13 correct first answers and lost one against rules alone (**+24 percentage points**, exact two-sided McNemar *p* = 0.00183). The rules left the leading candidates tied in 36 pools, so canonical SMILES often decided first place. Against model confidence, the filtered GNN gained one and lost eight. **Production ranking remains unchanged.**
+
+Only **33/50** pools contained the correct structure. Seven were empty and ten contained only incorrect proposals. Even a perfect reranker would miss those 17 molecules.
+
+[Full experiment report](bench/gnn-rerank-report.md) · [Saved per-molecule rankings](bench/gnn/rankings.json) · [Training and reproduction guide](bench/gnn/README.md)
 
 ---
 
 ## Architecture & Data Flow
+
+### FastAPI request path
 
 ```mermaid
 flowchart TB
@@ -83,13 +103,40 @@ flowchart TB
 | **3. Bidirectional Shift Match** | `V08–V09` | Every functional group in the candidate has supporting shift peaks, and every analyte ¹H peak is explained |
 | **4. Audit & Dedup** | `V10–V11` | Informational check of rank-1 functional-group claims (never penalizes rank-1), plus 2D InChIKey duplicate merging |
 
+### Offline GNN pipeline
+
+```mermaid
+flowchart LR
+  A[Candidate SMILES] --> B[RDKit heavy-atom graph]
+  B --> C[Six GINEConv layers]
+  S[Solvent] --> C
+  C --> D[Per-carbon shifts]
+  D --> E[Group equivalent carbons]
+  E --> F[Peak assignment]
+  P[Observed analyte ¹³C peaks] --> F
+  F --> R[Rank by penalized RMSE]
+```
+
+The [PyTorch Geometric model](src/rerank/model.py) passes messages along bonds between heavy atoms. A solvent embedding conditions the predictions, and a carbon-only readout produces shifts in ppm. The [matcher](src/rerank/match.py) allows two carbon environments to share an observed peak and penalizes overlap, unused peaks and chemically unlikely assignments.
+
+**Training and validation.** We excluded benchmark structures, proposed candidates, memory cases and their nonempty Bemis–Murcko scaffolds before splitting NMRShiftDB2 into 16,372 training, 2,047 validation and 2,046 test molecules. We compared L1 and Huber loss across three seeds each. Huber had the lowest mean validation error. Its best checkpoint was seed 44, epoch 60.
+
+| Held-out test slice | Carbon labels | Mean absolute error |
+|---|---:|---:|
+| All molecules | 23,460 | 1.885 ppm |
+| Molecules with >20 heavy atoms | 10,390 | 1.937 ppm |
+| Carbonyl and other C=X carbons | 1,795 | 2.631 ppm |
+| Quaternary sp² carbons | 4,128 | 2.547 ppm |
+
+Both required carbon types met the 3 ppm threshold for running the ranking experiment. These errors measure shifts for known atom assignments. Ranking also requires matching predictions to unassigned peaks. The [frozen configuration](bench/gnn/freeze.json) and [per-seed test results](bench/gnn/assessment.json) are tracked. The raw SD export and trained weights are stored separately.
+
 ---
 
 ## API Endpoints
 
 | Route | Input | Output | Model Call? |
 |---|---|---|:-:|
-| `POST /v1/analyze` | JSON `peaklist`, or multipart `file` (`.zip` Bruker / `.jdx`) + `metadata` | Ranked verified candidates, `V01–V11` rule ledger, `PeakTable`, warnings, usage & cost | Yes (`≤ 2`) |
+| `POST /v1/analyze` | JSON `peaklist`, or multipart `file` (`.zip` Bruker / `.jdx`) + `metadata` | Ranked verified candidates, `V01–V11` rule ledger, `PeakTable`, warnings, usage & cost | Yes (4-call default budget including retries) |
 | `POST /v1/process` | Same as `/v1/analyze` | Normalized `PeakTable` only (inspect peaks & `k_sigma` before spending tokens) | No (`$0`) |
 | `POST /v1/verify` | `PeakTable` + candidate SMILES | Deterministic `V01–V11` rule ledger and scores | No (`$0`) |
 | `GET /v1/reference/shifts` | — | Chemical-shift, SMARTS, and solvent reference tables with literature sources | No (`$0`) |
@@ -160,22 +207,26 @@ src/
   prompting/   Cached prompt templates and deterministic peak-table rendering
   llm/         Anthropic client, structured-output orchestrator, response sanitizer
   verify/      RDKit chemistry rules (V01-V11), SMARTS, shift/solvent tables, scoring
-  memory/      Experience-memory runtime and retrieval (experience-memory branch; off by default)
+  rerank/      Optional graph featurizer, GNN, checkpoint inference and peak matching
   schemas.py   All Pydantic request, pipeline, LLMHypothesis, verifier, and response models
-tests/         Unit & integration tests (499 unit + 82 integration), plus 3 live tests
-bench/         Frozen-seed benchmark harness, results, report.md, and memory-report.md
-memory/        200 approved H-large memory cases with SHA-256 manifest (experience-memory branch)
+tests/         Service and offline research tests, plus 3 opt-in live tests
+bench/         Frozen benchmark records, reports and saved H-large traces
+  gnn/         Dataset builder, training, scaffold assessment and reranking experiment
+memory/        Saved cases for leakage exclusion
 ```
 
 ---
 
 ## Testing
 
-`main` runs **581 automated tests** (**499 unit** + **82 integration**) without an API key, plus **3 live API tests** (`1,002` automated + `3` live on `experience-memory`):
+The offline suites run without API credentials, training data or model checkpoints. Both exclude three live API tests by default.
 
-- **Unit tests (`499`):** Pydantic schemas (`test_schemas.py`, `26`), upload safety & JCAMP parsing (`tests/ingest/`, `41`), peak processing & normalization (`test_peaks.py` / `test_pipeline.py` / `test_normalize.py`, `116`), prompt rendering & SHA-256 hash-lock (`tests/prompting/`, `32`), LLM orchestrator/sanitizer/recorded fixtures (`tests/llm/`, `52`), and RDKit rules/tables/ground-truth invariants (`tests/verify/`, `232`).
-- **Integration tests (`82`):** Synthetic Bruker FID round-trip (`test_bruker_roundtrip.py`, `4` — regression guard for `nmrglue 0.12` on NumPy 2), real TopSpin Wadpressine dataset (`test_bruker_real.py`, `3`), full-pipeline orchestration (`test_analysis.py`, `28`), and FastAPI `TestClient` HTTP routes & guards (`test_analyze_api.py` / `test_process_api.py` / `test_verify_api.py` / `test_guards.py` / `test_health.py`, `47`).
-- **Live API tests (`3`):** Marked `@pytest.mark.live` (`tests/llm/test_live.py`) and excluded from `uv run pytest -q` by default.
+| Environment | Command | Offline results |
+|---|---|---|
+| Core | `uv run --locked pytest -q` | 591 passed, 3 ML-only modules skipped |
+| Core + PyTorch and PyG | `uv run --locked --extra ml pytest -q` | 614 passed |
+
+The core suite covers the service, data preparation and peak matching. The ML extra adds graph, gradient, checkpoint, training and ranking tests. The [live tests](tests/llm/test_live.py) require an Anthropic API key and incur charges.
 
 ---
 

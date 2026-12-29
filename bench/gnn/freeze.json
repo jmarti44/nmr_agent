@@ -1,0 +1,86 @@
+{
+  "chosen": "huber-44",
+  "hashes": {
+    "huber-42": {
+      "run": "d82e8fe51159726634ea9d58e0e836c139c539e077ca07fc0be69cdff7e84ba3",
+      "checkpoint": "f13e9834658fa2ffb381080b81b690a5ffebb29783875bbdd99a94e8c381fa63"
+    },
+    "huber-43": {
+      "run": "de4c4fdf89da8fd68a18041b1e39552df727418f28ebe714d7442485a6939fec",
+      "checkpoint": "c7f740197ca9eb6603457978158b36a5759e0b608058984b4a54ff9d2d6e6f44"
+    },
+    "huber-44": {
+      "run": "1a293272973d3d3c6befad4225f75d85b2f159e409c6a77f8aca3cdf68dc83f8",
+      "checkpoint": "51d2a19e11c17104a32b09144954085c0a8686f870673e2724833ed8a04cce02"
+    },
+    "l1-42": {
+      "run": "990d28ae36528b19d5d8ba5de9d24b6838d7b4e5eadfb9f5c95417871e09eb69",
+      "checkpoint": "b74dcbc99340e23c61c179e559dfb9b4e6838195d8d597d07a7a5ca4e0557192"
+    },
+    "l1-43": {
+      "run": "9fbe244ebe7fdcc7eb968b8e022c93f2c8d146f82563b4848f035eacc95a5185",
+      "checkpoint": "9436b6cac5fd7394d2c7ec123af0f7285ef3b2fef6dd26f7a3448f77e43849f9"
+    },
+    "l1-44": {
+      "run": "729f87373a4505a2bc5ba7d64039279785714bd8865cc47ab9368c59b23780e8",
+      "checkpoint": "2db6ac73e47d4225d7bfa81334e26b1580f15d45f759b497fe7fb1009894c3ac"
+    }
+  },
+  "validation": {
+    "huber-42": 2.070084775215321,
+    "huber-43": 1.8796559572332272,
+    "huber-44": 1.8646012731349761,
+    "l1-42": 1.8706898444808184,
+    "l1-43": 1.8265604910956204,
+    "l1-44": 2.163850287635369
+  },
+  "manifest": "b4ce573c2e5e3feaf2e7556ab4b64a0140a845c15c8a8f4d54e92f220a9affd6",
+  "train_window_hits": {
+    "C=X": [
+      13911,
+      14255
+    ],
+    "sp2": [
+      88319,
+      89527
+    ],
+    "sp": [
+      1254,
+      2359
+    ],
+    "sp3": [
+      78030,
+      79332
+    ]
+  },
+  "matching": {
+    "windows": {
+      "C=X": [
+        145,
+        235
+      ],
+      "sp2": [
+        85,
+        175
+      ],
+      "sp": [
+        55,
+        105
+      ],
+      "sp3": [
+        -15,
+        105
+      ]
+    },
+    "penalties": {
+      "type_cost": 50,
+      "duplicate": 4,
+      "missing": 150
+    },
+    "correct": 14483,
+    "total": 19603,
+    "molecules": 2022,
+    "trials": 54,
+    "default_correct": 14451
+  }
+}
