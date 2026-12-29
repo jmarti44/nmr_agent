@@ -15,6 +15,10 @@ __pycache__/
 # Large benchmark downloads (re-create with the bench scripts)
 bench/data/
 
+# Personal learning notebooks for v2 (local only; tested code lives in src/rerank and bench/gnn)
+notebooks/
+.ipynb_checkpoints/
+
 # Implementer/reviewer working notes: local only, never committed (the Obsidian status vault is outside the repo)
 docs/README.md
 docs/phase*
