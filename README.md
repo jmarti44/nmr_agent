@@ -4,7 +4,7 @@
 [![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com/)
 [![RDKit](https://img.shields.io/badge/RDKit-Chemistry_Verifier-1f6feb)](https://www.rdkit.org/)
 [![Tests](https://img.shields.io/badge/tests-581_passing-2ea44f)](#testing)
-[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![License: MITNC-1.1](https://img.shields.io/badge/license-MITNC--1.1-red.svg)](LICENSE)
 
 **NMR-Agent** is a containerized FastAPI microservice for **1D ¹H/¹³C NMR molecular structure elucidation** of small organic molecules. It pairs bounded structured-output LLM hypothesis generation with deterministic **RDKit** chemistry verification — turning raw spectra or peak lists into ranked, auditable candidate structures.
 
@@ -183,4 +183,4 @@ memory/        200 approved H-large memory cases with SHA-256 manifest (experien
 
 - **Real-data test fixture:** Experiment 10 of *"Wadpressine"* (Ben Bakrim et al., Zenodo [10.5281/zenodo.1233301](https://doi.org/10.5281/zenodo.1233301)), released under **CC-BY 4.0** ([details](tests/fixtures/bruker/wadpressine_1h/README.md)).
 - **Benchmark data:** Contains information from **NMRShiftDB2** ([www.nmrshiftdb.org](https://nmrshiftdb.nmr.uni-koeln.de)), made available under the [nmrshiftdb2 Database License](https://nmrshiftdb.nmr.uni-koeln.de/nmrshiftdbhtml/nmrshiftdb2datalicense.txt) ([details](bench/NMRSHIFTDB2-NOTICE.md)).
-- **Code License:** Released under the [MIT License](LICENSE). Third-party datasets retain their respective licenses above.
+- **Code license:** [MIT + No Capture (MITNC-1.1)](LICENSE) is a source-available license. It permits commercial use except by excluded parties as defined in Section 2. Third-party datasets retain the licenses listed above.

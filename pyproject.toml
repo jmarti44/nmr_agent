@@ -1,4 +1,6 @@
 [project]
+license = "LicenseRef-MITNC-1.1"
+license-files = ["LICENSE"]
 name = "nmr-agent"
 version = "0.1.0"
 description = "LLM-orchestrated 1D NMR interpretation microservice with deterministic verification"
